@@ -1,0 +1,2870 @@
+{
+  "2b2t": {
+    "tagline": "Minecraft tarihinin sıfır kurallı en eski anarşi sunucusu",
+    "description": "2b2t, Aralık 2010'dan bu yana harita sıfırlaması olmadan kesintisiz çalışan efsanevi anarşi sunucusudur. 50 terabaytı aşan bir haritaya yayılan bu dünyada oyuncular, hiçbir oyun kuralı olmadan tam özgürlükle saf hayatta kalma deneyimi yaşar.",
+    "features": [
+      "2010'dan beri sıfırlanmayan kalıcı dünya",
+      "Kural yok ve sıfır moderasyon",
+      "50 TB üzerinde dünya dosya boyutu",
+      "Efsanevi, organik topluluk tarihi"
+    ],
+    "screenshotCaptions": [
+      "2b2t Spawn Harabeleri",
+      "Nether Otoyol Sistemi"
+    ]
+  },
+  "3d-default": {
+    "tagline": "Ağırlıklı olarak vanilla görünümlü 3D modeller sunan hafif bir kaynak paketi",
+    "description": "Ağırlıklı olarak vanilla görünümlü 3D modeller sunan hafif bir kaynak paketi. Modrinth üzerinde Minecraft, MC 1.14–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.14–26.4",
+      "Etiketler: Bloklar, Modeller, Vanilla benzeri, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "Oyuncu cilt katmanını 3D olarak işleyin!",
+    "description": "Oyuncu cilt katmanını 3D olarak işleyin! Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Etiketler: Macera, Dekorasyon, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "Sıra beklemeyen ve harita sıfırlaması olmayan klasik vanilla anarşi sunucusu.",
+    "description": "Sıra beklemeyen ve harita sıfırlaması olmayan klasik vanilla anarşi sunucusu. 5b5t.org üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: 5b5t.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Anarşi, Vanilla, Kuralsız"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "Hem lisanssız oyuncuları hem de çapraz platformu (crossplay) destekleyen büyük kuralsız anarşi sunucusu.",
+    "description": "Hem lisanssız oyuncuları hem de çapraz platformu (crossplay) destekleyen büyük kuralsız anarşi sunucusu. 6b6t.org üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: 6b6t.org",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Anarşi, Crossplay, Kuralsız"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "Kuralsız ve giriş sırası olmayan, uzun süredir aktif lisanslı vanilla anarşi sunucusu",
+    "description": "2016'dan beri faaliyet gösteren 9b9t, kalıcı dünyası ve sıra beklemeden anında giriş imkânıyla 2b2t'ye seçkin bir kuralsız anarşi alternatifidir.",
+    "features": [
+      "2016'dan beri saf kuralsız anarşi",
+      "Uzun giriş sıraları yok",
+      "Üsler ve gruplarla dolu zengin tarih"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "Survival, Creative ve Mini Oyunlar dahil 15'ten fazla moda sahip P2W olmayan topluluk ağı.",
+    "description": "Survival, Creative ve Mini Oyunlar dahil 15'ten fazla moda sahip P2W olmayan topluluk ağı. mc.advancius.net üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.advancius.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Creative, Mini Oyunlar"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2: Popüler bir otomasyon ve depolama modu",
+    "description": "AE2: Popüler bir otomasyon ve depolama modu. Modrinth üzerinde Fabric, Forge, Neoforge, MC 1.18–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Etiketler: Depolama, Teknoloji, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "Fabric 1.21.1 için gerçekçi / orta çağ / ilerleme tabanlı mod paketi",
+    "description": "Fabric 1.21.1 için gerçekçi / orta çağ / ilerleme tabanlı mod paketi",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Macera",
+      "Zorlu",
+      "Savaş"
+    ],
+    "screenshotCaptions": [
+      "Ana Menü Arka Planı",
+      "Güzel Manzara",
+      "Başlangıç Kiti"
+    ]
+  },
+  "akumamc": {
+    "tagline": "Özel büyülere sahip hızlı tempolu OP Prison, Skyblock ve OneBlock sunucusu.",
+    "description": "Özel büyülere sahip hızlı tempolu OP Prison, Skyblock ve OneBlock sunucusu. play.akumamc.net üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.akumamc.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Prison, Skyblock, OneBlock, OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "Detaylara olağanüstü özen gösterilen 32x kaynak paketi",
+    "description": "Detaylara olağanüstü özen gösterilen 32x kaynak paketi. Modrinth üzerinde Minecraft, MC 1.15–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.15–26.3",
+      "Etiketler: 32x, Çevre, Modeller, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Java ve Bedrock Edition için modern açık kaynaklı 3D Minecraft dünya düzenleyicisi",
+    "description": "Amulet Map Editor, modern Minecraft Java ve Bedrock dünyalarını destekleyen MCEdit'in açık kaynaklı manevi devamıdır; 3D düzenleme, chunk temizleme, şematik aktarımı ve Java ↔ Bedrock dönüştürme imkânı sunar.",
+    "features": [
+      "Modern Java ve Bedrock Edition dünyalarını destekler",
+      "Dünya dönüştürme, chunk temizleme ve şematik içe/dışa aktarma",
+      "Çapraz platform açık kaynaklı 3D düzenleyici"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Polonya'nın Anarchy, BoxPvP ve SMP modlarını barındıran en büyük lisanssız sunucularından biri.",
+    "description": "Polonya'nın Anarchy, BoxPvP ve SMP modlarını barındıran en büyük lisanssız sunucularından biri. anarchia.gg üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: anarchia.gg",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Anarchy, BoxPvP, Survival, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Lifesteal SMP, SkyBlock ve BoxPvP modlarını sunan modern lisanslı sunucu ağı",
+    "description": "AppleMC; Lifesteal SMP, SkyBlock ve BoxPvP gibi popüler modern Minecraft modlarını akıcı performans ve aktif etkinliklerle bir araya getirir.",
+    "features": [
+      "Aktif Lifesteal SMP",
+      "SkyBlock ve BoxPvP arenaları",
+      "Sık sezonluk güncellemeler"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "Yiyecek/açlık ile ilgili HUD iyileştirmeleri",
+    "description": "Yiyecek/açlık ile ilgili HUD iyileştirmeleri. Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Etiketler: Yiyecek, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "J.R.R. Tolkien'in Orta Dünya'sını Minecraft'ta yeniden yaratan Yüzüklerin Efendisi projesi ArdaCraft sunucusu için mod paketi",
+    "description": "J.R.R. Tolkien'in Orta Dünya'sını Minecraft'ta yeniden yaratan Yüzüklerin Efendisi projesi ArdaCraft sunucusu için mod paketi.",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Çok oyunculu"
+    ],
+    "screenshotCaptions": [
+      "Edoras",
+      "Argonath",
+      "Moria Mağaraları"
+    ]
+  },
+  "atm9": {
+    "tagline": "400'den fazla mod, kapsamlı görevler ve özel ATM Star ile Gregstar oyun sonu hedeflerine sahip amiral gemisi CurseForge mod paketi",
+    "description": "All the Mods 9 (ATM9), ATMTeam tarafından Minecraft 1.20.1 için geliştirilen CurseForge'un en popüler amiral gemisi mod paketlerinden biridir (13 milyondan fazla indirme). Kararlılık için özel yapılandırma betikleriyle birlikte özenle seçilmiş 400'den fazla teknoloji, büyü, keşif, otomasyon ve inşa modunu bir araya getirir.\n\nATM9, devasa bir rehberli görev kitabı ve gerçek bir özel oyun sonu sunar: oyuncular ikonik ATM Star'ı üretmek için onlarca derin teknoloji ve büyü ağacında ilerler veya Gregstar ile nihai mühendislik mücadelesine atılır.",
+    "features": [
+      "1.20.1 için özel tariflere ve performans ayarlarına sahip 400'den fazla seçkin mod",
+      "Hem yeni başlayanlara hem de deneyimli oyunculara yol gösteren kapsamlı adım adım görev kitabı",
+      "Gerçek özel oyun sonu: ATM Star'ı üretin ve Gregstar mücadelesine katılın",
+      "GitHub'da açık yapılandırma deposu ve aktif hata takip sistemi"
+    ],
+    "screenshotCaptions": [
+      "Resmi All the Mods 9 (ATM9) mod paketi afişi ve dünyası",
+      "All the Mods 9 topluluk ve çok oyunculu sunucu afişi"
+    ]
+  },
+  "autcraft": {
+    "tagline": "Survival, Creative ve etkinlikler sunan kapsayıcı, aile dostu topluluk sunucusu.",
+    "description": "Survival, Creative ve etkinlikler sunan kapsayıcı, aile dostu topluluk sunucusu. mc.autcraft.com üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.autcraft.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Aile Dostu, Survival, Creative, Topluluk"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "Minecraft dünyalarını düzenlemek için hepsi bir arada araç.",
+    "description": "Minecraft dünyalarını düzenlemek için hepsi bir arada araç. Modrinth üzerinde Fabric, MC 1.20–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, MC 1.20–26.4",
+      "Etiketler: Yönetim, Yardımcı Araç, Fabric",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Minecraft için En İyi Backrooms Deneyimi",
+    "description": "Minecraft için En İyi Backrooms Deneyimi",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Macera",
+      "Çok oyunculu"
+    ],
+    "screenshotCaptions": [
+      "Seviye 0",
+      "Seviye 1",
+      "Seviye 2"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "100'den fazla yerleşik mod, FPS optimizasyonu ve Hypixel'e hazır profiller sunan en popüler PvP istemcilerinden biri.",
+    "description": "100'den fazla yerleşik mod, FPS optimizasyonu ve Hypixel'e hazır profiller sunan en popüler PvP istemcilerinden biri. Platformlar: Windows, macOS, Linux.",
+    "features": [
+      "Platformlar: Windows, macOS, Linux",
+      "Öne çıkanlar: PvP, FPS Artışı, Mini Oyunlar, Kozmetikler",
+      "Resmi web sitesi: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "Fragmanlardaki tarzıyla Minecraft",
+    "description": "Fragmanlardaki tarzıyla Minecraft. Modrinth üzerinde Minecraft, MC 1.10–1.9.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.10–1.9.4",
+      "Etiketler: 16x, Sade, Vanilla benzeri, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "Survival, OneBlock, Skyblock ve ekonomi modlarına sahip Çek lisanssız sunucu.",
+    "description": "Survival, OneBlock, Skyblock ve ekonomi modlarına sahip Çek lisanssız sunucu. play.basicland.cz üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.basicland.cz",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, OneBlock, Çekçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "Özelleştirilebilir HUD modülleri, CPS/FPS sayaçları ve akıcı performans sunan hafif Minecraft istemcisi.",
+    "description": "Özelleştirilebilir HUD modülleri, CPS/FPS sayaçları ve akıcı performans sunan hafif Minecraft istemcisi. Platformlar: Windows, macOS, Linux.",
+    "features": [
+      "Platformlar: Windows, macOS, Linux",
+      "Öne çıkanlar: PvP, HUD, FPS Artışı, Kozmetikler",
+      "Resmi web sitesi: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "İnşa ve ticarete odaklanan popüler Alman CityBuild sunucusu.",
+    "description": "İnşa ve ticarete odaklanan popüler Alman CityBuild sunucusu. bausucht.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: bausucht.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: CityBuild, Ekonomi, Almanca, İnşa"
+    ],
+    "screenshotCaptions": []
+  },
+  "bbsmc": {
+    "tagline": "Modrinth çatalı (fork) olarak geliştirilmiş Çin merkezli açık kaynaklı Minecraft kaynak portalı",
+    "description": "BBSMC (bbsmc.net); modlar, mod paketleri, haritalar, shaderlar, kaynak paketleri, sunucu eklentileri ve istemci araçları sunan popüler bir açık kaynaklı Minecraft kaynak portalı ve topluluğudur (Modrinth çatalı).",
+    "features": [
+      "Modrinth'in açık kaynaklı çatalı (kodları GitHub'da)",
+      "Minecraft modları, mod paketleri ve istemcileri dizini",
+      "Shaderlar, doku paketleri, haritalar ve sunucu eklentileri",
+      "Aktif oyuncu ve geliştirici topluluğu"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "Köprü kurma (bridging), clutch ve MLG antrenmanları için özel BedWars pratik sunucusu.",
+    "description": "Köprü kurma (bridging), clutch ve MLG antrenmanları için özel BedWars pratik sunucusu. bedwarspractice.club üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: bedwarspractice.club",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: BedWars, Pratik, Bridging, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "Daha sürükleyici bir deneyim için fener ve zincir modellerini gelişmiş 3D görünümle iyileştirir.",
+    "description": "Daha sürükleyici bir deneyim için fener ve zincir modellerini gelişmiş 3D görünümle iyileştirir. Modrinth üzerinde Minecraft, MC 1.19–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.19–26.4",
+      "Etiketler: 16x, İyileştirmeler, Vanilla benzeri, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "Dünyanızı zenginleştirmek için yeni ağaçlar, çiçekler ve çok daha fazlasıyla 50'den fazla benzersiz biyom ekler!",
+    "description": "Dünyanızı zenginleştirmek için yeni ağaçlar, çiçekler ve çok daha fazlasıyla 50'den fazla benzersiz biyom ekler! Modrinth üzerinde Fabric, Forge, Neoforge, MC 1.10–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Etiketler: Macera, Dekorasyon, Dünya Oluşumu, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "Sahne çeşitliliğine ve özelleştirmeye odaklanan, yüksek performanslı fantezi tarzı bir shader paketi.",
+    "description": "Sahne çeşitliliğine ve özelleştirmeye odaklanan, yüksek performanslı fantezi tarzı bir shader paketi. Modrinth üzerinde Iris, Optifine, MC 1.17–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.17–26.4",
+      "Etiketler: Atmosfer, Fantezi, Orta, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "Korumak istediğiniz modları işaretleyin.",
+    "description": "Favori modlarınızdan vazgeçmeden hangi Minecraft Java sürümüne geçebilirsiniz? Modrinth proje listenizi yapıştırın, bir mod yükleyici seçin ve korumak istediğiniz modları işaretleyin. Her biri için hangi modların sürümünün eksik olduğunu görmek üzere altı adede kadar oyun sürümünü karşılaştırın. Örneğin, bir Fabric örneğini yükseltmeden önce Iris ve Sodium'u birlikte kontrol edebilirsiniz. Araç, yayınlanmış sürümleri ve beyan edilen doğrudan bağımlılıkları denetler. Bir mod paketinin kesin olarak başlatılacağını garanti edemez.",
+    "features": [
+      "Korumak istediğiniz modları işaretleyin.",
+      "Modrinth sürümlerini aynı yükleyici üzerinde altı adede kadar oyun sürümünde karşılaştırın.",
+      "Beyan edilen doğrudan bağımlılıkları inceleyin."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "BedWars, SkyWars ve Duels modlarıyla popüler lisanssız PvP mini oyun ağı",
+    "description": "BlocksMC; BedWars, SkyWars, EggWars, Gravity ve Duels dahil hızlı tempolu PvP mini oyunlarına odaklanır; düşük Avrupa ping'i sunar ve lisans gerektirmez.",
+    "features": [
+      "Cracked / çevrimdışı hesaplarla uyumlu",
+      "BedWars, SkyWars, EggWars ve Duels",
+      "Düşük Avrupa ping'i"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "Ekonomi ve arazi koruma (land claims) sistemli rahat çiçek temalı Survival SMP.",
+    "description": "Ekonomi ve arazi koruma (land claims) sistemli rahat çiçek temalı Survival SMP. play.blossomcraft.org üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.blossomcraft.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, SMP, Ekonomi, Rahat"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "Sunucunun görüş mesafesinden daha büyük render mesafelerine olanak tanır",
+    "description": "Sunucunun görüş mesafesinden daha büyük render mesafelerine olanak tanır. Modrinth üzerinde Fabric, MC 1.16.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, MC 1.16.2–26.4",
+      "Etiketler: Fabric",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "Cobblemon'u Pojav ile mobilde çalıştırmak için optimize edilmiş ve PT-BR diline çevrilmiş mod.",
+    "description": "Cobblemon'u Pojav ile mobilde çalıştırmak için optimize edilmiş ve PT-BR diline çevrilmiş mod.",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Macera"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil Spawn"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "Minecraft: Java Edition için shader paketi. Parlak, renkli ve özgün.",
+    "description": "Minecraft: Java Edition için shader paketi. Parlak, renkli ve özgün. Modrinth üzerinde Iris, Optifine, MC 1.10–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.10–26.3",
+      "Etiketler: Bloom, Çizgi Film, Düşük, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "WorldEdit, VoxelSniper ve goBrush ile mimarlar için profesyonel Creative sunucusu.",
+    "description": "WorldEdit, VoxelSniper ve goBrush ile mimarlar için profesyonel Creative sunucusu. mc.buildersrefuge.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.buildersrefuge.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Creative, İnşa, WorldEdit, Arsalar"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "Dünya gezegenini Minecraft'ta 1:1 ölçekte yeniden yaratan küresel iş birliği projesi.",
+    "description": "Dünya gezegenini Minecraft'ta 1:1 ölçekte yeniden yaratan küresel iş birliği projesi. buildtheearth.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: buildtheearth.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Creative, İnşa, Dünya 1:1, Topluluk"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "Survival, Earth, Skyblock, Creative ve etkinlikler sunan samimi sunucu ağı.",
+    "description": "Survival, Earth, Skyblock, Creative ve etkinlikler sunan samimi sunucu ağı. play.bumblecraft.net üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.bumblecraft.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Creative, Earth"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "Meslekler, özel eşyalar ve crossplay içeren samimi Survival SMP.",
+    "description": "Meslekler, özel eşyalar ve crossplay içeren samimi Survival SMP. play.catcraft.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.catcraft.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, SMP, Meslekler, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "Dünya haritası, Movecraft gemileri ve savaşlara sahip jeopolitik Nations sunucusu.",
+    "description": "Dünya haritası, Movecraft gemileri ve savaşlara sahip jeopolitik Nations sunucusu. play.ccnetmc.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.ccnetmc.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Earth, Towny, Movecraft, Nations"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "Chunkları hızlı ve verimli bir şekilde önceden oluşturur",
+    "description": "Chunkları hızlı ve verimli bir şekilde önceden oluşturur. Modrinth üzerinde Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
+      "Etiketler: Optimizasyon, Yardımcı Araç, Dünya Oluşumu, Bukkit, Fabric",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Microsoft Account, LittleSkin ve çevrimdışı profillerle giriş",
+    "description": "CLegendary Launcher; Windows, Linux ve macOS için Avalonia UI ile geliştirilmiş modern, hızlı ve modüler bir çapraz platform Minecraft başlatıcısıdır.\n\nTemel özellikler:\n• Vanilla, Fabric, Forge, NeoForge ve Quilt yükleyicileri için tam destek.\n• CurseForge ve yerel arşiv destekli yerleşik mod ve mod paketi yöneticisi.\n• Hem vanilla hem de mod paketleri için port yönlendirme gerektirmeden e4mc tünelleri üzerinden Arkadaşlarla Oyna (P2P).\n• İzole dizinler ve otomatik Java algılama ile tarihi BetaCraft sürümleri (Pre-Classic, Classic, Indev, Infdev, Alpha, Beta).\n• Çoklu hesap sistemi: Microsoft OAuth, LittleSkin ve çevrimdışı profiller.\n• Otomatik dünya yedeklemeleri, yapay zekâ destekli çökme günlüğü teşhisi, canlı sunucu dizini ve Discord Rich Presence.",
+    "features": [
+      "Microsoft Account, LittleSkin ve çevrimdışı profillerle yetkilendirme",
+      "Forge, Fabric, Quilt, NeoForge, OptiFine ve diğer yükleyiciler desteklenir",
+      "Modrinth ve CurseForge entegrasyonu, mod arama ve kendi paketlerinizi oluşturma",
+      "Arkadaşlarla oynama imkânı sunan P2P çok oyunculu mod",
+      "Tarihi Minecraft sürümleri için destek",
+      "Minecraft dünyalarının yedeklenmesi",
+      "Yapay zekâ yardımıyla oyun hatalarının analizi"
+    ],
+    "screenshotCaptions": [
+      "Başlatıcının ana penceresi",
+      "Başlatıcının indirme penceresi"
+    ]
+  },
+  "cloth-config": {
+    "tagline": "Yüzlerce Minecraft modu tarafından kullanılan yapılandırma ekranı kütüphanesi",
+    "description": "Cloth Config API, Fabric, Forge ve NeoForge üzerindeki Minecraft modları için yaygın olarak kullanılan ve oyun içi temiz ayar ekranları sunan bir istemci yapılandırma kütüphanesidir.",
+    "features": [
+      "Yüzlerce mod için temiz oyun içi ayar arayüzü",
+      "Fabric, Forge ve NeoForge desteği",
+      "LGPL-3.0 altında açık kaynak"
+    ],
+    "screenshotCaptions": []
+  },
+  "cm-client": {
+    "tagline": "Düşük sistemli bilgisayarlarda maksimum FPS için ayarlanmış popüler Avrupa 1.8.8 PvP istemcisi.",
+    "description": "Düşük sistemli bilgisayarlarda maksimum FPS için ayarlanmış popüler Avrupa 1.8.8 PvP istemcisi. Platformlar: Windows, Linux, macOS.",
+    "features": [
+      "Platformlar: Windows, Linux, macOS",
+      "Öne çıkanlar: PvP, FPS Artışı, 1.8.8, Düşük Sistemli PC",
+      "Resmi web sitesi: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "Turnuvalar, özel bosslar ve ekonomi sunan modern Cobblemon sunucusu.",
+    "description": "Turnuvalar, özel bosslar ve ekonomi sunan modern Cobblemon sunucusu. play.cobblemon.gg üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.cobblemon.gg",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Cobblemon, Modlu, Survival, Etkinlikler"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "Adalar, turnuvalar ve özel bölgeler içeren popüler Cobblemon sunucusu.",
+    "description": "Adalar, turnuvalar ve özel bölgeler içeren popüler Cobblemon sunucusu. play.cobblemonislands.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.cobblemonislands.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Cobblemon, Modlu, Survival, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "Düşük gecikme ve dereceli sıralara sahip rekabetçi 1.8 PvP pratik sunucusu.",
+    "description": "Düşük gecikme ve dereceli sıralara sahip rekabetçi 1.8 PvP pratik sunucusu. coldpvp.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: coldpvp.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: PvP, Pratik, Duels, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "Olağanüstü kalite, detay ve performansla Minecraft'ın temel unsurlarını korur.",
+    "description": "Olağanüstü kalite, detay ve performansla Minecraft'ın temel unsurlarını korur. Modrinth üzerinde Iris, Optifine, MC 1.10–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.10–26.4",
+      "Etiketler: Renkli aydınlatma, Vanilla benzeri, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "Olağanüstü kalite, detay ve performansla Minecraft'ın görsellerini dönüştürür.",
+    "description": "Olağanüstü kalite, detay ve performansla Minecraft'ın görsellerini dönüştürür. Modrinth üzerinde Iris, Optifine, MC 1.10–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.10–26.4",
+      "Etiketler: Renkli aydınlatma, Fantezi, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Pixelmon, Skyblock ve Survival modlarını barındıran üst düzey Minecraft sunucu ağı",
+    "description": "Complex Gaming; spor salonlarına (gym) sahip devasa Pixelmon sunucuları, özel Skyblock, Prison, Factions ve geliştirilmiş Survival dünyalarını kapsayan geniş bir sunucu ağıdır.",
+    "features": [
+      "Önde gelen Pixelmon sunucu ağı",
+      "Özel Skyblock ve Prison ilerleme sistemi",
+      "Aktif baskınlı (raiding) Factions",
+      "Günlük ödüller ve topluluk etkinlikleri"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon Savaş Arenası",
+      "Özel Skyblock Adası"
+    ]
+  },
+  "constantiam": {
+    "tagline": "2016'dan beri harita sıfırlaması olmadan çalışan klasik lisanslı yarı-vanilla anarşi sunucusu",
+    "description": "Constantiam; kalıcı dünyası, sıfır pay-to-win avantajı ve minimum müdahalesiyle modern 1.21+ (Folia) üzerinde çalışan saygın bir Avrupa anarşi sunucusudur.",
+    "features": [
+      "2016'dan beri kalıcı dünya",
+      "Sıfır pay-to-win",
+      "Modern 1.21+ Folia performansı"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "Verimli birleşik dokular (connected textures) sağlayan bir Minecraft modu",
+    "description": "Verimli birleşik dokular (connected textures) sağlayan bir Minecraft modu. Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Etiketler: Dekorasyon, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "İtalya'nın BedWars, Practice ve Survival modlarını içeren en büyük lisanssız sunucusu.",
+    "description": "İtalya'nın BedWars, Practice ve Survival modlarını içeren en büyük lisanssız sunucusu. play.coralmc.it üzerinden bağlanın (Java Edition 1.7–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.coralmc.it",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, Practice, Survival, İtalyanca"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Özel HUD bileşenleri ve FPS artışıyla Factions, Skyblock ve Prison için tasarlanmış özel PvP istemcisi.",
+    "description": "Özel HUD bileşenleri ve FPS artışıyla Factions, Skyblock ve Prison için tasarlanmış özel PvP istemcisi. Platformlar: Windows, macOS.",
+    "features": [
+      "Platformlar: Windows, macOS",
+      "Öne çıkanlar: PvP, Factions, Skyblock, Prison",
+      "Resmi web sitesi: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "Çeteler, özel büyüler ve PvP madenleri içeren zorlu Prison sunucusu.",
+    "description": "Çeteler, özel büyüler ve PvP madenleri içeren zorlu Prison sunucusu. cosmicprisons.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: cosmicprisons.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Prison, PvP, Çeteler, Ekonomi"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "Özel adalar, bosslar ve PvP içeren rekabetçi Skyblock sunucusu.",
+    "description": "Özel adalar, bosslar ve PvP içeren rekabetçi Skyblock sunucusu. cosmicsky.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: cosmicsky.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, PvP, Adalar, Özel"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "Özel Skyblock, Prison, Lifesteal ve OneBlock sunucu ağı.",
+    "description": "Özel Skyblock, Prison, Lifesteal ve OneBlock sunucu ağı. play.cosmosmc.org üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.cosmosmc.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Prison, Lifesteal, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "Özel eşyalar, evcil hayvanlar ve oyuncu ekonomisine sahip renkli Survival SMP.",
+    "description": "Özel eşyalar, evcil hayvanlar ve oyuncu ekonomisine sahip renkli Survival SMP. play.craftadia.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.craftadia.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, SMP, Özel Eşyalar, Ekonomi"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "Tanınmış Polonya lisanssız sunucu ağı: FreeBuild, Skyblock, Survival Extreme.",
+    "description": "Tanınmış Polonya lisanssız sunucu ağı: FreeBuild, Skyblock, Survival Extreme. crafted.pl üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: crafted.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, FreeBuild, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "Survival, BedWars ve Skyblock modlarına sahip Polonya'nın en büyük lisanssız sunucularından biri.",
+    "description": "Survival, BedWars ve Skyblock modlarına sahip Polonya'nın en büyük lisanssız sunucularından biri. craftmc.pl üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: craftmc.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, BedWars, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "BedWars, Survival, Skyblock ve mini oyunlar içeren Polonya lisanssız sunucu ağı.",
+    "description": "BedWars, Survival, Skyblock ve mini oyunlar içeren Polonya lisanssız sunucu ağı. craftplay.pl üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: craftplay.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, Survival, Skyblock, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Towny, Survival ve Skyblock odaklı lisanssız sunucu.",
+    "description": "Towny, Survival ve Skyblock odaklı lisanssız sunucu. play.craftyourtown.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.craftyourtown.com",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Towny, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "Oyuncuya güç katan estetik teknoloji",
+    "description": "Oyuncuya güç katan estetik teknoloji. Modrinth üzerinde Forge, Neoforge, MC 1.18.2–1.21.1 için mevcuttur.",
+    "features": [
+      "Desteklenen: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Etiketler: Dekorasyon, Teknoloji, Yardımcı Araç, Forge, Neoforge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Create (ve eklentileri) özel istisnası dışında sade, optimize edilmiş bir Vanilla+ paketi. Şimdi Create: Aeronautics ile!",
+    "description": "Create (ve eklentileri) özel istisnası dışında sade, optimize edilmiş bir Vanilla+ paketi. Şimdi Create: Aeronautics ile!",
+    "features": [
+      "Mod yükleyici: Forge, Neoforge",
+      "Hafif",
+      "Çok oyunculu",
+      "Teknoloji"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "Devasa arsalar, inşa araçları ve rol yapma içeren büyük Creative sunucusu.",
+    "description": "Devasa arsalar, inşa araçları ve rol yapma içeren büyük Creative sunucusu. play.creativefun.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.creativefun.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Creative, Arsalar, Rol Yapma, İnşa"
+    ],
+    "screenshotCaptions": []
+  },
+  "cubecraft": {
+    "tagline": "Java ve Bedrock için dünya çapında en popüler mini oyun ağlarından biri; EggWars, SkyWars ve Lucky Islands'ın evi.",
+    "description": "CubeCraft Games, dünyanın en büyük Minecraft sunucu ağlarından biri ve resmi Minecraft Bedrock ortağıdır. EggWars'ı icat etmesiyle ünlü CubeCraft; düşük gecikmeyle yüksek kaliteli SkyWars, Lucky Islands, Tower Defence ve parkur mücadeleleri sunar.",
+    "features": [
+      "EggWars'ın orijinal yaratıcıları",
+      "Java ve Bedrock çapraz platform (crossplay)",
+      "Çeşitli mini oyunlar ve özel haritalar"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "Minecraft modları, mod paketleri, shaderlar ve kaynak paketlerinin en büyük deposu",
+    "description": "CurseForge; Forge, NeoForge, Fabric ve Quilt genelinde Minecraft modları, mod paketleri, dünyalar, kaynak paketleri ve shaderları keşfetmek ve indirmek için en popüler platformlardan biridir.",
+    "features": [
+      "Devasa mod ve mod paketi kütüphanesi",
+      "Forge, NeoForge, Fabric ve Quilt desteği",
+      "Haritalar, doku paketleri, shaderlar ve veri paketleri",
+      "Masaüstü uygulaması ve üçüncü taraf başlatıcı entegrasyonu"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Mario Party, BedWars ve Skyblock modlarını sunan ünlü Alman mini oyun ağı.",
+    "description": "Mario Party, BedWars ve Skyblock modlarını sunan ünlü Alman mini oyun ağı. cytooxien.de üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: cytooxien.de",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Mini Oyunlar, Mario Party, Skyblock, Almanca"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "Performanstan ödün vermeden görüş mesafesini büyük ölçüde artırın.",
+    "description": "Performanstan ödün vermeden görüş mesafesini büyük ölçüde artırın. Modrinth üzerinde Fabric, Forge, Neoforge, MC 1.12.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Etiketler: Optimizasyon, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "Distant Horizons ve Iris Shaders uyumluluğu için KARARLI, YÜZDE 100 ÇALIŞAN bir mod paketi.",
+    "description": "Distant Horizons ve Iris Shaders uyumluluğu için KARARLI, YÜZDE 100 ÇALIŞAN bir mod paketi.",
+    "features": [
+      "Mod yükleyici: Fabric, Neoforge",
+      "Optimizasyon",
+      "Teknoloji"
+    ],
+    "screenshotCaptions": [
+      "128 chunk görüş mesafesi, Complementary shaderlar",
+      "WWEE + DH + Iris",
+      "1024 chunk görüş mesafesi yüklenmeye çalışıldı, ÇALIŞMADI"
+    ]
+  },
+  "donutsmp": {
+    "tagline": "Yoğun PvP ve baskınlara sahip önde gelen Hardcore Lifesteal SMP sunucusu",
+    "description": "DonutSMP, öldürmelerde maksimum kalp çaldığınız Lifesteal mekaniklerine sahip dünyanın en popüler Hardcore SMP sunucusudur. Üsler inşa edin, klan savaşları yürütün ve yüksek riskli PvP'de hayatta kalın.",
+    "features": [
+      "Lifesteal kalp çalma mekanikleri",
+      "Üs baskınları ve klan savaşları",
+      "Sorunsuz Java ve Bedrock çapraz platform desteği",
+      "Aktif içerik üreticisi topluluğu"
+    ],
+    "screenshotCaptions": [
+      "DonutSMP PvP Arenası",
+      "Özel Spawn Alanı"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Dramatic Skys, oyun içi gökyüzünü gerçekçi bulutlar ve aydınlatmayla HD hâle getiren bir eklenti paketidir. Bu paket diğer tüm kaynak paketleriyle çalışır; seçim ekranında diğer paketlerin üzerine eklemeniz yeterlidir!",
+    "description": "Dramatic Skys, oyun içi gökyüzünü gerçekçi bulutlar ve aydınlatmayla HD hâle getiren bir eklenti paketidir. Bu paket diğer tüm kaynak paketleriyle çalışır; seçim ekranında diğer paketlerin üzerine eklemeniz yeterlidir! Modrinth üzerinde Minecraft, MC 1.10–26.4-snapshot-9 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.10–26.4-snapshot-9",
+      "Etiketler: Çevre, Gerçekçi, İyileştirmeler, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "Ölçeklendirilmiş Dünya haritası üzerinde jeopolitik Towny Minecraft sunucusu",
+    "description": "EarthMC, Dünya'nın gerçekçi bir haritası üzerinde kurulu en büyük jeopolitik Minecraft sunucularından biridir; oyuncular burada kasabalar ve uluslar kurar, altın ekonomisiyle ticaret yapar ve küresel diplomasiye yön verir.",
+    "features": [
+      "Minecraft Java Edition'da ölçeklendirilmiş Dünya haritası",
+      "Towny ulusları, diplomasi ve altın ekonomisi",
+      "Canlı etkileşimli dünya haritası"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "2011'den beri kasabalar ve oyuncu pazarlarıyla efsanevi ekonomi hayatta kalma sunucusu.",
+    "description": "2011'den beri kasabalar ve oyuncu pazarlarıyla efsanevi ekonomi hayatta kalma sunucusu. play.ecocitycraft.com üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.ecocitycraft.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Ekonomi, Survival, Skyblock, Klasik"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "NeoForge için güçlü, mod dostu, özgür ve açık kaynaklı (FOSS) istemci performans modu",
+    "description": "NeoForge için güçlü, mod dostu, özgür ve açık kaynaklı (FOSS) istemci performans modu. Modrinth üzerinde Fabric, Forge, Neoforge, MC 1.16.5–24w14potato için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, MC 1.16.5–24w14potato",
+      "Etiketler: Optimizasyon, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "Zengin özelliklere sahip ve erişilebilir bir eşya ve tarif görüntüleyicisi",
+    "description": "Zengin özelliklere sahip ve erişilebilir bir eşya ve tarif görüntüleyicisi. Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Etiketler: Kütüphane, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "entityculling": {
+    "tagline": "Daha yüksek FPS için gizli blok/varlıkların işlenmesini atlamak üzere eşzamansız ışın izleme",
+    "description": "Entity Culling, oyuncunun görüş alanı dışında duvarların arkasına gizlenmiş blok varlıklarını ve mobları işlemeyi atlamak için ayrı bir CPU iş parçacığında eşzamansız ışın izleme (path-tracing) kullanır.",
+    "features": [
+      "Ana render iş parçacığı dışında eşzamansız görünürlük kontrolleri",
+      "Yoğun üslerin ve farmların yakınında önemli FPS artışı",
+      "Fabric, Forge, NeoForge ve Quilt için mevcuttur"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "Arkadaşlarla ücretsiz dünya barındırma, oyun içi mesajlaşma ve ekran görüntüsü araçları sunan sosyal istemci modu.",
+    "description": "Arkadaşlarla ücretsiz dünya barındırma, oyun içi mesajlaşma ve ekran görüntüsü araçları sunan sosyal istemci modu. Platformlar: Windows, macOS, Linux, Fabric, Forge, NeoForge.",
+    "features": [
+      "Platformlar: Windows, macOS, Linux, Fabric, Forge, NeoForge",
+      "Öne çıkanlar: Çok Oyunculu, Arkadaşlar, Kozmetikler, Ekran Görüntüleri",
+      "Resmi web sitesi: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Skyblock, BedWars, Prison ve Survival modlarına sahip çok modlu lisanssız sunucu ağı.",
+    "description": "Skyblock, BedWars, Prison ve Survival modlarına sahip çok modlu lisanssız sunucu ağı. play.extremecraft.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.extremecraft.net",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Skyblock, Survival, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "Fabric araç zincirini kullanan modlar tarafından kullanılan ortak kancaları ve uyumluluk önlemlerini sağlayan hafif ve modüler API.",
+    "description": "Fabric araç zincirini kullanan modlar tarafından kullanılan ortak kancaları ve uyumluluk önlemlerini sağlayan hafif ve modüler API. Modrinth üzerinde Fabric, MC 1.14–26w14a için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, MC 1.14–26w14a",
+      "Etiketler: Kütüphane, Fabric",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "Sade bir pakette güzel grafikler, hızlı performans ve tanıdık özellikler. Wilderness Bound beta!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "Optimizasyon",
+      "Hafiflik",
+      "Sadelik"
+    ]
+  },
+  "fadecloud": {
+    "tagline": "OP Prison, Skyblock, Gens ve OneBlock sunan canlı sunucu ağı.",
+    "description": "OP Prison, Skyblock, Gens ve OneBlock sunan canlı sunucu ağı. play.fadecloud.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.fadecloud.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Prison, Skyblock, OneBlock, Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "Orijinal Minecraft doku hissi, iki kat çözünürlük ve iki kat eğlenceyle!",
+    "description": "Orijinal Minecraft doku hissi, iki kat çözünürlük ve iki kat eğlenceyle! Modrinth üzerinde Minecraft, MC 1.10–b1.7.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.10–b1.7.3",
+      "Etiketler: 32x, Vanilla benzeri, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Skyblock, BedWars, SkyWars ve Duels modlarını barındıran popüler lisanssız sunucu.",
+    "description": "Skyblock, BedWars, SkyWars ve Duels modlarını barındıran popüler lisanssız sunucu. mc.fakepixel.fun üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.fakepixel.fun",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Skyblock, BedWars, Mini Oyunlar"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmers-delight": {
+    "tagline": "Tarım ve yemek pişirmeye yönelik sıcak bir genişletme!",
+    "description": "Tarım ve yemek pişirmeye yönelik sıcak bir genişletme! Modrinth üzerinde Forge, Neoforge, MC 1.18.2–1.21.1 için mevcuttur.",
+    "features": [
+      "Desteklenen: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Etiketler: Dekorasyon, Ekipman, Yiyecek, Forge, Neoforge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "Çimen ve ilgili blokların yan yüzeylerde de üst dokuyu kullanmasını sağlar. Diğer kaynak paketleriyle çalışır!",
+    "description": "Çimen ve ilgili blokların yan yüzeylerde de üst dokuyu kullanmasını sağlar. Diğer kaynak paketleriyle çalışır! Modrinth üzerinde Minecraft, MC 1.19–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.19–26.4",
+      "Etiketler: Dekorasyon, Modeller, İyileştirmeler, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "BedWars, SkyWars ve Survival modlarına sahip İtalyan lisanssız mini oyun ağı.",
+    "description": "BedWars, SkyWars ve Survival modlarına sahip İtalyan lisanssız mini oyun ağı. mc.feargames.it üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.feargames.it",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Mini Oyunlar, BedWars, SkyWars, İtalyanca"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "Yerleşik PvP/FPS modlarını, özel Fabric/Forge mod desteğini ve ücretsiz dünya barındırmayı birleştiren popüler Minecraft istemcisi.",
+    "description": "Yerleşik PvP/FPS modlarını, özel Fabric/Forge mod desteğini ve ücretsiz dünya barındırmayı birleştiren popüler Minecraft istemcisi. Platformlar: Windows, macOS, Linux, Fabric, Forge.",
+    "features": [
+      "Platformlar: Windows, macOS, Linux, Fabric, Forge",
+      "Öne çıkanlar: PvP, FPS Artışı, Modlar, Sesli Sohbet, Sunucu Barındırma",
+      "Resmi web sitesi: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "ferritecore": {
+    "tagline": "Minecraft istemcileri ve sunucuları için bellek (RAM) kullanımı optimizasyonları",
+    "description": "FerriteCore; blok durumu depolamasını, model önbelleklerini ve dahili veri yapılarını optimize ederek Minecraft istemcilerinde ve sunucularında bellek kullanımını önemli ölçüde azaltır.",
+    "features": [
+      "Büyük mod paketlerinde RAM kullanımını azaltır",
+      "Hem istemci hem de sunucu tarafında çalışır",
+      "MIT lisansı altında açık kaynak"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "BedWars, SkyWars ve PvP için Brezilya merkezli lisanssız sunucu.",
+    "description": "BedWars, SkyWars ve PvP için Brezilya merkezli lisanssız sunucu. flamemc.com.br üzerinden bağlanın (Java Edition 1.7+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: flamemc.com.br",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, PvP, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "Basit",
+    "description": "Basit ve oldukça hafif bir başlatıcıdır; Microsoft Store üzerinden entegrasyona sahiptir ve Windows sistemine uyum sağlayabilir.",
+    "features": [
+      "Basit",
+      "Microsoft Store üzerinden doğrulanmış",
+      "Windows 11 gibi modern bir tasarıma sahip"
+    ],
+    "screenshotCaptions": [
+      "Başlatıcı kapağı"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "Oyununuzu fragmanlardaki gibi yapın! Minecraft deneyiminizi tazelemek için dinamik animasyonlu varlıklar.",
+    "description": "Oyununuzu fragmanlardaki gibi yapın! Minecraft deneyiminizi tazelemek için dinamik animasyonlu varlıklar. Modrinth üzerinde Minecraft, MC 1.13.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.13.2–26.4",
+      "Etiketler: Varlıklar, İyileştirmeler, Vanilla benzeri, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "Tamamen istemci tabanlı kalırken Minecraft'ı olabildiğince animasyonlu ve taze hâle getirir (Actions & Stuff paketine benzer)",
+    "description": "Tamamen istemci tabanlı kalırken Minecraft'ı olabildiğince animasyonlu ve taze hâle getirir (Actions & Stuff paketine benzer)",
+    "features": [
+      "Mod yükleyici: Fabric, Neoforge",
+      "Macera",
+      "Hafif",
+      "Optimizasyon"
+    ],
+    "screenshotCaptions": [
+      "Fresh & Smooth",
+      "Fresh & Smooth",
+      "Parlayan Zırh Süslemeleri"
+    ]
+  },
+  "gamster": {
+    "tagline": "BedWars, SkyPvP, Survival ve SkyBlock sunan Avrupa lisanssız sunucu ağı",
+    "description": "Gamster; BedWars, SkyPvP, Survival ve SkyBlock modlarıyla çevrimdışı hesapları destekleyen köklü bir Avrupa Minecraft sunucu ağıdır.",
+    "features": [
+      "Lisans gerektirmez",
+      "BedWars, SkyPvP, Survival ve SkyBlock",
+      "İstikrarlı Avrupa topluluğu"
+    ],
+    "screenshotCaptions": []
+  },
+  "geysermc": {
+    "tagline": "Minecraft Bedrock Edition oyuncularının Java sunucularına katılmasını sağlayan açık kaynaklı köprü",
+    "description": "GeyserMC; mobil, konsol ve Windows üzerindeki Minecraft: Bedrock Edition oyuncularının Minecraft: Java Edition sunucularına katılıp oynamasını sağlayan açık kaynaklı bir protokol çeviricisidir.",
+    "features": [
+      "Bedrock ve Java Edition arasında sorunsuz çapraz platform (crossplay) desteği",
+      "Paper/Purpur/Velocity eklentisi veya bağımsız proxy olarak çalışır",
+      "MIT lisansı altında açık kaynak"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Modrinth ve CurseForge destekli hızlı, modern Ukrayna açık kaynaklı (MIT) Minecraft başlatıcısı.",
+    "description": "TensaCraft tarafından geliştirilen GileaLauncher; Windows, Linux ve macOS için Modrinth ve CurseForge mod paketleri ile modlarını, Forge, NeoForge, Fabric ve Quilt'i, ayrıca Microsoft ve çevrimdışı hesapları destekleyen hızlı, modern ve açık kaynaklı (MIT) bir Minecraft başlatıcısıdır.",
+    "features": [
+      "Windows, Linux ve macOS için hızlı ve modern arayüz",
+      "Modrinth ve CurseForge mod paketleri ile modları",
+      "Forge, NeoForge, Fabric ve Quilt desteği",
+      "Microsoft ve çevrimdışı hesaplar (MIT Lisansı)"
+    ],
+    "screenshotCaptions": [
+      "GileaLauncher ana arayüzü"
+    ]
+  },
+  "gladmc": {
+    "tagline": "Factions, RankUP ve Survival modlarına sahip popüler Brezilya lisanssız sunucusu.",
+    "description": "Factions, RankUP ve Survival modlarına sahip popüler Brezilya lisanssız sunucusu. jogar.gladmc.com üzerinden bağlanın (Java Edition 1.8+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: jogar.gladmc.com",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Factions, RankUP, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "gommehd": {
+    "tagline": "Rekabetçi BedWars moduyla en büyük Almanca Minecraft sunucu ağı",
+    "description": "GommeHD.net; Avrupa BedWars metasını şekillendirmesiyle, TTT, CityBuild ve heyecan verici PvP oyun modlarıyla ünlü, Avrupa'nın önde gelen rekabetçi Minecraft sunucu ağıdır.",
+    "features": [
+      "Rekabetçi Avrupa BedWars deneyimi",
+      "TTT ve EnderGames modları",
+      "Canlı CityBuild ekonomisi",
+      "Avrupa genelinde düşük gecikme"
+    ],
+    "screenshotCaptions": [
+      "GommeHD Ana Lobi",
+      "BedWars Maçı"
+    ]
+  },
+  "griefergames": {
+    "tagline": "Devasa oyuncu ekonomisi ve arsalarıyla Almanya'nın en büyük CityBuild ağı.",
+    "description": "Devasa oyuncu ekonomisi ve arsalarıyla Almanya'nın en büyük CityBuild ağı. griefergames.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: griefergames.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: CityBuild, Ekonomi, Almanca, Ticaret"
+    ],
+    "screenshotCaptions": []
+  },
+  "grubielauncher": {
+    "tagline": "Modrinth, CurseForge, çökme analizi ve birlikte oynama özellikli Ukrayna açık kaynaklı Minecraft başlatıcısı.",
+    "description": "GrubieLauncher; Windows, macOS ve Linux için CurseForge ve Modrinth modları/mod paketleri, Forge, NeoForge, Fabric, Quilt, çökme analizi, arkadaşlar, sesli sohbet ve birlikte oynama özellikleri sunan modern, açık kaynaklı (GPL-3.0) bir Minecraft başlatıcısıdır.",
+    "features": [
+      "CurseForge ve Modrinth modları ve mod paketleri",
+      "Forge, NeoForge, Fabric, Quilt ve eski yükleyiciler",
+      "Çökme analizi, arkadaşlar, sesli sohbet ve birlikte oynama",
+      "Çapraz platform: Windows, macOS, Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "BedWars, Skyblock ve Survival modlarına sahip popüler Asya lisanssız sunucu ağı.",
+    "description": "BedWars, Skyblock ve Survival modlarına sahip popüler Asya lisanssız sunucu ağı. heromc.net üzerinden bağlanın (Java Edition 1.8+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: heromc.net",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, Skyblock, Survival, Asya"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "10 yılı aşkın geçmişe ve GitHub, CNB ve Gitee üzerinde açık kaynaklı depolara sahip efsanevi hafif çapraz platform JavaFX başlatıcısı",
+    "description": "Hello Minecraft! Launcher (HMCL), Çinli geliştirici huanghongxun ve HMCL-dev topluluğu tarafından oluşturulan en köklü ve güvenilir açık kaynaklı Minecraft başlatıcılarından biridir (GPLv3 lisanslı). 2013'ten beri aktif olarak geliştirilen ve GitHub, CNB (cnb.cool) ile Gitee üzerinde resmi kaynak depoları bulunan HMCL, neredeyse her masaüstü işletim sisteminde ve CPU mimarisinde (x86_64, ARM64, RISC-V ve LoongArch dahil Windows, Linux, macOS) çalışır.\n\nAğır bir gömülü web tarayıcısı yerine JavaFX üzerine inşa edilen HMCL, hızlı açılan ve minimum sistem belleği kullanan kompakt, bağımsız bir çalıştırılabilir dosya olarak sunulur. Vanilla, Forge, NeoForge, Fabric, Quilt, LiteLoader ve OptiFine için otomatik kurulum sağlar ve CurseForge, Modrinth, MultiMC ve MCBBS mod paketlerini yerel olarak içe ve dışa aktarır.",
+    "features": [
+      "GitHub, CNB ve Gitee üzerinde eş zamanlı barındırılan açık kaynaklı depolar",
+      "Minimum RAM tüketimine sahip ultra hafif bağımsız JavaFX çalıştırılabilir dosyası",
+      "Geniş platform desteği: Windows, Linux, macOS (x86_64, ARM64, RISC-V, LoongArch)",
+      "CurseForge, Modrinth, MultiMC ve MCBBS mod paketleri için içe ve dışa aktarma desteği"
+    ],
+    "screenshotCaptions": [
+      "Hello Minecraft! Launcher (HMCL) ana ekranı",
+      "Oyun sürümleri, Forge, Fabric, Quilt ve OptiFine için otomatik yükleyici",
+      "Kişiselleştirme ayarları, renk temaları ve başlatıcı görünümü"
+    ]
+  },
+  "homestead": {
+    "tagline": "Çıkılacak görevler, canlı manzaralar ve sonsuz inşa olanaklarıyla dolu el yapımı bir dünya olan Homestead'e hoş geldiniz",
+    "description": "Çıkılacak görevler, canlı manzaralar ve sonsuz inşa olanaklarıyla dolu el yapımı bir dünya olan Homestead'e hoş geldiniz. Yerleşin, keşfedin ve her zaman hayalini kurduğunuz sıcak yaşamı kurun!",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Macera",
+      "Çok oyunculu",
+      "Görevler"
+    ],
+    "screenshotCaptions": [
+      "Ana Menü Ekranı",
+      "Ana Menü (Gece Modu)",
+      "FTB Olmayan Ekran"
+    ]
+  },
+  "hoplite": {
+    "tagline": "Efsanevi silahlara sahip aksiyon dolu lisanslı Battle Royale ve Civilizations sunucusu",
+    "description": "Hoplite; özel efsanevi silahlar, mistik üretim ve Civilizations etkinlikleri içeren 100 oyunculu Battle Royale maçları sunan modern, lisanslı bir PvP sunucusudur.",
+    "features": [
+      "Özel ekipmanlı 100 oyunculu Battle Royale",
+      "Modern 1.20+ dövüş mekanikleri",
+      "Sık düzenlenen Civilizations etkinlikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "Oyun içi yakınlık sesli sohbeti dahil olmak üzere Lunar Client üzerinden Hoplite'daki oyun deneyiminizi geliştirmek için özel olarak hazırlanmış popüler mod listesi",
+    "description": "Oyun içi yakınlık sesli sohbeti dahil olmak üzere Lunar Client üzerinden Hoplite'daki oyun deneyiminizi geliştirmek için özel olarak hazırlanmış popüler mod listesi.",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Savaş",
+      "Çok oyunculu",
+      "Optimizasyon"
+    ],
+    "screenshotCaptions": [
+      "Hoplite Sunucusu",
+      "Oyun İçi Sesli Sohbet",
+      "Özel Efsanevi Silahlar"
+    ]
+  },
+  "hycraft": {
+    "tagline": "BedWars, Skyblock, Practice ve Survival modlarına sahip İspanyolca lisanssız sunucu.",
+    "description": "BedWars, Skyblock, Practice ve Survival modlarına sahip İspanyolca lisanssız sunucu. play.hycraft.us üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.hycraft.us",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, Skyblock, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "BedWars, Duels ve SkyWars modlarına sahip Latin Amerika lisanssız sunucusu.",
+    "description": "BedWars, Duels ve SkyWars modlarına sahip Latin Amerika lisanssız sunucusu. hylex.net üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: hylex.net",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, SkyWars, Duels"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "BedWars, SkyWars ve PvP pratiği için uluslararası lisanssız sunucu ağı.",
+    "description": "BedWars, SkyWars ve PvP pratiği için uluslararası lisanssız sunucu ağı. play.hylexmc.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.hylexmc.net",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, Pratik, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "Özel Skyblock, OneBlock ve Survival sunan popüler Fransız sunucusu.",
+    "description": "Özel Skyblock, OneBlock ve Survival sunan popüler Fransız sunucusu. play.hyping.fr üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.hyping.fr",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Survival, Fransızca, Özel"
+    ],
+    "screenshotCaptions": []
+  },
+  "hypixel": {
+    "tagline": "Dünyanın en büyük Minecraft mini oyun ve SkyBlock sunucu ağı",
+    "description": "Hypixel Network; BedWars, SkyWars, Hypixel SkyBlock, Murder Mystery ve onlarca özel mini oyun gibi ikonik oyun modlarıyla devasa küresel bir topluluğa ev sahipliği yapan rekor kıran Minecraft sunucu ağıdır.",
+    "features": [
+      "30'dan fazla benzersiz özel mini oyun",
+      "Derin Hypixel SkyBlock RPG mekanikleri",
+      "Küresel turnuva sezonları",
+      "Aktif hile koruma ve lonca (guild) sistemi"
+    ],
+    "screenshotCaptions": [
+      "Hypixel Ana Lobisi",
+      "BedWars Arenası"
+    ]
+  },
+  "icons-rp": {
+    "tagline": "Oyunun farklı bölümlerine simgeler ekler",
+    "description": "Oyunun farklı bölümlerine simgeler ekler. Modrinth üzerinde Minecraft, MC 1.17.1–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.17.1–26.3",
+      "Etiketler: Arayüz, Yardımcı Araç, Vanilla benzeri, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Minecraft'ta immediate mode işlemeyi hızlandırın",
+    "description": "Minecraft'ta immediate mode işlemeyi hızlandırın. Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Etiketler: Optimizasyon, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Factions, Skyblock, Survival ve Prison modlarına sahip köklü Minecraft sunucu ağı.",
+    "description": "Factions, Skyblock, Survival ve Prison modlarına sahip köklü Minecraft sunucu ağı. play.insanitycraft.net üzerinden bağlanın (Java Edition 1.7+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.insanitycraft.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Factions, Skyblock, Survival, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "KitPvP, Skyblock, Survival ve topluluk etkinlikleriyle tanınan sunucu ağı.",
+    "description": "KitPvP, Skyblock, Survival ve topluluk etkinlikleriyle tanınan sunucu ağı. invadedlands.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: invadedlands.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: KitPvP, Survival, Skyblock, Etkinlikler"
+    ],
+    "screenshotCaptions": []
+  },
+  "iris": {
+    "tagline": "Sodium ve OptiFine paketleriyle uyumlu modern Minecraft shader paketi yükleyicisi",
+    "description": "Iris Shaders, Minecraft: Java Edition için yüksek performans ve Sodium ile birlikte mevcut OptiFine shader paketleriyle uyumluluk sağlamak üzere tasarlanmış açık kaynaklı bir shader paketi yükleyicisidir.",
+    "features": [
+      "Yüksek performans ve Sodium uyumluluğu",
+      "Mevcut OptiFine shader paketlerini destekler",
+      "LGPL-3.0 altında açık kaynak"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "Baktığınız şey hakkında bilgi gösterir. (Minecraft 1.16+ için Hwyla/Waila çatalı)",
+    "description": "Baktığınız şey hakkında bilgi gösterir. (Minecraft 1.16+ için Hwyla/Waila çatalı) Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Etiketler: Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "BedWars, SkyWars, Prison ve SkyBlock modlarını barındıran büyük lisanssız Avrupa sunucu ağı",
+    "description": "JartexNetwork; BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival ve sezonluk Factions sunan en büyük cracked dostu Minecraft ağlarından biridir.",
+    "features": [
+      "Resmi lisans gerektirmez (çevrimdışı dostu)",
+      "BedWars, SkyWars, Practice PvP ve OP Prison",
+      "Sık sezon sıfırlamaları ve etkinlikler"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "Eşyaları ve Tarifleri Görüntüleyin",
+    "description": "Eşyaları ve Tarifleri Görüntüleyin. Modrinth üzerinde Fabric, Forge, Neoforge, MC 1.10–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Etiketler: Kütüphane, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "Keşfettikçe oyun içinde veya tarayıcınızda harita çıkaran gerçek zamanlı harita modu.",
+    "description": "Keşfettikçe oyun içinde veya tarayıcınızda harita çıkaran gerçek zamanlı harita modu. Modrinth üzerinde Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
+      "Etiketler: Macera, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "Yüksek kaliteli, gerçekçi ancak aynı zamanda biraz stilize edilmiş bir shader paketi.",
+    "description": "Yüksek kaliteli, gerçekçi ancak aynı zamanda biraz stilize edilmiş bir shader paketi. Modrinth üzerinde Iris, Optifine, MC 1.16–1.21.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.16–1.21.4",
+      "Etiketler: Atmosfer, Renkli aydınlatma, Pbr, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "BoxPvP, Survival ve Anarchy modlarına sahip popüler Polonya lisanssız sunucusu.",
+    "description": "BoxPvP, Survival ve Anarchy modlarına sahip popüler Polonya lisanssız sunucusu. kokscraft.pl üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: kokscraft.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, BoxPvP, Anarchy, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "Yerleşik eklentilere ve performans artışlarına sahip popüler PvP ve yardımcı araç Minecraft istemcisi",
+    "description": "LabyMod; FPS optimizasyonu, PvP HUD bileşenleri, oyun içi eklenti mağazası, sesli sohbet, arkadaş sistemi ve derin arayüz özelleştirmesini bir araya getiren tanınmış bir Alman Minecraft Java Edition istemcisidir.",
+    "features": [
+      "Yerleşik eklenti yöneticisi ve özelleştirilebilir HUD bileşenleri",
+      "Performans optimizasyonları ve FPS iyileştirmeleri",
+      "Entegre sesli sohbet, arkadaş listesi ve sunucu özellikleri",
+      "Modern ve klasik Minecraft Java Edition sürümlerini destekler"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "En kapsamlı özelliklere sahip ve en optimize dinamik aydınlatma modu olarak Minecraft'a dinamik ışıklar ekler.",
+    "description": "En kapsamlı özelliklere sahip ve en optimize dinamik aydınlatma modu olarak Minecraft'a dinamik ışıklar ekler. Modrinth üzerinde Fabric, Neoforge, Quilt, MC 1.16.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Etiketler: Macera, Dekorasyon, Yardımcı Araç, Fabric, Neoforge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "Mod paketimizle maceraya dalın! Terralith'i keşfedin, YUNG's, MES ve MVS Yapılarına hayran kalın; ikonik Create modu ve eklentilerini kucaklayın",
+    "description": "Mod paketimizle maceraya dalın! Terralith'i keşfedin, YUNG's, MES ve MVS Yapılarına hayran kalın; ikonik Create modunu ve eklentilerini, kusursuz performans modlarını deneyimleyin, sürükleyici bir görev zincirine atılın ve daha fazlasını yapın!",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Macera",
+      "Optimizasyon",
+      "Görevler"
+    ],
+    "screenshotCaptions": [
+      "Başlangıç Kasabası",
+      "Antik Tapınak",
+      "Redstone Platosu"
+    ]
+  },
+  "legacy-launcher": {
+    "tagline": "Özel (proprietary) Minecraft başlatıcısı (eski adıyla TL Legacy, Rusya) — GÜVENSİZ (UNSAFE) olarak işaretli",
+    "description": "Legacy Launcher (eski adıyla TL Legacy), Rus menşeli kapalı kaynaklı özel bir Minecraft başlatıcısıdır. Vanilla ve modlu sürümleri (Forge, Fabric, NeoForge, OptiFine) ve hesap yönetimini desteklese de özgür/açık kaynaklı bir yazılım DEĞİLDİR ve belgelenmiş güvenlik riskleri nedeniyle GÜVENSİZ (UNSAFE) olarak işaretlenmiştir.",
+    "features": [
+      "Vanilla Minecraft, Forge, Fabric, NeoForge ve OptiFine desteği",
+      "Microsoft, Ely.by ve çevrimdışı profiller için hesap yönetimi",
+      "Kapalı kaynaklı özel yazılım (menşei: Rusya)",
+      "GÜVENSİZ olarak işaretli — proje kartındaki video kanıtına bakın"
+    ],
+    "screenshotCaptions": []
+  },
+  "lemoncloud": {
+    "tagline": "Skyblock, OP Prison, Survival ve Creative sunan klasik çok modlu sunucu ağı.",
+    "description": "Skyblock, OP Prison, Survival ve Creative sunan klasik çok modlu sunucu ağı. play.lemoncloud.org üzerinden bağlanın (Java Edition 1.20–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.lemoncloud.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Prison, Survival, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "BedWars, SkyWars ve Survival modlarını barındıran büyük İspanyolca lisanssız sunucu ağı.",
+    "description": "BedWars, SkyWars ve Survival modlarını barındıran büyük İspanyolca lisanssız sunucu ağı. librecraft.com üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: librecraft.com",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, SkyWars, Survival, İspanyolca"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "Yaratıcı mod çalışmaları için ekstra özelliklere sahip istemci taraflı bir şematik modu",
+    "description": "Yaratıcı mod çalışmaları için ekstra özelliklere sahip istemci taraflı bir şematik modu. Modrinth üzerinde Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
+      "Etiketler: Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "Hem tek oyunculu oyunlar hem de çok oyunculu sunucular için kullanışlı, ödün vermeyen oyun mantığı optimizasyon modu.",
+    "description": "Hem tek oyunculu oyunlar hem de çok oyunculu sunucular için kullanışlı, ödün vermeyen oyun mantığı optimizasyon modu. Modrinth üzerinde Fabric, Neoforge, Quilt, MC 1.16.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Etiketler: Optimizasyon, Fabric, Neoforge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "Benzersiz bölge fethi, kasabalar, PvP arenaları ve hikâye odaklı dünya.",
+    "description": "Benzersiz bölge fethi, kasabalar, PvP arenaları ve hikâye odaklı dünya. play.lokamc.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.lokamc.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: PvP, Kasabalar, Fetih, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Mega Survival, Skyblock ve etkinliklere sahip popüler topluluk sunucusu.",
+    "description": "Mega Survival, Skyblock ve etkinliklere sahip popüler topluluk sunucusu. play.loverfella.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.loverfella.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, MegaSurvival, Ekonomi"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "Ekranınızda alçak ateş! Vanilla Dostu",
+    "description": "Ekranınızda alçak ateş! Vanilla Dostu. Modrinth üzerinde Minecraft, MC 1.10–26.3-snapshot-9 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.10–26.3-snapshot-9",
+      "Etiketler: 16x, İyileştirmeler, Yardımcı Araç, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "Survival, Skyblock ve mini oyunlar için büyük Asya lisanssız sunucusu.",
+    "description": "Survival, Skyblock ve mini oyunlar için büyük Asya lisanssız sunucusu. luckyvn.com üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: luckyvn.com",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Skyblock, Survival, BedWars, Asya"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "65'ten fazla yerleşik mod ve artırılmış kare hızıyla PvP ve hayatta kalma için popüler hepsi bir arada Minecraft istemcisi",
+    "description": "Lunar Client, Moonsworth, LLC (ABD) tarafından geliştirilen yaygın olarak kullanılan özel, hepsi bir arada bir Minecraft istemcisidir. Windows, macOS ve Linux'ta tek tıkla kurulum sunarak klasik PvP sürümlerinden (1.7, 1.8.9) en son modern güncellemelere kadar tüm büyük Minecraft sürümlerini destekler.\n\nYerel Fabric mod yükleme desteği ve kare hızı optimizasyonlarının yanı sıra birleşik oyun içi menüden erişilebilen 65'ten fazla yerleşik, özelleştirilebilir modla (Keystrokes, Armor Status, ReplayMod, Waypoints, Crosshair ve HUD düzenleyicileri dahil) birlikte gelir.",
+    "features": [
+      "Doğrudan birleşik oyun içi HUD düzenleyicisinden yapılandırılabilen 65'ten fazla yerleşik mod",
+      "Tek kurulumda tüm büyük Minecraft sürümlerini (1.7, 1.8.9, 1.16–1.21+) destekler",
+      "Modern oyun sürümlerinde özel Fabric modlarını yükleyebilme",
+      "Windows, macOS ve Linux için çapraz platform bağımsız başlatıcı"
+    ],
+    "screenshotCaptions": [
+      "Lunar Client başlatıcısı ana penceresi ve sürüm seçici",
+      "Lunar Client oyun içi mod menüsü ve HUD özelleştirme",
+      "Lunar Client'ta görsel özelleştirme ve kozmetik vitrini"
+    ]
+  },
+  "makeup-ultra-fast": {
+    "tagline": "MakeUp, herkesin donanımına uyarlanabilen bir shader geliştirerek en iyi kalite / performans oranını sunmayı hedefler.",
+    "description": "MakeUp, herkesin donanımına uyarlanabilen bir shader geliştirerek en iyi kalite / performans oranını sunmayı hedefler. Modrinth üzerinde Iris, Optifine, MC 1.12.2–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.12.2–26.3",
+      "Etiketler: Düşük Sistem (Potato), Yarı gerçekçi, Gölgeler, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Parkour, Earth SMP, SkyBlock ve Prison modlarıyla ünlü önde gelen lisanslı sunucu ağı",
+    "description": "ManaCube; özenle hazırlanmış Earth, SkyBlock, Prison ve Survival modlarının yanı sıra devasa topluluk Parkour diyarıyla tanınan amiral gemisi lisanslı bir Minecraft ağıdır.",
+    "features": [
+      "Binlerce haritaya sahip devasa Parkour diyarı",
+      "Earth SMP, SkyBlock, Prison ve Survival",
+      "Aktif topluluk etkinlikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Prison, Skyblock, Survival Games ve Factions modlarına sahip köklü Minecraft sunucu ağı.",
+    "description": "Prison, Skyblock, Survival Games ve Factions modlarına sahip köklü Minecraft sunucu ağı. mccentral.org üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mccentral.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Mini Oyunlar, Skyblock, Prison, Factions"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "Minecraft Java ve Bedrock için slime chunk haritaları",
+    "description": "MC Seed Kit, Minecraft dünyaları için ücretsiz tarayıcı tabanlı araçlar sunar. Slime Chunk Finder aracı, Java ve Bedrock Edition için oyuncunun konumuna yakın slime chunklarını haritalandırır, en yakın chunkları blok sınırları ve mesafeleriyle listeler ve oyuncuların bir harita bağlantısı paylaşmasına olanak tanır. Java Edition dünya seed'ini kullanır; Bedrock Edition yalnızca X ve Z koordinatlarına ihtiyaç duyar. Hesaplamalar kurulum veya hesap gerektirmeden yerel olarak tarayıcıda çalışır. Oyuncular ayrıca bir üssün slime chunk içinde olup olmadığını kontrol edebilir ve bir dünyayı cihazlarına yerel olarak kaydedebilir. MC Seed Kit bağımsız bir hayran projesidir ve Mojang veya Microsoft ile bağlantılı değildir.",
+    "features": [
+      "Minecraft Java ve Bedrock için slime chunk haritaları",
+      "Blok sınırları ve mesafeleriyle en yakın slime chunklar",
+      "Seed ve koordinatlarla paylaşılabilir harita bağlantıları",
+      "İstemci taraflı hesaplamalar; kurulum veya hesap gerekmez",
+      "Bir dünyayı tarayıcınıza yerel olarak kaydedin"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "Noxcrew tarafından MC Championship'ten esinlenilerek oluşturulan resmi herkese açık sunucu",
+    "description": "MCC Island, Noxcrew'un dünyaca ünlü MC Championship turnuvasının resmi sunucu uyarlamasıdır. TGTTOS, Battle Box, Hole in the Wall ve Parkour Warrior gibi imza oyunları oynayın.",
+    "features": [
+      "Resmi MC Championship mini oyunları",
+      "Özel modeller ve sorunsuz istemci paketleri",
+      "Parkour Warrior ve TGTTOS modları",
+      "Sezonluk sıralama ve kozmetikler"
+    ],
+    "screenshotCaptions": [
+      "MCC Island Merkez Meydanı",
+      "Hole in the Wall Arenası"
+    ]
+  },
+  "mchub": {
+    "tagline": "Skyblock, Prison ve Survival modlarını barındıran popüler crossplay sunucu ağı.",
+    "description": "Skyblock, Prison ve Survival modlarını barındıran popüler crossplay sunucu ağı. play.mchub.com üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.mchub.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Prison, Survival, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "Özel kazmalar, çeteler ve etkinliklerle aksiyon dolu OP Prison sunucusu.",
+    "description": "Özel kazmalar, çeteler ve etkinliklerle aksiyon dolu OP Prison sunucusu. mcprison.com üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mcprison.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Prison, OP Prison, PvP, Ekonomi"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Crystal, Sword, Mace ve SMP kitleri için popüler 1.21 PvP pratik merkezi.",
+    "description": "Crystal, Sword, Mace ve SMP kitleri için popüler 1.21 PvP pratik merkezi. mcpvp.club üzerinden bağlanın (Java Edition 1.21–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mcpvp.club",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: PvP, Crystal PvP, SMP, Pratik"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "Yüklenen bir karakter görselini veya fotoğrafı standart 64x64 Minecraft skinine dönüştürür.",
+    "description": "MCSkinTools Image to Minecraft Skin, bir fotoğraftan veya karakter referansından özel skin oluşturmaya başlayan Minecraft oyuncuları için tarayıcı tabanlı bir araçtır. Görseli standart 64x64 skine dönüştürür ve kırpma kontrolleri ile 3D önizleme sunar. Yeni hesaplar 3 hoş geldin kredisi alır ve her dönüştürmede 1 kredi kullanılır. Hoş geldin kredileri oluşturma ve önizlemeye izin verir; tam PNG indirmek için $1.90 kilit açma veya satın alınmış bir kredi paketi gerekir. Görseller oluşturma servisine gönderilir. Karmaşık desenler manuel düzenleme gerektirebilir ve 128x128 skin dışa aktarımı desteklenmez.",
+    "features": [
+      "Yüklenen bir karakter görselini veya fotoğrafı standart 64x64 Minecraft skinine dönüştürür.",
+      "Dışa aktarmadan önce kırpma ve döndürülebilir 3D önizleme sunar.",
+      "Yeni hesaplar 3 hoş geldin kredisi alır; her dönüştürmede 1 kredi harcanır.",
+      "Hoş geldin kredileri oluşturma ve önizlemeyi kapsar. Tam PNG indirme, skin başına $1.90 kilit açma veya satın alınmış kredi gerektirir; paketler şu anda 10 kredi için $2.99'dan başlar.",
+      "Referans görseller yapay zekâ oluşturma servisine gönderilir; hassas veya özel görseller yüklemekten kaçının.",
+      "128x128 skinleri dışa aktarmaz."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "BedWars, Survival, Anarchy ve SkyBlock modlarını barındıran yüksek oyunculu lisanssız sunucu",
+    "description": "MineBerry, ücretli bir hesap gerektirmeden BedWars, Survival, Anarchy, SkyBlock ve Duels modlarında binlerce oyuncuyu ağırlar.",
+    "features": [
+      "Yüksek günlük oyuncu sayısı (3.000+)",
+      "Resmi lisans gerekmez",
+      "BedWars, Anarchy, Survival ve SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Lifesteal, Skyblock, Factions ve Prison modlarını sunan aksiyon dolu sunucu ağı.",
+    "description": "Lifesteal, Skyblock, Factions ve Prison modlarını sunan aksiyon dolu sunucu ağı. play.minecadia.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.minecadia.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Factions, Skyblock, Lifesteal, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "Üç yuva için de kesin büyü masası olasılıkları",
+    "description": "Geliştirici adına gönderilmiştir: Minecraft Enchantment Calculator, vanilla Minecraft Java Edition 26.3 Survival oyuncuları için ücretsiz bir tarayıcı aracıdır. Deneyim puanı ve lapis harcamadan önce kesin büyü masası olasılıklarını karşılaştırın, ardından yeni veya daha önce işlenmiş ekipmanlar için daha düşük maliyetli örs birleştirme sıraları planlayın. Site, hesaplama kurallarını ve desteklenen kapsamı belgeler. Hesap veya dosya yükleme gerekmez. Bağımsız ve resmi olmayan bir projedir; Mojang veya Microsoft ile bağlantılı değildir.",
+    "features": [
+      "Üç yuva için de kesin büyü masası olasılıkları",
+      "Yeni veya daha önce işlenmiş ekipmanlar için örs sırası planlama",
+      "Hesaplamalar hesap gerektirmeden tarayıcıda çalışır"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "Eye of Ender, F3+C (1.13 itibarıyla) ve bu kullanımı kolay web tabanlı araçla stronghold konumlarınızı üçgenleme yöntemiyle bulun.\n\nBaşlamak için https://ens-gijs.github.io/minecraft-stronghold-locator/ adresini açın. Girilen tüm veriler geri döndüğünüzde kullanmanız için tarayıcınız tarafından hatırlanır. Girdileriniz hiçbir sunucuya gönderilmez veya orada saklanmaz.\n\nYazar hakkında: Oyun içi adım _Ross__. Çoğunlukla vanilla sunucularda oynarım, beni görürseniz selam vermekten çekinmeyin.",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "Klanlar, açık artırmalar ve düzenli etkinliklerle rekabetçi Lifesteal SMP.",
+    "description": "Klanlar, açık artırmalar ve düzenli etkinliklerle rekabetçi Lifesteal SMP. play.mineheart.net üzerinden bağlanın (Java Edition 1.20–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.mineheart.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Lifesteal, SMP, PvP, Ekonomi"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "Survival, Skyblock ve Prison modlarını barındıran Çek lisanssız sunucu.",
+    "description": "Survival, Skyblock ve Prison modlarını barındıran Çek lisanssız sunucu. mc.minehub.cz üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.minehub.cz",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Prison, Çekçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehut": {
+    "tagline": "Devasa sunucu ağı ve anında ücretsiz Minecraft sunucusu oluşturma platformu",
+    "description": "Minehut, topluluk tarafından barındırılan binlerce Minecraft sunucusunu merkezi bir lobiye bağlayarak oyuncuların birkaç dakika içinde kendi sunucularını açıp oynamasını sağlayan yenilikçi bir platformdur.",
+    "features": [
+      "Anında ücretsiz sunucu oluşturma",
+      "Keşfedilecek binlerce topluluk dünyası",
+      "Sorunsuz Java ve Bedrock desteği",
+      "Lobiden sunucuya doğrudan ışınlanma"
+    ],
+    "screenshotCaptions": [
+      "Minehut Merkez Lobisi",
+      "Topluluk Sunucu Tarayıcısı"
+    ]
+  },
+  "mineland": {
+    "tagline": "Creative+ özel oyun kodlama ve mini oyunlarıyla ünlü lisanssız yaratıcı sunucu ağı",
+    "description": "Mineland; lisans gerektirmeden BedWars ve Survival'ın yanı sıra oyuncuların görsel bloklar kullanarak kendi mini oyunlarını kodlayıp yayınladığı Creative+ moduyla öne çıkar.",
+    "features": [
+      "Creative+ görsel oyun yapma modu",
+      "Çevrimdışı / lisanssız uyumlu",
+      "BedWars, SkyWars ve Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "Büyük Latin Amerika lisanssız sunucu ağı: Survival, Skyblock, Prison, BedWars.",
+    "description": "Büyük Latin Amerika lisanssız sunucu ağı: Survival, Skyblock, Prison, BedWars. play.minelatino.com üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.minelatino.com",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "BedWars, SkyWars ve Survival modlarını barındıran uluslararası lisanssız sunucu.",
+    "description": "BedWars, SkyWars ve Survival modlarını barındıran uluslararası lisanssız sunucu. play.minelegacy.net üzerinden bağlanın (Java Edition 1.8+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.minelegacy.net",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, SkyWars, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "BedWars, Skyblock, Prison ve Survival modlarına sahip uluslararası lisanssız sunucu ağı.",
+    "description": "BedWars, Skyblock, Prison ve Survival modlarına sahip uluslararası lisanssız sunucu ağı. play.minemalia.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.minemalia.com",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Skyblock, Prison, Survival, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "Yüksek oyunculu rekabetçi Minecraft PvP pratik ve düello sunucu ağı",
+    "description": "Minemen Club; özel hile koruması ve çok bölgeli proxy'lerle dereceli düellolar, Boxing, NoDebuff, BedFight ve turnuvalar düzenleyen amiral gemisi lisanslı bir Minecraft PvP ağıdır.",
+    "features": [
+      "Yüksek günlük oyuncu sayısı ve anında eşleşme sıraları",
+      "Practice, Boxing, BedFight ve turnuva modları",
+      "Düşük gecikme için çok bölgeli proxy'ler"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "Avrupa mini oyunlar, hayatta kalma ve topluluk etkinlikleri sunucusu.",
+    "description": "Avrupa mini oyunlar, hayatta kalma ve topluluk etkinlikleri sunucusu. play.mineplay.nl üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.mineplay.nl",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Mini Oyunlar, Survival, Felemenkçe, Etkinlikler"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "Zindanlar, bosslar, sınıflar ve ekonomiye sahip atmosferik SMP sunucusu.",
+    "description": "Zindanlar, bosslar, sınıflar ve ekonomiye sahip atmosferik SMP sunucusu. play.mineraze.net üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.mineraze.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, SMP, RPG, Zindanlar"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "Survival, Skyblock ve Creative modlarına sahip klasik Polonya lisanssız sunucusu.",
+    "description": "Survival, Skyblock ve Creative modlarına sahip klasik Polonya lisanssız sunucusu. mineserwer.pl üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: mineserwer.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Creative, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Skyblock, Survival, Prison ve Creative sunan çok modlu sunucu ağı.",
+    "description": "Skyblock, Survival, Prison ve Creative sunan çok modlu sunucu ağı. hub.minesuperior.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: hub.minesuperior.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Survival, Prison, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "2011'den beri en uzun süre kesintisiz çalışan anarşi ve hayatta kalma ağlarından biri.",
+    "description": "2011'den beri en uzun süre kesintisiz çalışan anarşi ve hayatta kalma ağlarından biri. play.minetexas.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.minetexas.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Anarşi, Survival, Ekonomi, Klasik"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "Özel artefaktlar ve kısıtlamasız oynanışa sahip benzersiz yarı-anarşi sunucusu.",
+    "description": "Özel artefaktlar ve kısıtlamasız oynanışa sahip benzersiz yarı-anarşi sunucusu. server.minewind.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: server.minewind.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Anarşi, Yarı-Anarşi, RPG, Özel Eşyalar"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "Gölgeler ve yansımalarla son derece hafif",
+    "description": "Gölgeler ve yansımalarla son derece hafif. Modrinth üzerinde Iris, Optifine, MC 1.10–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.10–26.4",
+      "Etiketler: Düşük Sistem (Potato), Yansımalar, Gölgeler, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "Minecraft'ta 2010'dan beri çalışan en eski parkur, bulmaca ve labirent sunucusu.",
+    "description": "Minecraft'ta 2010'dan beri çalışan en eski parkur, bulmaca ve labirent sunucusu. zero.minr.org üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: zero.minr.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Parkour, Bulmaca, Labirent, Klasik"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "Performansı artıran, bellek kullanımını azaltan ve birçok hatayı düzelten hepsi bir arada mod. Tüm favori performans modlarınızla uyumlu!",
+    "description": "Performansı artıran, bellek kullanımını azaltan ve birçok hatayı düzelten hepsi bir arada mod. Tüm favori performans modlarınızla uyumlu! Modrinth üzerinde Fabric, Forge, Neoforge, MC 1.16.4–26.1.2 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Etiketler: Optimizasyon, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "modmenu": {
+    "tagline": "Fabric ve Quilt için temiz bir mod listesi ve yapılandırma erişim ekranı ekler",
+    "description": "Mod Menu, Fabric ve Quilt üzerinde Minecraft'a özel bir Modlar ekranı ekleyerek yüklü modlara göz atmanıza, ada göre arama yapmanıza ve her modun ayar ekranını açmanıza olanak tanır.",
+    "features": [
+      "Yüklü tüm Fabric/Quilt modlarının aranabilir listesi",
+      "Mod yapılandırma ekranlarına doğrudan erişim",
+      "MIT lisansı altında açık kaynak"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Minecraft modları, eklentileri, shaderları ve mod paketleri için hızlı, açık kaynaklı platform",
+    "description": "Modrinth; geliştirici dostu gelir modeliyle Minecraft modları, eklentileri, shaderları, kaynak paketleri, veri paketleri ve mod paketlerini yayınlamak ve keşfetmek için modern, açık kaynaklı bir platformdur.",
+    "features": [
+      "Sürüm ve yükleyici filtrelemeli hızlı web arayüzü",
+      "Fabric, Forge, NeoForge, Quilt, Paper, Purpur ve daha fazlasını destekler",
+      "Açık kaynaklı kod tabanı ve geliştirici dostu herkese açık API",
+      "Resmi Modrinth App ve geniş üçüncü taraf başlatıcı desteği"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Minecraft, Discord ve oyun sunucuları için Ukrayna dizini ve canlı izleme platformu",
+    "description": "Monicore; aktif Discord, Minecraft, Hytale, Rust ve GTA toplulukları için Ukrayna merkezli bir katalog ve canlı sunucu izleyicisidir. Canlı çevrimiçi oyuncu sayıları, topluluk incelemeleri, sıralamalar, trendler ve ücretsiz sunucu ekleme özellikleri sunar.",
+    "features": [
+      "Ukrayna Minecraft ve Discord sunucuları için canlı çevrimiçi izleme",
+      "Topluluk incelemeleri, puanlamalar ve trend listeleri",
+      "Topluluk sahipleri için ücretsiz sunucu ekleme"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "Fare düğmelerine çeşitli işlevler ekleyerek envanter yönetimini geliştirir.",
+    "description": "Fare düğmelerine çeşitli işlevler ekleyerek envanter yönetimini geliştirir. Modrinth üzerinde Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
+      "Etiketler: Depolama, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "Birden fazla izole örneği yönetmek için klasik açık kaynaklı özel Minecraft başlatıcısı.",
+    "description": "MultiMC; öngörülebilirlik, uzun vadeli kararlılık ve sadeliğe odaklanan özel, açık kaynaklı bir Minecraft başlatıcısıdır. Birden fazla izole oyun örneğini, modları, kaynak paketlerini ve Java ayarlarını kolayca yönetin.",
+    "features": [
+      "Ayrı sürümler ve mod paketleri için izole örnekler",
+      "Yerleşik mod, dünya ve kaynak paketi yönetimi",
+      "Entegre Java sürümü yönetimi ve çökme günlükleri",
+      "Çapraz platform: Windows, macOS ve Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "Özgün KitPvP, Prison, WoolWars ve Survival modlarıyla topluluk sunucusu.",
+    "description": "Özgün KitPvP, Prison, WoolWars ve Survival modlarıyla topluluk sunucusu. munchymc.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: munchymc.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: KitPvP, Prison, Survival, Mini Oyunlar"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "Survival, Skyblock ve Prison modlarına sahip İspanyolca lisanssız sunucu.",
+    "description": "Survival, Skyblock ve Prison modlarına sahip İspanyolca lisanssız sunucu. play.nauticmc.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.nauticmc.net",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Prison, İspanyolca"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "2010'dan beri çalışan kâr amacı gütmeyen en eski topluluk PvE hayatta kalma sunucularından biri.",
+    "description": "2010'dan beri çalışan kâr amacı gütmeyen en eski topluluk PvE hayatta kalma sunucularından biri. p.nerd.nu üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: p.nerd.nu",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: PvE, Survival, Topluluk, Klasik"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "Uzun süredir devam eden bir haritaya ve zengin bir tarihe sahip zorlu vanilla anarşi sunucusu.",
+    "description": "Uzun süredir devam eden bir haritaya ve zengin bir tarihe sahip zorlu vanilla anarşi sunucusu. oldfag.org üzerinden bağlanın (Java Edition 1.21.4+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: oldfag.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Anarşi, Vanilla, Hardcore"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "OP Prison, SkyBlock, Survival SMP ve Pixelmon sunan renkli lisanslı sunucu ağı",
+    "description": "OPBlocks; özel bosslar ve görevlerle birlikte OP Prison, SkyBlock, Survival SMP ve Pixelmon modlarında imza niteliğinde şeker temalı bir estetik sunar.",
+    "features": [
+      "OP Prison, SkyBlock, SMP ve Pixelmon",
+      "Özel eşyalar, bosslar ve görevler",
+      "Samimi, moderasyonlu topluluk"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "Özel eşyalara ve ekonomiye sahip Alman CityBuild ve Skyblock sunucu ağı.",
+    "description": "Özel eşyalara ve ekonomiye sahip Alman CityBuild ve Skyblock sunucu ağı. opsucht.net üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: opsucht.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: CityBuild, Skyblock, Almanca, Ekonomi"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "Mod olmadan özel biyomlar, moblar ve diyarlar sunan Gelişmiş Vanilla Minecraft sunucusu",
+    "description": "Origin Realms, sunucu kaynak paketi kullanarak vanilla Minecraft'ı özel biyomlar, moblar, mobilyalar, mevsimler ve kişisel diyarlarla genişleten lisanslı bir Java Edition sunucusudur — istemci modu gerektirmez.",
+    "features": [
+      "İstemci modu olmadan özel moblar, eşyalar ve biyomlar",
+      "Kişisel oyuncu Diyarları ve sezonluk etkinlikler",
+      "Modern Java Edition desteği"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "En yaygın kullanılan yüksek performanslı açık kaynaklı Minecraft sunucu yazılımı",
+    "description": "Paper; Minecraft Java Edition sunucuları için sunucu performansını artırmak, oynanış ve güvenlik hatalarını düzeltmek ve zengin bir eklenti API'si sağlamak üzere tasarlanmış yüksek performanslı bir Spigot çatalıdır.",
+    "features": [
+      "Vanilla/Spigot'a kıyasla büyük TPS ve chunk yükleme optimizasyonları",
+      "Geniş Bukkit, Spigot ve Paper eklenti uyumluluğu",
+      "Hızlı güvenlik yamaları ve açık kaynaklı geliştirme"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "İnsanlıktan geriye kalanları tüketmeye odaklanmış parazit yaratıklar tarafından istila edilmiş nükleer sonrası bir dünyaya atılıyorsunuz.",
+    "description": "İnsanlıktan geriye kalanları tüketmeye odaklanmış parazit yaratıklar tarafından istila edilmiş nükleer sonrası bir dünyaya atılıyorsunuz. Bu dehşet verici parazitlerin amansız saldırısına karşı hayatta kalmak için savaşırken dünya sizi sınırlarınıza kadar zorlayacak.",
+    "features": [
+      "Mod yükleyici: Forge",
+      "Macera",
+      "Zorlu",
+      "Savaş"
+    ],
+    "screenshotCaptions": [
+      "İstila Edilmiş Kasabalar",
+      "Parazitik Biyomlar",
+      "Vahşi İnsan"
+    ]
+  },
+  "performium": {
+    "tagline": "Survival, Skyblock ve mini oyunlar içeren popüler çok modlu sunucu ağı.",
+    "description": "Survival, Skyblock ve mini oyunlar içeren popüler çok modlu sunucu ağı. mc.performium.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.performium.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, SMP, Mini Oyunlar"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "Yarı gerçekçi bir stile sahip oynanış odaklı shader paketi",
+    "description": "Yarı gerçekçi bir stile sahip oynanış odaklı shader paketi. Modrinth üzerinde Iris, Optifine, MC 1.16.5–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.16.5–26.3",
+      "Etiketler: Atmosfer, Renkli aydınlatma, Yarı gerçekçi, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "BedWars, OP SkyBlock ve Lifesteal SMP modlarıyla en büyük uluslararası cracked/çevrimdışı mod sunucularından biri.",
+    "description": "PikaNetwork, premium Minecraft hesabı olan veya olmayan oyuncuların erişebildiği büyük bir çok oyunculu sunucu ağıdır. Günlük binlerce eş zamanlı oyuncuyla aktif BedWars, Practice PvP, OP Factions, OP SkyBlock ve Lifesteal SMP modları sunar.",
+    "features": [
+      "Premium lisans gerektirmez (cracked dostu)",
+      "Rekabetçi BedWars, Practice ve Lifesteal SMP",
+      "Dengeli özel ekonomi ve sezonluk ödüller"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "Çalışan gemiler, toplar ve deniz savaşlarıyla benzersiz korsan hayatta kalma sunucusu.",
+    "description": "Çalışan gemiler, toplar ve deniz savaşlarıyla benzersiz korsan hayatta kalma sunucusu. mc.piratemc.com üzerinden bağlanın (Java Edition 1.18.2+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.piratemc.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Korsanlar, Survival, Gemiler, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "Cihaz içi görsel işleme ve ayarlanabilir blok paleti",
+    "description": "Beton, yün ve terakota kullanarak bir görseli düz Minecraft harita sanatına dönüştürün. Toplayamadığınız blokları hariç tutun, kırpmayı ve dithering'i ayarlayın, ardından malzeme listesini kontrol edin. Bir duvar resmini 4 × 4'e kadar harita ızgarasına bölün ve 128 × 128 karoları tek bir ZIP içinde PNG ve Sponge v3 şematikleri olarak indirin. Bu ücretsiz tarayıcı aracı BlockForge Games koleksiyonumuzun bir parçasıdır.",
+    "features": [
+      "Cihaz içi görsel işleme ve ayarlanabilir blok paleti",
+      "Tekli haritalar ve 512 × 512 bloka kadar karolu duvar resimleri",
+      "Karo önizlemeleri, şematikler ve CSV malzeme sayımları"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "Survival, Skyblock, Prison ve crossplay sunan çok modlu sunucu ağı.",
+    "description": "Survival, Skyblock, Prison ve crossplay sunan çok modlu sunucu ağı. play.pixelblockmc.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.pixelblockmc.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Prison, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "Haritalar, skinler, doku paketleri, veri paketleri ve bloglar için yaratıcı Minecraft topluluğu",
+    "description": "Planet Minecraft; özel haritalar, skinler, doku paketleri, veri paketleri, şematikler, modlar ve sunucu listelerine ev sahipliği yapan en eski ve en büyük yaratıcı Minecraft topluluklarından biridir.",
+    "features": [
+      "Binlerce özel harita, yapı ve macera",
+      "Yerleşik skin araçlarına sahip devasa skin kütüphanesi",
+      "Veri paketleri, kaynak paketleri, modlar ve geliştirici blogları",
+      "Topluluk yarışmaları, vitrinler ve sunucu listeleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "Zindanlar, bosslar ve el yapımı görevler içeren ücretsiz CTM esintili Minecraft MMORPG'si.",
+    "description": "Zindanlar, bosslar ve el yapımı görevler içeren ücretsiz CTM esintili Minecraft MMORPG'si. server.playmonumenta.com üzerinden bağlanın (Java Edition 1.20.4+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: server.playmonumenta.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: MMORPG, RPG, CTM, Zindanlar"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "Özel kaynak paketi sayesinde modsuz oynanabilen Vanilla Pokémon tarzı sunucu.",
+    "description": "Özel kaynak paketi sayesinde modsuz oynanabilen Vanilla Pokémon tarzı sunucu. play.pokefind.co üzerinden bağlanın (Java Edition 1.21.5–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.pokefind.co",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Pokemon, Vanilla, RPG, Mini Oyunlar"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "Spor salonları, turnuvalar ve ekonomi sunan büyük Pixelmon ve Cobblemon sunucu ağı.",
+    "description": "Spor salonları, turnuvalar ve ekonomi sunan büyük Pixelmon ve Cobblemon sunucu ağı. play.pokehub.org üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.pokehub.org",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Pixelmon, Cobblemon, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "Aslen Pokemon Elysium sunucusu için yapılmış, düşük teknolojili steampunk esintileri taşıyan Cobblemon odaklı bir mod paketi.",
+    "description": "Aslen Pokemon Elysium sunucusu için yapılmış, düşük teknolojili steampunk esintileri taşıyan Cobblemon odaklı bir mod paketi.",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Macera",
+      "Savaş",
+      "Çok oyunculu"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "Overworld ve Nether koordinat dönüşümü",
+    "description": "Minecraft üsleri arasında bir Nether rotası planlayın. Overworld ve Nether koordinatlarını her iki yönde dönüştürün, her portalın yüksekliğini ayrı ayrı ayarlayın ve doğrudan ile dik açılı rotaları karşılaştırın. Java Edition bağlantı tahmini, inşa etmeden önce olası çakışmaları işaretlemek için kaydettiğiniz portalları kullanır. Bu ücretsiz tarayıcı aracı BlockForge Games koleksiyonumuzun bir parçasıdır.",
+    "features": [
+      "Overworld ve Nether koordinat dönüşümü",
+      "Adlandırılmış portal çiftleri ve rota haritası",
+      "PNG harita, CSV koordinatları ve düzenlenebilir JSON atlası"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "Büyüler, görevler, dersler ve rol yapma içeren büyücülük RPG sunucusu.",
+    "description": "Büyüler, görevler, dersler ve rol yapma içeren büyücülük RPG sunucusu. play.potterworldmc.com üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.potterworldmc.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: RPG, Büyü, Rol Yapma, Görevler"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "İzole örnekler, Modrinth ve CurseForge desteği sunan hafif, açık kaynaklı Minecraft başlatıcısı",
+    "description": "Prism Launcher; Windows, macOS ve Linux genelinde temiz örnek yönetimi, Modrinth ve CurseForge'dan doğrudan mod paketi/mod kurulumu ve esnek Java yapılandırmasına odaklanan popüler, ücretsiz ve açık kaynaklı (GPL-3.0) bir Minecraft başlatıcısıdır.",
+    "features": [
+      "GitHub'da %100 açık kaynak (GPL-3.0)",
+      "Yerleşik Modrinth ve CurseForge mod, shader ve kaynak paketi yöneticisi",
+      "İzole oyun örnekleri ve otomatik Java çalışma zamanı yönetimi"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "Minecraft için harika, topluluk tabanlı Arch Linux dağıtımı (KDE, GNOME, Cinnamon, niri)",
+    "description": "PrismLinux, Arch Linux ve pacman paket yöneticisi tabanlı, açık kaynaklı ve topluluk odaklı bir Linux dağıtımıdır. Temel özelliği, kurulum sırasında masaüstü ortamınızı veya pencere yöneticinizi seçmenize olanak tanıyan tek bir evrensel ISO yükleyicisidir: KDE Plasma, GNOME, Cinnamon veya kaydırılabilir döşemeli Wayland bileştiricisi niri. Güncel çekirdekleri, sürücüleri ve mantıklı varsayılan ayarlarıyla Linux üzerinde oyun oynamak ve Minecraft'ı akıcı şekilde çalıştırmak için oldukça uygundur.",
+    "features": [
+      "pacman paket yöneticisi ve güncel sürücülerle Arch Linux tabanlı",
+      "Kurulum sırasında KDE Plasma, GNOME, Cinnamon veya niri sunan tek evrensel ISO",
+      "Oyun, Minecraft ve günlük iş akışları için kutudan çıktığı hâliyle pratik varsayılanlar",
+      "GitLab üzerinde açık topluluk geliştirmesi (GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "Hilesiz ve sıfır pay-to-win ile saf vanilla anarşi.",
+    "description": "Hilesiz ve sıfır pay-to-win ile saf vanilla anarşi. purityvanilla.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: purityvanilla.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Anarşi, Vanilla, Hilesiz"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "Derin ekonomi, özel büyüler ve çete PvP'si sunan klasik lisanslı OP Prison ağı",
+    "description": "On yılı aşkın süredir çalışan Purple Prison; özel kazma büyüleri, oyuncu madenleri, çeteler ve rekabetçi PvP ile özenle hazırlanmış bir OP Prison deneyimi sunar.",
+    "features": [
+      "İkonik, uzun süredir aktif OP Prison sunucusu",
+      "Özel büyüler, madenler ve çete savaşları",
+      "Minecraft 1.8'den 1.21+'a kadar destekler"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "Derin sunucu özelleştirmesi ve performansa odaklanan doğrudan uyumlu açık kaynaklı Paper çatalı",
+    "description": "Purpur, Paper ve Pufferfish üzerine inşa edilmiş açık kaynaklı bir Minecraft sunucusudur; tam Paper eklenti uyumluluğunu korurken yüzlerce açılıp kapatılabilir oynanış, mob ve performans yapılandırma seçeneği sunar.",
+    "features": [
+      "Paper ve Pufferfish performans yamalarını içerir",
+      "Yüzlerce oynanış ve mob özelleştirme seçeneği",
+      "Tam Paper/Spigot eklenti desteğiyle MIT lisanslı"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "Modern 1.9+ dövüş pratiği ve özel düellolar için önde gelen lisanslı Minecraft sunucusu",
+    "description": "PvP Legacy; özel kit düzenleyicileri, Crystal PvP, Balta/Kalkan düelloları ve dereceli eşleştirme sunan, modern Minecraft dövüşü (1.9–1.21+) için önde gelen Java Edition pratik sunucusudur.",
+    "features": [
+      "Özel kit düzenleyicisi ve 1v1/takım düelloları",
+      "Crystal PvP, Balta, Kılıç, UHC ve SMP kitleri",
+      "Modern Java Edition dövüş odağı"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "Düellolar, Crystal PvP ve dövüş pratiği için modern 1.21+ PvP sunucusu.",
+    "description": "Düellolar, Crystal PvP ve dövüş pratiği için modern 1.21+ PvP sunucusu. pvphub.me üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: pvphub.me",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: PvP, Duels, Crystal PvP, Pratik"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "Özelleştirilebilir PvP botları ve klasik düellolar sunan PvP pratik sunucu ağı.",
+    "description": "Özelleştirilebilir PvP botları ve klasik düellolar sunan PvP pratik sunucu ağı. pvp.land üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: pvp.land",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: PvP, Pratik, Bot Düelloları, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Skyblock, Prison ve klasik Factions için popüler rekabetçi sunucu ağı.",
+    "description": "Skyblock, Prison ve klasik Factions için popüler rekabetçi sunucu ağı. play.pvpwars.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.pvpwars.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Prison, Factions, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "EarthSMP, BoxPvP ve klasik hayatta kalma sunan Polonya lisanssız sunucu ağı.",
+    "description": "EarthSMP, BoxPvP ve klasik hayatta kalma sunan Polonya lisanssız sunucu ağı. pykmc.pl üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: pykmc.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, BoxPvP, Earth, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "BoxPvP, OneBlock, Survival ve etkinlikler sunan Polonya lisanssız sunucusu.",
+    "description": "BoxPvP, OneBlock, Survival ve etkinlikler sunan Polonya lisanssız sunucusu. rapy.pl üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: rapy.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, BoxPvP, OneBlock, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "Minecraft gerçekçiliğini bir üst seviyeye taşıyor.",
+    "description": "Minecraft gerçekçiliğini bir üst seviyeye taşıyor.",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Macera",
+      "Zorlu"
+    ],
+    "screenshotCaptions": [
+      "Ürkütücü Atmosfer",
+      "Susuzluk Eğilimleri",
+      "Gerçekçi İlerleme"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | Bilgisayarınızın kızarmış patatese dönmesini önlemek için olağanüstü derecede optimize edilmiş mod koleksiyonuna sahip bir performans mod paketi",
+    "description": "1.16.5-26.3 | Bilgisayarınızın kızarmış patatese dönmesini önlemek için olağanüstü derecede optimize edilmiş mod koleksiyonuna sahip bir performans mod paketi!",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Hafif",
+      "Çok oyunculu",
+      "Optimizasyon"
+    ],
+    "screenshotCaptions": [
+      "Remarkably Optimized Logosu",
+      "Remarkably Optimized Afişi",
+      "Kiraz Çiçeği Gün Doğumu"
+    ]
+  },
+  "replaymod": {
+    "tagline": "Deneyiminizi kaydetmek, yeniden yaşamak ve paylaşmak için bir Minecraft Modu.",
+    "description": "Deneyiminizi kaydetmek, yeniden yaşamak ve paylaşmak için bir Minecraft Modu. Modrinth üzerinde Fabric, Forge, MC 1.10.2–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, MC 1.10.2–26.3",
+      "Etiketler: Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[WIP] Complementary Reimagined tabanlı, keskin gölgelere ve renkli blok ışığına sahip bir oynanış shader paketi",
+    "description": "[WIP] Complementary Reimagined tabanlı, keskin gölgelere ve renkli blok ışığına sahip bir oynanış shader paketi. Modrinth üzerinde Iris, Optifine, MC 1.19.2–1.21.9 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.19.2–1.21.9",
+      "Etiketler: Renkli aydınlatma, Gölgeler, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "BedWars, Practice ve Skyblock modlarına sahip büyük Fransızca lisanssız mini oyun ağı.",
+    "description": "BedWars, Practice ve Skyblock modlarına sahip büyük Fransızca lisanssız mini oyun ağı. play.rinaorc.com üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.rinaorc.com",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Mini Oyunlar, BedWars, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "Redstone oyuncuları için olmazsa olmaz bir mod paketi: hafif, hızlı ve kompakt!",
+    "description": "Redstone oyuncuları için olmazsa olmaz bir mod paketi: hafif, hızlı ve kompakt!",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Hafif",
+      "Çok oyunculu",
+      "Optimizasyon"
+    ],
+    "screenshotCaptions": [
+      "Efekt Gösterimi",
+      "Efekt Gösterimi",
+      "Efekt Gösterimi"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "Yüksek FPS, yerleşik HUD modları ve Microsoft ile çevrimdışı hesap desteği sunan hafif PvP istemcisi.",
+    "description": "Yüksek FPS, yerleşik HUD modları ve Microsoft ile çevrimdışı hesap desteği sunan hafif PvP istemcisi. Platformlar: Windows, macOS, Linux.",
+    "features": [
+      "Platformlar: Windows, macOS, Linux",
+      "Öne çıkanlar: PvP, FPS Artışı, Çevrimdışı, 1.8–1.21",
+      "Resmi web sitesi: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Annihilation ve MineZ zombi hayatta kalma modlarına ev sahipliği yapan efsanevi sunucu ağı.",
+    "description": "Annihilation ve MineZ zombi hayatta kalma modlarına ev sahipliği yapan efsanevi sunucu ağı. play.shotbow.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.shotbow.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Annihilation, MineZ, Mini Oyunlar, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "2012'den beri var olan MC: Java Edition için çok optimize edilmiş shader paketi!\nHer donanımda çalışır ve 1.7.10'dan beri her MC sürümünü destekler.",
+    "description": "2012'den beri var olan MC: Java Edition için çok optimize edilmiş shader paketi!\nHer donanımda çalışır ve 1.7.10'dan beri her MC sürümünü destekler. Modrinth üzerinde Iris, Optifine, MC 1.10–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.10–26.4",
+      "Etiketler: Atmosfer, Fantezi, Yarı gerçekçi, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Minecraft'ta çalışan bir sesli sohbet!",
+    "description": "Minecraft'ta çalışan bir sesli sohbet! Modrinth üzerinde Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a için mevcuttur.",
+    "features": [
+      "Desteklenen: Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a",
+      "Etiketler: Macera, Sosyal, Yardımcı Araç, Bukkit, Bungeecord",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "Yürüme döngülü canlı 3D önizleme",
+    "description": "Skin Studio, klasik 64×64 Minecraft skinleri için ücretsiz bir tarayıcı düzenleyicisidir. Bir kapüşon çizmek için kafayı açın, etiketli yüzleri boyunca boyayın ve dikiş yerlerini kontrol etmek için 3D önizlemeyi çevirin. Orijinal çizimi kapatmadan kulaklık veya şapka eklemek için dış katmana geçin. Ayna fırçası yüzü simetrik tutar ve doldurma aracı her yüzün kenarında durur. Düzenleyici tarayıcınızda bir taslak kaydeder ve filigran veya oturum açma olmadan PNG olarak dışa aktarır. Klasik dört pikselli kol düzenini kullanır.",
+    "features": [
+      "Yürüme döngülü canlı 3D önizleme",
+      "Ayrı taban ve dış katmanlar",
+      "Ayna boyama ve yüzle sınırlı doldurma",
+      "Giriş yapmadan 64×64 PNG dışa aktarma"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "TEHLİKELİ (virüs/kötü amaçlı yazılım uyarısı) olarak işaretlenmiş özel Minecraft başlatıcısı",
+    "description": "SKlauncher, tehlikeli/kötü amaçlı davranış kanıtları bildirilen kapalı kaynaklı bir Minecraft başlatıcısıdır. Güvenlik nedenleriyle kullanımı kesinlikle önerilmez.",
+    "features": [
+      "Kapalı kaynaklı özel yazılım",
+      "Aktif güvenlik uyarısı raporu (kanıtlar için TEHLİKELİ rozetine tıklayın)"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "2012'den beri çalışan orijinal resmi Skyblock sunucusu.",
+    "description": "2012'den beri çalışan orijinal resmi Skyblock sunucusu. skyblock.net üzerinden bağlanın (Java Edition 1.8+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: skyblock.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Ekonomi, Klasik"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Skyblocker moduyla birlikte yaygın istemci taraflı yardımcı araçlar içeren bir Hypixel Skyblock Mod Paketi.",
+    "description": "Skyblocker moduyla birlikte yaygın istemci taraflı yardımcı araçlar içeren bir Hypixel Skyblock Mod Paketi.",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Hafif",
+      "Çok oyunculu"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "Düzenli etkinliklere sahip topluluk odaklı Pixelmon ve Cobblemon sunucusu.",
+    "description": "Düzenli etkinliklere sahip topluluk odaklı Pixelmon ve Cobblemon sunucusu. play.smashmc.co üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.smashmc.co",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Cobblemon, Pixelmon, Survival, Etkinlikler"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Temiz Material esintili arayüze ve yüksek FPS'ye sahip açık kaynaklı modern PvP istemcisi.",
+    "description": "Temiz Material esintili arayüze ve yüksek FPS'ye sahip açık kaynaklı modern PvP istemcisi. Platformlar: Windows, macOS, Linux.",
+    "features": [
+      "Platformlar: Windows, macOS, Linux",
+      "Öne çıkanlar: Açık Kaynak, PvP, FPS Artışı, Modern Arayüz",
+      "Resmi web sitesi: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Devasa FPS artışları için Minecraft'ın işleme motorunu modernleştiren amiral gemisi Modrinth optimizasyon modu",
+    "description": "Sodium, CaffeineMC tarafından geliştirilen ve Modrinth'te en çok indirilen 1 numaralı mod olarak barındırılan, Minecraft için (Fabric, NeoForge ve Quilt destekli) güçlü bir işleme (rendering) optimizasyon modudur. Minecraft'ın eski chunk işleme hattını modern çok iş parçacıklı OpenGL teknikleriyle tamamen değiştirerek kare hızı düşüşlerini ve takılmaları ortadan kaldırırken 2x–4x daha yüksek kare hızları sunar.\n\nSodium, vanilla Minecraft ile tam görsel eşitliği korur, yeniden tasarlanmış temiz bir Video Ayarları ekranı sunar ve Iris Shaders ile Lithium dahil daha geniş ekosistemle sorunsuz çalışır.",
+    "features": [
+      "Modern bir chunk işleme hattı sayesinde %200–%400 FPS artışı",
+      "Kare süresi sıçramalarında ve chunk yükleme takılmalarında büyük azalma",
+      "Aslına sadık vanilla görsel kalitesiyle yeniden tasarlanmış Video Ayarları arayüzü",
+      "Fabric, NeoForge ve Quilt için Modrinth'te, kaynak kodlarıyla GitHub'da mevcuttur"
+    ],
+    "screenshotCaptions": [
+      "Sodium etkinken yüksek FPS chunk işleme performansı",
+      "Sodium yeniden tasarlanmış oyun içi Video Ayarları arayüzü",
+      "Minecraft'ta yüksek görüş mesafelerinde akıcı işleme"
+    ]
+  },
+  "solas-shader": {
+    "tagline": "Renkli aydınlatma ve çarpıcı görsellere sahip modern fantezi stilize shader paketi",
+    "description": "Renkli aydınlatma ve çarpıcı görsellere sahip modern fantezi stilize shader paketi. Modrinth üzerinde Iris, Optifine, MC 1.12–26.3 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.12–26.3",
+      "Etiketler: Renkli aydınlatma, Fantezi, Pbr, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "spark, Minecraft istemcileri, sunucuları ve proxy'leri için bir performans profilleyicisidir.",
+    "description": "spark, Minecraft istemcileri, sunucuları ve proxy'leri için bir performans profilleyicisidir. Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Etiketler: Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "İptal edilen Super Duper Graphics Pack ve diğer popüler Minecraft yapımlarının tarzını yansıtmak için oluşturulmuş bir shader paketi.",
+    "description": "İptal edilen Super Duper Graphics Pack ve diğer popüler Minecraft yapımlarının tarzını yansıtmak için oluşturulmuş bir shader paketi. Modrinth üzerinde Iris, Optifine, MC 1.13–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Iris, Optifine, MC 1.13–26.4",
+      "Etiketler: Düşük, Pbr, Vanilla benzeri, Iris, Optifine",
+      "Resmi Modrinth sayfası: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "Survival, Skyblock ve Prison modlarına sahip İspanyolca lisanssız sunucu.",
+    "description": "Survival, Skyblock ve Prison modlarına sahip İspanyolca lisanssız sunucu. mc.supercraft.es üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.supercraft.es",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "BedWars, mini oyunlar ve Survival modlarına sahip Çek-Slovak lisanssız sunucu ağı.",
+    "description": "BedWars, mini oyunlar ve Survival modlarına sahip Çek-Slovak lisanssız sunucu ağı. play.survival-games.cz üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.survival-games.cz",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Mini Oyunlar, Survival, BedWars, Çekçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Lunar Client üzerinde Simple Voice Chat kullanarak arkadaşlarla doğrudan bir dünyaya dalmak için hafif bir mod paketi.",
+    "description": "Lunar Client üzerinde Simple Voice Chat kullanarak arkadaşlarla doğrudan bir dünyaya dalmak için hafif bir mod paketi.",
+    "features": [
+      "Mod yükleyici: Fabric",
+      "Hafif",
+      "Çok oyunculu",
+      "Optimizasyon"
+    ],
+    "screenshotCaptions": [
+      "Lunar Client için SVC",
+      "Oyun İçi Sesli Sohbet"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "Survival, BoxPvP ve Skyblock sunan popüler Polonya lisanssız sunucusu.",
+    "description": "Survival, BoxPvP ve Skyblock sunan popüler Polonya lisanssız sunucusu. tabmc.pl üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: tabmc.pl",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, BoxPvP, Skyblock, Lehçe"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "ürkütücü bir korku mod paketi",
+    "description": "ürkütücü bir korku mod paketi",
+    "features": [
+      "Mod yükleyici: Forge",
+      "Macera",
+      "Zorlu",
+      "Optimizasyon"
+    ],
+    "screenshotCaptions": [
+      "mağara adamı",
+      "herobrine",
+      "the man from the fog'un otistik kardeşi"
+    ]
+  },
+  "theseed": {
+    "tagline": "Crossplay ve samimi topluluğa sahip büyük Survival SMP ve Towny sunucusu.",
+    "description": "Crossplay ve samimi topluluğa sahip büyük Survival SMP ve Towny sunucusu. play.theseedmc.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.theseedmc.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, SMP, Towny, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "tlauncher": {
+    "tagline": "TEHLİKELİ olarak işaretlenmiş popüler resmi olmayan Minecraft başlatıcısı (RU)",
+    "description": "TLauncher, Rus menşeli özel (proprietary) bir Minecraft başlatıcısıdır. Çeşitli Minecraft sürümlerini başlatmayı, Forge, Fabric, OptiFine, mod paketleri ve özel skinler kurmayı destekler ancak kapalı kaynaklıdır ve belgelenmiş güvenlik endişeleri ile şüpheli davranışlar nedeniyle TEHLİKELİ olarak işaretlenmiştir.",
+    "features": [
+      "Yerleşik Forge, Fabric ve OptiFine kurulumuyla Minecraft sürümleri için hızlı başlatma",
+      "Yerleşik modlar, skinler ve kaynak paketi kataloğu",
+      "Kapalı kaynaklı özel yazılım (menşei: Rusya)",
+      "TEHLİKELİ olarak işaretli — tehlike raporundaki video kanıtına bakın"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "Minecraft modlarına ve doku paketlerine sürüme göre göz atın",
+    "description": "topmclist, Minecraft modlarını ve doku paketlerini keşfetmek için bağımsız bir web sitesidir. Oyuncular proje türüne ve Minecraft sürümüne göre göz atabilir, geliştirici künyelerini ve uyumluluk bilgilerini kontrol edebilir ve proje sayfalarından indirme bağlantılarını takip edebilir. PackTok, birçok doku paketi için öncesi-sonrası karşılaştırmaları da dahil olmak üzere kısa oyun içi önizlemelerden oluşan kaydırılabilir bir akış ekler.",
+    "features": [
+      "Minecraft modlarına ve doku paketlerine sürüme göre göz atın",
+      "Oyun içi önizlemeler ve öncesi-sonrası karşılaştırmalar",
+      "Geliştirici künyeleri, uyumluluk ve indirme bağlantıları içeren proje sayfaları"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "Özel kaynak paketleri ve rekabetçi modlara sahip özel mini oyun ağı.",
+    "description": "Özel kaynak paketleri ve rekabetçi modlara sahip özel mini oyun ağı. tubnet.gg üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: tubnet.gg",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Mini Oyunlar, Crystal Rush, PvP, Etkinlikler"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "Arazi koruma, oyuncu ekonomisi ve sıfır griefing sunan samimi lisanslı Survival SMP sunucusu",
+    "description": "Tulip Survival; arazi sahiplenme, oyuncu dükkanları, özel balıkçılık ve sıcak bir toplulukla rahat, griefing olmayan bir Survival SMP deneyimi sunar.",
+    "features": [
+      "Griefing olmayan samimi Survival SMP",
+      "Arazi korumaları ve oyuncu odaklı ekonomi",
+      "Özel balıkçılık ve topluluk etkinlikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "Lisanssız oyuncuları destekleyen Alman mini oyun ve BedWars ağı.",
+    "description": "Lisanssız oyuncuları destekleyen Alman mini oyun ve BedWars ağı. twerion.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: twerion.net",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: BedWars, Mini Oyunlar, PvP, Almanca"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "BedWars, SkyWars, EggWars ve ArenaPvP modlarına sahip devasa lisanssız mini oyun ağı",
+    "description": "UniversoCraft; BedWars, SkyWars, Survival ve ArenaPvP modlarında binlerce eş zamanlı oyuncuya ev sahipliği yapan, dünya çapındaki en büyük cracked dostu Minecraft ağlarından biridir.",
+    "features": [
+      "Günlük binlerce çevrimiçi oyuncu",
+      "Çevrimdışı / lisanssız dostu",
+      "Devasa mini oyun ve PvP kataloğu"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "Daha yeni Minecraft istemci sürümlerinin sunucunuza katılmasına izin veren açık kaynaklı eklenti",
+    "description": "ViaVersion; Paper, Purpur, Spigot, Velocity ve Fabric için standart açık kaynaklı çoklu sürüm protokol eklentisidir ve sunucuyu hemen yükseltmeden daha yeni Minecraft istemcilerinin bağlanmasına olanak tanır.",
+    "features": [
+      "Yeni Minecraft sürümleri için ilk günden destek",
+      "Paper, Purpur, Velocity, BungeeCord ve Fabric üzerinde çalışır",
+      "GPL-3.0 altında açık kaynak"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "Android üzerinde Minecraft Java Edition",
+    "description": "VMcraft, Android için bir Minecraft: Java Edition başlatıcısıdır. Oyun sürümlerini indirin, modlar ve mod paketleri kurun, Microsoft ile oturum açın veya çevrimdışı oynayın ve dokunmatik kontrolleri özelleştirin. RuStore'da ve vmcraft.mineholde.pro adresinde mevcuttur. Bağımsız bir projedir, Mojang veya Microsoft ile bağlantılı değildir.",
+    "features": [
+      "Android üzerinde Minecraft Java Edition",
+      "Modlar ve mod paketleri",
+      "Microsoft ve çevrimdışı hesaplar",
+      "Özel dokunmatik kontroller",
+      "RuStore dağıtımı"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "Skyblock, Prison, OneBlock ve Pixelmon modlarıyla uzay temalı sunucu ağı.",
+    "description": "Skyblock, Prison, OneBlock ve Pixelmon modlarıyla uzay temalı sunucu ağı. mc.vortexnetwork.net üzerinden bağlanın (Java Edition 1.8–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: mc.vortexnetwork.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Skyblock, Prison, Pixelmon, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "3D kesit görünümlü altı ayarlanabilir yapı",
+    "description": "Bir Minecraft yapısını katman katman planlayın. Bir kule, köprü veya kubbe ile başlayın, boyutlarını ayarlayın, ardından tek tek blok yerleştirmek veya silmek için 3D görünümden yatay kesite geçin. Elle inşa etmeden önce malzeme sayılarını kontrol edin veya Java Edition için bir Sponge v3 şematiği dışa aktarın. Bu ücretsiz tarayıcı aracı BlockForge Games koleksiyonumuzun bir parçasıdır.",
+    "features": [
+      "3D kesit görünümlü altı ayarlanabilir yapı",
+      "Düzenlenebilir blok katmanları ve malzeme sayımları",
+      "Sponge v3 şematikleri, CSV ve düzenlenebilir proje dosyaları"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "Özel eşyalar, meslekler ve birden fazla diyar sunan samimi PvE Survival ağı.",
+    "description": "Özel eşyalar, meslekler ve birden fazla diyar sunan samimi PvE Survival ağı. play.vulengate.com üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.vulengate.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, SMP, Özel Eşyalar, PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "Bir waystone'dan diğerine ışınlanın veya ışınlanmak için büyülü parşömenler üretin.",
+    "description": "Bir waystone'dan diğerine ışınlanın veya ışınlanmak için büyülü parşömenler üretin. Modrinth üzerinde Fabric, Forge, Neoforge, MC 1.16.5–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Etiketler: Macera, Büyü, Ulaşım, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "Özel madenler, çeteler ve prestij rütbeleriyle klasik OP Prison sunucusu.",
+    "description": "Özel madenler, çeteler ve prestij rütbeleriyle klasik OP Prison sunucusu. play.wildprison.net üzerinden bağlanın (Java Edition 1.7.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.wildprison.net",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Prison, OP Prison, Ekonomi"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "Ekonomi, klanlar ve arazi korumalarına sahip samimi vanilla-plus SMP sunucusu.",
+    "description": "Ekonomi, klanlar ve arazi korumalarına sahip samimi vanilla-plus SMP sunucusu. play.wildwoodsmp.com üzerinden bağlanın (Java Edition 1.12.2–1.21+). Resmi lisanslı bir Minecraft hesabı gerektirir.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.wildwoodsmp.com",
+      "Resmi lisanslı Minecraft (Microsoft) hesabı gereklidir",
+      "Ana modlar ve öne çıkanlar: Survival, SMP, Ekonomi, Arazi Koruma"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "Hiçbir istemci modu olmadan vanilla Minecraft'taki en büyük MMORPG",
+    "description": "Wynncraft, tamamen Minecraft içinde oluşturulmuş eksiksiz bir MMORPG deneyimidir. Geniş eyaletleri keşfedin, özel yetenek ağaçlarına sahip benzersiz sınıflarda ustalaşın, zorlu zindanları fethedin ve destansı lonca savaşlarına katılın.",
+    "features": [
+      "Devasa kalıcı RPG dünyası",
+      "Yüzlerce seslendirilmiş hikâye görevi",
+      "Özel sınıf yetenek ağaçları ve büyüler",
+      "Lonca savaşları ve baskın (raid) bossları"
+    ],
+    "screenshotCaptions": [
+      "Wynn Eyaleti",
+      "Zindan Boss Savaşı"
+    ]
+  },
+  "xaeros-minimap": {
+    "tagline": "Ekranınızın köşesinde yakındaki dünya arazisinin, oyuncuların, mobların ve varlıkların haritasını gösterir. İşaretlediğiniz konumları bulmanıza yardımcı olacak ara noktalar (waypoint) oluşturmanıza olanak tanır.",
+    "description": "Ekranınızın köşesinde yakındaki dünya arazisinin, oyuncuların, mobların ve varlıkların haritasını gösterir. İşaretlediğiniz konumları bulmanıza yardımcı olacak ara noktalar (waypoint) oluşturmanıza olanak tanır. Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Etiketler: Macera, Ulaşım, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "Dünyada keşfettiğiniz yerleri gösteren tam ekran bir dünya haritası ekler. Xaero's Minimap ile harika bir uyum içinde çalışır.",
+    "description": "Dünyada keşfettiğiniz yerleri gösteren tam ekran bir dünya haritası ekler. Xaero's Minimap ile harika bir uyum içinde çalışır. Modrinth üzerinde Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Etiketler: Macera, Ulaşım, Yardımcı Araç, Fabric, Forge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "Doku paketlerinden nefret edenler için doku paketi.",
+    "description": "Doku paketlerinden nefret edenler için doku paketi. Modrinth üzerinde Minecraft, MC 1.13–1.21 için mevcuttur.",
+    "features": [
+      "Desteklenen: Minecraft, MC 1.13–1.21",
+      "Etiketler: 16x, Çevre, Vanilla benzeri, Minecraft",
+      "Resmi Modrinth sayfası: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "xmcl": {
+    "tagline": "Steam Deck, Gamepad, Flathub desteği ve akıllı disk bağlantısı yönetimine sahip modern açık kaynaklı Minecraft başlatıcısı",
+    "description": "X Minecraft Launcher (XMCL), Çinli ekip Voxelum tarafından geliştirilen modern, çapraz platform ve açık kaynaklı bir Minecraft başlatıcısıdır. Öne çıkan mühendislik özelliği depolama mimarisidir: XMCL tüm modları, kaynak paketlerini, shaderları ve oyun varlıklarını birleşik bir merkezi depoda tutar ve bunları sabit bağlantılar (hard links) veya sembolik bağlantılar kullanarak tekil oyun örneklerine bağlar. Bu sayede birden fazla mod paketindeki yinelenen dosyalar ortadan kalkar ve gigabaytlarca disk alanı tasarrufu sağlanır.\n\nXMCL, Linux için resmi olarak Flathub'da mevcuttur, Steam Deck için özel destek sunar ve yerel Gamepad gezinme desteği içerir. Otomatik Java çalışma zamanı sağlama, CurseForge ve Modrinth'ten doğrudan indirme, eşler arası çok oyunculu ağ (WebRTC üzerinden XMCL Together), çökme günlüğü analizi ve Microsoft hesaplarının yanı sıra Ely.by ve LittleSkin için tam destek ile Vanilla, Forge, NeoForge, Fabric, Quilt ve OptiFine için tek tıkla kurulum sağlar.",
+    "features": [
+      "Steam Deck, Gamepad kontrolleri ve resmi Flathub paketi için tam destek",
+      "Örnekler arasında Hardlink / Symlink aracılığıyla disk alanı optimizasyonu",
+      "Modrinth ve CurseForge'dan doğrudan mod ve mod paketi indirmeleri",
+      "Yerleşik P2P çok oyunculu mod (XMCL Together) ve otomatik Java / mod yükleyici kurulumu"
+    ],
+    "screenshotCaptions": [
+      "Ayrıntılı örnek genel görünümüyle XMCL ana kontrol paneli",
+      "Örnek oluşturma ve mod yükleyici seçimi (Fabric, Forge, NeoForge, Quilt)",
+      "Modrinth ve CurseForge destekli yerleşik mod paketi pazarı",
+      "Gruplama ve tek tıkla güncellemeler sunan yerel mod yöneticisi"
+    ]
+  },
+  "yt-acookiegod": {
+    "tagline": "YouTube kanalı aCookieGod (@aCookieGod)",
+    "description": "kalın sesli garip adam\nresmi ürün mağazası: https://acookiegod.com/\n\niş e-postası: cookie@night.co\ne-posta: acookiegod@gmail.com\n\nhayran mektubu gönderin:\nPO BOX 446\nEdmonton STN MAIN, AB\nCanada\nT5J 2K1",
+    "features": [
+      "Resmi @aCookieGod YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube kanalı @bakiUA",
+    "description": "Merhaba! Ben Baki ve buradaysan Minecraft videoları izlemeyi seviyorsun demektir! Abone ol ve beğeni bırak",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube kanalı @Baneronetwo",
+    "description": "miyav-miyav",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube kanalı Cryptozoology (@Cryptozoology)",
+    "description": "blok oyununu oynuyorum",
+    "features": [
+      "Resmi @Cryptozoology YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube kanalı @dauross",
+    "description": "Yemek yemeyi severim. Selam dostum) Seni kanalımda gördüğüme sevindim. İşte tam burada UKRAYNACA harika Minecraft videoları bulacaksın ⚡️İş birliği/reklam➔ daurossforcoop@gmail.com ✨Telegram kanalı➔ https://t.me/daurossua 💸Beni destekle➔ https://donatello.to/dauross 📱Instagram'ım (cosplay, zanaat)➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️TikTok'um➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube kanalı ICEWAS (@icewas)",
+    "description": "Herkese selam! Ben icewas. Minecraft animasyonları yapıyorum ve oyun tam çözümleri çekiyorum.",
+    "features": [
+      "Resmi @icewas YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "YouTube kanalı Imi Kin (@ImiKin-n2x)",
+    "description": "ABONE OL VE AİLEMİN BİR PARÇASI OL ❤️\n\nİş birliği için : paal7592@gmail.com",
+    "features": [
+      "Resmi @ImiKin-n2x YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube kanalı @LikaD",
+    "description": "Buraya bir şey yazmak gerekiyor mu?",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "YouTube kanalı LockDownLife (@LockDownLife)",
+    "description": "Hardcore Minecraft oynayan ifadesiz Siyah & Beyaz küp!\n\nBir LockDownLife videosuna sponsor olmakla ilgileniyorsanız lütfen aşağıdaki e-posta adresinden ulaşın!\n\n SponsorLockDownLife@gmail.com",
+    "features": [
+      "Resmi @LockDownLife YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "YouTube kanalı MrBeast Gaming (@MrBeastGaming)",
+    "description": "Her cumartesi Doğu saatiyle öğlen yeni MrBeast veya MrBeast Gaming videosu!\n\nMrBeast Gaming - ABONE OL YOKSA",
+    "features": [
+      "Resmi @MrBeastGaming YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "YouTube kanalı Knoxy (@PlayzKnoxy)",
+    "description": "👇 Knoxy'nin YENİ OYUNUNU oyna👇\n\n👊 Selam! Benim adım Knoxy!\n🤝 Minecraft'a ve onun sonsuz eğlence dolu dünyasına tutkuluyum. Deneyimlerimi arkadaşlarımla içerik şeklinde paylaşabileceğim kendi kanalıma sahip olmayı her zaman istemişimdir.\n🚀 Her gün video yayınlayacağım ve videolarımı izleyip etkileşime giren herkesle kurmayı umduğum tüm Knoxy topluluğuna neşe getirmesini diliyorum.\n❤️ Umarım içeriklerimi beğenirsiniz ve #knoxygang'in bir parçası olmaktan çekinmeyin. Kendinize iyi bakın!",
+    "features": [
+      "Resmi @PlayzKnoxy YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube kanalı @PotomKich_",
+    "description": "Kaliteli Ukrayna kübizmine abone ol!",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "YouTube kanalı ProBoiz 95 (@ProBoiz95)",
+    "description": "SELAM PROGANG!🔥\n\nULAŞILAN HEDEFLER~\n🎉Kanal Kuruldu - 18 Nisan 2020\n👍🏻100 Abone - Tamamlandı - 16 Temmuz 2020\n👑10.000 Abone - Tamamlandı - 21 Eylül 2020\n💎100.000 Abone - Tamamlandı - 4 Ocak 2021\n🏆500.000 Abone - Tamamlandı - 10 Temmuz 2021\n🎯1M Abone - Tamamlandı - 15 Kasım 2021\n🔱4M Abone - Tamamlandı - 4 Kasım 2023\n🚀5M Abone - Tamamlandı - 18 Haziran 2024\n☁️6M Abone - Tamamlandı - 1 Ocak 2025\n🌍7M Abone - Tamamlandı - 21 Haziran 2025\n🌑8M Abone - Tamamlandı - 1 Şubat 2026\n☀️9M Abone - Tamamlandı - 17 Ağustos 2026\n🌌10M Abone - ???\n\n9 Milyon ProGang!!! 🎂 SEVGİNİZ için teşekkürler 💗\nYüzde 90'ına ulaştık...\nHazır olun...\n\nİş Görüşmeleri - proboizofficial@gmail.com",
+    "features": [
+      "Resmi @ProBoiz95 YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "YouTube kanalı PurpleByte Studio (@PurpleByteCreations)",
+    "description": "Minecraft Bedrock Edition için ürünler üretme konusunda uzmanlaşmış bir ekibiz.",
+    "features": [
+      "Resmi @PurpleByteCreations YouTube kanalı",
+      "Minecraft ve oyun içerikleri"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube kanalı @ReTkon18",
+    "description": "Bir sonraki videoyu hangi konuda atacağımı tahmin et. Doğru bilirsen dünyanın herhangi bir noktasına bir adet şekerleme ✅ Reklam veya iş birliği soruları için e-posta: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube kanalı @Sanyaua",
+    "description": "Merhaba! Ben Sanya. Mağazam - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube kanalı @weezzykk",
+    "description": "sadece minecraft seviyorum",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube kanalı @winord-ua",
+    "description": "Selam millet! Ben Winord. Bu kanalda Hardcore modda hayatta kalma ve 100 gün hayatta kalma gibi Minecraft oyun videoları bulacaksınız. Ukraynaca YouTube'u geliştirmeye çalışıyorum, bu yüzden kanalıma abone olacağınızı umuyorum! İletişim E-postası - winord.contact@gmail.com 🎯 Abone Hedefi: ✅ 1.000 - 01.03.2024 ✅ 5.000 - 30.05.2024 ✅ 10.000 - 12.08.2024 ✅ 20.000 - 27.11.2024 ✅ 50.000 - 07.07.2025 ✅ 80.000 - 30.10.2026 ⏳ 100.000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube kanalı @yazefa",
+    "description": "ben bir bilgisayar oyuncusuyum, sorun mu var? İş birliği/reklam için: e-posta: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "Survival, Skyblock ve mini oyunlara sahip İspanyolca lisanssız sunucu.",
+    "description": "Survival, Skyblock ve mini oyunlara sahip İspanyolca lisanssız sunucu. play.zonecraft.es üzerinden bağlanın (Java Edition 1.8–1.21+). Lisanssız / çevrimdışı mod (offline-mode) Minecraft hesaplarını destekler.",
+    "features": [
+      "Sunucu bağlantı IP'si: play.zonecraft.es",
+      "Lisanssız / çevrimdışı mod (offline-mode) Minecraft istemcilerini destekler",
+      "Ana modlar ve öne çıkanlar: Survival, Skyblock, BedWars, İspanyolca"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "Sınırsız özelleştirilebilirliğe sahip bir yakınlaştırma (zoom) modu.",
+    "description": "Sınırsız özelleştirilebilirliğe sahip bir yakınlaştırma (zoom) modu. Modrinth üzerinde Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1 için mevcuttur.",
+    "features": [
+      "Desteklenen: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
+      "Etiketler: Yardımcı Araç, Fabric, Neoforge",
+      "Resmi Modrinth sayfası: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "Zeki",
+    "description": "Yayınlarda her türlü havalı şeyi yapan Ukraynalı bir Minecraft yayıncısı ve YouTuber'ım ve yayınların çoğu tam bir saçmalık. Bu yüzden bazı izleyicilerin bunu özlediğini düşünüyorum ve kanalımı kataloğa eklemek zorundasınız :)",
+    "features": [
+      "Zeki",
+      "Tilki",
+      "havalı",
+      "Minecraft çekiyor"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "gdlauncher": {
+    "tagline": "CurseForge ve Modrinth modları ve paketleri için yerleşik dizin",
+    "description": "GDLauncher, modların ve paketlerin kurulumunu, yapılandırılmasını ve başlatılmasını mümkün olduğunca kolaylaştırmak için tasarlanmış, Minecraft: Java Edition için özel bir üçüncü taraf başlatıcısıdır. Programın temel amacı, sıradan oyuncular ve paket geliştiricileri için modlu Minecraft yönetimini basitleştirmektir. Başlatıcı teknik rutini tamamen üstlenir: gerekli kütüphaneleri bulma, mod yükleyicilerini kurma, uyumlu bir Java sürümü seçme ve çeşitli oyun profillerinin dosyalarını izole etme. Proje yalnızca lisanslı Microsoft hesaplarıyla çalışır.",
+    "features": [
+      "CurseForge ve Modrinth modları ve paketleri için yerleşik dizin",
+      "Forge, Fabric, NeoForge ve Quilt yükleyicileri için destek",
+      "Gerekli Java sürümünün otomatik indirilmesi ve yapılandırılması",
+      "Dosya çakışmaları olmadan her paket için izole profiller (örnekler)",
+      "Zayıf bilgisayarlarda çalışmayı optimize etmek için Potato PC modu",
+      "Gerçek zamanlı konsola sahip yerleşik sunucu yöneticisi",
+      "Özel kodlar kullanarak paketleri arkadaşlarla hızlıca paylaşma",
+      "Ayrılmış RAM ve JVM argümanlarının esnek ayarı"
+    ],
+    "screenshotCaptions": [
+      "Başlatıcının ana penceresi",
+      "Mod paketi seçim menüsü",
+      "Mod seçim menüsü"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "Modlar, kaynak paketleri, dünyalar, mod koleksiyonları ve shaderlar için yerleşik katalog",
+    "description": "Modlar, kaynak paketleri, dünyalar, paketler ve shaderlar (CurseForge ve Modrinth) için yerleşik bir kataloğa sahip hafif ve optimize edilmiş bir başlatıcı. Fabric, Quilt, Forge ve NeoForge ile çalışır. Paketler, dosya içe aktarma, sürümlendirilmiş ekran görüntüsü galerisi ve kategori konsolu başlatıcıda halihazırda yerleşiktir.",
+    "features": [
+      "Modlar, kaynak paketleri, dünyalar, mod koleksiyonları ve shaderlar için yerleşik katalog",
+      "Curseforge/Modrinth desteği",
+      "Başlatıcı içinde sürümlere göre sıralamalı yerleşik ekranlar",
+      "Quilt, Fabric, Forge, Neoforge desteği",
+      "Koleksiyonlar",
+      "Modları, paketleri, kaynak paketlerini, shaderları içe aktarma",
+      "Kategoriye göre sıralanabilen yerleşik konsol"
+    ],
+    "screenshotCaptions": [
+      "Başlatıcının ana menüsü",
+      "Modifikasyon kataloğu (Koleksiyonlar, modlar vb.)",
+      "Sandık kataloğu",
+      "Koleksiyonlar",
+      "Konsol"
+    ]
+  }
+}

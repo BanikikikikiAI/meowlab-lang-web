@@ -1,0 +1,2867 @@
+{
+  "2b2t": {
+    "tagline": "The oldest anarchy server in Minecraft history with zero rules",
+    "description": "2b2t is the legendary anarchy server running continuously since December 2010 with no map resets. Spanning over 50 terabytes of terrain, players experience raw survival with total freedom and no gameplay rules.",
+    "features": [
+      "Persistent unreset world since 2010",
+      "No rules and zero moderation",
+      "Over 50 TB world file size",
+      "Legendary emergent community history"
+    ],
+    "screenshotCaptions": [
+      "Ruins of 2b2t Spawn",
+      "Nether Highway System"
+    ]
+  },
+  "atm9": {
+    "tagline": "Großes CurseForge-Flaggschiff-Modpack mit über 400 Mods, hunderten Quests und eigenem ATM-Star-Endgame",
+    "description": "All the Mods 9 (ATM9) ist eines der beliebtesten Modpacks auf CurseForge (über 13 Millionen Downloads) für Minecraft 1.20.1 vom ATMTeam. Es vereint über 400 Mods aus den Bereichen Technik, Magie, Erkundung und Automatisierung mit einem riesigen Questbuch und einem eigenen Endgame rund um den ATM Star und Gregstar.",
+    "features": [
+      "Über 400 abgestimmte Mods mit eigenen Rezepten für Minecraft 1.20.1",
+      "Umfangreiches Schritt-für-Schritt-Questbuch für Einsteiger und Profis",
+      "Eigenes Endgame: Herstellung des ATM Star und der Gregstar-Herausforderung",
+      "Offenes Konfigurations-Repository auf GitHub"
+    ],
+    "screenshotCaptions": [
+      "Offizielles Banner und Spielwelt von All the Mods 9 (ATM9)",
+      "Community- und Multiplayer-Banner von All the Mods 9"
+    ]
+  },
+  "bbsmc": {
+    "tagline": "Chinesisches Open-Source-Minecraft-Ressourcenportal (Fork von Modrinth)",
+    "description": "BBSMC (bbsmc.net) ist ein beliebtes Open-Source-Minecraft-Ressourcenportal (Fork von Modrinth) mit Mods, Modpacks, Karten, Shadern, Ressourcenpaketen und Server-Plugins.",
+    "features": [
+      "Open-Source-Fork von Modrinth (Quellcode auf GitHub)",
+      "Verzeichnis für Minecraft-Mods, Modpacks und Clients",
+      "Shader, Texturpakete, Karten und Server-Plugins",
+      "Aktive Community aus Spielern und Entwicklern"
+    ],
+    "screenshotCaptions": []
+  },
+  "cloth-config": {
+    "tagline": "Konfigurations-Bibliothek für Minecraft-Mods auf Fabric, Forge und NeoForge",
+    "description": "Cloth Config API ist eine weit verbreitete Konfigurationsbibliothek für Minecraft-Mods, die übersichtliche Einstellungsmenüs im Spiel bereitstellt.",
+    "features": [
+      "Übersichtliche In-Game-Konfigurationsmenüs",
+      "Unterstützt Fabric, Forge und NeoForge",
+      "Open-Source unter LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Ultimate Minecraft network featuring Pixelmon, Skyblock, and Survival",
+    "description": "Complex Gaming features an extensive network spanning massive Pixelmon servers with gyms, custom Skyblock, Prison, Factions, and enhanced Survival worlds.",
+    "features": [
+      "Premier Pixelmon server network",
+      "Custom Skyblock & Prison progression",
+      "Factions with active raiding",
+      "Daily rewards and community events"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon Battle Arena",
+      "Custom Skyblock Island"
+    ]
+  },
+  "cubecraft": {
+    "tagline": "One of the most popular minigame networks worldwide for Java & Bedrock, home of EggWars, SkyWars, and Lucky Islands.",
+    "description": "CubeCraft Games is one of the world's largest Minecraft server networks and an official Minecraft Bedrock partner. Famous for inventing EggWars, CubeCraft offers high-quality SkyWars, Lucky Islands, Tower Defence, and parkour challenges with low latency.",
+    "features": [
+      "Original creators of EggWars",
+      "Java and Bedrock crossplay",
+      "Diverse selection of minigames and custom maps"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "Größtes Portal für Minecraft-Mods, Modpacks, Shader und Ressourcenpakete",
+    "description": "CurseForge ist eine der beliebtesten Plattformen zum Entdecken und Herunterladen von Minecraft-Mods, Modpacks, Welten, Ressourcenpaketen und Shadern für Forge, NeoForge, Fabric und Quilt.",
+    "features": [
+      "Riesige Bibliothek an Mods und Modpacks",
+      "Unterstützung für Forge, NeoForge, Fabric und Quilt",
+      "Karten, Texturpakete, Shader und Datenpakete",
+      "Desktop-App und Integration in Drittanbieter-Launcher"
+    ],
+    "screenshotCaptions": []
+  },
+  "donutsmp": {
+    "tagline": "Leading Hardcore Lifesteal SMP server with intense PvP and raiding",
+    "description": "DonutSMP is the world's most popular Hardcore SMP server featuring Lifesteal mechanics where you steal max hearts on kills. Build bases, wage clan wars, and survive high-stakes PvP.",
+    "features": [
+      "Lifesteal heart-stealing mechanics",
+      "Base raiding and clan wars",
+      "Seamless Java & Bedrock crossplay",
+      "Active content creator community"
+    ],
+    "screenshotCaptions": [
+      "DonutSMP PvP Arena",
+      "Custom Spawn Area"
+    ]
+  },
+  "entityculling": {
+    "tagline": "Asynchrones Path-Tracing zum Ausblenden verdeckter Block-/Entities für mehr FPS",
+    "description": "Entity Culling nutzt asynchrones Path-Tracing, um Blöcke und Entities hinter Wänden nicht zu rendern, was die Bildrate deutlich erhöht.",
+    "features": [
+      "Asynchrone Sichtbarkeitsprüfung auf eigenem Thread",
+      "Deutlich mehr FPS bei Basen und Farmen",
+      "Für Fabric, Forge, NeoForge und Quilt"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "Beautiful graphics, speedy performance and familiar features in a simple package. Wilderness Bound beta!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "Оптимізація",
+      "Легкість",
+      "Простота"
+    ]
+  },
+  "ferritecore": {
+    "tagline": "Speicher-Optimierung (RAM) für Minecraft-Clients und -Server",
+    "description": "FerriteCore reduziert den Arbeitsspeicherverbrauch von Minecraft-Clients und -Servern durch effizientere Speicherung von Blockstates und Modellen.",
+    "features": [
+      "Weniger RAM-Verbrauch in großen Modpacks",
+      "Funktioniert auf Client und Server",
+      "Open-Source unter MIT-Lizenz"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Schneller ukrainischer Open-Source-Minecraft-Launcher (MIT) mit Modrinth & CurseForge.",
+    "description": "GileaLauncher von TensaCraft ist ein moderner Open-Source-Launcher (MIT) für Windows, Linux und macOS mit Modrinth, CurseForge, Forge, NeoForge, Fabric und Quilt.",
+    "features": [
+      "Windows, Linux und macOS",
+      "Modrinth & CurseForge",
+      "Forge, NeoForge, Fabric, Quilt"
+    ],
+    "screenshotCaptions": [
+      "GileaLauncher Oberfläche"
+    ]
+  },
+  "gommehd": {
+    "tagline": "The biggest German-speaking Minecraft network with competitive BedWars",
+    "description": "GommeHD.net is Europe's premier competitive Minecraft server network, famous for establishing European BedWars metas, TTT, CityBuild, and exciting PvP game modes.",
+    "features": [
+      "Competitive European BedWars",
+      "TTT and EnderGames modes",
+      "Vibrant CityBuild economy",
+      "Low latency across Europe"
+    ],
+    "screenshotCaptions": [
+      "GommeHD Main Hub",
+      "BedWars Match"
+    ]
+  },
+  "grubielauncher": {
+    "tagline": "Ukrainischer Open-Source-Minecraft-Launcher mit Modrinth, CurseForge, Crash-Analyse und Voice-Chat.",
+    "description": "GrubieLauncher ist ein moderner Open-Source-Launcher (GPL-3.0) für Windows, macOS und Linux mit Modrinth/CurseForge, Freunden, Voice-Chat und Play-Together.",
+    "features": [
+      "Modrinth & CurseForge Support",
+      "Crash-Analyse & Play-Together",
+      "Windows, macOS und Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "Legendärer, leichtgewichtiger JavaFX-Launcher mit über 10 Jahren Entwicklungsgeschichte auf GitHub, CNB und Gitee",
+    "description": "Hello Minecraft! Launcher (HMCL) ist einer der bekanntesten und stabilsten Open-Source-Minecraft-Launcher (GPLv3), entwickelt vom chinesischen Entwickler huanghongxun und der HMCL-dev-Community. Der Quellcode wird offiziell auf GitHub, CNB und Gitee gepflegt und läuft auf nahezu jedem Betriebssystem und jeder Prozessorarchitektur (Windows, Linux, macOS, einschließlich ARM64).\n\nDa HMCL auf JavaFX basiert, wird er als kompakte, eigenständige Datei ausgeliefert, startet extrem schnell und benötigt nur minimalen Arbeitsspeicher. Er unterstützt die automatische Installation von Forge, NeoForge, Fabric, Quilt, LiteLoader und OptiFine sowie den Import und Export von CurseForge-, Modrinth- und MultiMC-Modpacks.",
+    "features": [
+      "Quellcode gleichzeitig verfügbar auf GitHub, CNB und Gitee",
+      "Extrem leichtgewichtige JavaFX-Anwendung mit minimalem RAM-Verbrauch",
+      "Breite Plattformunterstützung: Windows, Linux, macOS (x86_64, ARM64, RISC-V)",
+      "Import & Export von CurseForge-, Modrinth-, MultiMC- und MCBBS-Modpacks"
+    ],
+    "screenshotCaptions": [
+      "Hauptfenster von Hello Minecraft! Launcher (HMCL)",
+      "Automatischer Installer für Spielversionen, Forge, Fabric, Quilt und OptiFine",
+      "Personalisierungseinstellungen, Farbschemata und Launcher-Darstellung"
+    ]
+  },
+  "hypixel": {
+    "tagline": "The world's largest Minecraft minigame & SkyBlock server network",
+    "description": "Hypixel Network is the record-breaking Minecraft server network featuring iconic game modes like BedWars, SkyWars, Hypixel SkyBlock, Murder Mystery, and dozens of custom minigames with a massive global community.",
+    "features": [
+      "Over 30 unique custom minigames",
+      "Deep Hypixel SkyBlock RPG mechanics",
+      "Global tournament seasons",
+      "Active anti-cheat and guild system"
+    ],
+    "screenshotCaptions": [
+      "Hypixel Main Lobby",
+      "BedWars Arena"
+    ]
+  },
+  "iris": {
+    "tagline": "Moderner Shader-Loader für Minecraft, kompatibel mit Sodium und OptiFine-Shadern",
+    "description": "Iris Shaders ist ein moderner Open-Source-Shader-Loader für Minecraft: Java Edition, der hohe Leistung mit Sodium und Kompatibilität zu OptiFine-Shader-Packs kombiniert.",
+    "features": [
+      "Hohe Leistung und Sodium-Kompatibilität",
+      "Unterstützt bestehende OptiFine-Shader-Packs",
+      "Open-Source unter LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "Beliebter PvP- und Utility-Client für Minecraft mit integrierten Addons und FPS-Boost",
+    "description": "LabyMod ist ein bekannter deutscher Client für Minecraft Java Edition, der Performance-Optimierungen, PvP-Widgets, einen integrierten Addon-Store, Voice-Chat, Freundesystem und flexible HUD-Anpassung bietet.",
+    "features": [
+      "Integrierter Addon-Manager und anpassbare HUD-Module",
+      "Performance-Optimierungen und mehr FPS",
+      "Voice-Chat, Freundesliste und Server-Integrationen",
+      "Unterstützung für moderne und klassische Java-Edition-Versionen"
+    ],
+    "screenshotCaptions": []
+  },
+  "legacy-launcher": {
+    "tagline": "Proprietärer Minecraft-Launcher (ehemals TL Legacy, Russland) — als UNSICHER markiert",
+    "description": "Legacy Launcher (ehemals TL Legacy) ist ein proprietärer Closed-Source-Minecraft-Launcher russischer Herkunft. Er unterstützt Vanilla- und Mod-Versionen, ist jedoch KEINE freie Open-Source-Software und aufgrund dokumentierter Sicherheitsrisiken als UNSICHER eingestuft.",
+    "features": [
+      "Unterstützt Vanilla, Forge, Fabric, NeoForge und OptiFine",
+      "Kontoverwaltung für Microsoft, Ely.by und Offline-Profile",
+      "Proprietäre Closed-Source-Software (Herkunft: Russland)",
+      "Als UNSICHER markiert — siehe Videobeweis in der Projektkarte"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "Beliebter All-in-One-Minecraft-Client für PvP und Survival mit über 65 integrierten Mods und FPS-Boost",
+    "description": "Lunar Client ist ein bekannter proprietärer All-in-One-Minecraft-Client von Moonsworth, LLC (USA) für Windows, macOS und Linux. Er unterstützt alle wichtigen Minecraft-Versionen (von 1.7/1.8.9 bis zu aktuellen Versionen) und bietet über 65 direkt integrierte Mods, FPS-Optimierungen sowie Unterstützung für eigene Fabric-Mods.",
+    "features": [
+      "Über 65 integrierte Mods mit einheitlichem In-Game-HUD-Editor",
+      "Unterstützt alle wichtigen Minecraft-Versionen (1.7, 1.8.9 bis 1.21+)",
+      "Unterstützung für zusätzliche Fabric-Mods auf modernen Versionen",
+      "Plattformübergreifend für Windows, macOS und Linux"
+    ],
+    "screenshotCaptions": [
+      "Hauptfenster und Versionsauswahl des Lunar Client Launchers",
+      "In-Game-Mod-Menü und HUD-Anpassung im Lunar Client",
+      "Visuelle Anpassung und Themes im Lunar Client"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "The official public server by Noxcrew inspired by MC Championship",
+    "description": "MCC Island is the official server adaptation of the world-famous MC Championship tournament by Noxcrew. Play signature games like TGTTOS, Battle Box, Hole in the Wall, and Parkour Warrior.",
+    "features": [
+      "Official MC Championship mini-games",
+      "Custom models and seamless client packs",
+      "Parkour Warrior & TGTTOS modes",
+      "Seasonal ranking and cosmetics"
+    ],
+    "screenshotCaptions": [
+      "MCC Island Central Plaza",
+      "Hole in the Wall Arena"
+    ]
+  },
+  "minehut": {
+    "tagline": "Massive server network and instant free Minecraft server creation platform",
+    "description": "Minehut is an innovative platform connecting thousands of community-hosted Minecraft servers with a central hub, allowing players to launch and play their own servers within minutes.",
+    "features": [
+      "Instant free server creation",
+      "Thousands of community worlds to explore",
+      "Seamless Java & Bedrock support",
+      "Direct hub-to-server teleportation"
+    ],
+    "screenshotCaptions": [
+      "Minehut Central Lobby",
+      "Community Server Browser"
+    ]
+  },
+  "modmenu": {
+    "tagline": "Fügt ein übersichtliches Mod-Menü mit Konfigurationszugriff für Fabric & Quilt hinzu",
+    "description": "Mod Menu ergänzt Minecraft auf Fabric und Quilt um ein Menü zum Durchsuchen, Sortieren und Konfigurieren aller installierten Mods.",
+    "features": [
+      "Durchsuchbare Liste aller installierten Mods",
+      "Direkter Zugriff auf Mod-Einstellungen",
+      "Open-Source unter MIT-Lizenz"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Schnelle Open-Source-Plattform für Minecraft-Mods, Plugins, Shader und Modpacks",
+    "description": "Modrinth ist eine moderne Open-Source-Plattform zum Veröffentlichen und Herunterladen von Minecraft-Mods, Plugins, Shadern, Ressourcenpaketen, Datenpaketen und Modpacks.",
+    "features": [
+      "Schnelle Weboberfläche mit Filterung nach Version und Loader",
+      "Unterstützung für Fabric, Forge, NeoForge, Quilt, Paper, Purpur u. v. m.",
+      "Open-Source-Codebasis und entwicklerfreundliche API",
+      "Offizielle Modrinth App und breite Launcher-Unterstützung"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "Klassischer Open-Source-Minecraft-Launcher für mehrere isolierte Instanzen.",
+    "description": "MultiMC ist ein benutzerdefinierter Open-Source-Launcher für Minecraft mit Fokus auf Stabilität, Vorhersagbarkeit und Einfachheit.",
+    "features": [
+      "Isolierte Instanzen für verschiedene Versionen",
+      "Integrierte Mod- und Java-Verwaltung",
+      "Für Windows, macOS und Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "One of the largest international cracked/offline mode servers with BedWars, OP SkyBlock, and Lifesteal SMP.",
+    "description": "PikaNetwork is a major multiplayer server network accessible to players with or without a premium Minecraft account. Features active BedWars, Practice PvP, OP Factions, OP SkyBlock, and Lifesteal SMP with thousands of concurrent players daily.",
+    "features": [
+      "No premium license required (cracked friendly)",
+      "Competitive BedWars, Practice, and Lifesteal SMP",
+      "Balanced custom economy and seasonal rewards"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "Kreative Minecraft-Community für Maps, Skins, Texturpakete und Datenpakete",
+    "description": "Planet Minecraft ist eine der ältesten und größten kreativen Minecraft-Communities mit benutzerdefinierten Karten, Skins, Texturpaketen, Datenpaketen, Schematics und Serverlisten.",
+    "features": [
+      "Tausende benutzerdefinierte Maps, Bauwerke und Abenteuer",
+      "Große Skin-Sammlung inklusive Skin-Editor",
+      "Datenpakete, Ressourcenpakete, Mods und Blogs",
+      "Community-Wettbewerbe und Serverlisten"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "Arch-basierte Community-Linux-Distribution (KDE, GNOME, Cinnamon, niri) für Minecraft & Alltag",
+    "description": "PrismLinux ist eine quelloffene Community-Linux-Distribution auf Basis von Arch Linux und pacman. Eine einzige universelle ISO lässt dich bei der Installation zwischen KDE Plasma, GNOME, Cinnamon oder dem Wayland-Tiling-Compositor niri wählen – ideal mit aktuellen Treibern für Gaming und Minecraft.",
+    "features": [
+      "Basiert auf Arch Linux mit pacman und aktuellen Grafiktreibern",
+      "Universelle ISO mit Auswahl von KDE Plasma, GNOME, Cinnamon oder niri",
+      "Durchdachte Standardkonfiguration für Gaming, Minecraft und Alltag",
+      "Offene Community-Entwicklung auf GitLab (GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Die führende Modrinth-Optimierungs-Mod, die die Rendering-Engine für enorme FPS-Steigerungen erneuert",
+    "description": "Sodium ist eine leistungsstarke Optimierungs-Mod für Minecraft (Fabric, NeoForge, Quilt) von CaffeineMC und die meistgeladene Mod auf Modrinth. Durch den kompletten Austausch der veralteten Chunk-Rendering-Pipeline vervielfacht Sodium die Bildrate (FPS) und beseitigt Mikroruckler bei voller Kompatibilität zum Vanilla-Look.",
+    "features": [
+      "200–400 % mehr FPS durch moderne Chunk-Rendering-Architektur",
+      "Deutliche Reduzierung von Rucklern beim Laden von Chunks",
+      "Überarbeitetes Grafikmenü ohne Veränderung des Vanilla-Stils",
+      "Verfügbar auf Modrinth für Fabric, NeoForge und Quilt"
+    ],
+    "screenshotCaptions": [
+      "Hohe FPS-Leistung beim Chunk-Rendering mit Sodium",
+      "Überarbeitetes Grafik-Einstellungsmenü von Sodium im Spiel",
+      "Flüssiges Rendering bei hoher Sichtweite in Minecraft"
+    ]
+  },
+  "tlauncher": {
+    "tagline": "Bekannter inoffizieller Minecraft-Launcher (RU) — als GEFÄHRLICH markiert",
+    "description": "TLauncher ist ein proprietärer Minecraft-Launcher russischer Herkunft. Er ermöglicht das Starten verschiedener Versionen sowie die Installation von Forge, Fabric, OptiFine und Skins, ist jedoch Closed-Source und aufgrund dokumentierter Sicherheitsrisiken als GEFÄHRLICH eingestuft.",
+    "features": [
+      "Startet verschiedene Minecraft-Versionen inkl. Forge, Fabric und OptiFine",
+      "Integrierter Katalog für Mods, Skins und Modpacks",
+      "Closed-Source / Proprietär (Herkunft: Russland)",
+      "Als GEFÄHRLICH markiert — Videobeweis im Sicherheitsbericht"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "The largest MMORPG in vanilla Minecraft without any client mods",
+    "description": "Wynncraft is a complete MMORPG experience built entirely in Minecraft. Explore vast provinces, master unique classes with custom skill trees, conquer challenging dungeons, and join epic guild wars.",
+    "features": [
+      "Massive persistent RPG world",
+      "Hundreds of voiced narrative quests",
+      "Custom class skill trees and spells",
+      "Guild wars and raid bosses"
+    ],
+    "screenshotCaptions": [
+      "Province of Wynn",
+      "Dungeon Boss Battle"
+    ]
+  },
+  "xmcl": {
+    "tagline": "Moderner Open-Source-Minecraft-Launcher mit Steam Deck-, Gamepad- und Flathub-Unterstützung sowie intelligenter Speicherverwaltung",
+    "description": "X Minecraft Launcher (XMCL) ist ein moderner, plattformübergreifender Open-Source-Launcher für Minecraft, entwickelt vom chinesischen Team Voxelum. Alle Mods, Ressourcenpakete, Shader und Bibliotheken werden zentral gespeichert und über Hardlinks oder symbolische Links in einzelne Instanzen eingebunden, wodurch viele Gigabyte Speicherplatz gespart werden.\n\nXMCL ist offiziell auf Flathub verfügbar, bietet volle Unterstützung für das Steam Deck sowie Gamepad-Steuerung. Der Launcher unterstützt die automatische Installation von Vanilla, Forge, NeoForge, Fabric, Quilt, OptiFine und Java, direkte Downloads von Modrinth und CurseForge, P2P-Multiplayer (WebRTC) sowie Microsoft-, Ely.by- und LittleSkin-Konten.",
+    "features": [
+      "Volle Unterstützung für Steam Deck, Gamepad-Steuerung und offizielles Flathub-Paket",
+      "Speicherplatzersparnis durch Hardlinks / Symlinks zwischen Instanzen",
+      "Direkter Download von Mods & Modpacks über Modrinth und CurseForge",
+      "Integrierter P2P-Multiplayer (XMCL Together) und automatische Java-Installation"
+    ],
+    "screenshotCaptions": [
+      "XMCL-Hauptansicht mit detaillierter Instanzverwaltung",
+      "Instanzerstellung und Modloader-Auswahl (Fabric, Forge, NeoForge, Quilt)",
+      "Integrierter Modpack-Marktplatz mit Modrinth und CurseForge",
+      "Lokaler Mod-Manager mit Gruppierung und Ein-Klick-Updates"
+    ]
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube-Kanal @bakiUA",
+    "description": "Вітаю! Я - Бакі і якщо ти тут означає тобі подобається дивитися відео про майнкрафт! Підписуйся і став лайк",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube-Kanal @Baneronetwo",
+    "description": "мяу-мяу",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube-Kanal @dauross",
+    "description": "Я люблю поїсти Привіт друже) Радий бачити тебе на своєму каналі Саме тут ти знайдеш крутезні відео Майнкрафт, саме УКРАЇНСЬКОЮ МОВОЮ ⚡️Співпраця/реклама➔ daurossforcoop@gmail.com ✨Телеграмм канал➔ https://t.me/daurossua 💸Підтримати мене➔ https://donatello.to/dauross 📱Мій Інстаграм (косплей, крафт)➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️Мій Тік-Ток➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube-Kanal @LikaD",
+    "description": "Тут треба щось писати?",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube-Kanal @PotomKich_",
+    "description": "Підпишись на якісний український кубізм!",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube-Kanal @ReTkon18",
+    "description": "Вгадай на яку тему я вкину наступне відео Якщо вгадаєш = одна барбаріска в любу точку світу ✅ По питаннях реклами чи співпраці email: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube-Kanal @Sanyaua",
+    "description": "Привіт! Я Саня Мій магазин - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube-Kanal @weezzykk",
+    "description": "просто люблю майнкрафт",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube-Kanal @winord-ua",
+    "description": "Вітаю народ! Я Вінорд. На цьому каналі ви знайдете відео по грі Майнкрафт, по типу виживання в хардкорі а також виживання 100 днів. Стараюся розвивати україномовний ютуб, а тому сподіваюся, що Ви підпишетеся на мій канал! Contact Email - winord.contact@gmail.com 🎯 Ціль підписників: ✅ 1,000 - 01.03.2024 ✅ 5,000 - 30.05.2024 ✅ 10,000 - 12.08.2024 ✅ 20,000 - 27.11.2024 ✅ 50,000 - 07.07.2025 ✅ 80,000 - 30.10.2026 ⏳ 100,000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube-Kanal @yazefa",
+    "description": "я ігрун кампутарний питання? Для співпраці/реклами: email: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "3d-default": {
+    "tagline": "Ein leichtes Ressourcenpaket, das hauptsächlich 3D-Modelle im Vanilla-Look bereitstellt",
+    "description": "Ein leichtes Ressourcenpaket, das hauptsächlich 3D-Modelle im Vanilla-Look bietet. Verfügbar auf Modrinth für Minecraft, MC 1.14–26.4.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.14–26.4",
+      "Schlagworte: Blöcke, Modelle, Vanilla-like, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "Rendern Sie die Spieler-Skin-Ebene in 3D!",
+    "description": "Rendern Sie die Spieler-Skin-Ebene in 3D! Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Schlagworte: Abenteuer, Dekoration, Stoff, Schmiede",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "Klassischer Vanilla-Anarchy-Server ohne Warteschlange und ohne Karten-Resets.",
+    "description": "Klassischer Vanilla-Anarchy-Server ohne Warteschlange und ohne Karten-Resets. Verbinden Sie sich unter 5b5t.org (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: 5b5t.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Anarchy, Vanilla, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "Großer Anarchieserver ohne Regeln, der sowohl nicht lizenzierte Spieler als auch Crossplay unterstützt.",
+    "description": "Großer Anarchieserver ohne Regeln, der sowohl nicht lizenzierte Spieler als auch Crossplay unterstützt. Verbinden Sie sich unter 6b6t.org (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: 6b6t.org",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Anarchy, Crossplay, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "Langjähriger, lizenzierter Vanilla-Anarchy-Server ohne Regeln und ohne Eingabewarteschlange",
+    "description": "9b9t ist seit 2016 in Betrieb und eine erstklassige, regellose Anarchie-Alternative zu 2b2t mit einer permanenten Welt und sofortigem Zugang ohne Warteschlangen.",
+    "features": [
+      "Pure Anarchie ohne Regeln seit 2016",
+      "Keine langen Einlasswarteschlangen",
+      "Reichhaltige Geschichte von Stützpunkten und Gruppen"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "Nicht-P2W-Community-Netzwerk mit über 15 Modi, darunter Überleben, Kreativ und Minispiele.",
+    "description": "Nicht-P2W-Community-Netzwerk mit über 15 Modi, darunter Survival, Kreativ und Minispiele. Stellen Sie eine Verbindung unter mc.advancius.net her (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mc.advancius.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Überleben, Skyblock, Kreativ, Minispiele"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2: Ein beliebter Automatisierungs- und Speicher-Mod",
+    "description": "AE2: Ein beliebter Automatisierungs- und Speicher-Mod. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.18–26.3.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Schlagworte: Lagerung, Technologie, Nutzen, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "realistisches / mittelalterliches / fortschrittsbasiertes Modpack für Fabric 1.21.1",
+    "description": "realistisches / mittelalterliches / fortschrittsbasiertes Modpack für Fabric 1.21.1",
+    "features": [
+      "Modloader: Fabric",
+      "Abenteuer",
+      "Anspruchsvoll",
+      "Kampf"
+    ],
+    "screenshotCaptions": [
+      "Hintergrund des Hauptmenüs",
+      "Wunderschöne Landschaft",
+      "Starter-Kit"
+    ]
+  },
+  "akumamc": {
+    "tagline": "Rasanter OP Prison-, Skyblock- und OneBlock-Server mit benutzerdefinierten Verzauberungen.",
+    "description": "Rasanter OP Prison-, Skyblock- und OneBlock-Server mit benutzerdefinierten Verzauberungen. Verbinden Sie sich unter play.akumamc.net (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.akumamc.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Gefängnis, Skyblock, OneBlock, OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "32x Ressourcenpaket mit wahnsinniger Liebe zum Detail",
+    "description": "32-faches Ressourcenpaket mit wahnsinniger Liebe zum Detail. Verfügbar auf Modrinth für Minecraft, MC 1.15–26.3.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.15–26.3",
+      "Schlagworte: 32x, Umgebung, Modelle, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Moderner Open-Source-3D-Minecraft-Welteditor für Java und Bedrock Edition",
+    "description": "Amulet Map Editor ist der spirituelle Open-Source-Nachfolger von MCEdit, der moderne Minecraft-Java- und Bedrock-Welten unterstützt und 3D-Bearbeitung, Chunk-Pruning, schematische Übertragungen und Java ↔ Bedrock-Konvertierung ermöglicht.",
+    "features": [
+      "Unterstützt moderne Java- und Bedrock Edition-Welten",
+      "Weltkonvertierung, Chunk-Pruning und schematischer Import/Export",
+      "Plattformübergreifender Open-Source-3D-Editor"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Einer der größten nicht lizenzierten Server Polens mit Anarchy, BoxPvP und SMP.",
+    "description": "Einer der größten nicht lizenzierten Server Polens mit Anarchy, BoxPvP und SMP. Verbinden Sie sich unter anarchia.gg (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: anarchia.gg",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Anarchie, BoxPvP, Überleben, Polnisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Modernes lizenziertes Netzwerk mit Lifesteal SMP, SkyBlock und BoxPvP",
+    "description": "AppleMC vereint beliebte moderne Minecraft-Modi, darunter Lifesteal SMP, SkyBlock und BoxPvP, mit reibungsloser Leistung und aktiven Events.",
+    "features": [
+      "Aktiver Lifesteal-SMP",
+      "SkyBlock- und BoxPvP-Arenen",
+      "Regelmäßige saisonale Updates"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "HUD-Verbesserungen im Zusammenhang mit Essen/Hunger",
+    "description": "HUD-Verbesserungen im Zusammenhang mit Nahrung/Hunger Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Schlagworte: Lebensmittel, Gebrauchsgegenstände, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "Das Modpack für den ArdaCraft-Server, ein Herr der Ringe-Projekt, das J.R.R. nachbildet. Tolkiens Mittelerde in Minecraft",
+    "description": "Das Modpack für den ArdaCraft-Server, ein Herr der Ringe-Projekt, das J.R.R. nachbildet. Tolkiens Mittelerde in Minecraft.",
+    "features": [
+      "Modloader: Fabric",
+      "Mehrspieler"
+    ],
+    "screenshotCaptions": [
+      "Edoras",
+      "Der Argonath",
+      "Höhlen in Moria"
+    ]
+  },
+  "autcraft": {
+    "tagline": "Inklusiver, familienfreundlicher Community-Server mit Survival-, Kreativ- und Events-Angeboten.",
+    "description": "Inklusiver, familienfreundlicher Community-Server mit Survival-, Kreativ- und Events-Angeboten. Verbinden Sie sich unter mc.autcraft.com (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mc.autcraft.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Familienfreundlich, Überleben, Kreativ, Community"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "Das All-in-One-Tool zum Bearbeiten von Minecraft-Welten.",
+    "description": "Das All-in-One-Tool zum Bearbeiten von Minecraft-Welten. Verfügbar auf Modrinth für Fabric, MC 1.20–26.4.",
+    "features": [
+      "Unterstützt: Fabric, MC 1.20–26.4",
+      "Schlagworte: Management, Dienstprogramm, Stoff",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Das beste Backrooms-Erlebnis für Minecraft",
+    "description": "Das beste Backrooms-Erlebnis für Minecraft",
+    "features": [
+      "Modloader: Fabric",
+      "Abenteuer",
+      "Mehrspieler"
+    ],
+    "screenshotCaptions": [
+      "Stufe 0",
+      "Stufe 1",
+      "Stufe 2"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "Einer der beliebtesten PvP-Clients mit über 100 integrierten Mods, FPS-Optimierung und Hypixel-fähigen Profilen.",
+    "description": "Einer der beliebtesten PvP-Clients mit über 100 integrierten Mods, FPS-Optimierung und Hypixel-fähigen Profilen. Plattformen: Windows, macOS, Linux.",
+    "features": [
+      "Plattformen: Windows, macOS, Linux",
+      "Highlights: PvP, FPS-Boost, Minispiele, Kosmetik",
+      "Offizielle Website: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "Minecraft mit dem Stil der Trailer",
+    "description": "Minecraft im Stil der Trailer. Verfügbar auf Modrinth für Minecraft, MC 1.10–1.9.4.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.10–1.9.4",
+      "Schlagworte: 16x, Simplistic, Vanilla-like, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "Tschechischer nicht lizenzierter Server mit Survival, OneBlock, Skyblock und Economy.",
+    "description": "Tschechischer nicht lizenzierter Server mit Survival, OneBlock, Skyblock und Economy. Verbinden Sie sich unter play.basicland.cz (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.basicland.cz",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, OneBlock, Tschechisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "Leichter Minecraft-Client mit anpassbaren HUD-Modulen, CPS/FPS-Zählern und reibungsloser Leistung.",
+    "description": "Leichter Minecraft-Client mit anpassbaren HUD-Modulen, CPS/FPS-Zählern und reibungsloser Leistung. Plattformen: Windows, macOS, Linux.",
+    "features": [
+      "Plattformen: Windows, macOS, Linux",
+      "Highlights: PvP, HUD, FPS Boost, Kosmetik",
+      "Offizielle Website: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "Beliebter deutscher CityBuild-Server mit Schwerpunkt auf Bauen und Handel.",
+    "description": "Beliebter deutscher CityBuild-Server mit Schwerpunkt auf Bauen und Handel. Verbinden Sie sich unter bausucht.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindung IP: bausucht.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: CityBuild, Wirtschaft, Deutsch, Bauen"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "Spezieller BedWars-Übungsserver für Überbrückungs-, Kupplungs- und MLG-Übungen.",
+    "description": "Spezieller BedWars-Übungsserver für Überbrückungs-, Kupplungs- und MLG-Übungen. Verbinden Sie sich unter bedwarspractice.club (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: bedwarspractice.club",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: BedWars, Übung, Überbrückung, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "Verbessert Laternen- und Kettenmodelle mit einem verbesserten 3D-Look für ein noch intensiveres Erlebnis.",
+    "description": "Verbessert Laternen- und Kettenmodelle mit einem verbesserten 3D-Look für ein noch intensiveres Erlebnis. Verfügbar auf Modrinth für Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.19–26.4",
+      "Schlagworte: 16x, Tweaks, Vanilla-like, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "Fügt über 50 einzigartige Biome hinzu, um Ihre Welt mit neuen Bäumen, Blumen und mehr zu bereichern!",
+    "description": "Fügt über 50 einzigartige Biome hinzu, um Ihre Welt mit neuen Bäumen, Blumen und mehr zu bereichern! Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Schlagworte: Abenteuer, Dekoration, Worldgen, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "Ein leistungsstarkes Shaderpaket im Fantasy-Stil mit Schwerpunkt auf Szenenvariation und -anpassung.",
+    "description": "Ein leistungsstarkes Shaderpaket im Fantasy-Stil mit Schwerpunkt auf Szenenvariation und -anpassung. Verfügbar auf Modrinth für Iris, Optifine, MC 1.17–26.4.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.17–26.4",
+      "Schlagworte: Atmosphäre, Fantasie, Medium, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "Markieren Sie die Mods, die Sie behalten möchten.",
+    "description": "Auf welche Minecraft-Java-Version können Sie umsteigen, ohne Ihre Lieblingsmods fallen zu lassen? Fügen Sie Ihre Modrinth-Projektliste ein, wählen Sie einen Loader und markieren Sie die Mods, die Sie behalten möchten. Vergleichen Sie bis zu sechs Spielversionen, um zu sehen, für welche Mods jeweils eine Veröffentlichung fehlt. Sie können beispielsweise Iris und Sodium gemeinsam überprüfen, bevor Sie eine Fabric-Instanz aktualisieren. Das Tool prüft veröffentlichte Releases und deklarierte direkte Abhängigkeiten. Es kann nicht garantiert werden, dass ein Modpack startet.",
+    "features": [
+      "Markieren Sie die Mods, die Sie behalten möchten.",
+      "Vergleichen Sie Modrinth-Releases in bis zu sechs Spielversionen auf demselben Loader.",
+      "Überprüfen Sie deklarierte direkte Abhängigkeiten."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "Beliebtes, nicht lizenziertes PvP-Minispielnetzwerk mit BedWars, SkyWars und Duels",
+    "description": "BlocksMC konzentriert sich auf rasante PvP-Minispiele wie BedWars, SkyWars, EggWars, Gravity und Duels mit niedrigem europäischem Ping und ohne Lizenzpflicht.",
+    "features": [
+      "Geknackt / Offline-Konto kompatibel",
+      "BedWars, SkyWars, EggWars & Duels",
+      "Niedriger europäischer Ping"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "Entspanntes Survival-SMP im Blüten-Stil mit Wirtschaft und Landansprüchen.",
+    "description": "Entspanntes Survival-SMP im Blüten-Stil mit Wirtschaft und Landansprüchen. Verbinden Sie sich unter play.blossomcraft.org (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.blossomcraft.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, SMP, Economy, Cozy"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "Ermöglicht Renderabstände, die größer sind als der Sichtabstand des Servers",
+    "description": "Ermöglicht Renderabstände, die größer sind als der Sichtabstand des Servers. Verfügbar auf Modrinth für Fabric, MC 1.16.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, MC 1.16.2–26.4",
+      "Schlagworte: Stoff",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "Mod optimiert und in PT-BR übersetzt, für die Ausführung von Cobblemon auf Mobilgeräten mit Pojav.",
+    "description": "Mod optimiert und in PT-BR übersetzt, für die Ausführung von Cobblemon auf Mobilgeräten mit Pojav.",
+    "features": [
+      "Modloader: Fabric",
+      "Abenteuer"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil Spawn"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "Shaderpack für Minecraft: Java Edition. Es ist hell, farbenfroh und deutlich.",
+    "description": "Shaderpack für Minecraft: Java Edition. Es ist hell, farbenfroh und deutlich. Verfügbar auf Modrinth für Iris, Optifine, MC 1.10–26.3.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.10–26.3",
+      "Schlagworte: Bloom, Cartoon, Low, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "Professioneller Kreativserver für Bauherren mit WorldEdit, VoxelSniper und goBrush.",
+    "description": "Professioneller Kreativserver für Bauherren mit WorldEdit, VoxelSniper und goBrush. Verbinden Sie sich unter mc.buildersrefuge.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mc.buildersrefuge.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Kreativ, Bauen, WorldEdit, Plots"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "Globales Gemeinschaftsprojekt zur 1:1-Nachbildung des Planeten Erde in Minecraft.",
+    "description": "Globales Gemeinschaftsprojekt zur 1:1-Nachbildung des Planeten Erde in Minecraft. Verbinden Sie sich unter buildtheearth.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: buildtheearth.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Kreativ, Bauen, Erde 1:1, Gemeinschaft"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "Gemütliches Netzwerk mit Survival, Earth, Skyblock, Creative und Events.",
+    "description": "Gemütliches Netzwerk mit Survival, Earth, Skyblock, Creative und Events. Verbinden Sie sich unter play.bumblecraft.net (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.bumblecraft.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, Skyblock, Creative, Earth"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "Friendly Survival SMP mit Jobs, benutzerdefinierten Gegenständen und Crossplay.",
+    "description": "Friendly Survival SMP mit Jobs, benutzerdefinierten Gegenständen und Crossplay. Verbinden Sie sich unter play.catcraft.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.catcraft.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, SMP, Jobs, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "Server für geopolitische Nationen mit Erdkarte, Movecraft-Schiffen und Kriegsführung.",
+    "description": "Server für geopolitische Nationen mit Erdkarte, Movecraft-Schiffen und Kriegsführung. Stellen Sie eine Verbindung unter play.ccnetmc.com her (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.ccnetmc.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Erde, Towny, Movecraft, Nationen"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "Erzeugt Chunks schnell und effizient vorab",
+    "description": "Erzeugt Chunks schnell und effizient vor. Verfügbar auf Modrinth für Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4.",
+    "features": [
+      "Unterstützt: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
+      "Schlagworte: Optimierung, Dienstprogramm, Worldgen, Bukkit, Fabric",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Autorisiertes Microsoft-Konto, LittleSkin und Offline-Profile",
+    "description": "CLegendary Launcher ist ein moderner, schneller und modularer plattformübergreifender Minecraft-Launcher, der mit der Avalonia-Benutzeroberfläche für Windows, Linux und macOS erstellt wurde.  Hauptmerkmale: • Volle Unterstützung für Vanilla-, Fabric-, Forge-, NeoForge- und Quilt-Loader. • Integrierter Mod- und Modpack-Manager mit CurseForge- und lokaler Archivunterstützung. • Spielen Sie mit Freunden (P2P) über e4mc-Tunnel für Vanilla und Modpacks ohne Portweiterleitung. • Historische BetaCraft-Versionen (Pre-Classic, Classic, Indev, Infdev, Alpha, Beta) mit isolierten Verzeichnissen und automatischer Java-Erkennung. • Multi-Account-System: Microsoft OAuth, LittleSkin und Offline-Profile. • Automatisierte Weltsicherungen, KI-gestützte Absturzprotokolldiagnose, Live-Serververzeichnis und Discord Rich Presence.",
+    "features": [
+      "Autorisiertes Microsoft-Konto, LittleSkin und Offline-Profile",
+      "Weitere Produkte sind Forge, Fabric, Quilt, NeoForge, OptiFine und mehr.",
+      "Die Modrinth- und CurseForge-Integrationsmodi sind nur einige der verfügbaren Modi",
+      "Der P2P-Multiplayer kann kostenlos über andere heruntergeladen werden",
+      "Weitere Minecraft-Versionen",
+      "Резервне копиювання світів Minecraft",
+      "Analysieren Sie die Informationen, die Sie benötigen, um mehr Informationen zu erhalten"
+    ],
+    "screenshotCaptions": [
+      "Gute Nacht,",
+      "Завантажувальне вікно лаунчера"
+    ]
+  },
+  "cm-client": {
+    "tagline": "Beliebter europäischer PvP-Client 1.8.8, der auf maximale FPS auf Low-End-PCs abgestimmt ist.",
+    "description": "Beliebter europäischer PvP-Client 1.8.8, der auf maximale FPS auf Low-End-PCs abgestimmt ist. Plattformen: Windows, Linux, macOS.",
+    "features": [
+      "Plattformen: Windows, Linux, macOS",
+      "Highlights: PvP, FPS Boost, 1.8.8, Low-End-PC",
+      "Offizielle Website: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "Moderner Cobblemon-Server mit Turnieren, benutzerdefinierten Bossen und Wirtschaft.",
+    "description": "Moderner Cobblemon-Server mit Turnieren, benutzerdefinierten Bossen und Wirtschaft. Verbinden Sie sich unter play.cobblemon.gg (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.cobblemon.gg",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Cobblemon, Modded, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "Beliebter Cobblemon-Server mit Inseln, Turnieren und benutzerdefinierten Regionen.",
+    "description": "Beliebter Cobblemon-Server mit Inseln, Turnieren und benutzerdefinierten Regionen. Verbinden Sie sich unter play.cobblemonislands.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.cobblemonislands.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Cobblemon, Modded, Survival, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "Wettbewerbsfähiger 1.8 PvP-Übungsserver mit geringer Latenz und Ranglistenwarteschlangen.",
+    "description": "Wettbewerbsfähiger 1.8 PvP-Übungsserver mit geringer Latenz und Ranglistenwarteschlangen. Verbinden Sie sich unter coldpvp.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: coldpvp.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: PvP, Training, Duelle, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "Bewahrung der Elemente von Minecraft mit außergewöhnlicher Qualität, Detailtreue und Leistung.",
+    "description": "Bewahrung der Elemente von Minecraft mit außergewöhnlicher Qualität, Detailtreue und Leistung. Verfügbar auf Modrinth für Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.10–26.4",
+      "Schlagworte: Farbiges Licht, Vanilleartig, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "Verwandelt die Grafik von Minecraft mit außergewöhnlicher Qualität, Detailtreue und Leistung.",
+    "description": "Verwandelt die Grafik von Minecraft mit außergewöhnlicher Qualität, Detailtreue und Leistung. Verfügbar auf Modrinth für Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.10–26.4",
+      "Schlagworte: Farbbeleuchtung, Fantasy, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "constantiam": {
+    "tagline": "Klassischer, lizenzierter Semi-Vanilla-Anarchy-Server, der seit 2016 läuft und keine Karten-Resets aufweist",
+    "description": "Constantiam ist ein angesehener europäischer Anarchieserver auf der modernen Version 1.21+ (Folia) mit einer permanenten Welt, keinen Pay-to-Win-Vorteilen und minimalen Eingriffen.",
+    "features": [
+      "Permanente Welt seit 2016",
+      "Kein Pay-to-Win",
+      "Moderne 1.21+ Folia-Leistung"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "Ein Minecraft-Mod, der effiziente verbundene Texturen ermöglicht",
+    "description": "Ein Minecraft-Mod, der effiziente verbundene Texturen ermöglicht. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Schlagworte: Dekoration, Gebrauchsgegenstand, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "Italiens größter nicht lizenzierter Server mit BedWars, Practice und Survival.",
+    "description": "Italiens größter nicht lizenzierter Server mit BedWars, Practice und Survival. Verbinden Sie sich unter play.coralmc.it (Java Edition 1.7–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.coralmc.it",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, Übung, Überleben, Italienisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Spezialisierter PvP-Client für Factions, Skyblock und Prison mit benutzerdefinierten HUD-Widgets und FPS-Boost.",
+    "description": "Spezialisierter PvP-Client für Factions, Skyblock und Prison mit benutzerdefinierten HUD-Widgets und FPS-Boost. Plattformen: Windows, macOS.",
+    "features": [
+      "Plattformen: Windows, macOS",
+      "Highlights: PvP, Fraktionen, Skyblock, Gefängnis",
+      "Offizielle Website: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "Hardcore-Gefängnisserver mit Gangs, benutzerdefinierten Verzauberungen und PvP-Minen.",
+    "description": "Hardcore-Gefängnisserver mit Gangs, benutzerdefinierten Verzauberungen und PvP-Minen. Verbinden Sie sich unter cosmicprisons.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: cosmicprisons.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Gefängnis, PvP, Gangs, Wirtschaft"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "Wettbewerbsfähiger Skyblock-Server mit benutzerdefinierten Inseln, Bossen und PvP.",
+    "description": "Wettbewerbsfähiger Skyblock-Server mit benutzerdefinierten Inseln, Bossen und PvP. Verbinden Sie sich unter cosmicsky.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: cosmicsky.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, PvP, Inseln, Benutzerdefiniert"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "Benutzerdefiniertes Skyblock-, Prison-, Lifesteal- und OneBlock-Servernetzwerk.",
+    "description": "Benutzerdefiniertes Skyblock-, Prison-, Lifesteal- und OneBlock-Servernetzwerk. Verbinden Sie sich unter play.cosmosmc.org (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.cosmosmc.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Prison, Lifesteal, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "Buntes Survival-SMP mit benutzerdefinierten Gegenständen, Haustieren und Spielerwirtschaft.",
+    "description": "Buntes Survival-SMP mit benutzerdefinierten Gegenständen, Haustieren und Spielerwirtschaft. Verbinden Sie sich unter play.craftadia.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.craftadia.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Überleben, SMP, benutzerdefinierte Gegenstände, Wirtschaft"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "Bekannte polnische nicht lizenzierte Netzwerke: FreeBuild, Skyblock, Survival Extreme.",
+    "description": "Bekannte polnische nicht lizenzierte Netzwerke: FreeBuild, Skyblock, Survival Extreme. Verbinden Sie sich unter crafted.pl (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: crafted.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, FreeBuild, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "Einer der größten polnischen nicht lizenzierten Server mit Survival, BedWars und Skyblock.",
+    "description": "Einer der größten polnischen nicht lizenzierten Server mit Survival, BedWars und Skyblock. Verbinden Sie sich unter craftmc.pl (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: craftmc.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, BedWars, Polnisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "Polnisches, nicht lizenziertes Netzwerk mit BedWars, Survival, Skyblock und Minispielen.",
+    "description": "Polnisches, nicht lizenziertes Netzwerk mit BedWars, Survival, Skyblock und Minispielen. Verbinden Sie sich unter craftplay.pl (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: craftplay.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, Survival, Skyblock, Polnisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Nicht lizenzierter Server mit Schwerpunkt auf Towny, Survival und Skyblock.",
+    "description": "Nicht lizenzierter Server mit Schwerpunkt auf Towny, Survival und Skyblock. Verbinden Sie sich unter play.craftyourtown.com (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.craftyourtown.com",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Towny, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "Ästhetische Technologie, die den Spieler stärkt",
+    "description": "Ästhetische Technologie, die den Spieler stärkt. Verfügbar auf Modrinth für Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Unterstützt: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Schlagworte: Dekoration, Technologie, Utility, Forge, Neoforge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Ein einfaches, optimiertes Vanilla+-Paket, mit der besonderen Ausnahme von Create (und seinen Add-ons). Jetzt mit Create: Aeronautics!",
+    "description": "Ein einfaches, optimiertes Vanilla+-Paket, mit der besonderen Ausnahme von Create (und seinen Add-ons). Jetzt mit Create: Aeronautics!",
+    "features": [
+      "Modloader: Forge, Neoforge",
+      "Leicht",
+      "Mehrspieler",
+      "Technologie"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "Großer Kreativserver mit riesigen Handlungssträngen, Bauwerkzeugen und Rollenspielen.",
+    "description": "Großer Kreativserver mit riesigen Handlungssträngen, Bauwerkzeugen und Rollenspielen. Verbinden Sie sich unter play.creativefun.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.creativefun.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Kreativ, Handlung, Rollenspiel, Bauen"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Berühmtes deutsches Minispielnetzwerk mit Mario Party, BedWars und Skyblock.",
+    "description": "Berühmtes deutsches Minispielnetzwerk mit Mario Party, BedWars und Skyblock. Verbinden Sie sich unter cytooxien.de (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: cytooxien.de",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Minispiele, Mario Party, Skyblock, Deutsch"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "Erhöhen Sie den Renderabstand massiv, ohne die Leistung zu beeinträchtigen.",
+    "description": "Erhöhen Sie den Renderabstand massiv, ohne die Leistung zu beeinträchtigen. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.12.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Schlagworte: Optimierung, Dienstprogramm, Fabric, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "Ein STABILES, ZU 100 PROZENT FUNKTIONIERENDES Modpack für die Kompatibilität mit Distant Horizons und Iris Shaders.",
+    "description": "Ein STABILES, ZU 100 PROZENT FUNKTIONIERENDES Modpack für die Kompatibilität mit Distant Horizons und Iris Shaders.",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Optimierung",
+      "Technologie"
+    ],
+    "screenshotCaptions": [
+      "128 Chunk-Renderabstand, ergänzende Shader",
+      "WWEE + DH + Iris",
+      "Es wurde versucht, eine 1024-Chunk-Render-Distanz zu laden, hat jedoch nicht funktioniert"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Dramatic Skys ist ein Zusatzpaket, das den Himmel in Ihrem Spiel mit realistischen Wolken und Beleuchtung in HD verwandelt. Dieses Paket funktioniert mit jedem anderen Ressourcenpaket. Fügen Sie es einfach über jedes andere Paket auf dem Auswahlbildschirm hinzu!",
+    "description": "Dramatic Skys ist ein Zusatzpaket, das den Himmel in Ihrem Spiel mit realistischen Wolken und Beleuchtung in HD verwandelt. Dieses Paket funktioniert mit jedem anderen Ressourcenpaket. Fügen Sie es einfach über jedes andere Paket auf dem Auswahlbildschirm hinzu! Verfügbar auf Modrinth für Minecraft, MC 1.10–26.4-snapshot-9.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.10–26.4-snapshot-9",
+      "Schlagworte: Umgebung, Realistisch, Optimierungen, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "Geopolitischer Towny-Minecraft-Server auf einer maßstabsgetreuen Karte der Erde",
+    "description": "EarthMC ist einer der größten geopolitischen Minecraft-Server auf einer realistischen Karte der Erde, auf der Spieler Städte und Nationen gründen, mit einer Goldwirtschaft Handel treiben und die globale Diplomatie gestalten.",
+    "features": [
+      "Skalierte Erdkarte in der Minecraft Java Edition",
+      "Towny Nations, Diplomatie und Goldwirtschaft",
+      "Live interaktive Weltkarte"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "Legendärer Economy-Survival-Server mit Städten und Spielermärkten seit 2011.",
+    "description": "Legendärer Economy-Survival-Server mit Städten und Spielermärkten seit 2011. Verbinden Sie sich unter play.ecocitycraft.com (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.ecocitycraft.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Economy, Survival, Skyblock, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "Ein leistungsstarker, mod-freundlicher FOSS-Client-Performance-Mod für NeoForge",
+    "description": "Ein leistungsstarker, mod-freundlicher FOSS-Client-Performance-Mod für NeoForge, verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.16.5–24w14potato.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, MC 1.16.5–24w14potato",
+      "Schlagworte: Optimierung, Fabric, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "Ein funktionsreicher und zugänglicher Artikel- und Rezept-Viewer",
+    "description": "Ein funktionsreicher und zugänglicher Artikel- und Rezept-Viewer, verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Schlagworte: Bibliothek, Dienstprogramm, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "Social-Client-Mod zum kostenlosen Hosten von Welten mit Freunden, Messaging im Spiel und Screenshot-Tools.",
+    "description": "Social-Client-Mod zum kostenlosen Hosten von Welten mit Freunden, Messaging im Spiel und Screenshot-Tools. Plattformen: Windows, macOS, Linux, Fabric, Forge, NeoForge.",
+    "features": [
+      "Plattformen: Windows, macOS, Linux, Fabric, Forge, NeoForge",
+      "Highlights: Multiplayer, Freunde, Kosmetik, Screenshots",
+      "Offizielle Website: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Nicht lizenziertes Multimode-Netzwerk mit Skyblock, BedWars, Prison und Survival.",
+    "description": "Nicht lizenziertes Multimode-Netzwerk mit Skyblock, BedWars, Prison und Survival. Verbinden Sie sich unter play.extremecraft.net (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.extremecraft.net",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Skyblock, Survival, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "Leichte und modulare API, die gemeinsame Hooks und Interkompatibilitätsmaßnahmen bereitstellt, die von Mods verwendet werden, die die Fabric-Toolchain verwenden.",
+    "description": "Leichte und modulare API, die gemeinsame Hooks und Interkompatibilitätsmaßnahmen bereitstellt, die von Mods verwendet werden, die die Fabric-Toolchain verwenden. Verfügbar auf Modrinth für Fabric, MC 1.14–26w14a.",
+    "features": [
+      "Unterstützt: Fabric, MC 1.14–26w14a",
+      "Schlagworte: Bibliothek, Stoff",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fadecloud": {
+    "tagline": "Lebendiges Netzwerk mit OP Prison, Skyblock, Gens und OneBlock.",
+    "description": "Lebendiges Netzwerk mit OP Prison, Skyblock, Gens und OneBlock. Verbinden Sie sich unter play.fadecloud.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.fadecloud.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Gefängnis, Skyblock, OneBlock, Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "Das ursprüngliche Minecraft-Texturgefühl, mit doppelter Auflösung und doppeltem Spaß!",
+    "description": "Das ursprüngliche Minecraft-Texturgefühl, mit doppelter Auflösung und doppeltem Spaß! Verfügbar auf Modrinth für Minecraft, MC 1.10–b1.7.3.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.10–b1.7.3",
+      "Schlagworte: 32x, Vanille-ähnlich, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Beliebter, nicht lizenzierter Server mit Skyblock, BedWars, SkyWars und Duels.",
+    "description": "Beliebter, nicht lizenzierter Server mit Skyblock, BedWars, SkyWars und Duels. Verbinden Sie sich unter mc.fakepixel.fun (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: mc.fakepixel.fun",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Skyblock, BedWars, Minispiele"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "Intelligent",
+    "description": "Ich bin ein ukrainischer Streamer und YouTuber auf Minecraft, der in den Streams alle möglichen coolen Dinge macht und die meisten Streams sind völliger Schwachsinn. Ich denke also, dass einige Zuschauer es vermissen und Sie gezwungen sind, meinen Kanal zum Katalog hinzuzufügen :)",
+    "features": [
+      "Intelligent",
+      "Fuchs",
+      "cool",
+      "Entfernt Minecraft"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "farmers-delight": {
+    "tagline": "Eine gemütliche Erweiterung zum Thema Landwirtschaft und Kochen!",
+    "description": "Eine gemütliche Erweiterung zum Thema Landwirtschaft und Kochen! Verfügbar auf Modrinth für Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Unterstützt: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Schlagworte: Dekoration, Ausrüstung, Essen, Forge, Neoforge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "Bewirkt, dass Gras und zugehörige Blöcke die obere Textur an den Seiten verwenden. Funktioniert mit anderen Ressourcenpaketen!",
+    "description": "Bewirkt, dass Gras und zugehörige Blöcke die obere Textur an den Seiten verwenden. Funktioniert mit anderen Ressourcenpaketen! Verfügbar auf Modrinth für Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.19–26.4",
+      "Schlagworte: Dekoration, Modelle, Optimierungen, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "Italienisches Netzwerk für nicht lizenzierte Minispiele mit BedWars, SkyWars und Survival.",
+    "description": "Italienisches Netzwerk für nicht lizenzierte Minispiele mit BedWars, SkyWars und Survival. Verbinden Sie sich unter mc.feargames.it (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: mc.feargames.it",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Minispiele, BedWars, SkyWars, Italienisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "Beliebter Minecraft-Client, der integrierte PvP/FPS-Mods, benutzerdefinierte Fabric/Forge-Mod-Unterstützung und kostenloses World-Hosting kombiniert.",
+    "description": "Beliebter Minecraft-Client, der integrierte PvP/FPS-Mods, benutzerdefinierte Fabric/Forge-Mod-Unterstützung und kostenloses World-Hosting kombiniert. Plattformen: Windows, macOS, Linux, Fabric, Forge.",
+    "features": [
+      "Plattformen: Windows, macOS, Linux, Fabric, Forge",
+      "Highlights: PvP, FPS-Boost, Mods, Voice-Chat, Hosting",
+      "Offizielle Website: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "Brasilianischer, nicht lizenzierter Server für BedWars, SkyWars und PvP.",
+    "description": "Brasilianischer, nicht lizenzierter Server für BedWars, SkyWars und PvP. Verbinden Sie sich unter Flamemc.com.br (Java Edition 1.7+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: Flamemc.com.br",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, PvP, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "Prost",
+    "description": "Ein einfacher und sehr leichter Launcher; Es verfügt über eine Integration über den Microsoft Store und ist in der Lage, sich an das Windows-System anzupassen.",
+    "features": [
+      "Prost",
+      "Перевірений через Microsoft Store",
+      "Der meistverkaufte Stil für Windows 11"
+    ],
+    "screenshotCaptions": [
+      "Обкладинка лаунчера"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "Machen Sie Ihr Spiel wie die Trailer! Dynamische animierte Einheiten, die Ihr Minecraft-Erlebnis auffrischen.",
+    "description": "Machen Sie Ihr Spiel wie die Trailer! Dynamische animierte Einheiten, die Ihr Minecraft-Erlebnis auffrischen. Verfügbar auf Modrinth für Minecraft, MC 1.13.2–26.4.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.13.2–26.4",
+      "Schlagworte: Entitäten, Tweaks, Vanilla-like, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "Erstellen Sie Minecraft so animiert und frisch wie möglich und bleiben Sie dabei vollständig clientbasiert (ähnlich wie „Actions & Stuff“ pa",
+    "description": "Minecraft so animiert und frisch wie möglich gestalten und dabei vollständig clientbasiert bleiben (ähnlich wie das Actions & Stuff-Paket)",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Abenteuer",
+      "Leicht",
+      "Optimierung"
+    ],
+    "screenshotCaptions": [
+      "Frisch und geschmeidig",
+      "Frisch und geschmeidig",
+      "Leuchtende Verzierungen"
+    ]
+  },
+  "gamster": {
+    "tagline": "Europäisches, nicht lizenziertes Netzwerk, das BedWars, SkyPvP, Survival und SkyBlock anbietet",
+    "description": "Gamster ist ein langjähriges europäisches Minecraft-Netzwerk, das Offline-Konten mit BedWars, SkyPvP, Survival und SkyBlock unterstützt.",
+    "features": [
+      "Keine Lizenz erforderlich",
+      "BedWars, SkyPvP, Survival & SkyBlock",
+      "Stabile europäische Gemeinschaft"
+    ],
+    "screenshotCaptions": []
+  },
+  "gdlauncher": {
+    "tagline": "Integriertes Verzeichnis von CurseForge- und Modrinth-Mods und Builds",
+    "description": "GDLauncher ist ein spezialisierter Drittanbieter-Launcher für Minecraft: Java Edition, der die Installation, Konfiguration und den Start von Mods und Builds so einfach wie möglich macht. Das Hauptziel des Programms besteht darin, die Verwaltung von modifiziertem Minecraft für normale Spieler und Entwickler zu vereinfachen. Der Launcher übernimmt die technische Routine vollständig: die notwendigen Bibliotheken finden, Mod-Loader installieren, eine kompatible Java-Version auswählen und die Dateien verschiedener Spielprofile isolieren. Das Projekt funktioniert ausschließlich mit lizenzierten Microsoft-Konten.",
+    "features": [
+      "Integriertes Verzeichnis von CurseForge- und Modrinth-Mods und Builds",
+      "Unterstützung für Forge-, Fabric-, NeoForge- und Quilt-Loader",
+      "Automatischer Download und Konfiguration der benötigten Java-Version",
+      "Isolierte Profile (Instanzen) für jeden Build ohne Dateikonflikte",
+      "Potato-PC-Modus zur Optimierung der Arbeit auf schwachen PCs",
+      "Integrierter Servermanager mit Echtzeitkonsole",
+      "Teilen Sie Builds mithilfe spezieller Codes schnell mit Freunden",
+      "Flexible Einstellung dedizierter RAM- und JVM-Argumente"
+    ],
+    "screenshotCaptions": [
+      "Das Hauptfenster des Launchers",
+      "Modpack-Auswahlmenü",
+      "Modusauswahlmenü"
+    ]
+  },
+  "geysermc": {
+    "tagline": "Open-Source-Brücke, die es Spielern der Minecraft Bedrock Edition ermöglicht, Java-Servern beizutreten",
+    "description": "GeyserMC ist ein Open-Source-Protokollübersetzer, der es Minecraft: Bedrock Edition-Spielern auf Mobilgeräten, Konsolen und Windows ermöglicht, an Minecraft: Java Edition-Servern teilzunehmen und dort zu spielen.",
+    "features": [
+      "Nahtloses Crossplay zwischen Bedrock und Java Edition",
+      "Läuft als Paper/Purpur/Velocity-Plugin oder eigenständiger Proxy",
+      "Open Source unter der MIT-Lizenz"
+    ],
+    "screenshotCaptions": []
+  },
+  "gladmc": {
+    "tagline": "Beliebter brasilianischer, nicht lizenzierter Server mit Factions, RankUP und Survival.",
+    "description": "Beliebter brasilianischer, nicht lizenzierter Server mit Factions, RankUP und Survival. Stellen Sie eine Verbindung unter jogar.gladmc.com her (Java Edition 1.8+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: jogar.gladmc.com",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Fraktionen, RankUP, Überleben"
+    ],
+    "screenshotCaptions": []
+  },
+  "griefergames": {
+    "tagline": "Deutschlands größtes CityBuild-Netzwerk mit riesiger Spielerwirtschaft und Grundstücken.",
+    "description": "Deutschlands größtes CityBuild-Netzwerk mit riesiger Spielerwirtschaft und Grundstücken. Verbinden Sie sich unter griefergames.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: griefergames.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: CityBuild, Wirtschaft, Deutsch, Handel"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "Beliebtes asiatisches, nicht lizenziertes Netzwerk mit BedWars, Skyblock und Survival.",
+    "description": "Beliebtes asiatisches, nicht lizenziertes Netzwerk mit BedWars, Skyblock und Survival. Verbinden Sie sich unter heromc.net (Java Edition 1.8+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: heromc.net",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, Skyblock, Survival, Asien"
+    ],
+    "screenshotCaptions": []
+  },
+  "homestead": {
+    "tagline": "Willkommen in Homestead, einer handgefertigten Welt voller Quests, lebendiger Landschaften und endloser Baumöglichkeiten",
+    "description": "Willkommen in Homestead, einer handgefertigten Welt voller Quests, lebendiger Landschaften und endloser Baumöglichkeiten. Machen Sie es sich bequem, erkunden Sie und schaffen Sie sich das gemütliche Leben, von dem Sie schon immer geträumt haben!",
+    "features": [
+      "Modloader: Fabric",
+      "Abenteuer",
+      "Mehrspieler",
+      "Quests"
+    ],
+    "screenshotCaptions": [
+      "Hauptmenübildschirm",
+      "Hauptmenü (Nachtmodus)",
+      "Kein FTB-Bildschirm"
+    ]
+  },
+  "hoplite": {
+    "tagline": "Actiongeladener lizenzierter Battle Royale- und Civilizations-Server mit legendären Waffen",
+    "description": "Hoplite ist ein moderner lizenzierter PvP-Server mit Battle-Royale-Matches für 100 Spieler mit benutzerdefinierten legendären Waffen, mythischem Handwerk und Zivilisations-Events.",
+    "features": [
+      "Battle Royale für 100 Spieler mit individueller Ausrüstung",
+      "Moderne 1.20+ Kampfmechanik",
+      "Häufige Civilizations-Ereignisse"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "Maßgeschneiderte Liste beliebter Mods zur Verbesserung Ihres Spielerlebnisses auf Hoplite über den Lunar Client, auch im Spiel",
+    "description": "Maßgeschneiderte Liste beliebter Mods zur Verbesserung Ihres Spielerlebnisses auf Hoplite über den Lunar Client, einschließlich Proximity-Voice-Chat im Spiel.",
+    "features": [
+      "Modloader: Fabric",
+      "Kampf",
+      "Mehrspieler",
+      "Optimierung"
+    ],
+    "screenshotCaptions": [
+      "Hoplite-Server",
+      "Voice-Chat im Spiel",
+      "Benutzerdefinierte legendäre Waffen"
+    ]
+  },
+  "hycraft": {
+    "tagline": "Spanischer, nicht lizenzierter Server mit BedWars, Skyblock, Practice und Survival.",
+    "description": "Spanischer, nicht lizenzierter Server mit BedWars, Skyblock, Practice und Survival. Verbinden Sie sich unter play.hycraft.us (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.hycraft.us",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, Skyblock, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "Lateinamerikanischer, nicht lizenzierter Server mit BedWars, Duels und SkyWars.",
+    "description": "Lateinamerikanischer, nicht lizenzierter Server mit BedWars, Duels und SkyWars. Verbinden Sie sich unter hylex.net (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: hylex.net",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, SkyWars, Duels"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "Internationales, nicht lizenziertes Netzwerk für BedWars, SkyWars und PvP-Übungen.",
+    "description": "Internationales, nicht lizenziertes Netzwerk für BedWars, SkyWars und PvP-Übungen. Stellen Sie eine Verbindung unter play.hylexmc.net her (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.hylexmc.net",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, Practice, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "Beliebter französischer Server mit benutzerdefiniertem Skyblock, OneBlock und Survival.",
+    "description": "Beliebter französischer Server mit benutzerdefiniertem Skyblock, OneBlock und Survival. Verbinden Sie sich unter play.hyping.fr (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.hyping.fr",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Survival, Französisch, Benutzerdefiniert"
+    ],
+    "screenshotCaptions": []
+  },
+  "icons-rp": {
+    "tagline": "Führt Symbole in verschiedenen Aspekten des Spiels ein",
+    "description": "Führt Symbole in verschiedenen Aspekten des Spiels ein. Verfügbar auf Modrinth für Minecraft, MC 1.17.1–26.3.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.17.1–26.3",
+      "Schlagworte: Gui, Utility, Vanilla-like, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Beschleunigen Sie das Rendern im Sofortmodus in Minecraft",
+    "description": "Beschleunigen Sie das Rendern im Sofortmodus in Minecraft. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Schlagworte: Optimierung, Fabric, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Langjähriges Minecraft-Netzwerk mit Factions, Skyblock, Survival und Prison.",
+    "description": "Langjähriges Minecraft-Netzwerk mit Factions, Skyblock, Survival und Prison. Verbinden Sie sich unter play.insanitycraft.net (Java Edition 1.7+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.insanitycraft.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Fraktionen, Skyblock, Überleben, Gefängnis"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "Bekanntes Netzwerk mit KitPvP, Skyblock, Survival und Community-Events.",
+    "description": "Bekanntes Netzwerk mit KitPvP, Skyblock, Survival und Community-Events. Verbinden Sie sich unter invadedlands.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: invadedlands.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: KitPvP, Survival, Skyblock, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "Zeigt Informationen darüber an, was Sie gerade ansehen. (Hwyla/Waila-Gabel für Minecraft 1.16+)",
+    "description": "Zeigt Informationen darüber an, was Sie gerade ansehen. (Hwyla/Waila-Gabel für Minecraft 1.16+) Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Schlagworte: Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "Großes, nicht lizenziertes europäisches Netzwerk mit BedWars, SkyWars, Prison und SkyBlock",
+    "description": "JartexNetwork ist eines der größten Crack-freundlichen Minecraft-Netzwerke und bietet BedWars, SkyWars, Übungs-PvP, OP-Gefängnis, SkyBlock, Survival und saisonale Fraktionen.",
+    "features": [
+      "Keine offizielle Lizenz erforderlich (offline-freundlich)",
+      "BedWars, SkyWars, Übungs-PvP und OP-Gefängnis",
+      "Häufige saisonale Zurücksetzungen und Ereignisse"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "Artikel und Rezepte anzeigen",
+    "description": "Auf Modrinth verfügbare Gegenstände und Rezepte für Fabric, Forge, Neoforge, MC 1.10–26.4 anzeigen.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Schlagworte: Bibliothek, Dienstprogramm, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "Echtzeitkarte, die für die Kartierung im Spiel oder in Ihrem Browser beim Erkunden verwendet wird.",
+    "description": "Echtzeitkarte, die für die Kartierung im Spiel oder in Ihrem Browser beim Erkunden verwendet wird. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
+      "Schlagworte: Abenteuer, Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "Ein hochwertiges, realistisches, aber auch etwas stilisiertes Shaderpack.",
+    "description": "Ein hochwertiges, realistisches, aber auch etwas stilisiertes Shaderpack. Verfügbar auf Modrinth für Iris, Optifine, MC 1.16–1.21.4.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.16–1.21.4",
+      "Schlagworte: Atmosphäre, Farbbeleuchtung, Pbr, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "Beliebter polnischer, nicht lizenzierter Server mit BoxPvP, Survival und Anarchy.",
+    "description": "Beliebter polnischer, nicht lizenzierter Server mit BoxPvP, Survival und Anarchy. Verbinden Sie sich unter kokscraft.pl (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: kokscraft.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Überleben, BoxPvP, Anarchie, Polnisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "Fügt Minecraft dynamische Lichter als umfassendsten und optimiertesten dynamischen Beleuchtungs-Mod hinzu.",
+    "description": "Fügt Minecraft dynamische Lichter als umfassendsten und optimiertesten dynamischen Beleuchtungs-Mod hinzu. Verfügbar auf Modrinth für Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Schlagworte: Abenteuer, Dekoration, Utility, Stoff, Neoforge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "Stürzen Sie sich mit unserem Mod-Paket ins Abenteuer! Entdecken Sie Terralith, bestaunen Sie die YUNG-, MES- und MVS-Strukturen. Umarme das Ikonische",
+    "description": "Stürzen Sie sich mit unserem Mod-Paket ins Abenteuer! Entdecken Sie Terralith, bestaunen Sie die YUNG-, MES- und MVS-Strukturen. Genießen Sie den legendären Create-Mod und die Add-ons, makellose Performance-Mods, begeben Sie sich auf eine fesselnde Questreihe und vieles mehr!",
+    "features": [
+      "Modloader: Fabric",
+      "Abenteuer",
+      "Optimierung",
+      "Quests"
+    ],
+    "screenshotCaptions": [
+      "Die Stadt der Anfänge",
+      "Der antike Tempel",
+      "Das Redstone-Plateau"
+    ]
+  },
+  "lemoncloud": {
+    "tagline": "Klassisches Multi-Mode-Netzwerk mit Skyblock, OP Prison, Survival und Creative.",
+    "description": "Klassisches Multi-Mode-Netzwerk mit Skyblock, OP Prison, Survival und Creative. Verbinden Sie sich unter play.lemoncloud.org (Java Edition 1.20–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.lemoncloud.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Gefängnis, Überleben, Kreativ"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "Großes spanisches, nicht lizenziertes Netzwerk mit BedWars, SkyWars und Survival.",
+    "description": "Großes spanisches, nicht lizenziertes Netzwerk mit BedWars, SkyWars und Survival. Verbinden Sie sich unter librecraft.com (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: librecraft.com",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, SkyWars, Survival, Spanisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "Ein clientseitiger Schaltplan-Mod mit zusätzlichen Funktionen für die Arbeit im Kreativmodus",
+    "description": "Ein clientseitiger Schaltplan-Mod mit zusätzlichen Funktionen für die Arbeit im Kreativmodus. Verfügbar auf Modrinth für Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
+      "Schlagworte: Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "Kompromissloser Spiellogik-Optimierungs-Mod, nützlich sowohl für Einzelspieler-Spiele als auch für Mehrspieler-Server.",
+    "description": "Kompromissloser Spiellogik-Optimierungs-Mod, nützlich sowohl für Einzelspieler-Spiele als auch für Mehrspieler-Server. Verfügbar auf Modrinth für Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Schlagworte: Optimierung, Fabric, Neoforge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "Einzigartige Gebietseroberung, Städte, PvP-Arenen und eine von Überlieferungen geprägte Welt.",
+    "description": "Einzigartige Gebietseroberung, Städte, PvP-Arenen und eine von Überlieferungen geprägte Welt. Verbinden Sie sich unter play.lokamc.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.lokamc.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: PvP, Städte, Eroberung, Rollenspiel"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Beliebter Community-Server mit Mega Survival, Skyblock und Events.",
+    "description": "Beliebter Community-Server mit Mega Survival, Skyblock und Events. Verbinden Sie sich unter play.loverfella.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.loverfella.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, Skyblock, MegaSurvival, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "Niedriges Feuer auf Ihrem Bildschirm! Vanillefreundlich",
+    "description": "Niedriges Feuer auf Ihrem Bildschirm! Vanilla Friendly Verfügbar auf Modrinth für Minecraft, MC 1.10–26.3-snapshot-9.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.10–26.3-snapshot-9",
+      "Schlagworte: 16x, Tweaks, Utility, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "Großer asiatischer, nicht lizenzierter Server für Survival, Skyblock und Minispiele.",
+    "description": "Großer asiatischer, nicht lizenzierter Server für Survival, Skyblock und Minispiele. Verbinden Sie sich unter Luckyvn.com (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: Luckyvn.com",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Skyblock, Survival, BedWars, Asien"
+    ],
+    "screenshotCaptions": []
+  },
+  "makeup-ultra-fast": {
+    "tagline": "Ziel von MakeUp ist es, das beste Qualitäts-/Leistungsverhältnis zu bieten und einen Shader zu entwickeln, der an die Ressourcen jedes Einzelnen angepasst werden kann.",
+    "description": "Ziel von MakeUp ist es, das beste Qualitäts-/Leistungsverhältnis zu bieten und einen Shader zu entwickeln, der an die Ressourcen jedes Einzelnen angepasst werden kann. Verfügbar auf Modrinth für Iris, Optifine, MC 1.12.2–26.3.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.12.2–26.3",
+      "Schlagworte: Kartoffel, Halbrealistisch, Schatten, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Erstklassiges lizenziertes Netzwerk, bekannt für Parkour, Earth SMP, SkyBlock und Prison",
+    "description": "ManaCube ist ein Flaggschiff-lizenziertes Minecraft-Netzwerk, das vor allem für sein riesiges Community-Parkour-Realm sowie die ausgefeilten Modi Earth, SkyBlock, Prison und Survival bekannt ist.",
+    "features": [
+      "Riesiges Parkour-Reich mit Tausenden von Karten",
+      "Earth SMP, SkyBlock, Gefängnis & Überleben",
+      "Aktive Community-Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Veteranen-Minecraft-Netzwerk mit Gefängnis, Skyblock, Überlebensspielen und Fraktionen.",
+    "description": "Veteranen-Minecraft-Netzwerk mit Gefängnis, Skyblock, Überlebensspielen und Fraktionen. Verbinden Sie sich unter mccentral.org (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mccentral.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Minispiele, Skyblock, Gefängnis, Fraktionen"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "Slime-Chunk-Maps für Minecraft Java und Bedrock",
+    "description": "MC Seed Kit bietet kostenlose browserbasierte Tools für Minecraft-Welten. Sein Slime Chunk Finder kartiert Schleimbrocken in der Nähe der Position eines Spielers für Java und Bedrock Edition, listet die nächstgelegenen Brocken mit ihren Blockgrenzen und Entfernungen auf und ermöglicht es Spielern, einen Kartenlink zu teilen. Die Java Edition verwendet den Welt-Seed; Bedrock Edition benötigt nur X- und Z-Koordinaten. Berechnungen werden lokal im Browser ausgeführt, ohne dass eine Installation oder ein Konto erforderlich ist. Spieler können außerdem überprüfen, ob in einem Schleimbrocken eine Basis liegt, und eine Welt lokal auf ihrem Gerät speichern. MC Seed Kit ist ein unabhängiges Fanprojekt und steht in keiner Verbindung zu Mojang oder Microsoft.",
+    "features": [
+      "Slime-Chunk-Maps für Minecraft Java und Bedrock",
+      "Nächste Schleimbrocken mit Blockgrenzen und Entfernungen",
+      "Gemeinsam nutzbare Kartenlinks mit Startwert und Koordinaten",
+      "Kundenseitige Berechnungen; Keine Installation oder Konto erforderlich",
+      "Speichern Sie eine Welt lokal in Ihrem Browser"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mchub": {
+    "tagline": "Beliebtes Crossplay-Netzwerk mit Skyblock, Prison und Survival.",
+    "description": "Beliebtes Crossplay-Netzwerk mit Skyblock, Prison und Survival. Verbinden Sie sich unter play.mchub.com (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.mchub.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Prison, Survival, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "Actiongeladener OP-Gefängnisserver mit benutzerdefinierten Spitzhacken, Banden und Events.",
+    "description": "Actiongeladener OP-Gefängnisserver mit benutzerdefinierten Spitzhacken, Banden und Events. Stellen Sie eine Verbindung unter mcprison.com her (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mcprison.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Gefängnis, OP-Gefängnis, PvP, Wirtschaft"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Beliebtes 1.21 PvP-Übungszentrum für Kristall-, Schwert-, Streitkolben- und SMP-Kits.",
+    "description": "Beliebtes 1.21 PvP-Übungszentrum für Kristall-, Schwert-, Streitkolben- und SMP-Kits. Verbinden Sie sich unter mcpvp.club (Java Edition 1.21–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mcpvp.club",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: PvP, Kristall-PvP, SMP, Übung"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "Konvertiert ein hochgeladenes Charakterbild oder Foto in einen standardmäßigen 64x64-Minecraft-Skin.",
+    "description": "MCSkinTools Image to Minecraft Skin ist ein Browser-Tool für Minecraft-Spieler, mit dem sie einen benutzerdefinierten Skin anhand eines Fotos oder einer Charakterreferenz erstellen können. Es wandelt das Bild in eine standardmäßige 64x64-Skin um und bietet Zuschneidesteuerung und eine 3D-Vorschau. Neue Konten erhalten 3 Willkommensguthaben, wobei 1 Guthaben pro Conversion verwendet wird. Willkommens-Credits ermöglichen die Generierung und Vorschau; Für den Download des vollständigen PNG ist eine Freischaltung im Wert von 1,90 $ oder ein erworbenes Credit-Paket erforderlich. Bilder werden an den Generierungsdienst gesendet. Komplexe Muster müssen möglicherweise manuell bearbeitet werden und der 128x128-Skin-Export wird nicht unterstützt.",
+    "features": [
+      "Konvertiert ein hochgeladenes Charakterbild oder Foto in einen standardmäßigen 64x64-Minecraft-Skin.",
+      "Bietet Zuschneiden und eine drehbare 3D-Vorschau vor dem Export.",
+      "Neue Konten erhalten 3 Willkommensguthaben; Für jede Konvertierung wird 1 Credit benötigt.",
+      "Willkommen bei der Generierung und Vorschau des Credits-Covers. Der vollständige PNG-Download erfordert eine Freischaltung von 1,90 $ pro Skin oder erworbene Credits; Pakete beginnen derzeit bei 2,99 $ für 10 Credits.",
+      "Referenzbilder werden an einen KI-Generierungsdienst gesendet; Vermeiden Sie sensible oder private Bilder.",
+      "Exportiert keine 128x128-Skins."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "Nicht lizenzierter Server mit hoher Bevölkerungszahl mit BedWars, Survival, Anarchy und SkyBlock",
+    "description": "MineBerry beherbergt Tausende von Spielern in BedWars, Survival, Anarchy, SkyBlock und Duels, ohne dass ein kostenpflichtiges Konto erforderlich ist.",
+    "features": [
+      "Hohe tägliche Spielerzahl (3.000+)",
+      "Keine offizielle Lizenz erforderlich",
+      "BedWars, Anarchy, Survival & SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Actiongeladenes Netzwerk mit Lifesteal, Skyblock, Factions und Prison.",
+    "description": "Actiongeladenes Netzwerk mit Lifesteal, Skyblock, Factions und Prison. Verbinden Sie sich unter play.minecadia.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.minecadia.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Fraktionen, Skyblock, Lifesteal, Gefängnis"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "Exakte Zaubertisch-Quoten für alle drei Slots",
+    "description": "Eingereicht im Namen des Herstellers: Minecraft Enchantment Calculator ist ein kostenloses Browser-Tool für Vanilla Minecraft Java Edition 26.3 Survival-Spieler. Vergleichen Sie die genauen Verzauberungstisch-Wahrscheinlichkeiten, bevor Sie Erfahrung und Lapis ausgeben, und planen Sie dann kostengünstigere Amboss-Kombinationsbestellungen für frische oder bereits bearbeitete Ausrüstung. Die Site dokumentiert ihre Berechnungsregeln und den unterstützten Umfang. Es ist kein Konto oder Upload erforderlich. Unabhängig und inoffiziell; nicht mit Mojang oder Microsoft verbunden.",
+    "features": [
+      "Exakte Zaubertisch-Quoten für alle drei Slots",
+      "Amboss-Auftragsplanung für frische oder bereits bearbeitete Ausrüstung",
+      "Berechnungen laufen im Browser ohne Konto"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "Triangulieren Sie Ihre Festungen mit Eye of Ender, F3+C (ab 1.13) und diesem benutzerfreundlichen webbasierten Tool.  Öffnen Sie https://ens-gijs.github.io/minecraft-stronghold-locator/, um zu beginnen. Alle eingegebenen Daten werden von Ihrem Browser für Ihre Rückkehr gespeichert. Ihre Einträge werden niemals an einen Server gesendet oder von diesem gespeichert.  Über den Autor: Mein IGN ist _Ross__. Ich spiele hauptsächlich auf Vanilla-Servern. Sagen Sie mir gerne Hallo, wenn Sie mich sehen.",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "Wettbewerbsfähiges Lifesteal-SMP mit Clans, Auktionen und regelmäßigen Events.",
+    "description": "Wettbewerbsfähiges Lifesteal-SMP mit Clans, Auktionen und regelmäßigen Events. Verbinden Sie sich unter play.mineheart.net (Java Edition 1.20–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.mineheart.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Lifesteal, SMP, PvP, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "Tschechischer, nicht lizenzierter Server mit Survival, Skyblock und Prison.",
+    "description": "Tschechischer, nicht lizenzierter Server mit Survival, Skyblock und Prison. Verbinden Sie sich unter mc.minehub.cz (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: mc.minehub.cz",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, Gefängnis, Tschechisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineland": {
+    "tagline": "Nicht lizenziertes Kreativnetzwerk, bekannt für benutzerdefinierte Spieleprogrammierung und Minispiele von Creative+",
+    "description": "Mineland zeichnet sich durch Creative+ aus, bei dem Spieler neben BedWars und Survival ihre eigenen Minispiele mit visuellen Blöcken programmieren und veröffentlichen, ohne dass eine Lizenz erforderlich ist.",
+    "features": [
+      "Kreativ+ visueller Spielmodus",
+      "Offline/nicht lizenziert kompatibel",
+      "BedWars, SkyWars & Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "Großes lateinamerikanisches, nicht lizenziertes Netzwerk: Survival, Skyblock, Prison, BedWars.",
+    "description": "Großes lateinamerikanisches, nicht lizenziertes Netzwerk: Survival, Skyblock, Prison, BedWars. Verbinden Sie sich unter play.minelatino.com (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.minelatino.com",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "Internationaler, nicht lizenzierter Server mit BedWars, SkyWars und Survival.",
+    "description": "Internationaler, nicht lizenzierter Server mit BedWars, SkyWars und Survival. Verbinden Sie sich unter play.minelegacy.net (Java Edition 1.8+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.minelegacy.net",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, SkyWars, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "Internationales, nicht lizenziertes Netzwerk mit BedWars, Skyblock, Prison und Survival.",
+    "description": "Internationales, nicht lizenziertes Netzwerk mit BedWars, Skyblock, Prison und Survival. Verbinden Sie sich unter play.minemalia.com (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.minemalia.com",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Skyblock, Prison, Survival, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "Leistungsstarkes, wettbewerbsfähiges Minecraft-PvP-Übungs- und Duelle-Netzwerk",
+    "description": "Minemen Club ist ein Flaggschiff-lizenziertes Minecraft-PvP-Netzwerk, das Ranglistenduelle, Boxen, NoDebuff, BedFight und Turniere mit benutzerdefiniertem Anti-Cheat und Proxys für mehrere Regionen veranstaltet.",
+    "features": [
+      "Hohe tägliche Spielerzahl und sofortige Warteschlangen",
+      "Übungs-, Box-, BedFight- und Turniermodi",
+      "Multiregionale Proxys für geringe Latenz"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "Europäischer Minispiel-, Survival- und Community-Event-Server.",
+    "description": "Europäischer Minispiel-, Survival- und Community-Event-Server. Verbinden Sie sich unter play.mineplay.nl (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.mineplay.nl",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Minispiele, Überleben, Niederländisch, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "Stimmungsvoller SMP-Server mit Dungeons, Bossen, Klassen und Wirtschaft.",
+    "description": "Stimmungsvoller SMP-Server mit Dungeons, Bossen, Klassen und Wirtschaft. Verbinden Sie sich unter play.mineraze.net (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.mineraze.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, SMP, RPG, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "Klassischer polnischer, nicht lizenzierter Server mit Survival, Skyblock und Creative.",
+    "description": "Klassischer polnischer, nicht lizenzierter Server mit Survival, Skyblock und Creative. Verbinden Sie sich unter mineserwer.pl (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: mineserwer.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, Creative, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Multi-Mode-Netzwerk mit Skyblock, Survival, Prison und Creative.",
+    "description": "Multi-Mode-Netzwerk mit Skyblock, Survival, Prison und Creative. Stellen Sie eine Verbindung unter hub.minesuperior.com her (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: hub.minesuperior.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Survival, Prison, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "Eines der am längsten bestehenden Anarchie- und Überlebensnetzwerke seit 2011.",
+    "description": "Eines der am längsten bestehenden Anarchie- und Überlebensnetzwerke seit 2011. Verbinden Sie sich unter play.minetexas.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.minetexas.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Anarchie, Überleben, Wirtschaft, Klassik"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "Einzigartiger Semi-Anarchie-Server mit benutzerdefinierten Artefakten und uneingeschränktem Gameplay.",
+    "description": "Einzigartiger Semi-Anarchie-Server mit benutzerdefinierten Artefakten und uneingeschränktem Gameplay. Stellen Sie eine Verbindung unter server.minewind.com her (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: server.minewind.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Anarchie, Halbanarchie, Rollenspiel, benutzerdefinierte Gegenstände"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "Extrem leicht mit Schatten und Reflexionen",
+    "description": "Extrem leicht mit Schatten und Reflexionen. Verfügbar auf Modrinth für Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.10–26.4",
+      "Schlagworte: Kartoffel, Reflexionen, Schatten, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "Der älteste Parkour-, Puzzle- und Labyrinth-Server in Minecraft, läuft seit 2010.",
+    "description": "Der älteste Parkour-, Puzzle- und Labyrinth-Server in Minecraft, läuft seit 2010. Verbinden Sie sich unter zero.minr.org (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: zero.minr.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Parkour, Puzzle, Labyrinth, Klassisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "All-in-One-Mod, der die Leistung verbessert, den Speicherverbrauch reduziert und viele Fehler behebt. Kompatibel mit allen Ihren Lieblings-Performance-Mods!",
+    "description": "All-in-One-Mod, der die Leistung verbessert, den Speicherverbrauch reduziert und viele Fehler behebt. Kompatibel mit allen Ihren Lieblings-Performance-Mods! Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.16.4–26.1.2.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Schlagworte: Optimierung, Dienstprogramm, Fabric, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Ukrainisches Verzeichnis und Live-Monitor für Minecraft-, Discord- und Gaming-Server",
+    "description": "Monicore ist ein ukrainischer Katalog und Live-Server-Monitor für aktive Discord-, Minecraft-, Hytale-, Rust- und GTA-Communitys. Bietet Live-Online-Spielerzahlen, Community-Rezensionen, Ranglisten, Trends und kostenlose Serverbeiträge.",
+    "features": [
+      "Live-Online-Überwachung für ukrainische Minecraft- und Discord-Server",
+      "Community-Rezensionen, Bewertungen und Trendlisten",
+      "Kostenlose Servereinreichung für Community-Besitzer"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "Verbessert die Bestandsverwaltung durch Hinzufügen verschiedener Funktionen zu den Maustasten.",
+    "description": "Verbessert die Bestandsverwaltung durch Hinzufügen verschiedener Funktionen zu den Maustasten.  Verfügbar auf Modrinth für Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
+      "Schlagworte: Lagerung, Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "Community-Server mit den typischen KitPvP-, Prison-, WoolWars- und Survival-Funktionen.",
+    "description": "Community-Server mit den typischen KitPvP-, Prison-, WoolWars- und Survival-Funktionen. Verbinden Sie sich unter munchymc.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: munchymc.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: KitPvP, Gefängnis, Überleben, Minispiele"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "Spanischer, nicht lizenzierter Server mit Survival, Skyblock und Prison.",
+    "description": "Spanischer, nicht lizenzierter Server mit Survival, Skyblock und Prison. Verbinden Sie sich unter play.nauticmc.net (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.nauticmc.net",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, Gefängnis, Spanisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "Einer der ältesten gemeinnützigen Community-PvE-Survival-Server, seit 2010 in Betrieb.",
+    "description": "Einer der ältesten gemeinnützigen Community-PvE-Überlebensserver, der seit 2010 läuft. Verbinden Sie sich unter p.nerd.nu (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: p.nerd.nu",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: PvE, Survival, Community, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "Hardcore-Vanilla-Anarchy-Server mit einer langjährigen Karte und einer reichen Geschichte.",
+    "description": "Hardcore-Vanilla-Anarchy-Server mit einer langjährigen Karte und einer reichen Geschichte. Verbinden Sie sich unter oldfag.org (Java Edition 1.21.4+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: oldfag.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Anarchy, Vanilla, Hardcore"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "Lebhaftes lizenziertes Netzwerk mit OP Prison, SkyBlock, Survival SMP und Pixelmon",
+    "description": "OPBlocks bietet eine charakteristische Süßigkeiten-Ästhetik für OP Prison, SkyBlock, Survival SMP und Pixelmon mit benutzerdefinierten Bossen und Quests.",
+    "features": [
+      "OP-Gefängnis, SkyBlock, SMP und Pixelmon",
+      "Benutzerdefinierte Gegenstände, Bosse und Quests",
+      "Freundlich moderierte Community"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "Deutsches CityBuild- und Skyblock-Netzwerk mit kundenspezifischen Artikeln und Wirtschaft.",
+    "description": "Deutsches CityBuild- und Skyblock-Netzwerk mit kundenspezifischen Artikeln und Wirtschaft. Verbinden Sie sich mit opsucht.net (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: opsucht.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: CityBuild, Skyblock, Deutsch, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "Verbesserter Vanilla Minecraft-Server mit benutzerdefinierten Biomen, Mobs und Realms ohne Mods",
+    "description": "Origin Realms ist ein lizenzierter Java Edition-Server, der Vanilla Minecraft mit benutzerdefinierten Biomen, Mobs, Möbeln, Jahreszeiten und persönlichen Realms mithilfe eines Server-Ressourcenpakets erweitert – keine Client-Mods erforderlich.",
+    "features": [
+      "Benutzerdefinierte Mobs, Gegenstände und Biome ohne Client-Mods",
+      "Persönliche Spieler-Realms und saisonale Events",
+      "Unterstützung der modernen Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "Die am weitesten verbreitete leistungsstarke Open-Source-Minecraft-Serversoftware",
+    "description": "Paper ist ein Hochleistungszweig von Spigot, der die Serverleistung verbessern, Gameplay- und Sicherheitsfehler beheben und eine umfangreiche Plugin-API für Minecraft Java Edition-Server bereitstellen soll.",
+    "features": [
+      "Wichtige TPS- und Chunk-Loading-Optimierungen gegenüber Vanilla/Spigot",
+      "Umfassende Bukkit-, Spigot- und Paper-Plugin-Kompatibilität",
+      "Schnelle Sicherheitspatches und Open-Source-Entwicklung"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "Sie werden in eine postnukleare Welt geworfen, die von parasitären Kreaturen überrannt wird, deren Ziel es ist, die Überreste der Menschheit zu verzehren. Die",
+    "description": "Sie werden in eine postnukleare Welt geworfen, die von parasitären Kreaturen überrannt wird, deren Ziel es ist, die Überreste der Menschheit zu verzehren. Die Welt wird Sie an Ihre Grenzen bringen, während Sie gegen den unerbittlichen Ansturm dieser schrecklichen Parasiten ums Überleben kämpfen.",
+    "features": [
+      "Modloader: Forge",
+      "Abenteuer",
+      "Anspruchsvoll",
+      "Kampf"
+    ],
+    "screenshotCaptions": [
+      "Überholte Städte",
+      "Parasitäre Biome",
+      "Wilder Mensch"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "Eingebauter Mod-Katalog, Ressourcenpakete, Welten, Mod-Sammlungen, Shader",
+    "description": "Ein leichter und optimierter Launcher mit einem integrierten Katalog von Mods, Ressourcenpaketen, Welten, Baugruppen und Shadern (CurseForge und Modrinth). Funktioniert mit Fabric, Quilt, Forge und NeoForge. Builds, Dateiimport, versionierte Screenshot-Galerie und Kategoriekonsole sind bereits in den Launcher integriert.",
+    "features": [
+      "Eingebauter Mod-Katalog, Ressourcenpakete, Welten, Mod-Sammlungen, Shader",
+      "Curseforge/Modrinth-Unterstützung",
+      "Integrierte Bildschirme im Launcher mit Sortierung nach Versionen",
+      "Unterstützt Quilit, Stoff, Forge, Neoforge",
+      "Sammlungen",
+      "Importieren Sie Mods, Assemblys, Ressourcenpakete und Shader",
+      "Integrierte Konsole, die nach Kategorien sortiert werden kann"
+    ],
+    "screenshotCaptions": [
+      "Das Hauptmenü des Launchers",
+      "Katalog der Modifikationen (Sammlungen, Mods usw.)",
+      "Katalog der Truhen",
+      "Sammlungen",
+      "Konsole"
+    ]
+  },
+  "performium": {
+    "tagline": "Beliebtes Multi-Mode-Netzwerk mit Survival, Skyblock und Minispielen.",
+    "description": "Beliebtes Multi-Mode-Netzwerk mit Survival, Skyblock und Minispielen. Verbinden Sie sich unter mc.performium.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mc.performium.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, Skyblock, SMP, Minispiele"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "Ein Gameplay-orientiertes Shader-Paket mit einem halbrealistischen Stil",
+    "description": "Ein Gameplay-fokussiertes Shader-Paket mit halbrealistischem Stil. Verfügbar auf Modrinth für Iris, Optifine, MC 1.16.5–26.3.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.16.5–26.3",
+      "Schlagworte: Atmosphäre, Farbbeleuchtung, Halbrealistisch, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "Einzigartiger Piraten-Überlebensserver mit funktionierenden Schiffen, Kanonen und Seeschlachten.",
+    "description": "Einzigartiger Piraten-Überlebensserver mit funktionierenden Schiffen, Kanonen und Seeschlachten. Stellen Sie eine Verbindung unter mc.piratemc.com her (Java Edition 1.18.2+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mc.piratemc.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Piraten, Überleben, Schiffe, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "Bildverarbeitung auf dem Gerät und anpassbare Blockpalette",
+    "description": "Verwandeln Sie ein Bild mit Beton, Wolle und Terrakotta in flache Minecraft-Kartenkunst. Schließen Sie Blöcke aus, die Sie nicht sammeln können, passen Sie den Zuschnitt und das Dithering an und überprüfen Sie dann die Materialliste. Teilen Sie ein Wandbild in ein Raster von bis zu 4 × 4 Karten auf und laden Sie die 128 × 128 Kacheln als PNGs und Sponge v3-Schaltpläne in einer ZIP-Datei herunter. Dieses kostenlose Browser-Tool ist Teil unserer BlockForge-Spielesammlung.",
+    "features": [
+      "Bildverarbeitung auf dem Gerät und anpassbare Blockpalette",
+      "Einzelne Karten und gekachelte Wandbilder bis zu 512 × 512 Blöcke",
+      "Kachelvorschauen, Schaltpläne und CSV-Materialzählungen"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "Multi-Mode-Netzwerk mit Survival, Skyblock, Prison und Crossplay.",
+    "description": "Multi-Mode-Netzwerk mit Survival, Skyblock, Prison und Crossplay. Stellen Sie eine Verbindung unter play.pixelblockmc.com her (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.pixelblockmc.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, Skyblock, Prison, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "Kostenloses, von CTM inspiriertes Minecraft-MMORPG mit Dungeons, Bossen und handgefertigten Quests.",
+    "description": "Kostenloses, von CTM inspiriertes Minecraft-MMORPG mit Dungeons, Bossen und handgefertigten Quests. Stellen Sie eine Verbindung unter server.playmonumenta.com her (Java Edition 1.20.4+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: server.playmonumenta.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: MMORPG, RPG, CTM, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "Server im Vanilla-Pokémon-Stil, spielbar ohne Mods über ein benutzerdefiniertes Ressourcenpaket.",
+    "description": "Server im Vanilla-Pokémon-Stil, spielbar ohne Mods über ein benutzerdefiniertes Ressourcenpaket. Verbinden Sie sich unter play.pokefind.co (Java Edition 1.21.5–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.pokefind.co",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Pokemon, Vanilla, RPG, Minispiele"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "Großes Pixelmon- und Cobblemon-Netzwerk mit Fitnessstudios, Turnieren und Wirtschaft.",
+    "description": "Großes Pixelmon- und Cobblemon-Netzwerk mit Fitnessstudios, Turnieren und Wirtschaft. Verbinden Sie sich unter play.pokehub.org (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.pokehub.org",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Pixelmon, Cobblemon, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "Das Modpack wurde ursprünglich für den Pokemon Elysium-Server entwickelt, ein auf Cobblemon ausgerichtetes Paket mit einem Hauch von Low-Tech-Steampunk.",
+    "description": "Das Modpack wurde ursprünglich für den Pokemon Elysium-Server entwickelt, ein auf Cobblemon ausgerichtetes Paket mit einem Hauch von Low-Tech-Steampunk.",
+    "features": [
+      "Modloader: Fabric",
+      "Abenteuer",
+      "Kampf",
+      "Mehrspieler"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "Konvertierung von Oberwelt- und Netherkoordinaten",
+    "description": "Planen Sie eine Nether-Route zwischen Minecraft-Stützpunkten. Konvertieren Sie die Koordinaten von Overworld und Nether in beide Richtungen, stellen Sie die Höhe jedes Portals separat ein und vergleichen Sie direkte und rechtwinklige Routen. Bei einer Java Edition-Linkschätzung werden die von Ihnen aufgezeichneten Portale verwendet, um mögliche Konflikte vor dem Erstellen zu kennzeichnen. Dieses kostenlose Browser-Tool ist Teil unserer BlockForge-Spielesammlung.",
+    "features": [
+      "Konvertierung von Oberwelt- und Netherkoordinaten",
+      "Benannte Portalpaare und eine Routenkarte",
+      "PNG-Karte, CSV-Koordinaten und bearbeitbarer JSON-Atlas"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "Zauberer-RPG-Server mit Zaubersprüchen, Quests, Klassen und Rollenspielen.",
+    "description": "Zauberer-RPG-Server mit Zaubersprüchen, Quests, Klassen und Rollenspielen. Verbinden Sie sich unter play.potterworldmc.com (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.potterworldmc.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Rollenspiel, Magie, Rollenspiel, Quests"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "Leichter Open-Source-Minecraft-Launcher mit isolierten Instanzen, Modrinth- und CurseForge-Unterstützung",
+    "description": "Prism Launcher ist ein beliebter kostenloser Open-Source-Minecraft-Launcher (GPL-3.0), der sich auf saubere Instanzverwaltung, direkte Modpack-/Mod-Installation von Modrinth und CurseForge sowie flexible Java-Konfiguration unter Windows, macOS und Linux konzentriert.",
+    "features": [
+      "100 % Open Source (GPL-3.0) auf GitHub",
+      "Integrierter Modrinth- und CurseForge-Mod-, Shader- und Ressourcenpaket-Manager",
+      "Isolierte Spielinstanzen und automatische Java-Laufzeitverwaltung"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "Pure Vanilla-Anarchie ohne Hacks und ohne Pay-to-Win.",
+    "description": "Pure Vanilla-Anarchie ohne Hacks und ohne Pay-to-Win. Verbinden Sie sich unter purityvanilla.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: purityvanilla.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Anarchy, Vanilla, No Hacks"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "Klassisches, lizenziertes OP-Gefängnisnetzwerk mit tiefer Wirtschaft, benutzerdefinierten Verzauberungen und Gang-PvP",
+    "description": "Purple Prison läuft seit über einem Jahrzehnt und bietet ein ausgefeiltes OP-Gefängniserlebnis mit benutzerdefinierten Spitzhackenverzauberungen, Spielerminen, Banden und kompetitivem PvP.",
+    "features": [
+      "Kultiger, langlebiger OP Prison-Server",
+      "Benutzerdefinierte Verzauberungen, Minen und Bandenkriege",
+      "Unterstützt Minecraft 1.8 bis 1.21+"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "Drop-in-Open-Source-Paper-Fork mit Schwerpunkt auf umfassender Serveranpassung und Leistung",
+    "description": "Purpur ist ein Open-Source-Minecraft-Server, der auf Paper und Pufferfish basiert und Hunderte von umschaltbaren Gameplay-, Mob- und Leistungskonfigurationsoptionen bietet und gleichzeitig die vollständige Paper-Plugin-Kompatibilität beibehält.",
+    "features": [
+      "Enthält Performance-Patches für Paper und Pufferfish",
+      "Hunderte von Gameplay- und Mob-Anpassungsoptionen",
+      "MIT-Lizenz mit vollständiger Paper/Spigot-Plugin-Unterstützung"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "Führender lizenzierter Minecraft-Server für moderne Kampfübungen ab Version 1.9 und benutzerdefinierte Duelle",
+    "description": "PvP Legacy ist der führende Java Edition-Übungsserver für moderne Minecraft-Kämpfe (1.9–1.21+) mit benutzerdefinierten Kit-Editoren, Crystal PvP, Axt/Schild-Duellen und Ranglisten-Matchmaking.",
+    "features": [
+      "Benutzerdefinierter Trikot-Editor und 1v1/Team-Duelle",
+      "Kristall-PvP-, Axt-, Schwert-, UHC- und SMP-Kits",
+      "Kampfschwerpunkt der modernen Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "Moderner PvP-Server 1.21+ für Duelle, Crystal PvP und Kampfübungen.",
+    "description": "Moderner PvP-Server 1.21+ für Duelle, Crystal PvP und Kampfübungen. Verbinden Sie sich unter pvphub.me (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: pvphub.me",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: PvP, Duelle, Kristall-PvP, Training"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "PvP-Übungsnetzwerk mit anpassbaren PvP-Bots und klassischen Duellen.",
+    "description": "PvP-Übungsnetzwerk mit anpassbaren PvP-Bots und klassischen Duellen. Verbinde dich mit pvp.land (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: pvp.land",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: PvP, Training, Bot-Duelle, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Beliebtes Wettbewerbsnetzwerk für Skyblock, Prison und klassische Fraktionen.",
+    "description": "Beliebtes Wettbewerbsnetzwerk für Skyblock, Prison und klassische Fraktionen. Verbinden Sie sich unter play.pvpwars.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.pvpwars.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Gefängnis, Fraktionen, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "Polnisches, nicht lizenziertes Netzwerk mit EarthSMP, BoxPvP und klassischem Überleben.",
+    "description": "Polnisches, nicht lizenziertes Netzwerk mit EarthSMP, BoxPvP und klassischem Überleben. Stellen Sie eine Verbindung unter pykmc.pl her (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: pykmc.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Überleben, BoxPvP, Erde, Polnisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "Polnischer, nicht lizenzierter Server mit BoxPvP, OneBlock, Survival und Events.",
+    "description": "Polnischer, nicht lizenzierter Server mit BoxPvP, OneBlock, Survival und Events. Verbinden Sie sich unter rapy.pl (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: rapy.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, BoxPvP, OneBlock, Polnisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "Bringen Sie den Minecraft-Realismus auf die nächste Stufe.",
+    "description": "Bringen Sie den Minecraft-Realismus auf die nächste Stufe.",
+    "features": [
+      "Modloader: Fabric",
+      "Abenteuer",
+      "Anspruchsvoll"
+    ],
+    "screenshotCaptions": [
+      "Beängstigende Atmosphäre",
+      "Durstige Tendenzen",
+      "Realistischer Fortschritt"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | Ein Leistungs-Mod-Paket, das Ihren Computer mit einem bemerkenswert optimierten c davor bewahrt, als stärkehaltiger Knollen zu fungieren",
+    "description": "1.16.5-26.3 | Ein Performance-Mod-Paket, das Ihren Computer mit einer bemerkenswert optimierten Mod-Sammlung davor bewahrt, als stärkehaltige Knolle zu fungieren!",
+    "features": [
+      "Modloader: Fabric",
+      "Leicht",
+      "Mehrspieler",
+      "Optimierung"
+    ],
+    "screenshotCaptions": [
+      "Bemerkenswert optimiertes Logo",
+      "Bemerkenswert optimiertes Banner",
+      "Kirschblüten-Sonnenaufgang"
+    ]
+  },
+  "replaymod": {
+    "tagline": "Ein Minecraft-Mod zum Aufzeichnen, Nacherleben und Teilen Ihrer Erfahrungen.",
+    "description": "Ein Minecraft-Mod zum Aufzeichnen, Nacherleben und Teilen Ihrer Erfahrungen. Verfügbar auf Modrinth für Fabric, Forge, MC 1.10.2–26.3.",
+    "features": [
+      "Unterstützt: Fabric, Forge, MC 1.10.2–26.3",
+      "Schlagworte: Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[WIP] Ein Gameplay-Shaderpack basierend auf einer komplementären Neuinterpretation, das farbiges Blocklicht mit scharfen Schatten enthält",
+    "description": "[WIP] Ein Gameplay-Shaderpack basierend auf einer komplementären Neuinterpretation, das farbiges Blocklicht mit scharfen Schatten enthält. Verfügbar auf Modrinth für Iris, Optifine, MC 1.19.2–1.21.9.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.19.2–1.21.9",
+      "Schlagworte: Farbbeleuchtung, Schatten, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "Großes französisches Netzwerk für nicht lizenzierte Minispiele mit BedWars, Practice und Skyblock.",
+    "description": "Großes französisches Netzwerk für nicht lizenzierte Minispiele mit BedWars, Practice und Skyblock. Verbinden Sie sich unter play.rinaorc.com (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.rinaorc.com",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Minispiele, BedWars, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "Ein unverzichtbares Integrationspaket für einen Redstone-Spieler, leicht, schnell und klein, das ist sein Charakter",
+    "description": "Ein unverzichtbares Integrationspaket für einen Redstone-Spieler, leicht, schnell und klein, das sind seine Eigenschaften!",
+    "features": [
+      "Modloader: Fabric",
+      "Leicht",
+      "Mehrspieler",
+      "Optimierung"
+    ],
+    "screenshotCaptions": [
+      "效果展示",
+      "效果展示",
+      "效果展示"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "Leichter PvP-Client mit hoher FPS, integrierten HUD-Mods und Unterstützung für Microsoft- und Offline-Konten.",
+    "description": "Leichter PvP-Client mit hoher FPS, integrierten HUD-Mods und Unterstützung für Microsoft- und Offline-Konten. Plattformen: Windows, macOS, Linux.",
+    "features": [
+      "Plattformen: Windows, macOS, Linux",
+      "Highlights: PvP, FPS-Boost, Offline, 1,8–1,21",
+      "Offizielle Website: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Legendäres Netzwerk, Heimat von Annihilation und MineZ Zombie Survival.",
+    "description": "Legendäres Netzwerk, Heimat von Annihilation und MineZ Zombie Survival. Verbinden Sie sich unter play.shotbow.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.shotbow.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Annihilation, MineZ, Minispiele, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "Sehr optimiertes Shaderpack für MC: Java Edition, seit 2012! Läuft auf jeder Hardware und unterstützt jede MC-Version seit 1.7.10.",
+    "description": "Sehr optimiertes Shaderpack für MC: Java Edition, seit 2012! Läuft auf jeder Hardware und unterstützt jede MC-Version seit 1.7.10. Verfügbar auf Modrinth für Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.10–26.4",
+      "Schlagworte: Atmosphäre, Fantasie, Halbrealistisch, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Ein funktionierender Voice-Chat in Minecraft!",
+    "description": "Ein funktionierender Voice-Chat in Minecraft! Verfügbar auf Modrinth für Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a.",
+    "features": [
+      "Unterstützt: Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a",
+      "Schlagworte: Abenteuer, Sozial, Utility, Bukkit, Bungeecord",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "Live-3D-Vorschau mit Gehzyklus",
+    "description": "Skin Studio ist ein kostenloser Browser-Editor für klassische 64×64-Minecraft-Skins. Um eine Kapuze zu zeichnen, falten Sie den Kopf auseinander, malen Sie über die beschrifteten Flächen und drehen Sie die 3D-Vorschau, um die Nähte zu überprüfen. Wechseln Sie zur äußeren Schicht, um Kopfhörer oder eine Mütze hinzuzufügen, ohne das Originalkunstwerk zu verdecken. Ein Spiegelpinsel hält das Gesicht symmetrisch und das Füllwerkzeug stoppt am Rand jeder Fläche. Der Editor speichert einen Entwurf in Ihrem Browser und exportiert ein PNG ohne Wasserzeichen oder Anmeldung. Es verwendet das klassische Vier-Pixel-Arm-Layout.",
+    "features": [
+      "Live-3D-Vorschau mit Gehzyklus",
+      "Separate Basis- und Außenschicht",
+      "Spiegelmalerei und Flächenfüllung",
+      "64×64 PNG-Export ohne Login"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "Proprietärer Minecraft-Launcher als GEFÄHRLICH gekennzeichnet (Viren-/Malware-Warnung)",
+    "description": "SKlauncher ist ein Closed-Source-Minecraft-Launcher mit gemeldeten Hinweisen auf gefährliches/böswilliges Verhalten. Von der Verwendung wird aus Sicherheitsgründen dringend abgeraten.",
+    "features": [
+      "Proprietäre Closed-Source-Software",
+      "Aktiver Sicherheitswarnbericht (klicken Sie auf das GEFÄHRLICHE Abzeichen, um Beweise zu erhalten)"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "Der ursprüngliche offizielle Skyblock-Server läuft seit 2012.",
+    "description": "Der ursprüngliche offizielle Skyblock-Server läuft seit 2012. Verbinden Sie sich unter skyblock.net (Java Edition 1.8+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: skyblock.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Ein Hypixel Skyblock Modpack mit gängigen clientseitigen Dienstprogrammen sowie dem Skyblocker-Mod.",
+    "description": "Ein Hypixel Skyblock Modpack mit gängigen clientseitigen Dienstprogrammen sowie dem Skyblocker-Mod.",
+    "features": [
+      "Modloader: Fabric",
+      "Leicht",
+      "Mehrspieler"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "Von der Community betriebener Pixelmon- und Cobblemon-Server mit regelmäßigen Events.",
+    "description": "Von der Community betriebener Pixelmon- und Cobblemon-Server mit regelmäßigen Events. Verbinden Sie sich unter play.smashmc.co (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.smashmc.co",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Cobblemon, Pixelmon, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Moderner Open-Source-PvP-Client mit einer sauberen, von Materialien inspirierten Benutzeroberfläche und hohen FPS.",
+    "description": "Moderner Open-Source-PvP-Client mit einer sauberen, von Materialien inspirierten Benutzeroberfläche und hohen FPS. Plattformen: Windows, macOS, Linux.",
+    "features": [
+      "Plattformen: Windows, macOS, Linux",
+      "Highlights: Open Source, PvP, FPS-Boost, moderne Benutzeroberfläche",
+      "Offizielle Website: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "solas-shader": {
+    "tagline": "Ein modernes Fantasy-Shader-Paket mit farbiger Beleuchtung und atemberaubender Grafik",
+    "description": "Ein modernes Fantasy-Shader-Paket mit farbiger Beleuchtung und atemberaubender Grafik. Verfügbar auf Modrinth für Iris, Optifine, MC 1.12–26.3.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.12–26.3",
+      "Schlagworte: Farbbeleuchtung, Fantasy, Pbr, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "Spark ist ein Leistungsprofiler für Minecraft-Clients, -Server und -Proxys.",
+    "description": "Spark ist ein Leistungsprofiler für Minecraft-Clients, -Server und -Proxys. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Schlagworte: Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "Ein Shader-Paket, das erstellt wurde, um den Stil des eingestellten Super Duper Graphics Pack und anderer beliebter Minecraft-Titel zu vermitteln.",
+    "description": "Ein Shader-Paket, das erstellt wurde, um den Stil des eingestellten Super Duper Graphics Pack und anderer beliebter Minecraft-Titel zu vermitteln. Verfügbar auf Modrinth für Iris, Optifine, MC 1.13–26.4.",
+    "features": [
+      "Unterstützt: Iris, Optifine, MC 1.13–26.4",
+      "Schlagworte: Niedrig, Pbr, Vanilleartig, Iris, Optifine",
+      "Offizielle Modrinth-Seite: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "Spanischer, nicht lizenzierter Server mit Survival, Skyblock und Prison.",
+    "description": "Spanischer, nicht lizenzierter Server mit Survival, Skyblock und Prison. Verbinden Sie sich unter mc.supercraft.es (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: mc.supercraft.es",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, Gefängnis"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "Tschechisch-slowakisches, nicht lizenziertes Netzwerk mit BedWars, Minispielen und Survival.",
+    "description": "Tschechisch-slowakisches, nicht lizenziertes Netzwerk mit BedWars, Minispielen und Survival. Verbinden Sie sich unter play.survival-games.cz (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.survival-games.cz",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Minispiele, Survival, BedWars, Tschechisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Ein leichtes Modpack, mit dem Sie mithilfe von Simple Voice Chat auf Lunar Client direkt in die Welt mit Freunden eintauchen können.",
+    "description": "Ein leichtes Modpack, mit dem Sie mithilfe von Simple Voice Chat auf Lunar Client direkt in die Welt mit Freunden eintauchen können.",
+    "features": [
+      "Modloader: Fabric",
+      "Leicht",
+      "Mehrspieler",
+      "Optimierung"
+    ],
+    "screenshotCaptions": [
+      "SVC für Lunar Client",
+      "Voice-Chat im Spiel"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "Beliebter polnischer, nicht lizenzierter Server mit Survival, BoxPvP und Skyblock.",
+    "description": "Beliebter polnischer, nicht lizenzierter Server mit Survival, BoxPvP und Skyblock. Verbinden Sie sich unter tabmc.pl (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: tabmc.pl",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, BoxPvP, Skyblock, Polnisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "ein Horror-Mod-Pack, das gruselig ist",
+    "description": "ein Horror-Mod-Pack, das gruselig ist",
+    "features": [
+      "Modloader: Forge",
+      "Abenteuer",
+      "Anspruchsvoll",
+      "Optimierung"
+    ],
+    "screenshotCaptions": [
+      "Höhlenmensch",
+      "Herobrine",
+      "Der Mann aus dem autistischen Bruder des Nebels"
+    ]
+  },
+  "theseed": {
+    "tagline": "Großer Survival SMP- und Towny-Server mit Crossplay und freundlicher Community.",
+    "description": "Großer Survival SMP- und Towny-Server mit Crossplay und freundlicher Community. Verbinden Sie sich unter play.theseedmc.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.theseedmc.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Survival, SMP, Towny, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "Durchsuchen Sie Minecraft-Mods und Texture-Packs nach Version",
+    "description": "topmclist ist eine unabhängige Website zum Entdecken von Minecraft-Mods und Texture-Packs. Spieler können nach Projekttyp und Minecraft-Version suchen, die Ersteller-Credits und Kompatibilitätsinformationen überprüfen und den Download-Links auf den Projektseiten folgen. PackTok fügt einen wischbaren Feed mit kurzen Vorschauen im Spiel hinzu, einschließlich Vorher-Nachher-Vergleichen für viele Texturpakete.",
+    "features": [
+      "Durchsuchen Sie Minecraft-Mods und Texture-Packs nach Version",
+      "Vorschauen im Spiel und Vorher-Nachher-Vergleiche",
+      "Projektseiten mit Ersteller-Credits, Kompatibilität und Download-Links"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "Benutzerdefiniertes Minispielnetzwerk mit maßgeschneiderten Ressourcenpaketen und Wettbewerbsmodi.",
+    "description": "Benutzerdefiniertes Minispielnetzwerk mit maßgeschneiderten Ressourcenpaketen und Wettbewerbsmodi. Stellen Sie eine Verbindung unter tubnet.gg her (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: tubnet.gg",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Minispiele, Crystal Rush, PvP, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "Gemütlicher, lizenzierter Survival-SMP-Server mit Landansprüchen, Spielerökonomie und null Griefing",
+    "description": "Tulip Survival bietet ein entspanntes, sorgenfreies Survival-SMP-Erlebnis mit Landanspruch, Spielershops, individuellem Angeln und einer einladenden Community.",
+    "features": [
+      "Trauerfreies, gemütliches Survival-SMP",
+      "Landansprüche und spielergesteuerte Wirtschaft",
+      "Maßgeschneiderte Angel- und Gemeinschaftsveranstaltungen"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "Deutsche Minispiele und BedWars-Netzwerk zur Unterstützung nicht lizenzierter Spieler.",
+    "description": "Deutsche Minispiele und BedWars-Netzwerk zur Unterstützung nicht lizenzierter Spieler. Verbinden Sie sich über twerion.net (Java Edition 1.7.2–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: twerion.net",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: BedWars, Minispiele, PvP, Deutsch"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "Riesiges, nicht lizenziertes Minispielnetzwerk mit BedWars, SkyWars, EggWars und ArenaPvP",
+    "description": "UniversoCraft ist eines der größten Crack-freundlichen Minecraft-Netzwerke weltweit und bietet Tausende gleichzeitiger Spieler in BedWars, SkyWars, Survival und ArenaPvP.",
+    "features": [
+      "Tausende von täglichen Online-Spielern",
+      "Offline-/nicht-lizenziert",
+      "Riesiger Katalog an Minispielen und PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "Open-Source-Plugin, mit dem neuere Minecraft-Clientversionen Ihrem Server beitreten können",
+    "description": "ViaVersion ist das standardmäßige Open-Source-Protokoll-Plugin mit mehreren Versionen für Paper, Purpur, Spigot, Velocity und Fabric, das es neueren Minecraft-Clients ermöglicht, eine Verbindung herzustellen, ohne den Server sofort zu aktualisieren.",
+    "features": [
+      "Support vom ersten Tag an für neuere Minecraft-Versionen",
+      "Funktioniert auf Papier, Purpur, Velocity, BungeeCord und Stoff",
+      "Open Source unter GPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "Minecraft Java Edition auf Android",
+    "description": "VMcraft ist ein Minecraft: Java Edition-Launcher für Android. Laden Sie Spielversionen herunter, installieren Sie Mods und Modpacks, melden Sie sich bei Microsoft an oder spielen Sie offline und passen Sie die Touch-Steuerung an. Verfügbar im RuStore und unter vmcraft.mineholde.pro. Unabhängiges Projekt, nicht mit Mojang oder Microsoft verbunden.",
+    "features": [
+      "Minecraft Java Edition auf Android",
+      "Mods und Modpacks",
+      "Microsoft- und Offline-Konten",
+      "Benutzerdefinierte Touch-Steuerung",
+      "RuStore-Verteilung"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "Netzwerk zum Thema Weltraum mit Skyblock, Prison, OneBlock und Pixelmon.",
+    "description": "Netzwerk zum Thema Weltraum mit Skyblock, Prison, OneBlock und Pixelmon. Stellen Sie eine Verbindung unter mc.vortexnetwork.net her (Java Edition 1.8–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: mc.vortexnetwork.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Skyblock, Prison, Pixelmon, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "Sechs verstellbare Strukturen mit 3D-Ausschnitt",
+    "description": "Planen Sie einen Minecraft-Build Schicht für Schicht. Beginnen Sie mit einem Turm, einer Brücke oder einer Kuppel, passen Sie deren Abmessungen an und wechseln Sie dann von der 3D-Ansicht zu einem horizontalen Schnitt, um einzelne Blöcke zu platzieren oder zu löschen. Überprüfen Sie die Materialanzahl, bevor Sie von Hand bauen, oder exportieren Sie einen Sponge v3-Schaltplan für die Java Edition. Dieses kostenlose Browser-Tool ist Teil unserer BlockForge-Spielesammlung.",
+    "features": [
+      "Sechs verstellbare Strukturen mit 3D-Ausschnitt",
+      "Bearbeitbare Blockschichten und Materialanzahlen",
+      "Sponge v3-Schaltpläne, CSV und bearbeitbare Projektdateien"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "Gemütliches PvE-Überlebensnetzwerk mit benutzerdefinierten Gegenständen, Jobs und mehreren Realms.",
+    "description": "Gemütliches PvE-Überlebensnetzwerk mit benutzerdefinierten Gegenständen, Jobs und mehreren Realms. Verbinden Sie sich unter play.vulengate.com (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.vulengate.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Überleben, SMP, benutzerdefinierte Gegenstände, PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "Teleportiere dich von Wegstein zu Wegstein oder fertige magische Schriftrollen zum Warp an.",
+    "description": "Teleportiere dich von Wegstein zu Wegstein oder fertige magische Schriftrollen zum Warp an. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.16.5–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Schlagworte: Abenteuer, Magie, Transport, Stoff, Schmiede",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "Klassischer OP-Gefängnisserver mit benutzerdefinierten Minen, Banden und Prestige-Rängen.",
+    "description": "Klassischer OP-Gefängnisserver mit benutzerdefinierten Minen, Banden und Prestige-Rängen. Verbinden Sie sich unter play.wildprison.net (Java Edition 1.7.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.wildprison.net",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Gefängnis, OP-Gefängnis, Wirtschaft"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "Gemütlicher Vanilla-Plus-SMP-Server mit Wirtschaft, Clans und Landansprüchen.",
+    "description": "Gemütlicher Vanilla-Plus-SMP-Server mit Wirtschaft, Clans und Landansprüchen. Verbinden Sie sich unter play.wildwoodsmp.com (Java Edition 1.12.2–1.21+). Erfordert ein offiziell lizenziertes Minecraft-Konto.",
+    "features": [
+      "Serververbindungs-IP: play.wildwoodsmp.com",
+      "Offizielles Minecraft (Microsoft)-Lizenzkonto erforderlich",
+      "Hauptmodi und Highlights: Überleben, SMP, Wirtschaft, Ansprüche"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-minimap": {
+    "tagline": "Zeigt eine Karte des nahegelegenen Weltgeländes, der Spieler, Mobs und Entitäten in der Ecke Ihres Bildschirms an. Ermöglicht das Erstellen von Wegpunkten, die Ihnen dabei helfen, die von Ihnen markierten Orte zu finden.",
+    "description": "Zeigt eine Karte des nahegelegenen Weltgeländes, der Spieler, Mobs und Entitäten in der Ecke Ihres Bildschirms an. Ermöglicht das Erstellen von Wegpunkten, die Ihnen dabei helfen, die von Ihnen markierten Orte zu finden. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Schlagworte: Abenteuer, Transport, Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "Fügt eine Weltkarte im Vollbildmodus hinzu, die Ihnen zeigt, was Sie in der Welt erkundet haben. Funktioniert hervorragend mit der Minimap von Xaero.",
+    "description": "Fügt eine Weltkarte im Vollbildmodus hinzu, die Ihnen zeigt, was Sie in der Welt erkundet haben. Funktioniert hervorragend mit der Minimap von Xaero. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Schlagworte: Abenteuer, Transport, Utility, Stoff, Forge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "Das Texturpaket für Leute, die Texturpakete hassen.",
+    "description": "Das Texturpaket für Leute, die Texturpakete hassen. Verfügbar auf Modrinth für Minecraft, MC 1.13–1.21.",
+    "features": [
+      "Unterstützt: Minecraft, MC 1.13–1.21",
+      "Schlagworte: 16x, Umgebung, Vanille-ähnlich, Minecraft",
+      "Offizielle Modrinth-Seite: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-acookiegod": {
+    "tagline": "YouTube-Kanal aCookieGod (@aCookieGod)",
+    "description": "Der seltsame Typ mit der tiefen Stimme, offizieller Merch-Store: https://acookiegod.com/ Geschäfts-E-Mail: cookie@night.co E-Mail: acookiegod@gmail.com Schicken Sie mir Ihre Fanpost: PO BOX 446 Edmonton STN MAIN, AB Canada T5J 2K1",
+    "features": [
+      "Offizieller YouTube-Kanal von @aCookieGod",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube-Kanal Kryptozoologie (@Cryptozoology)",
+    "description": "Ich spiele das Blockspiel",
+    "features": [
+      "Offizieller YouTube-Kanal von @Cryptozoology",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube-Kanal ICEWAS (@icewas)",
+    "description": "Es geht dir gut! Ja, das war Eis. Das Minecraft-Team hat Animationen erstellt, um seine Karriere voranzutreiben.",
+    "features": [
+      "Offizieller YouTube-Kanal von @icewas",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "YouTube-Kanal Imi Kin (@ImiKin-n2x)",
+    "description": "ABONNIEREN UND EIN TEIL MEINER FAMILIE WERDEN ❤️ Für Unternehmen: paal7592@gmail.com",
+    "features": [
+      "Offizieller YouTube-Kanal von @ImiKin-n2x",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "YouTube-Kanal LockDownLife (@LockDownLife)",
+    "description": "Schwarz-weißer Würfel ohne Ausdruck, der Hardcore Minecraft spielt!  Wenn Sie daran interessiert sind, ein LockDownLife-Video zu sponsern, wenden Sie sich bitte an die untenstehende E-Mail!   SponsorLockDownLife@gmail.com",
+    "features": [
+      "Offizieller YouTube-Kanal von @LockDownLife",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "YouTube-Kanal MrBeast Gaming (@MrBeastGaming)",
+    "description": "Jeden Samstag um 12:00 Uhr Eastern Time ein neues MrBeast- oder MrBeast Gaming-Video!  MrBeast Gaming – ABONNIEREN ODER SONST",
+    "features": [
+      "Offizieller YouTube-Kanal von @MrBeastGaming",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "YouTube-Kanal Knoxy (@PlayzKnoxy)",
+    "description": "👇 Spielen Sie Knoxys NEUES SPIEL👇 👊 Hallo! Mein Name ist Knoxy! 🤝 Ich bin begeistert von Minecraft und seiner Welt voller endloser Möglichkeiten für Spaß und Unterhaltung. Ich wollte schon immer einen eigenen Kanal haben, auf dem ich meine Erfahrungen in Form von Inhalten mit meinen Freunden teilen kann. 🚀 Ich werde täglich Videos veröffentlichen und hoffe, dass sie der gesamten Knoxy-Community Freude bereiten, die ich mit allen erstellen möchte, die meine Videos genießen und sich mit ihnen beschäftigen. ❤️ Ich hoffe, dass Ihnen meine Inhalte gefallen und Sie gerne Teil der #knoxygang werden. Seien Sie sicher!",
+    "features": [
+      "Offizieller @PlayzKnoxy YouTube-Kanal",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "YouTube-Kanal ProBoiz 95 (@ProBoiz95)",
+    "description": "HALLO PROGANG!🔥 ZIELE ERREICHT~ 🎉Kanal erstellt – 18. April 2020 👍🏻100 Subs – Abgeschlossen – 16. Juli 2020 👑10.000 Subs – Abgeschlossen – 21. September 2020 💎100.000 Subs – Abgeschlossen – 4. Jan 2021 🏆500.000 Abonnenten – Abgeschlossen – 10. Juli 2021 🎯1 Mio. Abonnenten – Abgeschlossen – 15. November 2021 🔱4 Mio. Abonnenten – Abgeschlossen – 4. November 2023 🚀5 Mio. Abonnenten – Abgeschlossen – 18. Juni 2024 ☁️6 Mio. Abonnenten – Abgeschlossen – 1. Januar 2025 🌍7 Millionen Abonnenten – Abgeschlossen – 21. Juni 2025 🌑8 Millionen Abonnenten – Abgeschlossen – 1. Februar 2026 ☀️9 Millionen Abonnenten – Abgeschlossen – 17. August 2026 🌌10 Millionen Abonnenten – ???  9 Millionen ProGang!!! 🎂 Danke für deine LIEBE 💗 Wir sind zu 90 % da... Machen Sie sich bereit... Geschäftsanfragen - proboizofficial@gmail.com",
+    "features": [
+      "Offizieller YouTube-Kanal von @ProBoiz95",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "YouTube-Kanal PurpleByte Studio (@PurpleByteCreations)",
+    "description": "Wir sind ein Team, das auf die Entwicklung von Produkten für die Minecraft Bedrock Edition spezialisiert ist.",
+    "features": [
+      "Offizieller YouTube-Kanal von @PurpleByteCreations",
+      "Minecraft- und Gaming-Inhalte"
+    ],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "Spanischer, nicht lizenzierter Server mit Survival, Skyblock und Minispielen.",
+    "description": "Spanischer, nicht lizenzierter Server mit Survival, Skyblock und Minispielen. Verbinden Sie sich unter play.zonecraft.es (Java Edition 1.8–1.21+). Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Konten.",
+    "features": [
+      "Serververbindungs-IP: play.zonecraft.es",
+      "Unterstützt nicht lizenzierte/Offline-Modus-Minecraft-Clients",
+      "Hauptmodi und Highlights: Survival, Skyblock, BedWars, Spanisch"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "Ein Zoom-Mod mit unendlicher Anpassbarkeit.",
+    "description": "Ein Zoom-Mod mit unendlicher Anpassbarkeit. Verfügbar auf Modrinth für Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1.",
+    "features": [
+      "Unterstützt: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
+      "Schlagworte: Utility, Stoff, Neoforge",
+      "Offizielle Modrinth-Seite: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  }
+}

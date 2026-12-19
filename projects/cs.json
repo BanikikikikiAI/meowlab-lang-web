@@ -1,0 +1,2870 @@
+{
+  "2b2t": {
+    "tagline": "Nejstarší anarchický server v historii Minecraftu s nulovými pravidly",
+    "description": "2b2t je legendární anarchy server běžící nepřetržitě od prosince 2010 bez resetování map. Hráči na více než 50 terabajtech terénu zažijí syrové přežití s ​​naprostou svobodou a bez pravidel hry.",
+    "features": [
+      "Trvalý neklidný svět od roku 2010",
+      "Žádná pravidla a nulová umírněnost",
+      "Světová velikost souboru přes 50 TB",
+      "Legendární historie vznikající komunity"
+    ],
+    "screenshotCaptions": [
+      "Ruiny 2b2t Spawnu",
+      "Nether Highway System"
+    ]
+  },
+  "3d-default": {
+    "tagline": "Lehký balíček zdrojů poskytuje hlavně 3D modely s vanilkovým vzhledem",
+    "description": "Lehký balíček zdrojů poskytuje hlavně 3D modely s vanilkovým vzhledem dostupné na Modrinth pro Minecraft, MC 1.14–26.4.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.14–26.4",
+      "Štítky: Bloky, Modely, Vanilka, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "Vykreslete vrstvu pokožky hráče ve 3D!",
+    "description": "Vykreslete vrstvu pokožky hráče ve 3D! Dostupné na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Štítky: Dobrodružství, Dekorace, Látka, Kovárna",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "Klasický vanilla anarchy server bez fronty a bez resetování map.",
+    "description": "Klasický vanilla anarchy server bez fronty a bez resetování map. Připojte se na 5b5t.org (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: 5b5t.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Anarchy, Vanilla, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "Velký anarchistický server bez pravidel podporující jak nelicencované hráče, tak crossplay.",
+    "description": "Velký anarchistický server bez pravidel podporující jak nelicencované hráče, tak crossplay. Připojte se na 6b6t.org (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: 6b6t.org",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Anarchy, Crossplay, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "Dlouhotrvající licencovaný server vanilla anarchy bez pravidel a bez fronty vstupů",
+    "description": "9b9t, který funguje od roku 2016, je prvotřídní anarchií bez pravidel k 2b2t s permanentním světem a okamžitým vstupem bez front.",
+    "features": [
+      "Čistá anarchie bez pravidel od roku 2016",
+      "Žádné dlouhé vstupní fronty",
+      "Bohatá historie základen a skupin"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "Non-P2W komunitní síť s 15+ režimy včetně Survival, Creative a Minigames.",
+    "description": "Non-P2W komunitní síť s 15+ režimy včetně Survival, Creative a Minigames. Připojte se na mc.advancius.net (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mc.advancius.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Přežití, Skyblock, Creative, Minihry"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2: Populární modul pro automatizaci a ukládání dat",
+    "description": "AE2: Populární modul pro automatizaci a ukládání Dostupné na Modrinth pro Fabric, Forge, Neoforge, MC 1.18–26.3.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Štítky: Skladování, Technologie, Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "realistický / středověký / progresivní modpack pro Fabric 1.21.1",
+    "description": "realistický / středověký / progresivní modpack pro Fabric 1.21.1",
+    "features": [
+      "Modloader: Fabric",
+      "Dobrodružství",
+      "Náročné",
+      "Bojovat"
+    ],
+    "screenshotCaptions": [
+      "Pozadí hlavní nabídky",
+      "Krásná krajina",
+      "Startovací sada"
+    ]
+  },
+  "akumamc": {
+    "tagline": "Rychlý server OP Prison, Skyblock a OneBlock s vlastními kouzly.",
+    "description": "Rychlý server OP Prison, Skyblock a OneBlock s vlastními kouzly. Připojte se na play.akumamc.net (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.akumamc.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Vězení, Skyblock, OneBlock, OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "32x balíček zdrojů s šíleným důrazem na detaily",
+    "description": "32x balíček zdrojů s šílenou pozorností k detailům K dispozici na Modrinth pro Minecraft, MC 1.15–26.3.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.15–26.3",
+      "Štítky: 32x, Prostředí, Modely, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Moderní open-source editor světa 3D Minecraft pro Java a Bedrock Edition",
+    "description": "Amulet Map Editor je duchovní nástupce MCEdit s otevřeným zdrojovým kódem, který podporuje moderní světy Minecraft Java a Bedrock, umožňuje 3D úpravy, ořezávání chunků, schématické přenosy a konverzi Java ↔ Bedrock.",
+    "features": [
+      "Podporuje moderní světy Java a Bedrock Edition",
+      "Světová konverze, ořezávání chunků a schématický import/export",
+      "Multiplatformní open-source 3D editor"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Jeden z největších polských nelicencovaných serverů s Anarchy, BoxPvP a SMP.",
+    "description": "Jeden z největších polských nelicencovaných serverů s Anarchy, BoxPvP a SMP. Připojte se na anarchia.gg (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: anarchia.gg",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Anarchy, BoxPvP, Survival, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Moderní licencovaná síť s Lifesteal SMP, SkyBlock a BoxPvP",
+    "description": "AppleMC spojuje oblíbené moderní režimy Minecraft včetně Lifesteal SMP, SkyBlock a BoxPvP s plynulým výkonem a aktivními událostmi.",
+    "features": [
+      "Active Lifesteal SMP",
+      "SkyBlock & BoxPvP arény",
+      "Frequent seasonal updates"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "Food/hunger-related HUD improvements",
+    "description": "Vylepšení HUD související s jídlem/hladem Dostupné na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Tags: Food, Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "Modpack pro server ArdaCraft, projekt Lord of the Rings, který znovu vytváří J.R.R. Tolkien's Middle-earth in Minecraft",
+    "description": "Modpack pro server ArdaCraft, projekt Lord of the Rings, který znovu vytváří J.R.R. Tolkien's Middle-earth in Minecraft.",
+    "features": [
+      "Modloader: Fabric",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": [
+      "Edoras",
+      "Argonath",
+      "Jeskyně v Morii"
+    ]
+  },
+  "atm9": {
+    "tagline": "Vlajková loď kuchyňských dřezů CurseForge modpack s více než 400 mody, rozsáhlými úkoly a vlastní koncovkou ATM Star & Gregstar",
+    "description": "All the Mods 9 (ATM9) je jeden z nejpopulárnějších vlajkových modpacků na CurseForge (s více než 13 miliony stažení) vytvořený pro Minecraft 1.20.1 ATMTeamem. Sdružuje více než 400 pečlivě připravených technických, magických, průzkumných, automatizačních a stavebních modů spolu s vlastními konfiguračními skripty pro stabilitu.  ATM9 obsahuje rozsáhlou knihu úkolů s průvodcem a skutečnou vlastní koncovou hru: hráči postupují desítkami hlubokých technologických a magických stromů, aby vytvořili ikonickou hvězdu ATM, nebo přijali ultimátní inženýrskou výzvu Gregstar.",
+    "features": [
+      "Více než 400 upravených modů s vlastními recepturami a laděním výkonu pro 1.20.1",
+      "Komplexní questbook krok za krokem, který povede začátečníky i veterány",
+      "Skutečná vlastní koncová hra: vytvořte hvězdu bankomatu a přijměte výzvu Gregstar",
+      "Otevřete úložiště konfigurace a aktivní nástroj pro sledování problémů na GitHubu"
+    ],
+    "screenshotCaptions": [
+      "Oficiální banner a svět modpacku All the Mods 9 (ATM9).",
+      "Celá komunita Mods 9 a banner serveru pro více hráčů"
+    ]
+  },
+  "autcraft": {
+    "tagline": "Inkluzivní komunitní server vhodný pro rodiny s přežitím, kreativitou a událostmi.",
+    "description": "Inkluzivní komunitní server vhodný pro rodiny s přežitím, kreativitou a událostmi. Připojte se na mc.autcraft.com (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mc.autcraft.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Vhodné pro rodinu, Přežití, Kreativní, Komunita"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "All-in-one nástroj pro úpravu Minecraft Worlds.",
+    "description": "All-in-one nástroj pro úpravu Minecraft Worlds. K dispozici na Modrinth for Fabric, MC 1.20–26.4.",
+    "features": [
+      "Podporováno: Fabric, MC 1.20–26.4",
+      "Štítky: Management, Utility, Fabric",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Nejlepší zážitek ze zákulisí pro Minecraft",
+    "description": "Nejlepší zážitek ze zákulisí pro Minecraft",
+    "features": [
+      "Modloader: Fabric",
+      "Dobrodružství",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": [
+      "Úroveň 0",
+      "Úroveň 1",
+      "Úroveň 2"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "Jeden z nejpopulárnějších PvP klientů s více než 100 vestavěnými mody, optimalizací FPS a profily připravenými na Hypixel.",
+    "description": "Jeden z nejpopulárnějších PvP klientů s více než 100 vestavěnými mody, optimalizací FPS a profily připravenými na Hypixel. Platformy: Windows, MacOS, Linux.",
+    "features": [
+      "Platformy: Windows, MacOS, Linux",
+      "Přednosti: PvP, FPS Boost, Minihry, Kosmetika",
+      "Oficiální webová stránka: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "Minecraft ve stylu trailerů",
+    "description": "Minecraft ve stylu upoutávek K dispozici na Modrinth pro Minecraft, MC 1.10–1.9.4.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.10–1.9.4",
+      "Štítky: 16x, zjednodušující, jako vanilka, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "Český nelicencovaný server s Survival, OneBlock, Skyblock a economy.",
+    "description": "Český nelicencovaný server s Survival, OneBlock, Skyblock a economy. Připojte se na play.basicland.cz (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.basicland.cz",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, Skyblock, OneBlock, čeština"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "Lehký klient Minecraft s přizpůsobitelnými moduly HUD, čítači CPS/FPS a plynulým výkonem.",
+    "description": "Lehký klient Minecraft s přizpůsobitelnými moduly HUD, čítači CPS/FPS a plynulým výkonem. Platformy: Windows, MacOS, Linux.",
+    "features": [
+      "Platformy: Windows, MacOS, Linux",
+      "Přednosti: PvP, HUD, FPS Boost, Kosmetika",
+      "Oficiální webová stránka: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "Populární německý server CityBuild zaměřený na budování a obchodování.",
+    "description": "Populární německý server CityBuild zaměřený na budování a obchodování. Připojte se na bausucht.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: bausucht.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: CityBuild, Economy, German, Building"
+    ],
+    "screenshotCaptions": []
+  },
+  "bbsmc": {
+    "tagline": "Čínský open-source portál zdrojů Minecraft postavený jako fork Modrinth",
+    "description": "BBSMC (bbsmc.net) je populární open-source portál zdrojů Minecraft a komunita (fork of Modrinth) obsahující mody, modpacky, mapy, shadery, balíčky zdrojů, serverové pluginy a klientské nástroje.",
+    "features": [
+      "Open-source fork Modrinth (kód na GitHubu)",
+      "Adresář Minecraft modů, modpacků a klientů",
+      "Shadery, balíčky textur, mapy a serverové pluginy",
+      "Aktivní komunita hráčů a tvůrců"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "Vyhrazený cvičný server BedWars pro přemostění, spojování a cvičení MLG.",
+    "description": "Vyhrazený cvičný server BedWars pro přemostění, spojování a cvičení MLG. Připojte se na bedwarspractice.club (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: bedwarspractice.club",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: BedWars, Practice, Bridging, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "Vylepšuje modely luceren a řetězů pomocí vylepšeného 3D vzhledu pro pohlcující zážitek.",
+    "description": "Vylepšuje modely luceren a řetězů pomocí vylepšeného 3D vzhledu pro pohlcující zážitek. K dispozici na Modrinth pro Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.19–26.4",
+      "Tagy: 16x, Tweaks, Vanilla-like, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "Přidává více než 50 jedinečných biomů pro vylepšení vašeho světa o nové stromy, květiny a další!",
+    "description": "Přidává více než 50 jedinečných biomů pro vylepšení vašeho světa o nové stromy, květiny a další! Dostupné na Modrinth pro Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Štítky: Dobrodružství, Dekorace, Worldgen, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "Dobře fungující shaderpack ve fantasy stylu s důrazem na variace a přizpůsobení scén.",
+    "description": "Dobře fungující shaderpack ve fantasy stylu s důrazem na variace a přizpůsobení scén. Dostupné na Modrinth pro Iris, Optifine, MC 1.17–26.4.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.17–26.4",
+      "Tagy: Atmosféra, Fantasy, Střední, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "Označte mody, které si chcete ponechat.",
+    "description": "Na kterou verzi Minecraft Java můžete přejít, aniž byste shodili své oblíbené mody? Vložte svůj seznam projektů Modrinth, vyberte nakladač a označte mody, které si chcete ponechat. Porovnejte až šest herních verzí a zjistěte, kterým modům chybí vydání pro každou z nich. Před upgradem instance Fabric můžete například společně zkontrolovat Iris a Sodium. Nástroj kontroluje publikovaná vydání a deklarované přímé závislosti. Nemůže zaručit, že se modpack spustí.",
+    "features": [
+      "Označte mody, které si chcete ponechat.",
+      "Porovnejte vydání Modrinth až v šesti verzích hry na stejném nakladači.",
+      "Zkontrolujte deklarované přímé závislosti."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "Populární nelicencovaná síť miniher PvP s BedWars, SkyWars a Duely",
+    "description": "BlocksMC se zaměřuje na rychlé PvP minihry včetně BedWars, SkyWars, EggWars, Gravity a Duels s nízkým evropským pingem a bez nutnosti licence.",
+    "features": [
+      "Cracked / offline účet kompatibilní",
+      "BedWars, SkyWars, EggWars & Duely",
+      "Nízký evropský ping"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "Uvolněná SMP na přežití s tématem květů s ekonomickými a půdními nároky.",
+    "description": "Uvolněná SMP na přežití s tématem květů s ekonomickými a půdními nároky. Připojte se na play.blossomcraft.org (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.blossomcraft.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Přežití, SMP, Ekonomický, Útulný"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "Umožňuje vykreslování větší vzdálenosti, než je vzdálenost zobrazení serveru",
+    "description": "Umožňuje vykreslovací vzdálenosti větší, než je vzdálenost zobrazení serveru Dostupné na Modrinth for Fabric, MC 1.16.2–26.4.",
+    "features": [
+      "Podporované: Fabric, MC 1.16.2–26.4",
+      "Štítky: Látka",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "Mod optimalizovaný a přeložený do PT-BR, vytvořený pro spuštění Cobblemonu na mobilu s Pojavem.",
+    "description": "Mod optimalizovaný a přeložený do PT-BR, vytvořený pro spuštění Cobblemonu na mobilu s Pojavem.",
+    "features": [
+      "Modloader: Fabric",
+      "Dobrodružství"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil Spawn"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "Shaderpack pro Minecraft: Java Edition. Je světlý, barevný a výrazný.",
+    "description": "Shaderpack pro Minecraft: Java Edition. Je světlý, barevný a výrazný. Dostupné na Modrinth pro Iris, Optifine, MC 1.10–26.3.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.10–26.3",
+      "Tagy: Bloom, Cartoon, Low, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "Profesionální kreativní server pro stavitele s WorldEdit, VoxelSniper a goBrush.",
+    "description": "Profesionální kreativní server pro stavitele s WorldEdit, VoxelSniper a goBrush. Připojte se na mc.buildersrefuge.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mc.buildersrefuge.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zvýraznění: Creative, Building, WorldEdit, Plots"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "Globální projekt spolupráce obnovující planetu Zemi 1:1 v Minecraftu.",
+    "description": "Globální projekt spolupráce obnovující planetu Zemi 1:1 v Minecraftu. Připojte se na buildtheearth.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: buildtheearth.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Kreativní, Budování, Země 1:1, Komunita"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "Útulná síť nabízející Survival, Earth, Skyblock, Creative a události.",
+    "description": "Útulná síť nabízející Survival, Earth, Skyblock, Creative a události. Připojte se na play.bumblecraft.net (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.bumblecraft.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Survival, Skyblock, Creative, Earth"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "Friendly Survival SMP s úlohami, vlastními předměty a crossplay.",
+    "description": "Friendly Survival SMP s úlohami, vlastními předměty a crossplay. Připojte se na play.catcraft.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.catcraft.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Přežití, SMP, Práce, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "Server geopolitických národů s mapou Země, loděmi Movecraft a válčením.",
+    "description": "Server geopolitických národů s mapou Země, loděmi Movecraft a válčením. Připojte se na play.ccnetmc.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.ccnetmc.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Země, Město, Movecraft, Národy"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "Předgeneruje kousky, rychle a efektivně",
+    "description": "Předgeneruje bloky, rychle a efektivně Dostupné na Modrinth pro Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4.",
+    "features": [
+      "Podporované: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
+      "Štítky: Optimalizace, Utility, Worldgen, Bukkit, Fabric",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Vytvořil účet Microsoft, LittleSkin a офлайн-профілі",
+    "description": "CLegendary Launcher je moderní, rychlý a modulární multiplatformní spouštěč Minecraft postavený s Avalonia UI pro Windows, Linux a macOS.  Klíčové vlastnosti: • Plná podpora nakladačů Vanilla, Fabric, Forge, NeoForge a Quilt. • Vestavěný správce modů a balíčků s podporou CurseForge a místního archivu. • Hrajte s přáteli (P2P) prostřednictvím e4mc tunelů pro vanilla i modpacky bez přesměrování portů. • Historické verze BetaCraftu (Pre-Classic, Classic, Indev, Infdev, Alpha, Beta) s izolovanými adresáři a automatickou detekcí Java. • Systém více účtů: Microsoft OAuth, LittleSkin a offline profily. • Automatizované zálohy světa, diagnostika protokolů o haváriích s umělou inteligencí, aktivní adresář serveru a Discord Rich Presence.",
+    "features": [
+      "Vytvořil účet Microsoft, LittleSkin a офлайн-профілі",
+      "Підтримуванні лоудери Forge, Fabric, Quilt, NeoForge, OptiFine a další.",
+      "Моди та збірки інтеграція з Modrinth і CurseForge, пошук модів та створення власних збір",
+      "P2P-мультиплеєр можливість грати з друзями",
+      "Підтримка історичних версій Minecraft",
+      "Резервне копіювання світів Minecraft",
+      "Аналіз ігрових помилок за допомогою ШІ"
+    ],
+    "screenshotCaptions": [
+      "Головне вікно лаунчера,",
+      "Завантажувальне вікно лаунчера"
+    ]
+  },
+  "cloth-config": {
+    "tagline": "Knihovna konfiguračních obrazovek používaná stovkami Minecraft modů",
+    "description": "Cloth Config API je široce používaná klientská konfigurační knihovna pro Minecraft mody na Fabric, Forge a NeoForge, která poskytuje čisté obrazovky nastavení ve hře.",
+    "features": [
+      "Čisté uživatelské rozhraní konfigurace ve hře pro stovky modů",
+      "Podporuje Fabric, Forge a NeoForge",
+      "Open-source pod LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "cm-client": {
+    "tagline": "Populární evropský 1.8.8 PvP klient vyladěný pro maximální FPS na počítačích nižší třídy.",
+    "description": "Populární evropský 1.8.8 PvP klient vyladěný pro maximální FPS na počítačích nižší třídy. Platformy: Windows, Linux, macOS.",
+    "features": [
+      "Platformy: Windows, Linux, macOS",
+      "Přednosti: PvP, FPS Boost, 1.8.8, Low-End PC",
+      "Oficiální webová stránka: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "Moderní server Cobblemon s turnaji, vlastními šéfy a ekonomikou.",
+    "description": "Moderní server Cobblemon s turnaji, vlastními šéfy a ekonomikou. Připojte se na play.cobblemon.gg (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.cobblemon.gg",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Cobblemon, Modded, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "Populární server Cobblemon obsahující ostrovy, turnaje a vlastní oblasti.",
+    "description": "Populární server Cobblemon obsahující ostrovy, turnaje a vlastní oblasti. Připojte se na play.cobblemonislands.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.cobblemonislands.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Cobblemon, Modded, Survival, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "Konkurenční cvičný server 1.8 PvP s nízkou latencí a hodnocenými frontami.",
+    "description": "Konkurenční cvičný server 1.8 PvP s nízkou latencí a hodnocenými frontami. Připojte se na coldpvp.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: coldpvp.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: PvP, praxe, souboje, 1,8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "Zachování prvků Minecraftu s výjimečnou kvalitou, detaily a výkonem.",
+    "description": "Zachování prvků Minecraftu s výjimečnou kvalitou, detaily a výkonem. Dostupné na Modrinth pro Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.10–26.4",
+      "Tagy: Barevné osvětlení, Vanilka, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "Transformace vizuálů Minecraftu s výjimečnou kvalitou, detaily a výkonem.",
+    "description": "Transformace vizuálů Minecraftu s výjimečnou kvalitou, detaily a výkonem. Dostupné na Modrinth pro Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.10–26.4",
+      "Tagy: Barevné osvětlení, Fantasy, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Ultimate Minecraft síť obsahující Pixelmon, Skyblock a Survival",
+    "description": "Complex Gaming obsahuje rozsáhlou síť zahrnující masivní servery Pixelmon s tělocvičnami, vlastními Skyblock, Prison, frakcemi a vylepšenými světy přežití.",
+    "features": [
+      "Premier Pixelmon serverová síť",
+      "Vlastní Skyblock a postup ve vězení",
+      "Frakce s aktivním nájezdem",
+      "Denní odměny a společenské akce"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon Battle Arena",
+      "Vlastní ostrov Skyblock"
+    ]
+  },
+  "constantiam": {
+    "tagline": "Klasický licencovaný semi-vanilla anarchy server běžící od roku 2016 s nulovými resety map",
+    "description": "Constantiam je respektovaný evropský anarchický server na moderní verzi 1.21+ (Folia) s permanentním světem, výhodami s nulovou platbou za výhru a minimálním rušením.",
+    "features": [
+      "Stálý svět od roku 2016",
+      "Nulová platba za výhru",
+      "Moderní výkon 1.21+ Folia"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "Mod Minecraft, který umožňuje efektivně propojené textury",
+    "description": "Mod Minecraft, který umožňuje efektivně propojené textury Dostupné na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Štítky: dekorace, užitek, látka, kovárna",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "Největší italský nelicencovaný server obsahující BedWars, Practice a Survival.",
+    "description": "Největší italský nelicencovaný server obsahující BedWars, Practice a Survival. Připojte se na play.coralmc.it (Java Edition 1.7–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.coralmc.it",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: BedWars, Practice, Survival, Italian"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Specializovaný PvP klient vytvořený pro frakce, Skyblock a Prison s vlastními widgety HUD a zvýšením FPS.",
+    "description": "Specializovaný PvP klient vytvořený pro frakce, Skyblock a Prison s vlastními widgety HUD a zvýšením FPS. Platformy: Windows, macOS.",
+    "features": [
+      "Platformy: Windows, macOS",
+      "Přednosti: PvP, frakce, Skyblock, vězení",
+      "Oficiální webová stránka: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "Hardcore Prison server obsahující gangy, vlastní kouzla a PvP doly.",
+    "description": "Hardcore Prison server obsahující gangy, vlastní kouzla a PvP doly. Připojte se na cosmicprisons.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: cosmicprisons.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Vězení, PvP, Gangy, Ekonomika"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "Konkurenční server Skyblock s vlastními ostrovy, bossy a PvP.",
+    "description": "Konkurenční server Skyblock s vlastními ostrovy, bossy a PvP. Připojte se na cosmicsky.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: cosmicsky.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Skyblock, PvP, Islands, Custom"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "Vlastní síť serverů Skyblock, Prison, Lifesteal a OneBlock.",
+    "description": "Vlastní síť serverů Skyblock, Prison, Lifesteal a OneBlock. Připojte se na play.cosmosmc.org (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.cosmosmc.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Skyblock, Prison, Lifesteal, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "Colorful Survival SMP s vlastními předměty, mazlíčky a ekonomikou hráče.",
+    "description": "Colorful Survival SMP s vlastními předměty, mazlíčky a ekonomikou hráče. Připojte se na play.craftadia.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.craftadia.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Přežití, SMP, Custom Items, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "Známá polská nelicencovaná síť: FreeBuild, Skyblock, Survival Extreme.",
+    "description": "Známá polská nelicencovaná síť: FreeBuild, Skyblock, Survival Extreme. Připojte se na crafted.pl (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: crafted.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, Skyblock, FreeBuild, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "Jeden z největších polských nelicencovaných serverů s Survival, BedWars a Skyblock.",
+    "description": "Jeden z největších polských nelicencovaných serverů s Survival, BedWars a Skyblock. Připojte se na craftmc.pl (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: craftmc.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, Skyblock, BedWars, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "Polská nelicencovaná síť s BedWars, Survival, Skyblock a minihrami.",
+    "description": "Polská nelicencovaná síť s BedWars, Survival, Skyblock a minihrami. Připojte se na craftplay.pl (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: craftplay.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: BedWars, Survival, Skyblock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Nelicencovaný server zaměřený na Towny, Survival a Skyblock.",
+    "description": "Nelicencovaný server zaměřený na Towny, Survival a Skyblock. Připojte se na play.craftyourtown.com (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.craftyourtown.com",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: Survival, Towny, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "Estetická technologie, která posiluje hráče",
+    "description": "Estetická technologie, která zmocňuje přehrávač dostupný na Modrinth for Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Podporované: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Štítky: Dekorace, Technologie, Utility, Forge, Neoforge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Jednoduchý, optimalizovaný balíček Vanilla+ se speciální výjimkou Create (a jeho doplňků). Nyní s Create: Aeronautics!",
+    "description": "Jednoduchý, optimalizovaný balíček Vanilla+ se speciální výjimkou Create (a jeho doplňků). Nyní s Create: Aeronautics!",
+    "features": [
+      "Modloader: Forge, Neoforge",
+      "Lehký",
+      "Multiplayer",
+      "Technologie"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "Velký kreativní server s obrovskými pozemky, stavebními nástroji a hraním rolí.",
+    "description": "Velký kreativní server s obrovskými pozemky, stavebními nástroji a hraním rolí. Připojte se na play.creativefun.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.creativefun.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Kreativní, Ploty, Roleplay, Building"
+    ],
+    "screenshotCaptions": []
+  },
+  "cubecraft": {
+    "tagline": "Jedna z celosvětově nejoblíbenějších sítí miniher pro Java & Bedrock, domov EggWars, SkyWars a Lucky Islands.",
+    "description": "CubeCraft Games je jedna z největších světových sítí serverů Minecraft a oficiální partner Minecraft Bedrock. CubeCraft, známý vymýšlením EggWars, nabízí vysoce kvalitní SkyWars, Lucky Islands, Tower Defence a parkourové výzvy s nízkou latencí.",
+    "features": [
+      "Původní tvůrci EggWars",
+      "Crossplay Java a Bedrock",
+      "Rozmanitý výběr miniher a vlastních map"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "Největší úložiště Minecraft modů, modpacků, shaderů a balíčků zdrojů",
+    "description": "CurseForge je jednou z nejpopulárnějších platforem pro objevování a stahování Minecraft modů, modpacků, světů, zdrojových balíčků a shaderů napříč Forge, NeoForge, Fabric a Quilt.",
+    "features": [
+      "Rozsáhlá knihovna modů a modpacků",
+      "Podpora pro Forge, NeoForge, Fabric a Quilt",
+      "Mapy, balíčky textur, shadery a datové balíčky",
+      "Integrace desktopové aplikace a spouštěče třetích stran"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Slavná německá síť miniher s Mario Party, BedWars a Skyblock.",
+    "description": "Slavná německá síť miniher s Mario Party, BedWars a Skyblock. Připojte se na cytooxien.de (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: cytooxien.de",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Minihry, Mario Party, Skyblock, Němčina"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "Masivně zvyšte vzdálenost renderu bez poškození výkonu.",
+    "description": "Masivně zvyšte vzdálenost renderu bez poškození výkonu. Dostupné na Modrinth pro Fabric, Forge, Neoforge, MC 1.12.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Tagy: Optimalizace, Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "STABILNÍ, 100% PRACOVNÍ modpack pro kompatibilitu se vzdálenými horizonty a Iris Shadery.",
+    "description": "STABILNÍ, 100% PRACOVNÍ modpack pro kompatibilitu se vzdálenými horizonty a Iris Shadery.",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Optimalizace",
+      "Technologie"
+    ],
+    "screenshotCaptions": [
+      "128 chunk render vzdálenost, doplňkové shadery",
+      "WWEE + DH + Iris",
+      "Pokusil jsem se načíst vzdálenost vykreslení 1024 kusů, NEFUNGOVALO"
+    ]
+  },
+  "donutsmp": {
+    "tagline": "Přední hardcore Lifesteal SMP server s intenzivním PvP a nájezdy",
+    "description": "DonutSMP je celosvětově nejpopulárnější hardcore SMP server s mechanikou Lifesteal, kde ukradnete maximum srdcí při zabitích. Budujte základny, veďte klanové války a přežijte PvP s vysokými sázkami.",
+    "features": [
+      "Lifesteal mechanika kradení srdce",
+      "Přepadávání základen a klanové války",
+      "Bezproblémová Java & Bedrock crossplay",
+      "Aktivní komunita tvůrců obsahu"
+    ],
+    "screenshotCaptions": [
+      "DonutSMP PvP Arena",
+      "Vlastní spawn oblast"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Dramatic Skys je doplněk, díky kterému bude nebe ve vaší hře HD s realistickými mraky a osvětlením. Tento balíček funguje s jakýmkoli jiným balíčkem zdrojů, stačí ho jednoduše přidat přes jakýkoli jiný balíček na obrazovce výběru!",
+    "description": "Dramatic Skys je doplněk, díky kterému bude nebe ve vaší hře HD s realistickými mraky a osvětlením. Tento balíček funguje s jakýmkoli jiným balíčkem zdrojů, stačí ho jednoduše přidat přes jakýkoli jiný balíček na obrazovce výběru! K dispozici na Modrinth pro Minecraft, MC 1.10–26.4-snapshot-9.",
+    "features": [
+      "Podporované: Minecraft, MC 1.10–26.4-snapshot-9",
+      "Štítky: Prostředí, Realistické, Vychytávky, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "Geopolitický server Towny Minecraft na zmenšené mapě Země",
+    "description": "EarthMC je jeden z největších geopolitických serverů Minecraft zasazený do realistické mapy Země, kde hráči nacházeli města a národy, obchodovali se zlatou ekonomikou a utvářeli globální diplomacii.",
+    "features": [
+      "Zmenšená mapa Země v Minecraft Java Edition",
+      "Městské národy, diplomacie a zlatá ekonomika",
+      "Živá interaktivní mapa světa"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "Legendární ekonomický server pro přežití s městy a hráčskými trhy od roku 2011.",
+    "description": "Legendární ekonomický server pro přežití s městy a hráčskými trhy od roku 2011. Připojte se na play.ecocitycraft.com (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.ecocitycraft.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Economy, Survival, Skyblock, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "Výkonný, mod-přátelský, FOSS klientský výkonnostní mod pro NeoForge",
+    "description": "Výkonný, modifikovatelný, FOSS klientský výkonnostní mod pro NeoForge K dispozici na Modrinth pro Fabric, Forge, Neoforge, MC 1.16.5–24w14potato.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, MC 1.16.5–24w14potato",
+      "Štítky: Optimalizace, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "Funkční a přístupný prohlížeč položek a receptů",
+    "description": "Funkční a přístupný prohlížeč předmětů a receptů K dispozici na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Štítky: Knihovna, Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "entityculling": {
+    "tagline": "Async path-tracing pro přeskočení vykreslování skrytých bloků/entit pro vyšší FPS",
+    "description": "Entity Culling používá asynchronní sledování cesty na samostatném vláknu CPU k přeskočení entit vykreslovacích bloků a mobů, které jsou skryty za zdmi mimo pohled hráče.",
+    "features": [
+      "Asynchronní viditelnost odškrtává hlavní vlákno vykreslování",
+      "Výrazné zvýšení FPS poblíž hustých základen a farem",
+      "Dostupné pro Fabric, Forge, NeoForge a Quilt"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "Mod sociálního klienta pro bezplatné hostování světů s přáteli, zasílání zpráv ve hře a nástroje pro snímky obrazovky.",
+    "description": "Mod sociálního klienta pro bezplatné hostování světů s přáteli, zasílání zpráv ve hře a nástroje pro snímky obrazovky. Platformy: Windows, macOS, Linux, Fabric, Forge, NeoForge.",
+    "features": [
+      "Platformy: Windows, macOS, Linux, Fabric, Forge, NeoForge",
+      "Nejdůležitější: Multiplayer, Přátelé, Kosmetika, Snímky obrazovky",
+      "Oficiální webová stránka: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Vícerežimová nelicencovaná síť se Skyblock, BedWars, Prison a Survival.",
+    "description": "Vícerežimová nelicencovaná síť se Skyblock, BedWars, Prison a Survival. Připojte se na play.extremecraft.net (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.extremecraft.net",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Skyblock, Survival, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "Lehké a modulární API poskytující společné háčky a opatření pro vzájemnou kompatibilitu využívaná mody používajícími Fabric toolchain.",
+    "description": "Lehké a modulární API poskytující společné háčky a opatření pro vzájemnou kompatibilitu využívaná mody používajícími Fabric toolchain. K dispozici na Modrinth pro Fabric, MC 1.14–26w14a.",
+    "features": [
+      "Podporované: Fabric, MC 1.14–26w14a",
+      "Štítky: Knihovna, Látka",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "Krásná grafika, rychlý výkon a známé funkce v jednoduchém balení. Wilderness Bound beta!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "Оптимізація",
+      "Легкість",
+      "Простота"
+    ]
+  },
+  "fadecloud": {
+    "tagline": "Živá síť s OP Prison, Skyblock, Gens a OneBlock.",
+    "description": "Živá síť s OP Prison, Skyblock, Gens a OneBlock. Připojte se na play.fadecloud.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.fadecloud.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Prison, Skyblock, OneBlock, Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "Originální Minecraft textura s dvojnásobným rozlišením a dvojnásobnou zábavou!",
+    "description": "Originální Minecraft textura s dvojnásobným rozlišením a dvojnásobnou zábavou! K dispozici na Modrinth pro Minecraft, MC 1.10–b1.7.3.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.10–b1.7.3",
+      "Tagy: 32x, jako vanilka, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Populární nelicencovaný server obsahující Skyblock, BedWars, SkyWars a Duely.",
+    "description": "Populární nelicencovaný server obsahující Skyblock, BedWars, SkyWars a Duely. Připojte se na mc.fakepixel.fun (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: mc.fakepixel.fun",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: Skyblock, BedWars, Minihry"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "Inteligentní",
+    "description": "Jsem ukrajinský streamer a youtuber na minecraftu, který na streamech dělá všelijaké skvělé věci a většina streamů je úplná kravina. Takže si myslím, že to některým divákům chybí a vy jste povinni přidat můj kanál do katalogu :)",
+    "features": [
+      "Inteligentní",
+      "Fox",
+      "v pohodě",
+      "Odstraní minecraft"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "farmers-delight": {
+    "tagline": "Útulná expanze do zemědělství a vaření!",
+    "description": "Útulná expanze do zemědělství a vaření! Dostupné na Modrinth pro Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Podporované: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Štítky: Dekorace, Vybavení, Jídlo, Kovárna, Neoforge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "Umožňuje trávě a souvisejícím blokům používat horní texturu po stranách. Funguje s jinými balíčky zdrojů!",
+    "description": "Umožňuje trávě a souvisejícím blokům používat horní texturu po stranách. Funguje s jinými balíčky zdrojů! K dispozici na Modrinth pro Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.19–26.4",
+      "Štítky: Dekorace, Modely, Vychytávky, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "Italská nelicencovaná síť miniher s BedWars, SkyWars a Survival.",
+    "description": "Italská nelicencovaná síť miniher s BedWars, SkyWars a Survival. Připojte se na mc.feargames.it (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: mc.feargames.it",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Minihry, BedWars, SkyWars, Italian"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "Populární klient Minecraft kombinující vestavěné PvP/FPS mody, vlastní podporu Fabric/Forge modů a bezplatný světový hosting.",
+    "description": "Populární klient Minecraft kombinující vestavěné PvP/FPS mody, vlastní podporu Fabric/Forge modů a bezplatný světový hosting. Platformy: Windows, macOS, Linux, Fabric, Forge.",
+    "features": [
+      "Platformy: Windows, macOS, Linux, Fabric, Forge",
+      "Přednosti: PvP, FPS Boost, Mods, Voice Chat, Hosting",
+      "Oficiální stránky: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "ferritecore": {
+    "tagline": "Optimalizace využití paměti (RAM) pro klienty a servery Minecraft",
+    "description": "FerriteCore výrazně snižuje využití paměti v klientech a serverech Minecraft optimalizací úložiště blockstate, mezipaměti modelu a interní datové struktury.",
+    "features": [
+      "Snižuje využití RAM ve velkých modpackech",
+      "Funguje na klientovi i serveru",
+      "Open-source pod licencí MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "Brazilský nelicencovaný server pro BedWars, SkyWars a PvP.",
+    "description": "Brazilský nelicencovaný server pro BedWars, SkyWars a PvP. Připojte se na flamemc.com.br (Java Edition 1.7+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: flamemc.com.br",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: BedWars, PvP, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "Простий",
+    "description": "Jednoduchý a velmi lehký launcher; nabízí integraci prostřednictvím obchodu Microsoft Store a je schopen se přizpůsobit systému Windows.",
+    "features": [
+      "Простий",
+      "Перевірений через microsoft store",
+      "Має сучасний стиль як у Windows 11"
+    ],
+    "screenshotCaptions": [
+      "Обкладинка лаунчера"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "Udělejte ze své hry jako z trailerů! Dynamické animované entity pro osvěžení vašeho Minecraftu.",
+    "description": "Udělejte ze své hry jako z trailerů! Dynamické animované entity pro osvěžení vašeho Minecraftu. K dispozici na Modrinth pro Minecraft, MC 1.13.2–26.4.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.13.2–26.4",
+      "Tagy: Entity, Tweaky, Vanilka, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "Udělat Minecraft tak animovaný a co nejčerstvější a přitom zůstat plně založený na klientovi (podobně jako Actions & Stuff pa",
+    "description": "Udělat Minecraft tak animovaný a co nejčerstvější a přitom zůstat plně založený na klientovi (podobně jako balíček Actions & Stuff Pack)",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Dobrodružství",
+      "Lehký",
+      "Optimalizace"
+    ],
+    "screenshotCaptions": [
+      "Svěží a hladká",
+      "Svěží a hladká",
+      "Zářící ozdoby"
+    ]
+  },
+  "gamster": {
+    "tagline": "Evropská nelicencovaná síť nabízející BedWars, SkyPvP, Survival a SkyBlock",
+    "description": "Gamster je dlouhodobá evropská síť Minecraft podporující offline účty s BedWars, SkyPvP, Survival a SkyBlock.",
+    "features": [
+      "Není vyžadována žádná licence",
+      "BedWars, SkyPvP, Survival & SkyBlock",
+      "Stabilní evropské společenství"
+    ],
+    "screenshotCaptions": []
+  },
+  "gdlauncher": {
+    "tagline": "Vestavěný adresář modů a sestavení CurseForge a Modrinth",
+    "description": "GDLauncher je specializovaný spouštěč třetí strany pro Minecraft: Java Edition, navržený tak, aby co nejvíce usnadnil instalaci, konfiguraci a spouštění modů a sestavení. Hlavním cílem programu je zjednodušit správu modifikovaného Minecraftu pro běžné hráče a stavitele. Launcher zcela přebírá technickou rutinu: vyhledání potřebných knihoven, instalace zavaděčů modů, výběr kompatibilní verze Java a izolace souborů různých herních profilů. Projekt funguje výhradně s licencovanými účty Microsoft.",
+    "features": [
+      "Vestavěný adresář modů a sestavení CurseForge a Modrinth",
+      "Podpora pro nakladače Forge, Fabric, NeoForge a Quilt",
+      "Automatické stažení a konfigurace požadované verze Java",
+      "Izolované profily (instance) pro každé sestavení bez konfliktů souborů",
+      "Režim Potato PC pro optimalizaci práce na slabých počítačích",
+      "Vestavěný správce serveru s konzolí v reálném čase",
+      "Rychle sdílejte sestavení s přáteli pomocí speciálních kódů",
+      "Flexibilní nastavení vyhrazené paměti RAM a argumentů JVM"
+    ],
+    "screenshotCaptions": [
+      "Hlavní okno spouštěče",
+      "Nabídka výběru modpacku",
+      "Nabídka volby režimu"
+    ]
+  },
+  "geysermc": {
+    "tagline": "Open-source most umožňující hráčům Minecraft Bedrock Edition připojit se k Java serverům",
+    "description": "GeyserMC je překladač protokolů s otevřeným zdrojovým kódem, který umožňuje hráčům Minecraft: Bedrock Edition na mobilních zařízeních, konzolích a Windows připojit se a hrát na serverech Minecraft: Java Edition.",
+    "features": [
+      "Bezproblémové crossplay mezi Bedrock a Java Edition",
+      "Běží jako plugin Paper/Purpur/Velocity nebo samostatný proxy",
+      "Open-source pod licencí MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Rychlý, moderní ukrajinský open-source Minecraft launcher (MIT) s podporou Modrinth & CurseForge.",
+    "description": "GileaLauncher od TensaCraft je rychlý, moderní open-source (MIT) spouštěč Minecraftu pro Windows, Linux a macOS s podporou modpacků a modů Modrinth a CurseForge, Forge, NeoForge, Fabric a Quilt plus účty Microsoft a offline.",
+    "features": [
+      "Rychlé moderní uživatelské rozhraní pro Windows, Linux a macOS",
+      "Modpacky a mody Modrinth a CurseForge",
+      "Podpora Forge, NeoForge, Fabric a Quilt",
+      "Microsoft a offline účty (licence MIT)"
+    ],
+    "screenshotCaptions": [
+      "Hlavní rozhraní GileaLauncher"
+    ]
+  },
+  "gladmc": {
+    "tagline": "Populární brazilský nelicencovaný server s Factions, RankUP a Survival.",
+    "description": "Populární brazilský nelicencovaný server s Factions, RankUP a Survival. Připojte se na jogar.gladmc.com (Java Edition 1.8+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: jogar.gladmc.com",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Frakce, RankUP, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "gommehd": {
+    "tagline": "Největší německy mluvící síť Minecraftu s konkurenčními BedWars",
+    "description": "GommeHD.net je přední evropská konkurenční síť serverů Minecraft, která se proslavila zaváděním evropských BedWars metas, TTT, CityBuild a vzrušujících herních režimů PvP.",
+    "features": [
+      "Konkurenční evropské BedWars",
+      "Režimy TTT a EnderGames",
+      "Živá ekonomika CityBuild",
+      "Nízká latence v celé Evropě"
+    ],
+    "screenshotCaptions": [
+      "Hlavní rozbočovač GommeHD",
+      "Zápas BedWars"
+    ]
+  },
+  "griefergames": {
+    "tagline": "Největší německá síť CityBuild s masivní hráčskou ekonomikou a pozemky.",
+    "description": "Největší německá síť CityBuild s masivní hráčskou ekonomikou a pozemky. Připojte se na griefergames.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: griefergames.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: CityBuild, Economy, German, Trading"
+    ],
+    "screenshotCaptions": []
+  },
+  "grubielauncher": {
+    "tagline": "Ukrajinský open-source spouštěč Minecraftu s Modrinth, CurseForge, analýzou pádů a hraním společně.",
+    "description": "GrubieLauncher je moderní open-source (GPL-3.0) spouštěč Minecraftu pro Windows, macOS a Linux s mody/modpacky CurseForge a Modrinth, Forge, NeoForge, Fabric, Quilt, analýzou pádů, přáteli, hlasovým chatem a společným hraním.",
+    "features": [
+      "CurseForge & Modrinth mody a modpacky",
+      "Forge, NeoForge, Fabric, Quilt a starší nakladače",
+      "Analýza pádů, přátelé, hlasový chat a společné hraní",
+      "Multiplatformní: Windows, MacOS, Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "Populární asijská nelicencovaná síť s BedWars, Skyblock a Survival.",
+    "description": "Populární asijská nelicencovaná síť s BedWars, Skyblock a Survival. Připojte se na heromc.net (Java Edition 1.8+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: heromc.net",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: BedWars, Skyblock, Survival, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "Legendární lehký multiplatformní spouštěč JavaFX s více než 10letou historií a otevřenými repozitáři na GitHubu, CNB a Gitee",
+    "description": "Ahoj Minecraftu! Launcher (HMCL) je jedním z nejuznávanějších a nejspolehlivějších open-source spouštěčů Minecraftu (licencovaný pod GPLv3), vytvořený čínským vývojářem huanghongxun a komunitou HMCL-dev. V aktivním vývoji od roku 2013 s oficiálními zdrojovými repozitáři hostovanými na GitHubu, CNB (cnb.cool) a Gitee běží HMCL prakticky na každém desktopovém operačním systému a architektuře CPU (Windows, Linux, macOS, včetně x86_64, ARM64, RISC-V a LoongArch).  HMCL, postavený na JavaFX spíše než na těžkém vestavěném webovém prohlížeči, se dodává jako kompaktní samostatný spustitelný soubor, který se spouští rychle a využívá minimální systémovou paměť. Poskytuje automatickou instalaci pro Vanilla, Forge, NeoForge, Fabric, Quilt, LiteLoader a OptiFine a nativně importuje a exportuje modpacky CurseForge, Modrinth, MultiMC a MCBBS.",
+    "features": [
+      "Open source repozitáře hostované současně na GitHubu, CNB a Gitee",
+      "Ultralehký samostatný spustitelný JavaFX s minimálními nároky na RAM",
+      "Široká podpora platforem: Windows, Linux, macOS (x86_64, ARM64, RISC-V, LoongArch)",
+      "Podpora importu a exportu modpacků CurseForge, Modrinth, MultiMC a MCBBS"
+    ],
+    "screenshotCaptions": [
+      "Ahoj Minecraftu! Hlavní obrazovka spouštěče (HMCL).",
+      "Automatický instalátor pro verze her, Forge, Fabric, Quilt a OptiFine",
+      "Nastavení přizpůsobení, barevná schémata a vzhled spouštěče"
+    ]
+  },
+  "homestead": {
+    "tagline": "Vítejte v Homestead, ručně vytvořeném světě plném úkolů, do kterých se můžete pustit, pulzující krajiny a nekonečných budov.",
+    "description": "Vítejte v Homestead, ručně vytvořeném světě, který překypuje výpravami, do kterých se můžete pustit, pulzující krajinou a nekonečnými stavebními možnostmi. Usaďte se, prozkoumejte a vytvořte si útulný život, o kterém jste vždy snili!",
+    "features": [
+      "Modloader: Fabric",
+      "Dobrodružství",
+      "Multiplayer",
+      "Úkoly"
+    ],
+    "screenshotCaptions": [
+      "Obrazovka hlavní nabídky",
+      "Hlavní nabídka (noční režim)",
+      "Žádná obrazovka FTB"
+    ]
+  },
+  "hoplite": {
+    "tagline": "Akční licencovaný server Battle Royale a Civilizations s legendárními zbraněmi",
+    "description": "Hoplite je moderní licencovaný PvP server, který obsahuje zápasy Battle Royale pro 100 hráčů s vlastními legendárními zbraněmi, mýtickým craftingem a událostmi Civilizations.",
+    "features": [
+      "Battle Royale pro 100 hráčů s vlastní výbavou",
+      "Moderní bojová mechanika 1.20+",
+      "Časté události civilizací"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "Seznam oblíbených modů šitých na míru pro vylepšení vašeho herního zážitku na Hoplite prostřednictvím Lunar Client, včetně her",
+    "description": "Seznam oblíbených modů šitých na míru pro vylepšení vašeho herního zážitku na Hoplite prostřednictvím Lunar Client, včetně blízkého hlasového chatu ve hře.",
+    "features": [
+      "Modloader: Fabric",
+      "Bojovat",
+      "Multiplayer",
+      "Optimalizace"
+    ],
+    "screenshotCaptions": [
+      "Server Hoplite",
+      "Hlasový chat ve hře",
+      "Vlastní legendární zbraně"
+    ]
+  },
+  "hycraft": {
+    "tagline": "Španělský nelicencovaný server s BedWars, Skyblock, Practice a Survival.",
+    "description": "Španělský nelicencovaný server s BedWars, Skyblock, Practice a Survival. Připojte se na play.hycraft.us (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.hycraft.us",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: BedWars, Skyblock, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "Latinskoamerický nelicencovaný server s BedWars, Duely a SkyWars.",
+    "description": "Latinskoamerický nelicencovaný server s BedWars, Duely a SkyWars. Připojte se na hylex.net (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: hylex.net",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: BedWars, SkyWars, Duely"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "Mezinárodní nelicencovaná síť pro BedWars, SkyWars a praxi PvP.",
+    "description": "Mezinárodní nelicencovaná síť pro BedWars, SkyWars a praxi PvP. Připojte se na play.hylexmc.net (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.hylexmc.net",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: BedWars, Practice, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "Populární francouzský server s vlastními Skyblock, OneBlock a Survival.",
+    "description": "Populární francouzský server s vlastními Skyblock, OneBlock a Survival. Připojte se na play.hyping.fr (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.hyping.fr",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zvýraznění: Skyblock, Survival, French, Custom"
+    ],
+    "screenshotCaptions": []
+  },
+  "hypixel": {
+    "tagline": "Největší světová minihra Minecraft a serverová síť SkyBlock",
+    "description": "Hypixel Network je rekordní síť serverů Minecraft obsahující ikonické herní režimy jako BedWars, SkyWars, Hypixel SkyBlock, Murder Mystery a desítky vlastních miniher s masivní globální komunitou.",
+    "features": [
+      "Více než 30 unikátních vlastních miniher",
+      "Deep Hypixel SkyBlock RPG mechanika",
+      "Globální turnajové sezóny",
+      "Aktivní anti-cheat a guildní systém"
+    ],
+    "screenshotCaptions": [
+      "Hlavní lobby Hypixel",
+      "BedWars Arena"
+    ]
+  },
+  "icons-rp": {
+    "tagline": "Představuje ikony v různých aspektech hry",
+    "description": "Představuje ikony v různých aspektech hry Dostupné na Modrinth pro Minecraft, MC 1.17.1–26.3.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.17.1–26.3",
+      "Tagy: Gui, Utility, Vanilla-like, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Zrychlete vykreslování okamžitého režimu v Minecraftu",
+    "description": "Zrychlete vykreslování okamžitého režimu v Minecraftu K dispozici na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Štítky: Optimalizace, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Dlouhodobá síť Minecraftu s frakcemi, Skyblockem, přežitím a vězením.",
+    "description": "Dlouhodobá síť Minecraftu s frakcemi, Skyblockem, přežitím a vězením. Připojte se na play.insanitycraft.net (Java Edition 1.7+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.insanitycraft.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Frakce, Skyblock, Survival, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "Známá síť obsahující KitPvP, Skyblock, Survival a komunitní akce.",
+    "description": "Známá síť obsahující KitPvP, Skyblock, Survival a komunitní akce. Připojte se na invadedlands.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: invadedlands.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: KitPvP, Survival, Skyblock, Události"
+    ],
+    "screenshotCaptions": []
+  },
+  "iris": {
+    "tagline": "Moderní nakladač shader pack pro Minecraft kompatibilní s balíčky Sodium a OptiFine",
+    "description": "Iris Shaders je open-source zavaděč shader pack pro Minecraft: Java Edition navržený pro vysoký výkon a kompatibilitu se stávajícími balíky shaderů OptiFine spolu se Sodium.",
+    "features": [
+      "Vysoký výkon a kompatibilita se sodíkem",
+      "Podporuje stávající balíčky shaderů OptiFine",
+      "Open-source pod LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "Zobrazuje informace o tom, na co se díváte. (Hwyla/Waila vidlice pro Minecraft 1.16+)",
+    "description": "Zobrazuje informace o tom, na co se díváte. (Hwyla/Waila vidlice pro Minecraft 1.16+) K dispozici na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Štítky: Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "Hlavní nelicencovaná evropská síť zahrnující BedWars, SkyWars, Prison a SkyBlock",
+    "description": "JartexNetwork je jedna z největších sítí pro Minecraft, která je vhodná pro cracknutí a nabízí BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival a sezónní frakce.",
+    "features": [
+      "Nevyžaduje se žádná oficiální licence (offline)",
+      "BedWars, SkyWars, praxe PvP a OP vězení",
+      "Časté sezónní resety a události"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "Zobrazit položky a recepty",
+    "description": "Zobrazit položky a recepty dostupné na Modrinth pro Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Štítky: Knihovna, Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "Mapa v reálném čase používaná pro mapování ve hře nebo ve vašem prohlížeči při průzkumu.",
+    "description": "Mapa v reálném čase používaná pro mapování ve hře nebo ve vašem prohlížeči při průzkumu. Dostupné na Modrinth pro Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
+      "Štítky: Dobrodružství, Užitek, Tkanina, Kovárna",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "Vysoce kvalitní realistický, ale také trochu stylizovaný shaderpack.",
+    "description": "Vysoce kvalitní realistický, ale také trochu stylizovaný shaderpack. Dostupné na Modrinth pro Iris, Optifine, MC 1.16–1.21.4.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.16–1.21.4",
+      "Tagy: Atmosféra, Barevné osvětlení, Pbr, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "Populární polský nelicencovaný server s BoxPvP, Survival a Anarchy.",
+    "description": "Populární polský nelicencovaný server s BoxPvP, Survival a Anarchy. Připojte se na kokscraft.pl (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: kokscraft.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, BoxPvP, Anarchy, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "Populární PvP a utilitní Minecraft klient s vestavěnými doplňky a zvýšením výkonu",
+    "description": "LabyMod je známý německý klient pro Minecraft Java Edition kombinující optimalizaci FPS, widgety PvP HUD, obchod s doplňky ve hře, hlasový chat, systém přátel a hluboké přizpůsobení rozhraní.",
+    "features": [
+      "Vestavěný správce doplňků a přizpůsobitelné widgety HUD",
+      "Optimalizace výkonu a vylepšení FPS",
+      "Integrovaný hlasový chat, seznam přátel a funkce serveru",
+      "Podporuje moderní a klasické verze Minecraft Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "Přidává dynamická světla do Minecraftu jako nejkompletnější a optimalizovaný dynamický mod osvětlení.",
+    "description": "Přidává dynamická světla do Minecraftu jako nejkompletnější a nejoptimalizovanější mod dynamického osvětlení. Dostupné na Modrinth pro Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Štítky: Dobrodružství, Dekorace, Užitek, Látka, Neoforge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "Ponořte se do dobrodružství s naším balíčkem modů! Prozkoumejte Terralith, žasněte nad strukturami YUNG's, MES a MVS; obejmout ikonické",
+    "description": "Ponořte se do dobrodružství s naším balíčkem modů! Prozkoumejte Terralith, žasněte nad strukturami YUNG's, MES a MVS; osvojte si ikonický mod pro vytváření a doplňky, dokonalé výkonové mody, pusťte se do strhující linie úkolů a další!",
+    "features": [
+      "Modloader: Fabric",
+      "Dobrodružství",
+      "Optimalizace",
+      "Úkoly"
+    ],
+    "screenshotCaptions": [
+      "Město Počátků",
+      "Starověký chrám",
+      "Redstone Plateau"
+    ]
+  },
+  "legacy-launcher": {
+    "tagline": "Proprietární odpalovací zařízení Minecraft (dříve TL Legacy, Rusko) – označeno jako NEBEZPEČNÉ",
+    "description": "Legacy Launcher (dříve známý jako TL Legacy) je uzavřený proprietární spouštěč Minecraftu ruského původu. I když podporuje vanilla a modifikované verze (Forge, Fabric, NeoForge, OptiFine) a správu účtů, NENÍ svobodný/open-source software a je označen jako NEBEZPEČNÝ kvůli zdokumentovaným bezpečnostním rizikům.",
+    "features": [
+      "Podporuje vanilla Minecraft, Forge, Fabric, NeoForge a OptiFine",
+      "Správa účtů pro profily Microsoft, Ely.by a offline",
+      "Uzavřený proprietární software (původ: Rusko)",
+      "Označeno jako NEBEZPEČNÉ – viz video důkaz na kartě projektu"
+    ],
+    "screenshotCaptions": []
+  },
+  "lemoncloud": {
+    "tagline": "Klasická vícerežimová síť s funkcemi Skyblock, OP Prison, Survival a Creative.",
+    "description": "Klasická vícerežimová síť s funkcemi Skyblock, OP Prison, Survival a Creative. Připojte se na play.lemoncloud.org (Java Edition 1.20–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.lemoncloud.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Skyblock, Prison, Survival, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "Velká španělská nelicencovaná síť obsahující BedWars, SkyWars a Survival.",
+    "description": "Velká španělská nelicencovaná síť obsahující BedWars, SkyWars a Survival. Připojte se na librecraft.com (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: librecraft.com",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: BedWars, SkyWars, Survival, Spanish"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "Schématický mod na straně klienta s dalšími funkcemi pro práci v kreativním režimu",
+    "description": "Schématický mod na straně klienta s dalšími funkcemi pro kreativní práci v režimu Dostupné na Modrinth pro Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
+      "Štítky: Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "Režim optimalizace herní logiky bez kompromisů, užitečný pro hry pro jednoho hráče i pro servery pro více hráčů.",
+    "description": "Režim optimalizace herní logiky bez kompromisů, užitečný pro hry pro jednoho hráče i pro servery pro více hráčů. Dostupné na Modrinth pro Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Štítky: Optimalizace, Fabric, Neoforge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "Jedinečné dobývání území, města, PvP arény a svět řízený lore.",
+    "description": "Jedinečné dobývání území, města, PvP arény a svět řízený lore. Připojte se na play.lokamc.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.lokamc.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: PvP, Města, Dobývání, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Populární komunitní server s Mega Survival, Skyblock a událostmi.",
+    "description": "Populární komunitní server s Mega Survival, Skyblock a událostmi. Připojte se na play.loverfella.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.loverfella.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Přežití, Skyblock, MegaSurvival, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "Nízká palba na obrazovce! Vanilka Friendly",
+    "description": "Nízká palba na obrazovce! Vanilla Friendly K dispozici na Modrinth pro Minecraft, MC 1.10–26.3-snapshot-9.",
+    "features": [
+      "Podporované: Minecraft, MC 1.10–26.3-snapshot-9",
+      "Tagy: 16x, Tweaky, Utility, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "Velký asijský nelicencovaný server pro Survival, Skyblock a minihry.",
+    "description": "Velký asijský nelicencovaný server pro Survival, Skyblock a minihry. Připojte se na luckyvn.com (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: luckyvn.com",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Skyblock, Survival, BedWars, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "Populární all-in-one Minecraft klient pro PvP a survival s více než 65 vestavěnými mody a vylepšenými snímky",
+    "description": "Lunar Client je široce používaný proprietární all-in-one Minecraft klient vyvinutý společností Moonsworth, LLC (USA). Díky instalaci jediným kliknutím napříč Windows, macOS a Linux podporuje všechny hlavní verze Minecraftu od klasických PvP vydání (1.7, 1.8.9) až ​​po nejnovější moderní aktualizace.  Dodává se s více než 65 vestavěnými, přizpůsobitelnými mody (včetně Keystrokes, Armor Status, ReplayMod, Waypoints, Crosshair a editorů HUD), které jsou přístupné z jednotného menu ve hře, spolu s nativní podporou načítání Fabric modu a optimalizací snímkové frekvence.",
+    "features": [
+      "Více než 65 vestavěných modů konfigurovatelných přímo z jednotného herního editoru HUD",
+      "Podporuje všechny hlavní verze Minecraftu (1.7, 1.8.9, 1.16–1.21+) v jedné instalaci",
+      "Možnost načíst vlastní Fabric mody do moderních herních verzí",
+      "Samostatný spouštěč pro více platforem pro Windows, macOS a Linux"
+    ],
+    "screenshotCaptions": [
+      "Hlavní okno spouštěče Lunar Client a výběr verze",
+      "Menu herního modu Lunar Client a přizpůsobení HUD",
+      "Vizuální přizpůsobení a kosmetická prezentace v Lunar Client"
+    ]
+  },
+  "makeup-ultra-fast": {
+    "tagline": "MakeUp si klade za cíl poskytnout nejlepší poměr kvalita / výkon a vytvořit shader, který lze přizpůsobit zdrojům kohokoli.",
+    "description": "MakeUp si klade za cíl poskytnout nejlepší poměr kvalita / výkon a vytvořit shader, který lze přizpůsobit zdrojům kohokoli. Dostupné na Modrinth pro Iris, Optifine, MC 1.12.2–26.3.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.12.2–26.3",
+      "Tagy: Brambory, Polorealistické, Stíny, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Premier licencovaná síť známá pro Parkour, Earth SMP, SkyBlock a Prison",
+    "description": "ManaCube je vlajková loď licencovaná Minecraft síť, která je nejlépe známá pro svou masivní komunitní parkour sféru spolu s vyleštěnými režimy Earth, SkyBlock, Prison a Survival.",
+    "features": [
+      "Masivní parkourové království s tisíci mapami",
+      "Earth SMP, SkyBlock, Prison & Survival",
+      "Aktivní komunitní akce"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Síť veteránů Minecraft obsahující vězení, Skyblock, hry o přežití a frakce.",
+    "description": "Síť veteránů Minecraft obsahující vězení, Skyblock, hry o přežití a frakce. Připojte se na mccentral.org (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mccentral.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Minihry, Skyblock, Prison, Frakce"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "Slime chunk mapy pro Minecraft Java a Bedrock",
+    "description": "MC Seed Kit poskytuje bezplatné nástroje založené na prohlížeči pro světy Minecraftu. Jeho Slime Chunk Finder mapuje kousky slizu poblíž pozice hráče pro Java a Bedrock Edition, uvádí nejbližší kusy s jejich hranicemi bloků a vzdáleností a umožňuje hráčům sdílet odkaz na mapu. Java Edition používá světové jádro; Bedrock Edition potřebuje pouze souřadnice X a Z. Výpočty běží lokálně v prohlížeči bez nutnosti instalace nebo účtu. Hráči mohou také zkontrolovat, zda základna leží v kousku slizu a uložit svět lokálně na svém zařízení. MC Seed Kit je nezávislý fanouškovský projekt a není spojen s Mojangem ani Microsoftem.",
+    "features": [
+      "Slime chunk mapy pro Minecraft Java a Bedrock",
+      "Nejbližší kusy slizu s hranicemi bloků a vzdálenostmi",
+      "Odkazy na mapu se semeny a souřadnicemi, které lze sdílet",
+      "výpočty na straně klienta; nevyžaduje instalaci ani účet",
+      "Uložte svět lokálně ve svém prohlížeči"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "Oficiální veřejný server Noxcrew inspirovaný MC Championship",
+    "description": "MCC Island je oficiální serverová adaptace světoznámého turnaje MC Championship od Noxcrew. Hrajte originální hry jako TGTTOS, Battle Box, Hole in the Wall a Parkour Warrior.",
+    "features": [
+      "Oficiální minihry MC Championship",
+      "Vlastní modely a bezproblémové klientské balíčky",
+      "Režimy Parkour Warrior a TGTTOS",
+      "Sezónní hodnocení a kosmetika"
+    ],
+    "screenshotCaptions": [
+      "MCC Island Central Plaza",
+      "Díra ve Wall Aréně"
+    ]
+  },
+  "mchub": {
+    "tagline": "Populární crossplay síť obsahující Skyblock, Prison a Survival.",
+    "description": "Populární crossplay síť obsahující Skyblock, Prison a Survival. Připojte se na play.mchub.com (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.mchub.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Skyblock, Prison, Survival, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "Akční server OP Prison s vlastními krumpáči, gangy a událostmi.",
+    "description": "Akční server OP Prison s vlastními krumpáči, gangy a událostmi. Připojte se na mcprison.com (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mcprison.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Vězení, OP Vězení, PvP, Ekonomika"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Oblíbené cvičné centrum 1.21 PvP pro sady Crystal, Sword, Mace a SMP.",
+    "description": "Oblíbené cvičné centrum 1.21 PvP pro sady Crystal, Sword, Mace a SMP. Připojte se na mcpvp.club (Java Edition 1.21–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mcpvp.club",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: PvP, Crystal PvP, SMP, praxe"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "Převede nahraný obrázek postavy nebo fotografii do standardního Minecraft skinu 64x64.",
+    "description": "MCSkinTools Image to Minecraft Skin je nástroj prohlížeče pro hráče Minecraftu, kteří si spouštějí vlastní vzhled z fotografie nebo reference postavy. Převádí obrázek do standardního vzhledu 64x64 a poskytuje ovládací prvky oříznutí a 3D náhled. Nové účty získají 3 uvítací kredity, přičemž 1 kredit se použije na konverzi. Uvítací kredity umožňují generování a náhled; stažení celého PNG vyžaduje odemknutí za 1,90 $ nebo zakoupený kreditní balíček. Obrázky jsou odesílány do generovací služby. Složité vzory mohou vyžadovat ruční úpravy a export vzhledu 128x128 není podporován.",
+    "features": [
+      "Převede nahraný obrázek postavy nebo fotografii do standardního Minecraft skinu 64x64.",
+      "Nabízí oříznutí a otočný 3D náhled před exportem.",
+      "Nové účty obdrží 3 uvítací kredity; každá konverze využívá 1 kredit.",
+      "Uvítací titulky generování a náhledu. Úplné stažení PNG vyžaduje odemknutí za 1,90 $ za vzhled nebo zakoupené kredity; balíčky aktuálně začínají na 2,99 $ za 10 kreditů.",
+      "Referenční snímky jsou odesílány do služby generování AI; vyhněte se citlivým nebo soukromým obrázkům.",
+      "Neexportuje vzhledy 128x128."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "Nelicencovaný server s vysokou populací obsahující BedWars, Survival, Anarchy a SkyBlock",
+    "description": "MineBerry hostí tisíce hráčů bez nutnosti placeného účtu napříč BedWars, Survival, Anarchy, SkyBlock a Duels.",
+    "features": [
+      "Vysoký denní počet hráčů (3 000+)",
+      "Není vyžadována žádná oficiální licence",
+      "BedWars, Anarchie, Survival & SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Akční síť s Lifestealem, Skyblockem, Frakcemi a vězením.",
+    "description": "Akční síť s Lifestealem, Skyblockem, Frakcemi a vězením. Připojte se na play.minecadia.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.minecadia.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Frakce, Skyblock, Lifesteal, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "Přesné šance na okouzlující stůl pro všechny tři sloty",
+    "description": "Zasláno jménem výrobce: Minecraft Enchantment Calculator je bezplatný prohlížečový nástroj pro hráče vanilla Minecraft Java Edition 26.3 Survival. Než utratíte zkušenosti a lapis, porovnejte přesné pravděpodobnosti kouzla na stole a poté naplánujte levnější kombinování objednávek na čerstvé nebo dříve zpracované vybavení. Stránka dokumentuje pravidla výpočtu a podporovaný rozsah. Není vyžadován žádný účet ani nahrávání. Nezávislé a neoficiální; není přidružen k Mojang nebo Microsoft.",
+    "features": [
+      "Přesné šance na okouzlující stůl pro všechny tři sloty",
+      "Plánování objednávek kovadliny pro čerstvé nebo dříve zpracované vybavení",
+      "Výpočty běží v prohlížeči bez účtu"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "Triangulujte své pevnosti pomocí Eye of Ender, F3+C (od 1.13) a tohoto snadno použitelného webového nástroje.  Otevřete https://ens-gijs.github.io/minecraft-stronghold-locator/ a začněte. Všechna zadaná data si váš prohlížeč zapamatuje pro případ, že se vrátíte. Vaše záznamy se nikdy neposílají na žádný server ani je neukládají.  O autorovi: Moje IGN je _Ross__ Hraji převážně na vanilkových serverech, klidně mě pozdravte, až mě uvidíte.",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "Konkurenční Lifesteal SMP s klany, aukcemi a pravidelnými akcemi.",
+    "description": "Konkurenční Lifesteal SMP s klany, aukcemi a pravidelnými akcemi. Připojte se na play.mineheart.net (Java Edition 1.20–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.mineheart.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Lifesteal, SMP, PvP, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "Český nelicencovaný server obsahující Survival, Skyblock a Prison.",
+    "description": "Český nelicencovaný server obsahující Survival, Skyblock a Prison. Připojte se na mc.minehub.cz (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: mc.minehub.cz",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, Skyblock, Prison, česky"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehut": {
+    "tagline": "Masivní síť serverů a okamžitá bezplatná platforma pro vytváření serverů Minecraft",
+    "description": "Minehut je inovativní platforma spojující tisíce komunitně hostovaných serverů Minecraft s centrálním centrem, což hráčům umožňuje spustit a hrát své vlastní servery během několika minut.",
+    "features": [
+      "Okamžité bezplatné vytvoření serveru",
+      "Tisíce komunitních světů k prozkoumání",
+      "Bezproblémová podpora Java & Bedrock",
+      "Přímá teleportace z hubu na server"
+    ],
+    "screenshotCaptions": [
+      "Centrální lobby Minehut",
+      "Prohlížeč komunitního serveru"
+    ]
+  },
+  "mineland": {
+    "tagline": "Nelicencovaná kreativní síť známá pro vlastní kódování her a minihry Creative+",
+    "description": "Mineland vyniká s Creative+, kde hráči kódují a publikují své vlastní minihry pomocí vizuálních bloků, vedle BedWars a Survival bez nutnosti licence.",
+    "features": [
+      "Creative+ vizuální herní režim",
+      "Kompatibilní offline / bez licence",
+      "BedWars, SkyWars & Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "Velká latinskoamerická nelicencovaná síť: Survival, Skyblock, Prison, BedWars.",
+    "description": "Velká latinskoamerická nelicencovaná síť: Survival, Skyblock, Prison, BedWars. Připojte se na play.minelatino.com (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.minelatino.com",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, Skyblock, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "Mezinárodní nelicencovaný server obsahující BedWars, SkyWars a Survival.",
+    "description": "Mezinárodní nelicencovaný server obsahující BedWars, SkyWars a Survival. Připojte se na play.minelegacy.net (Java Edition 1.8+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.minelegacy.net",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: BedWars, SkyWars, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "Mezinárodní nelicencovaná síť s BedWars, Skyblock, Prison a Survival.",
+    "description": "Mezinárodní nelicencovaná síť s BedWars, Skyblock, Prison a Survival. Připojte se na play.minemalia.com (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.minemalia.com",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Skyblock, Prison, Survival, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "Konkurenční Minecraft PvP trénink a síť duelů s vysokou populací",
+    "description": "Minemen Club je vlajková loď licencovaná Minecraft PvP síť hostující hodnocené duely, box, NoDebuff, BedFight a turnaje s vlastními anticheaty a multiregionálními proxy.",
+    "features": [
+      "Vysoký denní počet hráčů a okamžité fronty",
+      "Režimy cvičení, boxu, BedFight a turnaje",
+      "Multiregionální proxy pro nízkou latenci"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "Server evropských miniher, přežití a komunitních událostí.",
+    "description": "Server evropských miniher, přežití a komunitních událostí. Připojte se na play.mineplay.nl (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.mineplay.nl",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Minihry, Přežití, Holandština, Události"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "Atmosférický SMP server s dungeony, bossy, třídami a ekonomikou.",
+    "description": "Atmosférický SMP server s dungeony, bossy, třídami a ekonomikou. Připojte se na play.mineraze.net (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.mineraze.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Survival, SMP, RPG, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "Klasický polský nelicencovaný server s Survival, Skyblock a Creative.",
+    "description": "Klasický polský nelicencovaný server s Survival, Skyblock a Creative. Připojte se na mineserwer.pl (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: mineserwer.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a přednosti: Survival, Skyblock, Creative, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Multi-režimová síť nabízející Skyblock, Survival, Prison a Creative.",
+    "description": "Multi-režimová síť nabízející Skyblock, Survival, Prison a Creative. Připojte se na hub.minesuperior.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: hub.minesuperior.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Skyblock, Survival, Prison, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "Jedna z nejdéle fungujících sítí anarchie a přežití od roku 2011.",
+    "description": "Jedna z nejdéle fungujících sítí pro anarchii a přežití od roku 2011. Připojte se na play.minetexas.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.minetexas.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Anarchy, Survival, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "Unikátní poloanarchický server s vlastními artefakty a neomezenou hratelností.",
+    "description": "Jedinečný poloanarchický server s vlastními artefakty a neomezenou hratelností. Připojte se na server.minewind.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: server.minewind.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Anarchy, Semi-Anarchy, RPG, Custom Items"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "Extrémně lehký se stíny a odlesky",
+    "description": "Extrémně lehký se stíny a odlesky K dispozici na Modrinth pro Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.10–26.4",
+      "Tagy: Brambora, Odrazy, Stíny, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "Nejstarší parkour, puzzle a bludiště v Minecraftu, běžící od roku 2010.",
+    "description": "Nejstarší parkour, puzzle a bludiště v Minecraftu, běžící od roku 2010. Připojte se na zero.minr.org (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: zero.minr.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zvýraznění: Parkour, Puzzle, Maze, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "All-in-one mod, který zlepšuje výkon, snižuje využití paměti a opravuje mnoho chyb. Kompatibilní se všemi vašimi oblíbenými výkonnostními mody!",
+    "description": "All-in-one mod, který zlepšuje výkon, snižuje využití paměti a opravuje mnoho chyb. Kompatibilní se všemi vašimi oblíbenými výkonnostními mody! Dostupné na Modrinth pro Fabric, Forge, Neoforge, MC 1.16.4–26.1.2.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Tagy: Optimalizace, Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "modmenu": {
+    "tagline": "Přidá čistý seznam modů a obrazovku přístupu ke konfiguraci pro Fabric a Quilt",
+    "description": "Nabídka Mod přidává do Minecraftu na Fabric a Quilt vyhrazenou obrazovku Mods, která vám umožní procházet nainstalované mody, vyhledávat podle názvu a otevírat každou obrazovku konfigurace modu.",
+    "features": [
+      "Prohledávatelný seznam všech nainstalovaných Fabric/Quilt modů",
+      "Přímý přístup k obrazovkám konfigurace modu",
+      "Open-source pod licencí MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Rychlá platforma s otevřeným zdrojovým kódem pro Minecraft mody, pluginy, shadery a modpacky",
+    "description": "Modrinth je moderní platforma s otevřeným zdrojovým kódem pro publikování a objevování Minecraft modů, pluginů, shaderů, zdrojových balíčků, datových balíčků a modpacků s monetizací pro tvůrce.",
+    "features": [
+      "Rychlé webové rozhraní s filtrováním verzí a zavaděče",
+      "Podporuje Fabric, Forge, NeoForge, Quilt, Paper, Purpur a další",
+      "Open source codebase a vývojářské veřejné API",
+      "Oficiální Modrinth App a široká podpora spouštěčů třetích stran"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Ukrajinský adresář a živý monitor pro Minecraft, Discord a herní servery",
+    "description": "Monicore je ukrajinský katalog a živý monitor serveru pro aktivní komunity Discord, Minecraft, Hytale, Rust a GTA. Obsahuje živé online počty hráčů, komunitní recenze, hodnocení, trendy a bezplatné servery.",
+    "features": [
+      "Živé online monitorování ukrajinských serverů Minecraft & Discord",
+      "Komunitní recenze, hodnocení a seznamy trendů",
+      "Bezplatné odeslání serveru pro vlastníky komunity"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "Vylepšuje správu zásob přidáním různých funkcí do tlačítek myši.",
+    "description": "Vylepšuje správu zásob přidáním různých funkcí do tlačítek myši.  Dostupné na Modrinth pro Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3.",
+    "features": [
+      "Podporované: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
+      "Štítky: Úložný prostor, Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "Klasický open-source vlastní Minecraft launcher pro správu více izolovaných instancí.",
+    "description": "MultiMC je vlastní open-source launcher pro Minecraft zaměřený na předvídatelnost, dlouhodobou stabilitu a jednoduchost. Snadno spravujte více izolovaných herních instancí, modů, balíčků zdrojů a nastavení Java.",
+    "features": [
+      "Izolované instance pro samostatné verze a modpacky",
+      "Vestavěná správa modů, světa a balíčků zdrojů",
+      "Integrovaná správa verzí Java a protokoly o selhání",
+      "Víceplatformní: Windows, macOS a Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "Komunitní server s podpisem KitPvP, Prison, WoolWars a Survival.",
+    "description": "Komunitní server s podpisem KitPvP, Prison, WoolWars a Survival. Připojte se na munchymc.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: munchymc.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: KitPvP, vězení, přežití, minihry"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "Španělský nelicencovaný server obsahující Survival, Skyblock a Prison.",
+    "description": "Španělský nelicencovaný server obsahující Survival, Skyblock a Prison. Připojte se na play.nauticmc.net (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.nauticmc.net",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Přežití, Skyblock, Prison, Španělština"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "Jeden z nejstarších neziskových komunitních PvE survival serverů, běžící od roku 2010.",
+    "description": "Jeden z nejstarších neziskových komunitních PvE survival serverů, běžící od roku 2010. Připojte se na p.nerd.nu (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: p.nerd.nu",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: PvE, Survival, Community, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "Server hardcore vanilla anarchy s dlouhodobou mapou a bohatou historií.",
+    "description": "Server hardcore vanilla anarchy s dlouhodobou mapou a bohatou historií. Připojte se na oldfag.org (Java Edition 1.21.4+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: oldfag.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Anarchy, Vanilla, Hardcore"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "Živá licencovaná síť nabízející OP Prison, SkyBlock, Survival SMP a Pixelmon",
+    "description": "OPBlocks nabízí charakteristickou estetiku na téma cukrovinek napříč OP Prison, SkyBlock, Survival SMP a Pixelmon s vlastními bossy a úkoly.",
+    "features": [
+      "OP Prison, SkyBlock, SMP a Pixelmon",
+      "Vlastní předměty, bossové a questy",
+      "Přátelská moderovaná komunita"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "Německá síť CityBuild a Skyblock s vlastními položkami a ekonomikou.",
+    "description": "Německá síť CityBuild a Skyblock s vlastními položkami a ekonomikou. Připojte se na opsucht.net (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: opsucht.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: CityBuild, Skyblock, German, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "Vylepšený server Vanilla Minecraft s vlastními biomy, moby a říšemi bez modů",
+    "description": "Origin Realms je licencovaný server Java Edition rozšiřující vanilla Minecraft o vlastní biomy, moby, nábytek, roční období a osobní sféry pomocí balíčku serverových prostředků – nejsou potřeba žádné modifikace klienta.",
+    "features": [
+      "Vlastní moby, předměty a biomy bez klientských modů",
+      "Osobní hráčské říše a sezónní události",
+      "Podpora moderní Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "Nejpoužívanější vysoce výkonný open-source serverový software Minecraft",
+    "description": "Paper je vysoce výkonný fork Spigot navržený ke zlepšení výkonu serveru, opravě herních a bezpečnostních chyb a poskytování bohatého rozhraní API pro servery Minecraft Java Edition.",
+    "features": [
+      "Hlavní optimalizace TPS a chunk loading přes Vanilla/Spigot",
+      "Široká kompatibilita s pluginy Bukkit, Spigot a Paper",
+      "Rychlé bezpečnostní záplaty a open-source vývoj"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "Jste vrženi do postnukleárního světa zaplaveného parazitickými tvory zaměřenými na konzumaci toho, co z lidstva zbylo. The",
+    "description": "Jste vrženi do postnukleárního světa zaplaveného parazitickými tvory zaměřenými na konzumaci toho, co z lidstva zbylo. Svět vás bude tlačit na vaše hranice, když budete bojovat o přežití proti neúnavnému náporu těchto děsivých parazitů.",
+    "features": [
+      "Modloader: Forge",
+      "Dobrodružství",
+      "Náročné",
+      "Bojovat"
+    ],
+    "screenshotCaptions": [
+      "Předjížděná města",
+      "Parazitický biom",
+      "Divoký člověk"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "Vestavěný katalog modů, zdroj balíčků, světy, kolekce modů, shadery",
+    "description": "Lehký a optimalizovaný launcher s vestavěným katalogem modů, zdrojových balíčků, světů, sestav a shaderů (CurseForge a Modrinth). Pracuje s Fabric, Quilt, Forge a NeoForge. Ve spouštěči jsou již zabudovány sestavení, import souborů, galerie snímků obrazovky s verzemi a konzola kategorií.",
+    "features": [
+      "Vestavěný katalog modů, zdroj balíčků, světy, kolekce modů, shadery",
+      "Podpora Curseforge/Modrinth",
+      "Vestavěné obrazovky ve spouštěči s řazením podle verzí",
+      "Podpora Quilit, Fabric, Forge, Neoforge",
+      "Sbírky",
+      "Importujte mody, sestavy, balíčky zdrojů, shadery",
+      "Vestavěná konzole, kterou lze třídit podle kategorií"
+    ],
+    "screenshotCaptions": [
+      "Hlavní nabídka spouštěče",
+      "Katalog úprav (kolekce, mody atd.)",
+      "Katalog truhlic",
+      "Sbírky",
+      "Konzole"
+    ]
+  },
+  "performium": {
+    "tagline": "Populární multi-režimová síť obsahující Survival, Skyblock a minihry.",
+    "description": "Populární multi-režimová síť obsahující Survival, Skyblock a minihry. Připojte se na mc.performium.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mc.performium.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Přežití, Skyblock, SMP, Minihry"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "Sada shaderů zaměřených na hratelnost s polorealistickým stylem",
+    "description": "Sada shaderů zaměřených na hratelnost s polorealistickým stylem K dispozici na Modrinth pro Iris, Optifine, MC 1.16.5–26.3.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.16.5–26.3",
+      "Tagy: Atmosféra, Barevné osvětlení, Polorealistické, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "Jeden z největších mezinárodních cracknutých/offline serverů s BedWars, OP SkyBlock a Lifesteal SMP.",
+    "description": "PikaNetwork je hlavní síť serverů pro více hráčů přístupná hráčům s prémiovým účtem Minecraft nebo bez něj. Obsahuje aktivní BedWars, Practice PvP, OP frakce, OP SkyBlock a Lifesteal SMP s tisíci souběžných hráčů denně.",
+    "features": [
+      "Není vyžadována žádná prémiová licence (přátelské k cracknutí)",
+      "Konkurenční BedWars, praxe a Lifesteal SMP",
+      "Vyvážená vlastní ekonomika a sezónní odměny"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "Jedinečný pirátský server pro přežití s funkčními loděmi, děly a námořními bitvami.",
+    "description": "Jedinečný pirátský server pro přežití s funkčními loděmi, děly a námořními bitvami. Připojte se na mc.piratemc.com (Java Edition 1.18.2+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mc.piratemc.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Piráti, Přežití, Lodě, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "Zpracování obrazu na zařízení a nastavitelná paleta bloků",
+    "description": "Proměňte obrázek na ploché umění mapy Minecraft pomocí betonu, vlny a terakoty. Vylučte bloky, které nemůžete shromáždit, upravte oříznutí a rozklad a poté zkontrolujte seznam materiálů. Rozdělte nástěnnou malbu na mřížku až 4 × 4 map a stáhněte si dlaždice 128 × 128 jako PNG a schémata Sponge v3 v jednom ZIP. Tento bezplatný nástroj prohlížeče je součástí naší sbírky BlockForge Games.",
+    "features": [
+      "Zpracování obrazu na zařízení a nastavitelná paleta bloků",
+      "Jednotlivé mapy a dlaždicové nástěnné malby až do 512 × 512 bloků",
+      "Náhledy dlaždic, schémata a počty materiálů CSV"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "Multi-režimová síť s přežitím, skyblockem, vězením a crossplayem.",
+    "description": "Multi-režimová síť s přežitím, skyblockem, vězením a crossplayem. Připojte se na play.pixelblockmc.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.pixelblockmc.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Přežití, Skyblock, Prison, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "Creative Minecraft komunita pro mapy, vzhledy, balíčky textur, datové balíčky a blogy",
+    "description": "Planet Minecraft je jednou z nejstarších a největších kreativních komunit Minecraftu, která hostí vlastní mapy, vzhledy, balíčky textur, datové balíčky, schémata, mody a výpisy serverů.",
+    "features": [
+      "Tisíce vlastních map, staveb a dobrodružství",
+      "Obrovská knihovna skinů s vestavěnými nástroji skinů",
+      "Datové balíčky, balíčky zdrojů, mody a blogy pro tvůrce",
+      "Soutěže komunity, vitríny a seznamy serverů"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "Zdarma Minecraft MMORPG inspirovaný CTM s dungeony, bossy a ručně vyrobenými úkoly.",
+    "description": "Zdarma Minecraft MMORPG inspirovaný CTM s dungeony, bossy a ručně vyrobenými úkoly. Připojte se na server.playmonumenta.com (Java Edition 1.20.4+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: server.playmonumenta.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: MMORPG, RPG, CTM, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "Server ve stylu Vanilla Pokémon hratelný bez modů prostřednictvím vlastního balíčku zdrojů.",
+    "description": "Server ve stylu Vanilla Pokémon hratelný bez modů prostřednictvím vlastního balíčku zdrojů. Připojte se na play.pokefind.co (Java Edition 1.21.5–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.pokefind.co",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Pokémon, Vanilla, RPG, Minihry"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "Velká síť Pixelmon a Cobblemon s tělocvičnami, turnaji a ekonomikou.",
+    "description": "Velká síť Pixelmon a Cobblemon s tělocvičnami, turnaji a ekonomikou. Připojte se na play.pokehub.org (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.pokehub.org",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Pixelmon, Cobblemon, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "Modpack původně vytvořený pro server Pokemon Elysium, balíček zaměřený na Cobblemon s náznaky low-tech steampunku.",
+    "description": "Modpack původně vytvořený pro server Pokemon Elysium, balíček zaměřený na Cobblemon s náznaky low-tech steampunku.",
+    "features": [
+      "Modloader: Fabric",
+      "Dobrodružství",
+      "Bojovat",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "Převod souřadnic Overworld a Nether",
+    "description": "Naplánujte si cestu Nether mezi základnami Minecraftu. Převeďte souřadnice Overworld a Nether v obou směrech, nastavte výšku každého portálu zvlášť a porovnejte přímé a pravoúhlé trasy. Odhad propojení Java Edition používá portály, které jste zaznamenali, k označení možných konfliktů před vytvořením. Tento bezplatný nástroj prohlížeče je součástí naší sbírky BlockForge Games.",
+    "features": [
+      "Převod souřadnic Overworld a Nether",
+      "Pojmenované dvojice portálů a mapa trasy",
+      "PNG mapa, CSV souřadnice a editovatelný JSON atlas"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "Čarodějnický RPG server obsahující kouzla, questy, třídy a roleplay.",
+    "description": "Čarodějnický RPG server obsahující kouzla, questy, třídy a roleplay. Připojte se na play.potterworldmc.com (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.potterworldmc.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: RPG, Magic, Roleplay, Questy"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "Lehký open-source spouštěč Minecraftu s izolovanými instancemi, podporou Modrinth a CurseForge",
+    "description": "Prism Launcher je populární bezplatný spouštěč Minecraftu s otevřeným zdrojovým kódem (GPL-3.0) zaměřený na čistou správu instancí, přímou instalaci modpack/mod z Modrinth a CurseForge a flexibilní konfiguraci Javy napříč Windows, macOS a Linux.",
+    "features": [
+      "100% open-source (GPL-3.0) na GitHubu",
+      "Vestavěný modinth & CurseForge mod, shader a správce balíčku zdrojů",
+      "Izolované herní instance a automatická správa běhového prostředí Java"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "Linuxová distribuce založená na komunitním Archu (KDE, GNOME, Cinnamon, niri) skvělá pro Minecraft",
+    "description": "PrismLinux je open source, komunitou řízená linuxová distribuce založená na Arch Linuxu a správci balíčků pacman. Jeho klíčovou funkcí je jediný univerzální instalátor ISO, který vám během instalace umožňuje vybrat si desktopové prostředí nebo sazbu: KDE Plasma, GNOME, Cinnamon nebo rolovací dlaždicový kompositor Wayland niri. Díky aktuálním jádrům, ovladačům a rozumným výchozím nastavením se dobře hodí pro hraní her a plynulé spouštění Minecraftu na Linuxu.",
+    "features": [
+      "Založeno na Arch Linuxu se správcem balíčků pacman a novými ovladači",
+      "Jediný univerzální ISO nabízející během instalace KDE Plasma, GNOME, Cinnamon nebo niri",
+      "Praktické výchozí nastavení pro hraní her, Minecraft a každodenní pracovní postupy",
+      "Otevřený komunitní vývoj na GitLab (GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "Čistá vanilková anarchie bez hacků a s nulovou výplatou za výhru.",
+    "description": "Čistá vanilková anarchie bez hacků a s nulovou výplatou za výhru. Připojte se na purityvanilla.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: purityvanilla.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Anarchy, Vanilla, No Hacks"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "Klasická licencovaná síť OP Prison s hlubokou ekonomikou, vlastními enchanty a gangovým PvP",
+    "description": "Purple Prison, který běží již více než deset let, přináší vybroušený zážitek z OP vězení s vlastními kouzly s krumpáčem, hráčskými minami, gangy a konkurenčním PvP.",
+    "features": [
+      "Ikonický dlouhodobě fungující server OP Prison",
+      "Vlastní kouzla, doly a války gangů",
+      "Podporuje Minecraft 1.8 až 1.21+"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "Drop-in open-source Paper fork zaměřený na hluboké přizpůsobení a výkon serveru",
+    "description": "Purpur je open-source server Minecraft postavený na Paper a Pufferfish, který nabízí stovky přepínatelných možností konfigurace hry, mob a výkonu při zachování plné kompatibility s pluginem Paper.",
+    "features": [
+      "Zahrnuje opravy výkonu Paper a Pufferfish",
+      "Stovky herních možností a přepínačů přizpůsobení mobů",
+      "Licence MIT s plnou podporou zásuvných modulů Paper/Spigot"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "Přední licencovaný server Minecraft pro moderní bojová cvičení 1.9+ a vlastní duely",
+    "description": "PvP Legacy je přední cvičný server Java Edition pro moderní boj v Minecraftu (1.9–1.21+), který obsahuje editory vlastních sad, Crystal PvP, souboje sekery/štíty a hodnocení zápasů.",
+    "features": [
+      "Vlastní editor sady a souboje 1v1/tým",
+      "Sady Crystal PvP, Axe, Sword, UHC a SMP",
+      "Moderní Java Edition bojové zaměření"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "Moderní PvP server 1.21+ pro duely, Crystal PvP a bojová cvičení.",
+    "description": "Moderní PvP server 1.21+ pro duely, Crystal PvP a bojová cvičení. Připojte se na pvphub.me (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: pvphub.me",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: PvP, Duely, Crystal PvP, praxe"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "PvP cvičná síť obsahující přizpůsobitelné PvP roboty a klasické souboje.",
+    "description": "PvP cvičná síť obsahující přizpůsobitelné PvP roboty a klasické souboje. Připojte se na pvp.land (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: pvp.land",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: PvP, praxe, souboje botů, 1,8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Populární konkurenční síť pro Skyblock, Prison a klasické frakce.",
+    "description": "Populární konkurenční síť pro Skyblock, Prison a klasické frakce. Připojte se na play.pvpwars.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.pvpwars.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Skyblock, Prison, Frakce, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "Polská nelicencovaná síť s EarthSMP, BoxPvP a klasickým survivalem.",
+    "description": "Polská nelicencovaná síť s EarthSMP, BoxPvP a klasickým survivalem. Připojte se na pykmc.pl (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: pykmc.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, BoxPvP, Earth, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "Polský nelicencovaný server s BoxPvP, OneBlock, Survival a událostmi.",
+    "description": "Polský nelicencovaný server s BoxPvP, OneBlock, Survival a událostmi. Připojte se na rapy.pl (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: rapy.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, BoxPvP, OneBlock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "Posouváme realismus Minecraftu na další úroveň.",
+    "description": "Posouváme realismus Minecraftu na další úroveň.",
+    "features": [
+      "Modloader: Fabric",
+      "Dobrodružství",
+      "Náročné"
+    ],
+    "screenshotCaptions": [
+      "Děsivé prostředí",
+      "Žíznivé tendence",
+      "Realistická progrese"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | Výkonný mod pack, který zachrání váš počítač před zdvojnásobením jako škrobový špunt s pozoruhodně optimalizovaným c",
+    "description": "1.16.5-26.3 | Výkonný mod pack, který zachrání váš počítač před zdvojnásobením jako škrobový špunt s pozoruhodně optimalizovanou sbírkou modů!",
+    "features": [
+      "Modloader: Fabric",
+      "Lehký",
+      "Multiplayer",
+      "Optimalizace"
+    ],
+    "screenshotCaptions": [
+      "Pozoruhodně optimalizované logo",
+      "Pozoruhodně optimalizovaný banner",
+      "Cherry Blossom Sunrise"
+    ]
+  },
+  "replaymod": {
+    "tagline": "Minecraft Mod pro záznam, prožití a sdílení vašich zkušeností.",
+    "description": "Minecraft Mod pro záznam, prožití a sdílení vašich zkušeností. Dostupné na Modrinth pro Fabric, Forge, MC 1.10.2–26.3.",
+    "features": [
+      "Podporované: Fabric, Forge, MC 1.10.2–26.3",
+      "Štítky: Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[WIP] Herní shaderpack založený na komplementární reimaginaci, která má barevné blokové světlo s ostrými stíny",
+    "description": "[WIP] Herní shaderpack založený na komplementární reimaginaci, která má barevné blokové světlo s ostrými stíny K dispozici na Modrinth pro Iris, Optifine, MC 1.19.2–1.21.9.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.19.2–1.21.9",
+      "Tagy: Barevné osvětlení, Stíny, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "Velká francouzská síť nelicencovaných miniher s BedWars, Practice a Skyblock.",
+    "description": "Velká francouzská síť nelicencovaných miniher s BedWars, Practice a Skyblock. Připojte se na play.rinaorc.com (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.rinaorc.com",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Minihry, BedWars, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "一个红石玩家必备的整合包，轻，快，小，是他的特点！Potřebný integrační balíček pro hráče Redstone, lehký, rychlý a malý, je",
+    "description": "一个红石玩家必备的整合包，轻，快，小，是他的特点！Potřebný integrační balíček pro hráče Redstone, lehký, rychlý a malý, jsou jeho vlastnosti!",
+    "features": [
+      "Modloader: Fabric",
+      "Lehký",
+      "Multiplayer",
+      "Optimalizace"
+    ],
+    "screenshotCaptions": [
+      "效果展示",
+      "效果展示",
+      "效果展示"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "Lehký PvP klient s vysokým FPS, vestavěnými HUD mody a podporou pro Microsoft a offline účty.",
+    "description": "Lehký PvP klient s vysokým FPS, vestavěnými HUD mody a podporou pro Microsoft a offline účty. Platformy: Windows, MacOS, Linux.",
+    "features": [
+      "Platformy: Windows, MacOS, Linux",
+      "Nejdůležitější: PvP, FPS Boost, Offline, 1,8–1,21",
+      "Oficiální webová stránka: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Legendární síť domovů pro Annihilation a MineZ zombie survival.",
+    "description": "Legendární síť domovů pro Annihilation a MineZ zombie survival. Připojte se na play.shotbow.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.shotbow.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Anihilation, MineZ, Minihry, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "Velmi optimalizovaný shaderpack pro MC: Java edition, přibližně od roku 2012! Běží na jakémkoli hardwaru a podporuje všechny verze MC od 1.7.10.",
+    "description": "Velmi optimalizovaný shaderpack pro MC: Java edition, přibližně od roku 2012! Běží na jakémkoli hardwaru a podporuje všechny verze MC od 1.7.10. Dostupné na Modrinth pro Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.10–26.4",
+      "Tagy: Atmosféra, Fantasy, Polorealistické, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Funkční hlasový chat v Minecraftu!",
+    "description": "Funkční hlasový chat v Minecraftu! K dispozici na Modrinth pro Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a.",
+    "features": [
+      "Podporované: Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a",
+      "Štítky: Dobrodružství, Sociální, Utility, Bukkit, Bungeecord",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "Živý 3D náhled s cyklem chůze",
+    "description": "Skin Studio je bezplatný editor prohlížeče pro klasické skiny Minecraft 64×64. Chcete-li nakreslit kapuci, rozložte hlavu, namalujte přes její označené plochy a otočte 3D náhled, abyste zkontrolovali švy. Přepněte na vnější vrstvu a přidejte sluchátka nebo klobouk, aniž byste zakryli původní kresbu. Zrcadlový štětec udržuje tvář symetrickou a nástroj výplně se zastaví na okraji každé plochy. Editor uloží koncept do vašeho prohlížeče a exportuje PNG bez vodoznaku nebo přihlášení. Využívá klasické čtyřpixelové rozložení ramen.",
+    "features": [
+      "Živý 3D náhled s cyklem chůze",
+      "Oddělte základní a vnější vrstvu",
+      "Zrcadlová malba a výplň ohraničená obličejem",
+      "Export 64×64 PNG bez přihlášení"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "Proprietární spouštěč Minecraftu označený jako NEBEZPEČNÝ (varování před viry/malwarem)",
+    "description": "SKlauncher je spouštěč Minecraftu s uzavřeným zdrojem s hlášenými důkazy o nebezpečném/škodlivém chování. Z bezpečnostních důvodů se důrazně nedoporučuje používat.",
+    "features": [
+      "Uzavřený proprietární software",
+      "Aktivní bezpečnostní varování (pro důkaz klikněte na odznak NEBEZPEČNÉ)"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "Původní oficiální server Skyblock běží od roku 2012.",
+    "description": "Původní oficiální server Skyblock běží od roku 2012. Připojte se na skyblock.net (Java Edition 1.8+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: skyblock.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Skyblock, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Hypixel Skyblock Modpack s běžnými nástroji na straně klienta spolu s modem Skyblocker.",
+    "description": "Hypixel Skyblock Modpack s běžnými nástroji na straně klienta spolu s modem Skyblocker.",
+    "features": [
+      "Modloader: Fabric",
+      "Lehký",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "Server Pixelmon a Cobblemon řízený komunitou s pravidelnými akcemi.",
+    "description": "Server Pixelmon a Cobblemon řízený komunitou s pravidelnými akcemi. Připojte se na play.smashmc.co (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.smashmc.co",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Cobblemon, Pixelmon, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Open source moderní PvP klient s čistým uživatelským rozhraním inspirovaným materiálem a vysokým FPS.",
+    "description": "Open source moderní PvP klient s čistým uživatelským rozhraním inspirovaným materiálem a vysokým FPS. Platformy: Windows, MacOS, Linux.",
+    "features": [
+      "Platformy: Windows, MacOS, Linux",
+      "Přednosti: Open Source, PvP, FPS Boost, moderní uživatelské rozhraní",
+      "Oficiální webová stránka: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Vlajková loď optimalizačního modu Modrinth, který modernizuje vykreslovací engine Minecraftu pro masivní zisky FPS",
+    "description": "Sodium je výkonný mod pro optimalizaci vykreslování pro Minecraft (podporující Fabric, NeoForge a Quilt) vyvinutý společností CaffeineMC a hostovaný jako #1 nejstahovanější mod na Modrinth. Úplným nahrazením staršího vykreslovacího kanálu Minecraftu moderními vícevláknovými technikami OpenGL poskytuje Sodium 2x–4x vyšší snímkovou frekvenci a zároveň eliminuje špičky snímků a zasekávání.  Sodium zachovává úplnou vizuální paritu s vanilkovým Minecraftem, představuje čistou přepracovanou obrazovku Nastavení videa a bezproblémově funguje vedle širšího ekosystému, včetně Iris Shaders a Lithium.",
+    "features": [
+      "Zvýšení FPS o 200 %–400 % díky modernímu vykreslování kousků",
+      "Drastické snížení špiček ve snímkovém čase a zadrhávání při načítání kusů",
+      "Přepracované uživatelské rozhraní pro nastavení videa s věrnou vanilkovou vizuální kvalitou",
+      "K dispozici na Modrinth pro Fabric, NeoForge a Quilt se zdrojem na GitHubu"
+    ],
+    "screenshotCaptions": [
+      "Vysoký výkon vykreslování kousků FPS s povoleným sodíkem",
+      "Sodium přepracované rozhraní pro nastavení videa ve hře",
+      "Plynulé vykreslování na velké vzdálenosti vykreslování v Minecraftu"
+    ]
+  },
+  "solas-shader": {
+    "tagline": "Moderní fantasy stylizovaný shaderpack s barevným osvětlením a ohromujícím vizuálem",
+    "description": "Moderní fantasy stylizovaný shaderpack s barevným osvětlením a úžasnými vizuálními prvky K dispozici na Modrinth pro Iris, Optifine, MC 1.12–26.3.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.12–26.3",
+      "Tagy: Barevné osvětlení, Fantasy, Pbr, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "spark je profilovač výkonu pro klienty, servery a proxy Minecraft.",
+    "description": "spark je profilovač výkonu pro klienty, servery a proxy Minecraft. Dostupné na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Štítky: Utility, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "Sada shaderů vytvořená pro vyjádření stylu zrušeného balíčku Super Duper Graphics Pack a dalších oblíbených titulů Minecraft.",
+    "description": "Sada shaderů vytvořená pro vyjádření stylu zrušeného balíčku Super Duper Graphics Pack a dalších oblíbených titulů Minecraft. Dostupné na Modrinth pro Iris, Optifine, MC 1.13–26.4.",
+    "features": [
+      "Podporované: Iris, Optifine, MC 1.13–26.4",
+      "Tagy: Low, Pbr, Vanilka, Iris, Optifine",
+      "Oficiální stránka Modrinth: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "Španělský nelicencovaný server obsahující Survival, Skyblock a Prison.",
+    "description": "Španělský nelicencovaný server obsahující Survival, Skyblock a Prison. Připojte se na mc.supercraft.es (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: mc.supercraft.es",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Přežití, Skyblock, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "Česko-slovenská nelicencovaná síť s BedWars, minihrami a Survivalem.",
+    "description": "Česko-slovenská nelicencovaná síť s BedWars, minihrami a Survivalem. Připojte se na play.survival-games.cz (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.survival-games.cz",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Minihry, Survival, BedWars, čeština"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Lehký modpack pro skok přímo do světa s přáteli pomocí Simple Voice Chat na Lunar Client.",
+    "description": "Lehký modpack pro skok přímo do světa s přáteli pomocí Simple Voice Chat na Lunar Client.",
+    "features": [
+      "Modloader: Fabric",
+      "Lehký",
+      "Multiplayer",
+      "Optimalizace"
+    ],
+    "screenshotCaptions": [
+      "SVC pro Lunar Client",
+      "Hlasový chat ve hře"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "Populární polský nelicencovaný server nabízející Survival, BoxPvP a Skyblock.",
+    "description": "Populární polský nelicencovaný server nabízející Survival, BoxPvP a Skyblock. Připojte se na tabmc.pl (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: tabmc.pl",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, BoxPvP, Skyblock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "hororový mod pack, který je strašidelný",
+    "description": "hororový mod pack, který je strašidelný",
+    "features": [
+      "Modloader: Forge",
+      "Dobrodružství",
+      "Náročné",
+      "Optimalizace"
+    ],
+    "screenshotCaptions": [
+      "jeskynní muž",
+      "herobrin",
+      "muž z mlhy autistický bratr"
+    ]
+  },
+  "theseed": {
+    "tagline": "Velký Survival SMP a Towny server s crossplay a přátelskou komunitou.",
+    "description": "Velký Survival SMP a Towny server s crossplay a přátelskou komunitou. Připojte se na play.theseedmc.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.theseedmc.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Survival, SMP, Towny, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "tlauncher": {
+    "tagline": "Populární neoficiální spouštěč Minecraftu (RU) označený jako NEBEZPEČNÝ",
+    "description": "TLauncher je proprietární spouštěč Minecraftu ruského původu. Podporuje spouštění různých verzí Minecraftu, instalaci Forge, Fabric, OptiFine, modpacků a vlastních vzhledů, ale je to uzavřený zdroj a je označen jako NEBEZPEČNÝ kvůli zdokumentovaným bezpečnostním problémům a podezřelému chování.",
+    "features": [
+      "Rychlé spuštění pro verze Minecraftu s vestavěným nastavením Forge, Fabric a OptiFine",
+      "Vestavěné mody, vzhledy a katalog balíčku zdrojů",
+      "Uzavřený proprietární software (původ: Rusko)",
+      "Označeno jako NEBEZPEČNÉ – viz video důkaz ve zprávě o nebezpečí"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "Procházejte Minecraft mody a balíčky textur podle verze",
+    "description": "topmclist je nezávislý web pro objevování modulů Minecraft a balíčků textur. Hráči mohou procházet podle typu projektu a verze Minecraftu, kontrolovat kredity tvůrců a informace o kompatibilitě a sledovat odkazy ke stažení ze stránek projektu. PackTok přidává posuvný zdroj krátkých náhledů ve hře, včetně srovnání před a po pro mnoho balíčků textur.",
+    "features": [
+      "Procházejte Minecraft mody a balíčky textur podle verze",
+      "Náhledy ve hře a srovnání před a po",
+      "Stránky projektu s kredity tvůrců, kompatibilitou a odkazy ke stažení"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "Vlastní síť miniher s balíčky zdrojů na míru a soutěžními režimy.",
+    "description": "Vlastní síť miniher s balíčky zdrojů na míru a soutěžními režimy. Připojte se na tubnet.gg (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: tubnet.gg",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zajímavosti: Minihry, Crystal Rush, PvP, Události"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "Útulný licencovaný server Survival SMP s nároky na pozemky, ekonomikou hráče a nulovým smutkem",
+    "description": "Tulip Survival nabízí uvolněnou zkušenost SMP Survival bez smutku s nárokováním půdy, obchody s hráči, vlastní rybolov a přátelskou komunitu.",
+    "features": [
+      "Smutek-free útulný Survival SMP",
+      "Nároky na půdu a ekonomika řízená hráčem",
+      "Vlastní rybaření a společenské akce"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "Německé minihry a síť BedWars podporující nelicencované hráče.",
+    "description": "Německé minihry a síť BedWars podporující nelicencované hráče. Připojte se na twerion.net (Java Edition 1.7.2–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: twerion.net",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: BedWars, Minihry, PvP, Němčina"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "Masivní síť nelicencovaných miniher s BedWars, SkyWars, EggWars a ArenaPvP",
+    "description": "UniversoCraft je jednou z největších sítí Minecraftu na světě, která podporuje cracky a obsahuje tisíce souběžných hráčů napříč BedWars, SkyWars, Survival a ArenaPvP.",
+    "features": [
+      "Tisíce online hráčů denně",
+      "Offline / nelicencovaný přátelský",
+      "Obrovský katalog miniher a PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "Plugin s otevřeným zdrojovým kódem, který umožňuje připojení novějších verzí klienta Minecraft k vašemu serveru",
+    "description": "ViaVersion je standardní open-source multiverzní protokolový plugin pro Paper, Purpur, Spigot, Velocity a Fabric, který umožňuje novějším klientům Minecraftu připojit se bez okamžitého upgradu serveru.",
+    "features": [
+      "Denní podpora pro novější verze Minecraftu",
+      "Pracuje na papíru, Purpur, Velocity, BungeeCord a Fabric",
+      "Open source pod GPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "Minecraft Java Edition pro Android",
+    "description": "VMcraft je spouštěč Minecraft: Java Edition pro Android. Stáhněte si verze her, nainstalujte mody a modpacky, přihlaste se pomocí Microsoftu nebo hrajte offline a přizpůsobte si dotykové ovládání. K dispozici na RuStore a na vmcraft.mineholde.pro. Nezávislý projekt, který není spojen se společností Mojang nebo Microsoft.",
+    "features": [
+      "Minecraft Java Edition pro Android",
+      "Mody a modpacky",
+      "Microsoft a offline účty",
+      "Vlastní dotykové ovládání",
+      "distribuce RuStore"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "Síť s vesmírnou tématikou se Skyblock, Prison, OneBlock a Pixelmon.",
+    "description": "Síť s vesmírnou tématikou se Skyblock, Prison, OneBlock a Pixelmon. Připojte se na mc.vortexnetwork.net (Java Edition 1.8–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: mc.vortexnetwork.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a zvýraznění: Skyblock, Prison, Pixelmon, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "Šest nastavitelných struktur s 3D výřezem",
+    "description": "Naplánujte Minecraft sestavení jedné vrstvy po druhé. Začněte s věží, mostem nebo kupolí, upravte její rozměry a poté přepněte z 3D pohledu na vodorovný řez a umístěte nebo vymažte jednotlivé bloky. Před ruční stavbou zkontrolujte počty materiálu nebo exportujte schéma Sponge v3 pro Java Edition. Tento bezplatný nástroj prohlížeče je součástí naší sbírky BlockForge Games.",
+    "features": [
+      "Šest nastavitelných struktur s 3D výřezem",
+      "Upravitelné vrstvy bloků a počty materiálů",
+      "Schémata Sponge v3, CSV a upravitelné soubory projektu"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "Útulná síť PvE Survival s vlastními předměty, úkoly a více říšemi.",
+    "description": "Útulná síť PvE Survival s vlastními předměty, úkoly a více sférami. Připojte se na play.vulengate.com (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.vulengate.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Přežití, SMP, Custom Items, PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "Teleportujte se z waystone na waystone nebo vytvořte magické svitky pro warp.",
+    "description": "Teleportujte se z waystone na waystone nebo vytvořte magické svitky pro warp. Dostupné na Modrinth pro Fabric, Forge, Neoforge, MC 1.16.5–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Štítky: Dobrodružství, Magie, Doprava, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "Klasický OP Prison server s vlastními doly, gangy a prestižními pozicemi.",
+    "description": "Klasický OP Prison server s vlastními doly, gangy a prestižními pozicemi. Připojte se na play.wildprison.net (Java Edition 1.7.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.wildprison.net",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Vězení, OP Vězení, Ekonomické"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "Útulný vanilla-plus SMP server s ekonomickými, klany a nároky na půdu.",
+    "description": "Útulný vanilla-plus SMP server s ekonomickými, klany a nároky na půdu. Připojte se na play.wildwoodsmp.com (Java Edition 1.12.2–1.21+). Vyžaduje oficiální licencovaný účet Minecraft.",
+    "features": [
+      "IP připojení k serveru: play.wildwoodsmp.com",
+      "Vyžaduje se oficiální licencovaný účet Minecraft (Microsoft).",
+      "Hlavní režimy a přednosti: Přežití, SMP, Economy, Claims"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "Největší MMORPG ve vanilkovém Minecraftu bez jakýchkoli klientských modů",
+    "description": "Wynncraft je kompletní MMORPG zážitek postavený výhradně v Minecraftu. Prozkoumejte rozsáhlé provincie, osvojte si jedinečné třídy s vlastními stromy dovedností, dobývejte náročné kobky a připojte se k epickým cechovním válkám.",
+    "features": [
+      "Masivní perzistentní RPG svět",
+      "Stovky vyjádřených výpravných questů",
+      "Stromy dovedností a kouzla vlastní třídy",
+      "Guild wars a raid bossové"
+    ],
+    "screenshotCaptions": [
+      "Provincie Wynn",
+      "Bitva o bosse dungeonu"
+    ]
+  },
+  "xaeros-minimap": {
+    "tagline": "V rohu obrazovky zobrazí mapu okolního světa, hráčů, mobů, entit. Umožňuje vytvářet trasové body, které vám pomohou najít místa, která jste označili.",
+    "description": "V rohu obrazovky zobrazí mapu okolního světa, hráčů, mobů, entit. Umožňuje vytvářet trasové body, které vám pomohou najít místa, která jste označili. Dostupné na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Štítky: Dobrodružství, Doprava, Užitek, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "Přidá mapu světa na celou obrazovku, která vám ukáže, co jste ve světě prozkoumali. Funguje skvěle spolu s minimapou Xaero.",
+    "description": "Přidá mapu světa na celou obrazovku, která vám ukáže, co jste ve světě prozkoumali. Funguje skvěle spolu s minimapou Xaero. Dostupné na Modrinth pro Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Podporované: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Štítky: Dobrodružství, Doprava, Užitek, Fabric, Forge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "Texturový balíček pro lidi, kteří nenávidí texturový balíček.",
+    "description": "Texturový balíček pro lidi, kteří nenávidí texturový balíček. K dispozici na Modrinth pro Minecraft, MC 1.13–1.21.",
+    "features": [
+      "Podporováno: Minecraft, MC 1.13–1.21",
+      "Štítky: 16x, Prostředí, Vanilka, Minecraft",
+      "Oficiální stránka Modrinth: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "xmcl": {
+    "tagline": "Moderní open-source spouštěč Minecraftu se Steam Deckem, Gamepadem, podporou Flathub a správou propojení chytrého disku",
+    "description": "X Minecraft Launcher (XMCL) je moderní multiplatformní open-source spouštěč Minecraftu vyvinutý čínským týmem Voxelum. Jeho výjimečným technickým prvkem je architektura úložiště: XMCL uchovává všechny mody, balíčky zdrojů, shadery a herní prostředky v jednotném centrálním úložišti a připojuje je k jednotlivým herním instancím pomocí pevných odkazů nebo symbolických odkazů. To eliminuje duplicitní soubory ve více modpackech a šetří gigabajty místa na disku.  XMCL je oficiálně k dispozici na Flathub pro Linux, obsahuje vyhrazenou podporu pro Steam Deck a zahrnuje nativní podporu navigace na Gamepadu. Poskytuje instalaci Vanilla, Forge, NeoForge, Fabric, Quilt a OptiFine na jedno kliknutí spolu s automatickým zřizováním Java runtime, přímým stahováním z CurseForge a Modrinth, peer-to-peer sítí pro více hráčů (XMCL Together přes WebRTC), analýzou protokolu selhání a plnou podporou pro účty Microsoft a také Ely.by a LittleSkin.",
+    "features": [
+      "Plná podpora pro Steam Deck, ovládání Gamepadu a oficiální balíček Flathub",
+      "Optimalizace místa na disku pomocí pevných odkazů / symbolických odkazů napříč instancemi",
+      "Přímé stahování modů a modpacků z Modrinth a CurseForge",
+      "Vestavěný P2P multiplayer (XMCL Together) a automatické nastavení Java / modloader"
+    ],
+    "screenshotCaptions": [
+      "Hlavní panel XMCL s podrobným přehledem instancí",
+      "Vytvoření instance a výběr modloaderu (Fabric, Forge, NeoForge, Quilt)",
+      "Vestavěný trh s modpacky poháněný Modrinth a CurseForge",
+      "Místní správce modů se seskupováním a aktualizacemi na jedno kliknutí"
+    ]
+  },
+  "yt-acookiegod": {
+    "tagline": "Kanál YouTube aCookieGod (@aCookieGod)",
+    "description": "ten divný chlápek s hlubokým hlasem oficiální obchod s merchem: https://acookiegod.com/ obchodní e-mail: cookie@night.co e-mail: acookiegod@gmail.com pošli mi mail od fanoušků: PO BOX 446 Edmonton STN MAIN, AB Kanada T5J 2K1",
+    "features": [
+      "Oficiální YouTube kanál @aCookieGod",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube kanál @bakiUA",
+    "description": "Вітаю! Я - Бакі і якщо ти тут означає тобі подобається дивитися відео про майнкрация Підписуйся і став лайк",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube kanál @Baneronetwo",
+    "description": "мяу-мяу",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube kanál Cryptozoology (@Cryptozoology)",
+    "description": "hraji blokovou hru",
+    "features": [
+      "Oficiální YouTube kanál @Cryptozoology",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube kanál @dauross",
+    "description": "Я люблю поїсти Привіт друже) Радий бачити тебе на своєму каналі Саме тут крутезні відео Майнкрафт, саме УКРАЇНСЬКОЮ МОВОЮ ⚡️Співпраця/рекаО.com@darosco. ✨Телеграмм канал➔ https://t.me/daurossua 💸Підтримати мене➔ https://donatello.to/dauross 📱Мій Інстагра крафт)➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️Мій Тік-Ток➔ https://www.tiktok.com/&@daurossla-1=estan_t=Z",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube kanál ICEWAS (@icewas)",
+    "description": "Всім привіт! byl led. Роблю майнкрафт анімації та знімаю проходжння ігор.",
+    "features": [
+      "Oficiální kanál YouTube @icewas",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "YouTube kanál Imi Kin (@ImiKin-n2x)",
+    "description": "PŘIHLÁSIT SE A BUĎTE SOUČÁSTÍ MÉ RODINY ❤️ Pro podnikání: paal7592@gmail.com",
+    "features": [
+      "Oficiální YouTube kanál @ImiKin-n2x",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube kanál @LikaD",
+    "description": "Тут треба щось писати?",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "Kanál YouTube LockDownLife (@LockDownLife)",
+    "description": "Černobílá kostka bez výrazu, která hraje Hardcore Minecraft!  Pokud máte zájem o sponzorování videa LockDownLife, kontaktujte nás na níže uvedený e-mail!   SponsorLockDownLife@gmail.com",
+    "features": [
+      "Oficiální YouTube kanál @LockDownLife",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "Kanál YouTube MrBeast Gaming (@MrBeastGaming)",
+    "description": "Nové video MrBeast nebo MrBeast Gaming každou sobotu v poledne východního času!  MrBeast Gaming – PŘIHLÁSIT SE NEBO JINAK",
+    "features": [
+      "Oficiální YouTube kanál @MrBeastGaming",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "YouTube kanál Knoxy (@PlayzKnoxy)",
+    "description": "👇 Zahrajte si NOVOU HRU Knoxy👇 👊 Ahoj! Jmenuji se Knoxy! 🤝 Jsem nadšený z Minecraftu a jeho světa nekonečných možností zábavy a zábavy. Vždy jsem chtěl mít svůj vlastní kanál, kde bych mohl sdílet své zážitky s přáteli ve formě obsahu. 🚀 Budu zveřejňovat každodenní videa a doufám, že přinesou radost celé komunitě Knoxy, kterou doufám vytvořím s každým, koho má videa baví a zajímá. ❤️ Doufám, že se vám můj obsah bude líbit a klidně se staňte součástí #knoxygangu. Buďte v bezpečí!",
+    "features": [
+      "Oficiální YouTube kanál @PlayzKnoxy",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube kanál @PotomKich_",
+    "description": "Підпишись на якісний український кубізм!",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "Kanál YouTube ProBoiz 95 (@ProBoiz95)",
+    "description": "AHOJ PROGANGU!🔥 DOSAŽENÉ CÍLE~ 🎉Kanál vytvořen - 18. dubna 2020 👍🏻100 odběratelů - dokončeno - 16. července 2020 👑10 000 odběratelů - dokončeno - 21. září 2020 -040 👍 040 odběratelů 2021 🏆500 000 odběratelů – dokončeno – 10. července 2021 🎯1 mil. odběratelů – dokončeno – 15. listopadu 2021 🔱4 mil. odběratelů – dokončeno – 4. listopadu 2023 🚀5 mil. odběratelů – dokončeno – 18. června 1. ledna -2026 04 04 🌍7 milionů odběratelů - dokončeno - 21. června 2025 🌑8 milionů odběratelů - dokončeno - 1. února 2026 ☀️9 milionů odběratelů - dokončeno - 17. srpna 2026 🌌10 milionů odběratelů - ???  9 milionů ProGang!!! 🎂 Děkujeme za vaši LÁSKU 💗 Z 90 % jsme tam... Připravte se... Obchodní dotazy - proboizofficial@gmail.com",
+    "features": [
+      "Oficiální kanál YouTube @ProBoiz95",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "Kanál YouTube PurpleByte Studio (@PurpleByteCreations)",
+    "description": "Jsme tým specializovaný na vytváření produktů pro Minecraft Bedrock Edition.",
+    "features": [
+      "Oficiální YouTube kanál @PurpleByteCreations",
+      "Minecraft a herní obsah"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube kanál @ReTkon18",
+    "description": "Вгадай на яку тему я вкину наступне відео Якщо вгадаєш = одна барбаріска вуку ✅ По питаннях реклами чи співпраці email: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube kanál @Sanyaua",
+    "description": "Привіт! Я Саня Мій магазин - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube kanál @weezzykk",
+    "description": "просто люблю майнкрафт",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube kanál @winord-ua",
+    "description": "Вітаю народ! Я Вінорд. На цьому каналі ви знайдете відео по грі Майнкрафт, по типу виживання в храрі виживання 100 днів. Стараюся розвивати україномовний ютуб, а тому сподіваюся, що Ви підйпишете Kontaktní e-mail - winord.contact@gmail.com 🎯 Ціль підписників: ✅ 1 000 - 01.03.2024 ✅ 5 000 - 30.05.2024 ✅ - 28.04.2024 20 000 – 27.11.2024 ✅ 50 000 – 07.07.2025 ✅ 80 000 – 30.10.2026 ⏳ 100 000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube kanál @yazefa",
+    "description": "я ігрун кампутарний питання? Для співпраці/реклами: email: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "Španělský nelicencovaný server s Survival, Skyblock a minihrami.",
+    "description": "Španělský nelicencovaný server s Survival, Skyblock a minihrami. Připojte se na play.zonecraft.es (Java Edition 1.8–1.21+). Podporuje nelicencované účty Minecraft / offline režim.",
+    "features": [
+      "IP připojení k serveru: play.zonecraft.es",
+      "Podporuje klienty Minecraftu bez licence / offline režimu",
+      "Hlavní režimy a zajímavosti: Survival, Skyblock, BedWars, Spanish"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "Zoom mod s nekonečnou přizpůsobitelností.",
+    "description": "Zoom mod s nekonečnou přizpůsobitelností. Dostupné na Modrinth pro Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1.",
+    "features": [
+      "Podporované: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
+      "Štítky: Utility, Fabric, Neoforge",
+      "Oficiální stránka Modrinth: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  }
+}

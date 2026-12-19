@@ -1,0 +1,2870 @@
+{
+  "2b2t": {
+    "tagline": "A Minecraft történetének legrégebbi anarchia szervere nulla szabállyal",
+    "description": "A 2b2t a legendás anarchia szerver, amely 2010 decembere óta folyamatosan fut térkép-visszaállítások nélkül. A több mint 50 terabájtnyi terepen átívelő játékosok nyers túlélést élnek meg teljes szabadsággal és játékszabályok nélkül.",
+    "features": [
+      "2010 óta tartósan visszaállíthatatlan világ",
+      "Nincsenek szabályok és nulla mértéktartás",
+      "Több mint 50 TB világméretű fájlméret",
+      "Legendás feltörekvő közösségtörténet"
+    ],
+    "screenshotCaptions": [
+      "2b2t Spawn romjai",
+      "Nether Highway System"
+    ]
+  },
+  "3d-default": {
+    "tagline": "A könnyű erőforráscsomag főként vanília megjelenésű 3D modelleket biztosít",
+    "description": "Egy könnyű erőforrás-csomag elsősorban vanília megjelenésű 3D modelleket biztosít. A Modrinth for Minecraft, MC 1.14–26.4.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.14–26.4",
+      "Címkék: Blocks, Models, Vanilla-like, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "Renderelje le a játékos bőrrétegét 3D-ben!",
+    "description": "Renderelje le a játékos bőrrétegét 3D-ben! Elérhető Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Címkék: kaland, dekoráció, szövet, kovács",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "Klasszikus vanília anarchia szerver sor és térkép-visszaállítás nélkül.",
+    "description": "Klasszikus vanília anarchia szerver sor és térkép-visszaállítás nélkül. Csatlakozzon az 5b5t.org webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: 5b5t.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Anarchy, Vanilla, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "Nagy, szabálytalan anarchikus szerver, amely támogatja mind a nem licencelt játékosokat, mind a keresztjátékot.",
+    "description": "Nagy, szabálytalan anarchikus szerver, amely támogatja mind a nem licencelt játékosokat, mind a keresztjátékot. Csatlakozzon a 6b6t.org webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: 6b6t.org",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Anarchy, Crossplay, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "Régóta működő licencelt vanilla anarchy szerver szabályok és belépési sor nélkül",
+    "description": "A 2016 óta működő 9b9t a szabályok nélküli anarchia első számú alternatívája a 2b2t-vel szemben, állandó világgal és azonnali sormentes belépéssel.",
+    "features": [
+      "Tiszta szabálytalan anarchia 2016 óta",
+      "Nincs hosszú belépési sor",
+      "Bázisok és csoportok gazdag története"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "Nem P2W közösségi hálózat 15+ móddal, beleértve a túlélést, a kreatív és a minijátékokat.",
+    "description": "Nem P2W közösségi hálózat 15+ móddal, beleértve a túlélést, a kreatív és a minijátékokat. Csatlakozzon az mc.advancius.net webhelyen (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mc.advancius.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: túlélés, Skyblock, kreatív, minijátékok"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2: Népszerű automatizálási és tárolási mód",
+    "description": "AE2: Egy népszerű automatizálási és tárolási mód, amely elérhető a Modrinth for Fabric, Forge, Neoforge, MC 1.18–26.3 verziókban.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Címkék: Tárolás, Technológia, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "valósághű / középkori / progresszió alapú modpack Fabric 1.21.1-hez",
+    "description": "valósághű / középkori / progresszió alapú modpack Fabric 1.21.1-hez",
+    "features": [
+      "Modloader: Fabric",
+      "Kaland",
+      "Kihívó",
+      "Harc"
+    ],
+    "screenshotCaptions": [
+      "Főmenü háttere",
+      "Gyönyörű táj",
+      "Starter Kit"
+    ]
+  },
+  "akumamc": {
+    "tagline": "Gyors tempójú OP Prison, Skyblock és OneBlock szerver egyedi varázslatokkal.",
+    "description": "Gyors tempójú OP Prison, Skyblock és OneBlock szerver egyedi varázslatokkal. Csatlakozzon a play.akumamc.net oldalon (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.akumamc.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Prison, Skyblock, OneBlock, OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "32-szeres erőforráscsomag őrült figyelemmel a részletekre",
+    "description": "32-szeres erőforrás-csomag, őrült figyelemmel a részletekre. Elérhető a Modrinth for Minecraft, MC 1.15–26.3.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.15–26.3",
+      "Címkék: 32x, Környezet, Modellek, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Modern nyílt forráskódú 3D Minecraft világszerkesztő Java és Bedrock Edition számára",
+    "description": "Az Amulet Map Editor az MCEdit nyílt forráskódú szellemi utódja, amely támogatja a modern Minecraft Java és Bedrock világokat, lehetővé téve a 3D szerkesztést, a darabok metszését, a sematikus átvitelt és a Java ↔ Bedrock konverziót.",
+    "features": [
+      "Támogatja a modern Java és Bedrock Edition világokat",
+      "Világkonverzió, darabos metszés és sematikus import/export",
+      "Többplatformos nyílt forráskódú 3D szerkesztő"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Lengyelország egyik legnagyobb nem licencelt szervere, amely Anarchy-t, BoxPvP-t és SMP-t tartalmaz.",
+    "description": "Lengyelország egyik legnagyobb nem licencelt szervere, amely Anarchy-t, BoxPvP-t és SMP-t tartalmaz. Csatlakozzon az anarchia.gg webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: anarchia.gg",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Anarchy, BoxPvP, Survival, Lengyel"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Modern licencelt hálózat Lifesteal SMP-vel, SkyBlock-tal és BoxPvP-vel",
+    "description": "Az AppleMC egyesíti a népszerű modern Minecraft módokat, beleértve a Lifesteal SMP-t, a SkyBlock-ot és a BoxPvP-t zökkenőmentes teljesítménnyel és aktív eseményekkel.",
+    "features": [
+      "Active Lifesteal SMP",
+      "SkyBlock és BoxPvP arénák",
+      "Frequent seasonal updates"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "Food/hunger-related HUD improvements",
+    "description": "Élelmiszerrel/éhséggel kapcsolatos HUD fejlesztések Elérhető a Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3 verziókban.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Tags: Food, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "A modpack az ArdaCraft szerverhez, a Gyűrűk Ura projekthez, amely újra létrehozza a J.R.R. Tolkien's Middle-earth in Minecraft",
+    "description": "A modpack az ArdaCraft szerverhez, a Gyűrűk Ura projekthez, amely újra létrehozza a J.R.R. Tolkien's Middle-earth in Minecraft.",
+    "features": [
+      "Modloader: Fabric",
+      "Többjátékos"
+    ],
+    "screenshotCaptions": [
+      "Edoras",
+      "Az Argonát",
+      "Barlangok Moria-ban"
+    ]
+  },
+  "atm9": {
+    "tagline": "Zászlós konyhai mosogató CurseForge modpack több mint 400 moddal, kiterjedt küldetésekkel és egyedi ATM Star & Gregstar végjátékkal",
+    "description": "Az All the Mods 9 (ATM9) a CurseForge egyik legnépszerűbb zászlóshajója (több mint 13 millió letöltéssel), amelyet az ATMTeam Minecraft 1.20.1-hez épített. Több mint 400 gondosan válogatott technológiai, varázslatos, felfedező, automatizálási és építési modot egyesít, valamint egyéni konfigurációs szkripteket a stabilitás érdekében.  Az ATM9 hatalmas irányított küldetésfüzetet és valódi egyéni végjátékot tartalmaz: a játékosok több tucat mélytechnológiai és mágikus fán haladnak keresztül, hogy megalkossák az ikonikus ATM-csillagot, vagy szembeszálljanak a Gregstar végső mérnöki kihívásával.",
+    "features": [
+      "Több mint 400 válogatott mod egyedi receptekkel és teljesítményhangolással az 1.20.1-hez",
+      "Átfogó, lépésenkénti küldetésfüzet kezdőknek és veteránoknak egyaránt",
+      "Igazi egyedi végjáték: készítsd el az ATM-csillagot, és vágj bele a Gregstar kihívásba",
+      "Nyissa meg a konfigurációs tárat és az aktív problémakövetőt a GitHubon"
+    ],
+    "screenshotCaptions": [
+      "Hivatalos All the Mods 9 (ATM9) modpack banner és világ",
+      "Az összes Mods 9 közösség és többjátékos szerver szalaghirdetése"
+    ]
+  },
+  "autcraft": {
+    "tagline": "Befogadó, családbarát közösségi szerver túlélési, kreatív és eseményekkel.",
+    "description": "Befogadó, családbarát közösségi szerver túlélési, kreatív és eseményekkel. Csatlakozzon az mc.autcraft.com webhelyen (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mc.autcraft.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Családbarát, Túlélés, Kreatív, Közösség"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "A minden az egyben eszköz a Minecraft Worlds szerkesztéséhez.",
+    "description": "A minden az egyben eszköz a Minecraft Worlds szerkesztéséhez. Elérhető a Modrinth for Fabric-on, MC 1.20–26.4.",
+    "features": [
+      "Támogatott: Fabric, MC 1.20–26.4",
+      "Címkék: Menedzsment, Utility, Fabric",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "A legjobb Backrooms élmény Minecrafthoz",
+    "description": "A legjobb Backrooms élmény Minecrafthoz",
+    "features": [
+      "Modloader: Fabric",
+      "Kaland",
+      "Többjátékos"
+    ],
+    "screenshotCaptions": [
+      "0. szint",
+      "1. szint",
+      "2. szint"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "Az egyik legnépszerűbb PvP kliens 100+ beépített moddal, FPS optimalizálással és Hypixel-kompatibilis profilokkal.",
+    "description": "Az egyik legnépszerűbb PvP kliens 100+ beépített moddal, FPS optimalizálással és Hypixel-kompatibilis profilokkal. Platformok: Windows, macOS, Linux.",
+    "features": [
+      "Platformok: Windows, macOS, Linux",
+      "Főbb jellemzők: PvP, FPS Boost, Minijátékok, Kozmetika",
+      "Hivatalos weboldal: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "Minecraft az előzetesek stílusával",
+    "description": "Minecraft az előzetesek stílusával Elérhető a Modrinth-on Minecraft, MC 1.10–1.9.4-hez.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.10–1.9.4",
+      "Címkék: 16x, Simplistic, Vanilla-like, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "Cseh licenc nélküli szerver Survival, OneBlock, Skyblock és gazdaságos.",
+    "description": "Cseh licenc nélküli szerver Survival, OneBlock, Skyblock és gazdaságos. Csatlakozzon a play.basicland.cz oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.basicland.cz",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, OneBlock, cseh"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "Könnyű Minecraft kliens testreszabható HUD modulokkal, CPS/FPS számlálókkal és zökkenőmentes teljesítménnyel.",
+    "description": "Könnyű Minecraft kliens testreszabható HUD modulokkal, CPS/FPS számlálókkal és zökkenőmentes teljesítménnyel. Platformok: Windows, macOS, Linux.",
+    "features": [
+      "Platformok: Windows, macOS, Linux",
+      "Főbb jellemzők: PvP, HUD, FPS Boost, Cosmetics",
+      "Hivatalos weboldal: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "Népszerű német CityBuild szerver, amely az építkezésre és a kereskedésre összpontosít.",
+    "description": "Népszerű német CityBuild szerver, amely az építkezésre és a kereskedésre összpontosít. Csatlakozzon a bausucht.net webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: bausucht.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: CityBuild, Economy, German, Building"
+    ],
+    "screenshotCaptions": []
+  },
+  "bbsmc": {
+    "tagline": "Kínai nyílt forráskódú Minecraft erőforrás-portál, amely a Modrinth elágazásaként épült",
+    "description": "A BBSMC (bbsmc.net) egy népszerű nyílt forráskódú Minecraft erőforrás portál és közösség (fork of Modrinth), amely modokat, modpacket, térképeket, shadereket, erőforráscsomagokat, kiszolgálóbővítményeket és klienseszközöket tartalmaz.",
+    "features": [
+      "Nyílt forráskódú Modrinth fork (kód a GitHubon)",
+      "A Minecraft modok, modpackok és ügyfelek jegyzéke",
+      "Shaderek, textúracsomagok, térképek és szerverbővítmények",
+      "A játékosok és alkotók aktív közössége"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "Dedikált BedWars gyakorlószerver áthidaló, tengelykapcsoló és MLG gyakorlatokhoz.",
+    "description": "Dedikált BedWars gyakorlószerver áthidaló, tengelykapcsoló és MLG gyakorlatokhoz. Csatlakozzon a bedwarspractice.club webhelyen (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: bedwarspractice.club",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: BedWars, Practice, Bridging, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "Továbbfejlesztett 3D megjelenéssel javítja a lámpás és láncos modelleket a magával ragadó élmény érdekében.",
+    "description": "Továbbfejlesztett 3D megjelenéssel javítja a lámpás és láncos modelleket a magával ragadó élmény érdekében. Elérhető Modrinth for Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.19–26.4",
+      "Címkék: 16x, Tweaks, Vaníliaszerű, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "50+ egyedi életközösséget ad hozzá, hogy új fákkal, virágokkal és még sok mással gazdagítsa világát!",
+    "description": "50+ egyedi életközösséget ad hozzá, hogy új fákkal, virágokkal és még sok mással gazdagítsa világát! Elérhető Modrinth for Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Címkék: Kaland, Dekoráció, Worldgen, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "Egy jól teljesítő fantasy stílusú shaderpack, amely a jelenetek variációjára és testreszabására helyezi a hangsúlyt.",
+    "description": "Egy jól teljesítő fantasy stílusú shaderpack, amely a jelenetek variációjára és testreszabására helyezi a hangsúlyt. Elérhető Modrinth for Iris, Optifine, MC 1.17–26.4.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.17–26.4",
+      "Címkék: Atmoszféra, Fantasy, Közepes, Írisz, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "Jelölje be a megtartani kívánt modokat.",
+    "description": "Melyik Minecraft Java-verzióra tudsz áttérni kedvenc modod eldobása nélkül? Illessze be a Modrinth projektlistáját, válasszon betöltőt, és jelölje be a megtartani kívánt modokat. Hasonlítson össze akár hat játékverziót is, hogy megtudja, melyik modból hiányzik egy kiadás. Például egy Fabric-példány frissítése előtt együtt ellenőrizheti az Iris és a Sodium értékét. Az eszköz ellenőrzi a közzétett kiadásokat és a deklarált közvetlen függőségeket. Nem garantálja, hogy egy modpack elindul.",
+    "features": [
+      "Jelölje be a megtartani kívánt modokat.",
+      "Hasonlítsa össze a Modrinth kiadásokat akár hat játékverzió között ugyanazon a betöltőn.",
+      "Tekintse át a bejelentett közvetlen függőségeket."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "Népszerű, nem licencelt PvP minijáték hálózat BedWars, SkyWars és Duels játékokkal",
+    "description": "A BlocksMC a pörgős PvP minijátékokra összpontosít, beleértve a BedWars-t, a SkyWarst, az EggWarst, a Gravity-t és a Duels-t, alacsony európai ping-eléssel és licenckötelezettség nélkül.",
+    "features": [
+      "Feltört / offline fiók kompatibilis",
+      "BedWars, SkyWars, EggWars és párbaj",
+      "Alacsony európai ping"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "Nyugodt virágos témájú Survival SMP gazdaságos és földigényekkel.",
+    "description": "Nyugodt virágos témájú Survival SMP gazdaságos és földigényekkel. Csatlakozzon a play.blossomcraft.org webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.blossomcraft.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, SMP, Economy, Cozy"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "Lehetővé teszi a kiszolgáló nézeti távolságánál nagyobb renderelési távolságokat",
+    "description": "Lehetővé teszi a szerver látótávolságánál nagyobb renderelési távolságot. Elérhető a Modrinth for Fabric, MC 1.16.2–26.4-nél.",
+    "features": [
+      "Támogatott: Fabric, MC 1.16.2–26.4",
+      "Címkék: Szövet",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "A mod optimalizálva és PT-BR-re lefordítva, a Cobblemon mobilon való futtatására készült Pojav-val.",
+    "description": "A mod optimalizálva és PT-BR-re lefordítva, a Cobblemon mobilon való futtatására készült Pojav-val.",
+    "features": [
+      "Modloader: Fabric",
+      "Kaland"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil Spawn"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "Shaderpack Minecrafthoz: Java Edition. Világos, színes és egyedi.",
+    "description": "Shaderpack Minecrafthoz: Java Edition. Világos, színes és egyedi. Elérhető Modrinth for Iris, Optifine, MC 1.10–26.3.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.10–26.3",
+      "Címkék: Bloom, Cartoon, Low, Iris, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "Professzionális kreatív szerver WorldEdit, VoxelSniper és goBrush fejlesztők számára.",
+    "description": "Professzionális kreatív szerver WorldEdit, VoxelSniper és goBrush fejlesztők számára. Csatlakozzon az mc.buildersrefuge.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mc.buildersrefuge.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Kreatív, Építés, WorldEdit, Plots"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "Globális együttműködési projekt a Föld bolygó 1:1 arányú újrateremtésével a Minecraftban.",
+    "description": "Globális együttműködési projekt a Föld bolygó 1:1 arányú újrateremtésével a Minecraftban. Csatlakozzon a buildtheearth.net webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: buildtheearth.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Kreatív, Építés, Föld 1:1, Közösség"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "Hangulatos hálózat Survival, Earth, Skyblock, Creative és eseményekkel.",
+    "description": "Hangulatos hálózat Survival, Earth, Skyblock, Creative és eseményekkel. Csatlakozzon a play.bumblecraft.net oldalon (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.bumblecraft.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, Skyblock, Creative, Earth"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "Barátságos Survival SMP munkákkal, egyedi cikkekkel és keresztjátékkal.",
+    "description": "Barátságos Survival SMP munkákkal, egyedi cikkekkel és keresztjátékkal. Csatlakozzon a play.catcraft.net oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.catcraft.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, SMP, Jobs, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "Geopolitical Nations szerver Földtérképpel, Movecraft hajókkal és hadviseléssel.",
+    "description": "Geopolitical Nations szerver Földtérképpel, Movecraft hajókkal és hadviseléssel. Csatlakozzon a play.ccnetmc.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.ccnetmc.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Earth, Towny, Movecraft, Nations"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "Gyorsan és hatékonyan előállítja a darabokat",
+    "description": "Gyorsan és hatékonyan előgenerálja a darabokat. Elérhető a Modrinth-on a Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4 számára.",
+    "features": [
+      "Támogatott: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
+      "Címkék: Optimalizálás, Utility, Worldgen, Bukkit, Fabric",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Авторизація Microsoft fiók, LittleSkin та офлайн-профілі",
+    "description": "A CLegendary Launcher egy modern, gyors és moduláris, többplatformos Minecraft indító, amely Avalonia UI-val készült Windows, Linux és macOS rendszerhez.  Főbb jellemzők: • A Vanilla, Fabric, Forge, NeoForge és Quilt rakodók teljes körű támogatása. • Beépített mod és modpack kezelő CurseForge és helyi archívum támogatással. • Játssz a barátokkal (P2P) az e4mc alagutakon keresztül a vanília és a modpack számára porttovábbítás nélkül. • Történelmi BetaCraft verziók (Pre-Classic, Classic, Indev, Infdev, Alpha, Beta) elszigetelt könyvtárakkal és automatikus Java észleléssel. • Többfiókos rendszer: Microsoft OAuth, LittleSkin és offline profilok. • Automatikus biztonsági mentések a világból, mesterséges intelligencia által támogatott összeomlási napló diagnosztika, élő szervercímtár és Discord Rich Presence.",
+    "features": [
+      "Авторизація Microsoft fiók, LittleSkin та офлайн-профілі",
+      "Підтримуванні лоудери Forge, Fabric, Quilt, NeoForge, OptiFine та інші.",
+      "Моди та збірки інтеграція з Modrinth і CurseForge, пошук модів та створення власних збірок",
+      "P2P-мультиплеєр можливість грати з друзями",
+      "Підтримка історичних версій Minecraft",
+      "Резервне копіювання світів Minecraft",
+      "Аналіз ігрових помилок за допомогою ШІ"
+    ],
+    "screenshotCaptions": [
+      "Головне вікно лаунчера,",
+      "Завантажувальне вікно лаунчера"
+    ]
+  },
+  "cloth-config": {
+    "tagline": "Több száz Minecraft mod által használt konfigurációs képernyőkönyvtár",
+    "description": "A Cloth Config API egy széles körben használt klienskonfigurációs könyvtár a Minecraft modokhoz a Fabric, Forge és NeoForge felületeken, tiszta játékbeállítási képernyőket biztosítva.",
+    "features": [
+      "Tisztítsa meg a játékon belüli konfigurációs felhasználói felületet több száz modhoz",
+      "Támogatja a Fabric-et, a Forge-ot és a NeoForge-ot",
+      "Nyílt forráskódú LGPL-3.0 alatt"
+    ],
+    "screenshotCaptions": []
+  },
+  "cm-client": {
+    "tagline": "Népszerű európai 1.8.8 PvP kliens, amely a maximális FPS-re van hangolva alsó kategóriás PC-ken.",
+    "description": "Népszerű európai 1.8.8 PvP kliens, amely a maximális FPS-re van hangolva alsó kategóriás PC-ken. Platformok: Windows, Linux, macOS.",
+    "features": [
+      "Platformok: Windows, Linux, macOS",
+      "Főbb jellemzők: PvP, FPS Boost, 1.8.8, alacsony kategóriás PC",
+      "Hivatalos weboldal: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "Modern Cobblemon szerver versenyekkel, egyéni főnökökkel és gazdaságossággal.",
+    "description": "Modern Cobblemon szerver versenyekkel, egyéni főnökökkel és gazdaságossággal. Csatlakozzon a play.cobblemon.gg oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.cobblemon.gg",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Fő módok és kiemelések: Cobblemon, Modded, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "Népszerű Cobblemon szerver szigetekkel, versenyekkel és egyéni régiókkal.",
+    "description": "Népszerű Cobblemon szerver szigetekkel, versenyekkel és egyéni régiókkal. Csatlakozzon a play.cobblemonislands.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.cobblemonislands.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Cobblemon, Modded, Survival, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "Versenyképes 1.8-as PvP gyakorlószerver alacsony késleltetéssel és rangsorolt sorokkal.",
+    "description": "Versenyképes 1.8-as PvP gyakorlószerver alacsony késleltetéssel és rangsorolt sorokkal. Csatlakozzon a coldpvp.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: coldpvp.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: PvP, gyakorlás, párbaj, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "A Minecraft elemeinek megőrzése kivételes minőséggel, részletességgel és teljesítménnyel.",
+    "description": "A Minecraft elemeinek megőrzése kivételes minőséggel, részletességgel és teljesítménnyel. Elérhető Modrinth for Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.10–26.4",
+      "Címkék: Színes-világító, Vaníliaszerű, Írisz, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "A Minecraft látványvilágának átalakítása kivételes minőséggel, részletességgel és teljesítménnyel.",
+    "description": "A Minecraft látványvilágának átalakítása kivételes minőséggel, részletességgel és teljesítménnyel. Elérhető Modrinth for Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.10–26.4",
+      "Címkék: Színes világítás, Fantasy, Iris, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Az Ultimate Minecraft hálózat a Pixelmon, a Skyblock és a Survival funkciókkal",
+    "description": "A Complex Gaming kiterjedt hálózattal rendelkezik, amely hatalmas Pixelmon szerverekre terjed ki edzőtermekkel, egyedi Skyblock-kal, börtönnel, frakciókkal és továbbfejlesztett túlélési világokkal.",
+    "features": [
+      "Premier Pixelmon szerverhálózat",
+      "Egyedi Skyblock & Prison progresszió",
+      "Frakciók aktív portyázással",
+      "Napi jutalmak és közösségi események"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon Battle Arena",
+      "Egyedi Skyblock-sziget"
+    ]
+  },
+  "constantiam": {
+    "tagline": "2016 óta működő klasszikus licencelt félig-vanilla anarchy szerver nulla térkép-visszaállítással",
+    "description": "A Constantiam egy elismert európai anarchiaszerver a modern 1.21+ (Folia) rendszeren, állandó világgal, nulla pay-to-win jutalmakkal és minimális interferenciával.",
+    "features": [
+      "Állandó világ 2016 óta",
+      "Nulla pay-to-win",
+      "Modern 1.21+ Folia teljesítmény"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "Egy Minecraft mod, amely hatékony összekapcsolt textúrákat tesz lehetővé",
+    "description": "Minecraft mod, amely hatékony összekapcsolt textúrákat tesz lehetővé. Elérhető a Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3 verziókban.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Címkék: Dekoráció, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "Olaszország legnagyobb nem licencelt szervere a BedWars, a Practice és a Survival szolgáltatásokkal.",
+    "description": "Olaszország legnagyobb nem licencelt szervere a BedWars, a Practice és a Survival szolgáltatásokkal. Csatlakozzon a play.coralmc.it webhelyen (Java Edition 1.7–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.coralmc.it",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, Practice, Survival, Italian"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Speciális PvP-kliens, amely a Frakciók, a Skyblock és a Prison számára készült, egyedi HUD-modulokkal és FPS-növeléssel.",
+    "description": "Speciális PvP-kliens, amely a Frakciók, a Skyblock és a Prison számára készült, egyedi HUD-modulokkal és FPS-növeléssel. Platformok: Windows, macOS.",
+    "features": [
+      "Platformok: Windows, macOS",
+      "Fénypontok: PvP, Frakciók, Skyblock, Prison",
+      "Hivatalos weboldal: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "Hardcore Prison szerver bandákkal, egyedi varázslatokkal és PvP aknákkal.",
+    "description": "Hardcore Prison szerver bandákkal, egyedi varázslatokkal és PvP aknákkal. Csatlakozzon a cosmicprisons.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: cosmicprisons.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: börtön, PvP, bandák, gazdaság"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "Versenyképes Skyblock szerver egyedi szigetekkel, bossokkal és PvP-vel.",
+    "description": "Versenyképes Skyblock szerver egyedi szigetekkel, bossokkal és PvP-vel. Csatlakozzon a cosmicsky.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: cosmicsky.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, PvP, Islands, Custom"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "Egyedi Skyblock, Prison, Lifesteal és OneBlock szerverhálózat.",
+    "description": "Egyedi Skyblock, Prison, Lifesteal és OneBlock szerverhálózat. Csatlakozzon a play.cosmosmc.org webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.cosmosmc.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Prison, Lifesteal, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "Színes Survival SMP egyedi tárgyakkal, háziállatokkal és játékos gazdaságossággal.",
+    "description": "Színes Survival SMP egyedi tárgyakkal, háziállatokkal és játékos gazdaságossággal. Csatlakozzon a play.craftadia.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.craftadia.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: túlélés, SMP, egyedi tételek, gazdaságos"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "Jól ismert lengyel nem licencelt hálózat: FreeBuild, Skyblock, Survival Extreme.",
+    "description": "Jól ismert lengyel nem licencelt hálózat: FreeBuild, Skyblock, Survival Extreme. Csatlakozzon a crafted.pl webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: crafted.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, FreeBuild, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "Az egyik legnagyobb lengyel nem licencelt szerver Survival, BedWars és Skyblock szolgáltatással.",
+    "description": "Az egyik legnagyobb lengyel nem licencelt szerver Survival, BedWars és Skyblock szolgáltatással. Csatlakozzon a craftmc.pl webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: craftmc.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, BedWars, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "Lengyel nem licencelt hálózat BedWars, Survival, Skyblock és minijátékokkal.",
+    "description": "Lengyel nem licencelt hálózat BedWars, Survival, Skyblock és minijátékokkal. Csatlakozz a craftplay.pl webhelyen (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: craftplay.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, Survival, Skyblock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Licenc nélküli szerver, amely a Townyra, a Survivalre és a Skyblockra összpontosít.",
+    "description": "Licenc nélküli szerver, amely a Townyra, a Survivalre és a Skyblockra összpontosít. Csatlakozzon a play.craftyourtown.com webhelyen (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.craftyourtown.com",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Towny, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "Esztétikai technológia, amely képessé teszi a játékost",
+    "description": "Esztétikai technológia, amely felhatalmazza a lejátszót a Modrinth for Forge, Neoforge, MC 1.18.2–1.21.1 verziójában.",
+    "features": [
+      "Támogatott: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Címkék: Dekoráció, Technológia, Utility, Forge, Neoforge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Egy egyszerű, optimalizált Vanilla+ csomag, a Create (és kiegészítői) kivételével. Most a Create: Aeronautics szolgáltatással!",
+    "description": "Egy egyszerű, optimalizált Vanilla+ csomag, a Create (és kiegészítői) kivételével. Most a Create: Aeronautics szolgáltatással!",
+    "features": [
+      "Modloader: Forge, Neoforge",
+      "Könnyű",
+      "Többjátékos",
+      "Technológia"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "Nagy kreatív szerver hatalmas telkekkel, építőeszközökkel és szerepjátékokkal.",
+    "description": "Nagy kreatív szerver hatalmas telkekkel, építőeszközökkel és szerepjátékokkal. Csatlakozzon a play.creativefun.net oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.creativefun.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Kreatív, Cselekmények, Szerepjáték, Építés"
+    ],
+    "screenshotCaptions": []
+  },
+  "cubecraft": {
+    "tagline": "A Java & Bedrock egyik legnépszerűbb minijáték-hálózata világszerte, az EggWars, a SkyWars és a Lucky Islands otthona.",
+    "description": "A CubeCraft Games a világ egyik legnagyobb Minecraft szerverhálózata és a Minecraft Bedrock hivatalos partnere. Az EggWars feltalálójáról híres CubeCraft kiváló minőségű SkyWars, Lucky Islands, Tower Defence és parkour kihívásokat kínál alacsony késleltetéssel.",
+    "features": [
+      "Az EggWars eredeti alkotói",
+      "Java és Bedrock keresztjáték",
+      "Minijátékok és egyedi térképek változatos választéka"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "A Minecraft modok, modpackok, shaderek és erőforráscsomagok legnagyobb tárháza",
+    "description": "A CurseForge az egyik legnépszerűbb platform a Minecraft modok, modpackok, világok, erőforráscsomagok és shaderek felfedezésére és letöltésére a Forge, a NeoForge, a Fabric és a Quilt területén.",
+    "features": [
+      "Hatalmas mod- és modpack-könyvtár",
+      "Forge, NeoForge, Fabric és Quilt támogatása",
+      "Térképek, textúracsomagok, shaderek és adatcsomagok",
+      "Asztali alkalmazás és harmadik féltől származó indító integráció"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Híres német minijáték-hálózat a Mario Party-val, a BedWars-szal és a Skyblock-al.",
+    "description": "Híres német minijáték-hálózat a Mario Party-val, a BedWars-szal és a Skyblock-al. Csatlakozzon a cytoxien.de oldalon (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: cytoxien.de",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Minijátékok, Mario Party, Skyblock, német"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "Jelentősen növelje a renderelési távolságot a teljesítmény károsodása nélkül.",
+    "description": "Jelentősen növelje a renderelési távolságot a teljesítmény károsodása nélkül. Elérhető Modrinth for Fabric, Forge, Neoforge, MC 1.12.2–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Címkék: Optimalizálás, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "STABIL, 100 SZÁZALÉKBAN MŰKÖDŐ modpack a Distant Horizons és Iris Shaders kompatibilitáshoz.",
+    "description": "STABIL, 100 SZÁZALÉKBAN MŰKÖDŐ modpack a Distant Horizons és Iris Shaders kompatibilitáshoz.",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Optimalizálás",
+      "Technológia"
+    ],
+    "screenshotCaptions": [
+      "128 darab renderelési távolság, kiegészítő shaderek",
+      "WWEE + DH + Írisz",
+      "1024 darab renderelési távolságot próbáltam betölteni, NEM MŰKÖDIK"
+    ]
+  },
+  "donutsmp": {
+    "tagline": "Vezető hardcore Lifesteal SMP szerver intenzív PvP-vel és raidinggel",
+    "description": "A DonutSMP a világ legnépszerűbb hardcore SMP kiszolgálója Lifesteal mechanikával, amellyel maximum szíveket lophat öléskor. Építs bázisokat, vívj klánháborúkat, és éld túl a nagy tétű PvP-t.",
+    "features": [
+      "Lifesteal szívlopó mechanika",
+      "Base raiding és klán háborúk",
+      "Zökkenőmentes Java és Bedrock keresztjáték",
+      "Aktív tartalomkészítő közösség"
+    ],
+    "screenshotCaptions": [
+      "DonutSMP PvP Arena",
+      "Egyedi spawn terület"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "A Dramatic Skys egy olyan kiegészítő csomag, amely HD minőségűvé teszi a játék eget valósághű felhőkkel és világítással. Ez a csomag bármely más erőforráscsomaggal működik, egyszerűen adja hozzá bármelyik másik csomaghoz a kiválasztási képernyőn!",
+    "description": "A Dramatic Skys egy olyan kiegészítő csomag, amely HD minőségűvé teszi a játék eget valósághű felhőkkel és világítással. Ez a csomag bármely más erőforráscsomaggal működik, egyszerűen adja hozzá bármelyik másik csomaghoz a kiválasztási képernyőn! Elérhető Modrinth for Minecraft, MC 1.10–26.4-snapshot-9.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.10–26.4-snapshot-9",
+      "Címkék: Environment, Realistic, Tweaks, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "Geopolitical Towny Minecraft szerver a Föld léptékezett térképén",
+    "description": "Az EarthMC az egyik legnagyobb geopolitikai Minecraft szerver a Föld valósághű térképén, ahol a játékosok városokat és nemzeteket találnak, aranygazdasággal kereskednek, és alakítják a globális diplomáciát.",
+    "features": [
+      "Méretezett Föld térkép a Minecraft Java Edition-ben",
+      "Városi nemzetek, diplomácia és aranygazdaság",
+      "Élő interaktív világtérkép"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "Legendás gazdaságos túlélési szerver városokkal és játékospiacokkal 2011 óta.",
+    "description": "Legendás gazdaságos túlélési szerver városokkal és játékospiacokkal 2011 óta. Csatlakozzon a play.ecocitycraft.com webhelyen (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.ecocitycraft.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: gazdaságos, túlélés, Skyblock, klasszikus"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "Erőteljes, modbarát, FOSS kliens teljesítménymodell a NeoForge számára",
+    "description": "Erőteljes, modbarát, FOSS kliens teljesítménymodell a NeoForge-hoz. Elérhető a Modrinth for Fabric, Forge, Neoforge, MC 1.16.5–24w14potato platformokon.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, MC 1.16.5–24w14potato",
+      "Címkék: Optimalizálás, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "Funkciós és hozzáférhető tétel- és receptmegjelenítő",
+    "description": "Funkciós és hozzáférhető cikk- és receptnézegető Elérhető a Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1 webhelyen.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Címkék: Library, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "entityculling": {
+    "tagline": "Aszinkron útvonal-követés a rejtett blokk/entitások megjelenítésének kihagyásához magasabb FPS elérése érdekében",
+    "description": "Az Entity Culling aszinkron útvonalkövetést használ egy külön CPU-szálon, hogy kihagyja a falak mögé rejtett blokk entitások és mobok megjelenítését a játékos nézetéből.",
+    "features": [
+      "Az aszinkron láthatóság ellenőrzi a fő renderelési szálat",
+      "Jelentős FPS-növekedés sűrű bázisok és farmok közelében",
+      "Elérhető Fabric, Forge, NeoForge és Quilt számára"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "Közösségi kliens mód a baráti világok ingyenes fogadásához, játékon belüli üzenetküldéshez és képernyőkép-készítő eszközökhöz.",
+    "description": "Közösségi kliens mód a baráti világok ingyenes fogadásához, játékon belüli üzenetküldéshez és képernyőkép-készítő eszközökhöz. Platformok: Windows, macOS, Linux, Fabric, Forge, NeoForge.",
+    "features": [
+      "Platformok: Windows, macOS, Linux, Fabric, Forge, NeoForge",
+      "Fénypontok: Multiplayer, Friends, Cosmetics, Screenshots",
+      "Hivatalos weboldal: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Több módú, nem licencelt hálózat Skyblock, BedWars, Prison és Survival szolgáltatással.",
+    "description": "Több módú, nem licencelt hálózat Skyblock, BedWars, Prison és Survival szolgáltatással. Csatlakozzon a play.extremecraft.net oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.extremecraft.net",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Skyblock, Survival, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "Könnyű és moduláris API, amely a Fabric eszközláncot használó modok által használt általános horgokat és interkompatibilitási intézkedéseket biztosít.",
+    "description": "Könnyű és moduláris API, amely a Fabric eszközláncot használó modok által használt általános horgokat és interkompatibilitási intézkedéseket biztosít. Elérhető a Modrinth for Fabric, MC 1.14–26w14a terméken.",
+    "features": [
+      "Támogatott: Fabric, MC 1.14–26w14a",
+      "Címkék: Library, Fabric",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "Gyönyörű grafika, gyors teljesítmény és ismerős funkciók egy egyszerű csomagban. Wilderness Bound béta!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "Оптимізація",
+      "Легкість",
+      "Простота"
+    ]
+  },
+  "fadecloud": {
+    "tagline": "Élénk hálózat az OP Prison, Skyblock, Gens és OneBlock funkciókkal.",
+    "description": "Élénk hálózat az OP Prison, Skyblock, Gens és OneBlock funkciókkal. Csatlakozzon a play.fadecloud.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.fadecloud.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Prison, Skyblock, OneBlock, Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "Az eredeti Minecraft textúra érzése, dupla felbontással és dupla szórakozással!",
+    "description": "Az eredeti Minecraft textúra érzése, dupla felbontással és dupla szórakozással! Elérhető Modrinth for Minecraft, MC 1.10–b1.7.3.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.10–b1.7.3",
+      "Címkék: 32x, Vaníliaszerű, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Népszerű, nem licencelt szerver a Skyblock, BedWars, SkyWars és Duels szolgáltatásokkal.",
+    "description": "Népszerű, nem licencelt szerver a Skyblock, BedWars, SkyWars és Duels szolgáltatásokkal. Csatlakozzon az mc.fakepixel.fun oldalon (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: mc.fakepixel.fun",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Skyblock, BedWars, Minijátékok"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "Intelligens",
+    "description": "Én egy ukrán streamer és YouTuber vagyok a minecrafton, aki mindenféle klassz dolgot csinál a streameken, és a streamek többsége teljes baromság. Szóval azt hiszem, néhány nézőnek hiányzik, és kötelező felvenni a csatornámat a katalógusba :)",
+    "features": [
+      "Intelligens",
+      "Fox",
+      "hűvös",
+      "Eltávolítja a minecraftot"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "farmers-delight": {
+    "tagline": "Hangulatos bővítés a gazdálkodás és a főzés terén!",
+    "description": "Hangulatos bővítés a gazdálkodás és a főzés terén! Elérhető Modrinth for Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Támogatott: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Címkék: dekoráció, felszerelés, élelmiszer, kovács, Neoforge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "A fű és a kapcsolódó blokkok a felső textúrát használják az oldalakon. Működik más erőforráscsomagokkal!",
+    "description": "A fű és a kapcsolódó blokkok a felső textúrát használják az oldalakon. Működik más erőforráscsomagokkal! Elérhető Modrinth for Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.19–26.4",
+      "Címkék: Dekoráció, Modellek, Tweaks, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "Olasz, licenc nélküli minijáték-hálózat BedWars, SkyWars és Survival szolgáltatással.",
+    "description": "Olasz, nem licencelt minijáték-hálózat BedWars, SkyWars és Survival szolgáltatással. Csatlakozzon az mc.feargames.it webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: mc.feargames.it",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: minijátékok, BedWars, SkyWars, olasz"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "Népszerű Minecraft kliens, amely egyesíti a beépített PvP/FPS modokat, az egyéni Fabric/Forge mod támogatást és az ingyenes világtárhelyet.",
+    "description": "Népszerű Minecraft kliens, amely egyesíti a beépített PvP/FPS modokat, az egyéni Fabric/Forge mod támogatást és az ingyenes világtárhelyet. Platformok: Windows, macOS, Linux, Fabric, Forge.",
+    "features": [
+      "Platformok: Windows, macOS, Linux, Fabric, Forge",
+      "Főbb jellemzők: PvP, FPS Boost, Mods, Voice Chat, Tárhely",
+      "Hivatalos weboldal: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "ferritecore": {
+    "tagline": "Memória (RAM) használatának optimalizálása Minecraft kliensekhez és szerverekhez",
+    "description": "A FerriteCore jelentősen csökkenti a memóriahasználatot a Minecraft klienseken és szervereken a blokkállapotú tárolás, a modell gyorsítótárak és a belső adatstruktúrák optimalizálásával.",
+    "features": [
+      "Csökkenti a RAM-használatot nagy modpackban",
+      "Kliensen és szerveren is működik",
+      "Nyílt forráskódú MIT licenc alatt"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "Brazil nem licencelt szerver BedWars, SkyWars és PvP számára.",
+    "description": "Brazil nem licencelt szerver BedWars, SkyWars és PvP számára. Csatlakozzon a flamemc.com.br oldalon (Java Edition 1.7+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: flamemc.com.br",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, PvP, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "Простий",
+    "description": "Egy egyszerű és nagyon könnyű indító; a Microsoft Store-on keresztül integrálható, és képes alkalmazkodni a Windows rendszerhez.",
+    "features": [
+      "Простий",
+      "Перевірений через microsoft store",
+      "Має сучасний стиль як у Windows 11"
+    ],
+    "screenshotCaptions": [
+      "Обкладинка лаунчера"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "Tedd játékodat olyanná, mint az előzetesek! Dinamikus animált entitások a Minecraft élmény felfrissítésére.",
+    "description": "Tedd játékodat olyanná, mint az előzetesek! Dinamikus animált entitások a Minecraft élmény felfrissítésére. Elérhető Modrinth for Minecraft, MC 1.13.2–26.4.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.13.2–26.4",
+      "Címkék: Entities, Tweaks, Vanilla-like, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "A Minecraft minél animáltabb és frissebbé tétele, miközben teljes mértékben kliens alapú marad (hasonlóan az Actions & Stuff pa-hoz",
+    "description": "A Minecraft minél animáltabb és frissebbé tétele, miközben teljes mértékben kliens alapú marad (hasonlóan az Actions & Stuff csomaghoz)",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Kaland",
+      "Könnyű",
+      "Optimalizálás"
+    ],
+    "screenshotCaptions": [
+      "Friss és sima",
+      "Friss és sima",
+      "Izzó díszítés"
+    ]
+  },
+  "gamster": {
+    "tagline": "BedWarst, SkyPvP-t, Survival-t és SkyBlockot kínáló, nem licencelt európai hálózat",
+    "description": "A Gamster egy régóta működő európai Minecraft hálózat, amely támogatja a BedWars, SkyPvP, Survival és SkyBlock offline fiókokat.",
+    "features": [
+      "Nem szükséges engedély",
+      "BedWars, SkyPvP, Survival és SkyBlock",
+      "Stabil európai közösség"
+    ],
+    "screenshotCaptions": []
+  },
+  "gdlauncher": {
+    "tagline": "CurseForge és Modrinth modok és buildek beépített könyvtára",
+    "description": "A GDLauncher egy speciális, harmadik féltől származó indító a Minecraft: Java Edition számára, amelynek célja, hogy a lehető legegyszerűbbé tegye a modok és buildek telepítését, konfigurálását és elindítását. A program fő célja a módosított Minecraft kezelésének egyszerűsítése a hétköznapi játékosok és építők számára. Az indító teljesen átveszi a technikai rutint: megtalálja a szükséges könyvtárakat, telepíti a mod betöltőket, kiválasztja a kompatibilis Java verziót, és elkülöníti a különböző játékprofilok fájljait. A projekt kizárólag licencelt Microsoft-fiókokkal működik.",
+    "features": [
+      "CurseForge és Modrinth modok és buildek beépített könyvtára",
+      "Forge, Fabric, NeoForge és Quilt rakodók támogatása",
+      "A szükséges Java verzió automatikus letöltése és konfigurálása",
+      "Elszigetelt profilok (példányok) minden buildhez fájlütközések nélkül",
+      "Potato PC mód a gyenge PC-ken végzett munka optimalizálásához",
+      "Beépített szerverkezelő valós idejű konzollal",
+      "Speciális kódok segítségével gyorsan megoszthatja az összeállításokat barátaival",
+      "A dedikált RAM és JVM argumentumok rugalmas beállítása"
+    ],
+    "screenshotCaptions": [
+      "Az indító fő ablaka",
+      "Modpack kiválasztási menü",
+      "Módválasztó menü"
+    ]
+  },
+  "geysermc": {
+    "tagline": "Nyílt forráskódú híd, amely lehetővé teszi a Minecraft Bedrock Edition játékosok számára, hogy csatlakozzanak Java szerverekhez",
+    "description": "A GeyserMC egy nyílt forráskódú protokollfordító, amely lehetővé teszi, hogy a Minecraft: Bedrock Edition lejátszók mobilokon, konzolokon és Windowson csatlakozzanak és játszanak a Minecraft: Java Edition szervereken.",
+    "features": [
+      "Zökkenőmentes keresztjáték a Bedrock és a Java Edition között",
+      "Paper/Purpur/Velocity bővítményként vagy önálló proxyként fut",
+      "Nyílt forráskódú MIT licenc alatt"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Gyors, modern ukrán nyílt forráskódú Minecraft launcher (MIT) Modrinth és CurseForge támogatással.",
+    "description": "A GileaLauncher by TensaCraft egy gyors, modern, nyílt forráskódú (MIT) Minecraft indító Windows, Linux és macOS rendszerhez, amely támogatja a Modrinth és CurseForge modpackokat és modokat, a Forge, NeoForge, Fabric és Quilt, valamint Microsoft és offline fiókokat.",
+    "features": [
+      "Gyors, modern felhasználói felület Windows, Linux és macOS rendszerekhez",
+      "Modrinth és CurseForge modpackok és modok",
+      "Forge, NeoForge, Fabric és Quilt támogatás",
+      "Microsoft és offline fiókok (MIT-licenc)"
+    ],
+    "screenshotCaptions": [
+      "GileaLauncher fő felület"
+    ]
+  },
+  "gladmc": {
+    "tagline": "Népszerű brazil, nem licencelt szerver, amely tartalmazza a Frakciókat, a RankUP-t és a Survival-t.",
+    "description": "Népszerű brazil, nem licencelt szerver, amely tartalmazza a Frakciókat, a RankUP-t és a Survival-t. Csatlakozzon a jogar.gladmc.com webhelyen (Java Edition 1.8+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: jogar.gladmc.com",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Frakciók, RankUP, Túlélés"
+    ],
+    "screenshotCaptions": []
+  },
+  "gommehd": {
+    "tagline": "A legnagyobb németül beszélő Minecraft hálózat versenyképes BedWars-szal",
+    "description": "A GommeHD.net Európa elsőszámú versenyképes Minecraft szerverhálózata, amely az európai BedWars meta, TTT, CityBuild és izgalmas PvP játékmódok létrehozásáról híres.",
+    "features": [
+      "Versenyképes európai BedWars",
+      "TTT és EnderGames módok",
+      "Élénk CityBuild gazdaságosság",
+      "Alacsony késleltetés Európa-szerte"
+    ],
+    "screenshotCaptions": [
+      "GommeHD fő hub",
+      "BedWars Match"
+    ]
+  },
+  "griefergames": {
+    "tagline": "Németország legnagyobb CityBuild hálózata hatalmas játékosgazdasággal és telkekkel.",
+    "description": "Németország legnagyobb CityBuild hálózata hatalmas játékosgazdasággal és telkekkel. Csatlakozzon a griefergames.net oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: griefergames.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: CityBuild, Economy, German, Trading"
+    ],
+    "screenshotCaptions": []
+  },
+  "grubielauncher": {
+    "tagline": "Ukrán nyílt forráskódú Minecraft indítóprogram Modrinth-tal, CurseForge-val, összeomláselemzéssel és közös játékkal.",
+    "description": "A GrubieLauncher egy modern nyílt forráskódú (GPL-3.0) Minecraft indító Windowsra, macOS-re és Linuxra, amely CurseForge és Modrinth modokat/modpacket, Forge-ot, NeoForge-ot, Fabric-et, Quilt-et, összeomláselemzést, barátokat, hangcsevegést és közös játékot tartalmaz.",
+    "features": [
+      "CurseForge & Modrinth modok és modpackok",
+      "Forge, NeoForge, Fabric, Quilt és örökölt rakodók",
+      "Összeomláselemzés, barátok, hangos csevegés és közös játék",
+      "Több platformon: Windows, macOS, Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "Népszerű ázsiai, nem licencelt hálózat BedWars, Skyblock és Survival szolgáltatással.",
+    "description": "Népszerű ázsiai, nem licencelt hálózat BedWars, Skyblock és Survival szolgáltatással. Csatlakozzon a heromc.net oldalon (Java Edition 1.8+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: heromc.net",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, Skyblock, Survival, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "Legendás, könnyű, keresztplatformos JavaFX indító több mint 10 éves múlttal és nyílt forráskódú tárolókkal a GitHubon, CNB-n és Gitee-en",
+    "description": "Szia Minecraft! A Launcher (HMCL) az egyik legmegbízhatóbb és legmegbízhatóbb nyílt forráskódú Minecraft launcher (GPLv3 licenc alatt), amelyet a kínai huanghongxun fejlesztő és a HMCL-dev közösség hozta létre. A 2013 óta aktív fejlesztés alatt GitHubon, CNB-n (cnb.cool) és Gitee-n keresztül üzemeltetett hivatalos forrástárolókkal, a HMCL gyakorlatilag minden asztali operációs rendszeren és CPU architektúrán fut (Windows, Linux, macOS, beleértve az x86_64, ARM64, RISC-V és LoongArch rendszereket).  A nehéz beágyazott webböngésző helyett a JavaFX-re épített HMCL kompakt, önálló végrehajtható fájlként kerül forgalomba, amely gyorsan indul, és minimális rendszermemóriát használ. Automatikus telepítést biztosít a Vanilla, Forge, NeoForge, Fabric, Quilt, LiteLoader és OptiFine számára, és natív módon importál és exportál CurseForge, Modrinth, MultiMC és MCBBS modpacket.",
+    "features": [
+      "Nyílt forráskódú adattárak egyidejűleg tárolva a GitHubon, a CNB-n és a Gitee-n",
+      "Ultrakönnyű, önálló JavaFX futtatható fájl minimális RAM-igénnyel",
+      "Széles platform támogatás: Windows, Linux, macOS (x86_64, ARM64, RISC-V, LoongArch)",
+      "Import és export támogatás a CurseForge, Modrinth, MultiMC és MCBBS modpackokhoz"
+    ],
+    "screenshotCaptions": [
+      "Szia Minecraft! Launcher (HMCL) főképernyője",
+      "Automatikus telepítő játékverziókhoz, Forge, Fabric, Quilt és OptiFine",
+      "Személyre szabási beállítások, színsémák és az indító megjelenése"
+    ]
+  },
+  "homestead": {
+    "tagline": "Üdvözöljük a Homesteadben, egy kézzel készített világban, amely tele van küldetésekkel, élénk tájakkal és végtelen épületekkel",
+    "description": "Üdvözöljük a Homesteadben, egy kézzel készített világban, amely tele van küldetésekkel, élénk tájakkal és végtelen építési lehetőségekkel. Helyezze el magát, fedezze fel, és teremtse meg azt a hangulatos életet, amelyről mindig is álmodott!",
+    "features": [
+      "Modloader: Fabric",
+      "Kaland",
+      "Többjátékos",
+      "Küldetések"
+    ],
+    "screenshotCaptions": [
+      "Főmenü képernyő",
+      "Főmenü (éjszakai mód)",
+      "Nincs FTB képernyő"
+    ]
+  },
+  "hoplite": {
+    "tagline": "Akciódús, licencelt Battle Royale and Civilizations szerver legendás fegyverekkel",
+    "description": "A Hoplite egy modern, licencelt PvP szerver, amely 100 fős Battle Royale meccseket tartalmaz egyedi legendás fegyverekkel, mitikus alkotásokkal és Civilizations eseményekkel.",
+    "features": [
+      "100 fős Battle Royale egyedi felszereléssel",
+      "Modern 1.20+ harci mechanika",
+      "Gyakori civilizációs események"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "A népszerű modok személyre szabott listája a Hoplite játékélményének javításához a Lunar Client segítségével, beleértve a játékon belüli",
+    "description": "A népszerű modok személyre szabott listája a Hoplite játékélményének javításához a Lunar Client segítségével, beleértve a játékon belüli hangcsevegést is.",
+    "features": [
+      "Modloader: Fabric",
+      "Harc",
+      "Többjátékos",
+      "Optimalizálás"
+    ],
+    "screenshotCaptions": [
+      "Hoplite szerver",
+      "Játékon belüli Voice Chat",
+      "Egyedi legendás fegyverek"
+    ]
+  },
+  "hycraft": {
+    "tagline": "Licenc nélküli spanyol szerver BedWars, Skyblock, Practice és Survival szolgáltatással.",
+    "description": "Licenc nélküli spanyol szerver BedWars, Skyblock, Practice és Survival szolgáltatással. Csatlakozzon a play.hycraft.us oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.hycraft.us",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, Skyblock, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "Latin-amerikai nem licencelt szerver BedWars, Duels és SkyWars szolgáltatással.",
+    "description": "Latin-amerikai nem licencelt szerver BedWars, Duels és SkyWars szolgáltatással. Csatlakozzon a hylex.net webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: hylex.net",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, SkyWars, Duels"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "Licenc nélküli nemzetközi hálózat BedWars, SkyWars és PvP gyakorlatokhoz.",
+    "description": "Licenc nélküli nemzetközi hálózat BedWars, SkyWars és PvP gyakorlatokhoz. Csatlakozzon a play.hylexmc.net oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.hylexmc.net",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, Practice, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "Népszerű francia szerver egyedi Skyblock, OneBlock és Survival funkciókkal.",
+    "description": "Népszerű francia szerver egyedi Skyblock, OneBlock és Survival funkciókkal. Csatlakozzon a play.hyping.fr oldalon (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.hyping.fr",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Survival, French, Custom"
+    ],
+    "screenshotCaptions": []
+  },
+  "hypixel": {
+    "tagline": "A világ legnagyobb Minecraft minijáték és SkyBlock szerverhálózata",
+    "description": "A Hypixel Network a rekordot döntõ Minecraft szerverhálózat, amely olyan ikonikus játékmódokat tartalmaz, mint a BedWars, a SkyWars, a Hypixel SkyBlock, a Murder Mystery, és több tucat egyedi minijáték egy hatalmas globális közösséggel.",
+    "features": [
+      "Több mint 30 egyedi egyéni minijáték",
+      "Deep Hypixel SkyBlock RPG mechanika",
+      "Globális versenyszezonok",
+      "Aktív csalás- és céh-rendszer"
+    ],
+    "screenshotCaptions": [
+      "A Hypixel fő előcsarnoka",
+      "BedWars Aréna"
+    ]
+  },
+  "icons-rp": {
+    "tagline": "Bemutatja az ikonokat a játék különböző aspektusaiban",
+    "description": "Ikonokat mutat be a játék különböző aspektusaiban. Elérhető a Modrinth for Minecraft, MC 1.17.1–26.3 verziójában.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.17.1–26.3",
+      "Címkék: Gui, Utility, Vaníliaszerű, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Gyorsítsa fel az azonnali módú renderelést a Minecraftban",
+    "description": "Gyorsítsa fel az azonnali módú renderelést a Minecraftban, amely elérhető a Modrinth-on a Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4 verziókhoz.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Címkék: Optimalizálás, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Régóta működő Minecraft hálózat Frakciókkal, Skyblock-al, Survival-lal és Prisonnal.",
+    "description": "Régóta működő Minecraft hálózat Frakciókkal, Skyblock-al, Survival-lal és Prisonnal. Csatlakozzon a play.insanitycraft.net oldalon (Java Edition 1.7+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.insanitycraft.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Frakciók, Skyblock, Survival, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "Jól ismert hálózat, amely KitPvP-t, Skyblockot, Survival-t és közösségi eseményeket tartalmaz.",
+    "description": "Jól ismert hálózat, amely KitPvP-t, Skyblockot, Survival-t és közösségi eseményeket tartalmaz. Csatlakozzon az invadedlands.net webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: invadedlands.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: KitPvP, Survival, Skyblock, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "iris": {
+    "tagline": "Modern shader pack loader Minecrafthoz, amely kompatibilis a Sodium és OptiFine csomagokkal",
+    "description": "Az Iris Shaders egy nyílt forráskódú árnyékolócsomag-betöltő a Minecrafthoz: Java Edition, amelyet nagy teljesítményre és a Sodium mellett meglévő OptiFine shader csomagokkal való kompatibilitásra terveztek.",
+    "features": [
+      "Nagy teljesítmény és nátrium-kompatibilitás",
+      "Támogatja a meglévő OptiFine shader csomagokat",
+      "Nyílt forráskódú LGPL-3.0 alatt"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "Információkat jelenít meg arról, hogy mit néz. (Hwyla/Waila villa Minecraft 1.16+-hoz)",
+    "description": "Információkat jelenít meg arról, hogy mit néz. (Hwyla/Waila villa Minecraft 1.16+-hoz) Elérhető a Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a verziókhoz.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Címkék: Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "Jelentős, nem licencelt európai hálózat, amely a BedWarst, a SkyWarst, a Prisont és a SkyBlockot tartalmazza",
+    "description": "A JartexNetwork az egyik legnagyobb feltörhető Minecraft hálózat, amely BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival és szezonális frakciókat kínál.",
+    "features": [
+      "Nincs szükség hivatalos engedélyre (offline-barát)",
+      "BedWars, SkyWars, gyakorlat PvP és OP börtön",
+      "Gyakori szezonális visszaállítások és események"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "Tételek és receptek megtekintése",
+    "description": "Tekintse meg a Modrinth for Fabric, Forge, Neoforge, MC 1.10–26.4 oldalon elérhető cikkeket és recepteket.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Címkék: Library, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "Valós idejű térkép a játékon belüli vagy a böngésző feltérképezésére, miközben felfedezi.",
+    "description": "Valós idejű térkép a játékon belüli vagy a böngészőjének feltérképezésére, miközben felfedezi. Elérhető Modrinth for Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
+      "Címkék: Kaland, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "Kiváló minőségű valósághű, ugyanakkor kissé stilizált shaderpack.",
+    "description": "Kiváló minőségű valósághű, ugyanakkor kissé stilizált shaderpack. Elérhető Modrinth for Iris, Optifine, MC 1.16–1.21.4.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.16–1.21.4",
+      "Címkék: Atmoszféra, Színes világítás, Pbr, Iris, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "Népszerű lengyel, nem licencelt szerver BoxPvP, Survival és Anarchy funkciókkal.",
+    "description": "Népszerű lengyel, nem licencelt szerver BoxPvP, Survival és Anarchy funkciókkal. Csatlakozzon a kokscraft.pl oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: kokscraft.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, BoxPvP, Anarchy, Lengyel"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "Népszerű PvP és segédprogram Minecraft kliens beépített kiegészítőkkel és teljesítménynövelőkkel",
+    "description": "A LabyMod egy jól ismert német Minecraft Java Edition kliens, amely egyesíti az FPS optimalizálást, a PvP HUD widgeteket, a játékon belüli kiegészítő áruházat, a hangcsevegést, a baráti rendszert és a mély interfész testreszabását.",
+    "features": [
+      "Beépített addon manager és testreszabható HUD widgetek",
+      "Teljesítményoptimalizálás és FPS fejlesztések",
+      "Integrált hangcsevegés, barátlista és szerver funkciók",
+      "Támogatja a Minecraft Java Edition modern és klasszikus verzióit"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "Dinamikus fényeket ad a Minecrafthoz, mint a funkciók legteljesebb és legoptimalizáltabb dinamikus világítási modjához.",
+    "description": "Dinamikus fényeket ad a Minecrafthoz, mint a funkciók legteljesebb és legoptimalizáltabb dinamikus világítási modjához. Elérhető Modrinth for Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Támogatott: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Címkék: Kaland, Dekoráció, Utility, Fabric, Neoforge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "Merüljön el a kalandban mod csomagunkkal! Fedezze fel a Terralith-et, csodálja meg a YUNG-, MES- és MVS-struktúrákat; öleld át az ikonikust",
+    "description": "Merüljön el a kalandban mod csomagunkkal! Fedezze fel a Terralith-et, csodálja meg a YUNG-, MES- és MVS-struktúrákat; öleld fel az ikonikus modot és kiegészítőket, eredeti teljesítménymódokat, vágj bele egy lebilincselő küldetésvonalba, és még sok minden mást!",
+    "features": [
+      "Modloader: Fabric",
+      "Kaland",
+      "Optimalizálás",
+      "Küldetések"
+    ],
+    "screenshotCaptions": [
+      "A kezdetek városa",
+      "Az ókori templom",
+      "A Redstone-fennsík"
+    ]
+  },
+  "legacy-launcher": {
+    "tagline": "Saját fejlesztésű Minecraft hordozórakéta (korábban TL Legacy, Oroszország) – UNSAFE jelzéssel",
+    "description": "A Legacy Launcher (korábbi nevén TL Legacy) egy orosz eredetű, zárt forráskódú, szabadalmaztatott Minecraft launcher. Bár támogatja a vaníliás és módosított verziókat (Forge, Fabric, NeoForge, OptiFine) és a fiókkezelést, NEM ingyenes/nyílt forráskódú szoftver, és a dokumentált biztonsági kockázatok miatt NEM BIZTONSÁGOS jelöléssel rendelkezik.",
+    "features": [
+      "Támogatja a vanília Minecraftot, a Forge-ot, a Fabric-ot, a NeoForge-ot és az OptiFine-t",
+      "Fiókkezelés Microsoft, Ely.by és offline profilokhoz",
+      "Zárt forráskódú szabadalmaztatott szoftver (eredet: Oroszország)",
+      "NEM BIZTONSÁGOSként megjelölve – lásd a videót a projektkártyán"
+    ],
+    "screenshotCaptions": []
+  },
+  "lemoncloud": {
+    "tagline": "Klasszikus többmódú hálózat a Skyblock, az OP Prison, a Survival és a Creative funkciókkal.",
+    "description": "Klasszikus többmódú hálózat a Skyblock, az OP Prison, a Survival és a Creative funkciókkal. Csatlakozzon a play.lemoncloud.org webhelyen (Java Edition 1.20–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.lemoncloud.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Prison, Survival, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "Nagy, nem licencelt spanyol hálózat a BedWars, a SkyWars és a Survival szolgáltatásokkal.",
+    "description": "Nagy, nem licencelt spanyol hálózat a BedWars, a SkyWars és a Survival szolgáltatásokkal. Csatlakozzon a librecraft.com webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: librecraft.com",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, SkyWars, Survival, Spanish"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "Kliensoldali sematikus mod extra funkciókkal a kreatív módban végzett munkához",
+    "description": "Kliensoldali sematikus mod extra funkciókkal a kreatív módú munkához. Elérhető a Modrinth for Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4 verzióiban.",
+    "features": [
+      "Támogatott: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
+      "Címkék: Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "Kompromisszumok nélküli játéklogikai optimalizálási mód, amely egyjátékos játékokhoz és többjátékos szerverekhez egyaránt hasznos.",
+    "description": "Kompromisszumok nélküli játéklogikai optimalizálási mód, amely egyjátékos játékokhoz és többjátékos szerverekhez egyaránt hasznos. Elérhető Modrinth for Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Támogatott: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Címkék: Optimalizálás, Fabric, Neoforge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "Egyedülálló terület meghódítása, városok, PvP arénák és a tudomány által vezérelt világ.",
+    "description": "Egyedülálló terület meghódítása, városok, PvP arénák és a tudomány által vezérelt világ. Csatlakozzon a play.lokamc.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.lokamc.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: PvP, Towns, Conquest, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Népszerű közösségi szerver Mega Survival, Skyblock és eseményekkel.",
+    "description": "Népszerű közösségi szerver Mega Survival, Skyblock és eseményekkel. Csatlakozzon a play.loverfella.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.loverfella.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, Skyblock, MegaSurvival, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "Alacsony tüzet a képernyőn! Vaníliabarát",
+    "description": "Alacsony tüzet a képernyőn! Vanilla Friendly elérhető Modrinth for Minecraft, MC 1.10–26.3-snapshot-9.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.10–26.3-snapshot-9",
+      "Címkék: 16x, Tweaks, Utility, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "Nagy ázsiai, nem licencelt szerver Survival, Skyblock és minijátékokhoz.",
+    "description": "Nagy ázsiai, nem licencelt szerver Survival, Skyblock és minijátékokhoz. Csatlakozzon a luckyvn.com webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: luckyvn.com",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Skyblock, Survival, BedWars, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "Népszerű all-in-one Minecraft kliens PvP-hez és túléléshez 65+ beépített moddal és megnövelt keretekkel",
+    "description": "A Lunar Client egy széles körben használt szabadalmaztatott, többfunkciós Minecraft kliens, amelyet a Moonsworth, LLC (USA) fejlesztett ki. Egy kattintással telepíthető Windows, macOS és Linux rendszeren, és minden nagyobb Minecraft-verziót támogat a klasszikus PvP-kiadásoktól (1.7, 1.8.9) a legújabb modern frissítésekig.  Több mint 65 beépített, testreszabható modot tartalmaz (beleértve a Keystrokes, Armor Status, ReplayMod, Waypoints, Crosshair és HUD szerkesztőket), amelyek egy egységes játékon belüli menüből érhetők el, valamint a natív Fabric mod betöltési támogatás és a képkockasebesség optimalizálása.",
+    "features": [
+      "Több mint 65 beépített mod, amely közvetlenül konfigurálható egy egységes játékon belüli HUD-szerkesztőből",
+      "Támogatja az összes főbb Minecraft verziót (1.7, 1.8.9, 1.16–1.21+) egyetlen telepítéssel",
+      "Lehetőség egyéni Fabric modok betöltésére a modern játékverziókra",
+      "Platformok közötti önálló indító Windows, macOS és Linux rendszerhez"
+    ],
+    "screenshotCaptions": [
+      "Lunar Client indító főablak és verzióválasztó",
+      "Lunar Client játékon belüli mod menü és a HUD testreszabása",
+      "Vizuális testreszabás és kozmetikai bemutató a Lunar Clientben"
+    ]
+  },
+  "makeup-ultra-fast": {
+    "tagline": "A MakeUp célja, hogy a legjobb minőség/teljesítmény arányt nyújtsa, és olyan shadert építsen, amely bárki erőforrásaihoz igazítható.",
+    "description": "A MakeUp célja, hogy a legjobb minőség/teljesítmény arányt nyújtsa, és olyan shadert építsen, amely bárki erőforrásaihoz igazítható. Elérhető Modrinth for Iris, Optifine, MC 1.12.2–26.3.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.12.2–26.3",
+      "Címkék: Burgonya, Félreális, Árnyak, Írisz, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Premier licenccel rendelkező hálózat, amely a Parkourról, az Earth SMP-ről, a SkyBlockról és a Prisonról híres",
+    "description": "A ManaCube egy zászlóshajó, licenccel rendelkező Minecraft hálózat, amely leginkább a hatalmas közösségi Parkour birodalmáról ismert, valamint a csiszolt Earth, SkyBlock, Prison és Survival módok mellett.",
+    "features": [
+      "Hatalmas Parkour birodalom több ezer térképpel",
+      "Earth SMP, SkyBlock, Prison & Survival",
+      "Aktív közösségi rendezvények"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Veterán Minecraft hálózat, amely a Prisont, a Skyblockot, a Survival Games-t és a Frakciókat tartalmazza.",
+    "description": "Veterán Minecraft hálózat, amely a Prisont, a Skyblockot, a Survival Games-t és a Frakciókat tartalmazza. Csatlakozzon az mccentral.org webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mccentral.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Minijátékok, Skyblock, Börtön, Frakciók"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "Slime darabtérképek Minecraft Java és Bedrock számára",
+    "description": "Az MC Seed Kit ingyenes böngésző alapú eszközöket biztosít a Minecraft világokhoz. A Slime Chunk Finder feltérképezi a játékos pozíciójához közeli iszapdarabokat a Java és a Bedrock Edition számára, felsorolja a legközelebbi darabokat blokkhatáraikkal és távolságaikkal, és lehetővé teszi a játékosok számára, hogy megosszák a térképhivatkozást. A Java Edition a világmagot használja; A Bedrock Edition csak X és Z koordinátákat igényel. A számítások helyben futnak a böngészőben, telepítés vagy fiók nélkül. A játékosok azt is ellenőrizhetik, hogy van-e alap egy iszapdarabban, és helyileg megmenthetik a világot eszközükön. Az MC Seed Kit egy független rajongói projekt, és nem áll kapcsolatban a Mojanggal vagy a Microsofttal.",
+    "features": [
+      "Slime darabtérképek Minecraft Java és Bedrock számára",
+      "A legközelebbi iszapdarabok blokkhatárokkal és távolságokkal",
+      "Megosztható térképhivatkozások maggal és koordinátákkal",
+      "Ügyféloldali számítások; nincs szükség telepítésre vagy fiókra",
+      "Ments meg egy világot helyileg a böngésződben"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "A Noxcrew hivatalos nyilvános szervere az MC Championship ihlette",
+    "description": "Az MCC Island a Noxcrew világhírű MC Championship versenyének hivatalos szerveradaptációja. Játssz olyan egyedi játékokat, mint a TGTTOS, a Battle Box, a Hole in the Wall és a Parkour Warrior.",
+    "features": [
+      "Hivatalos MC Championship mini-játékok",
+      "Egyedi modellek és zökkenőmentes ügyfélcsomagok",
+      "Parkour Warrior és TGTTOS módok",
+      "Szezonális rangsor és kozmetikumok"
+    ],
+    "screenshotCaptions": [
+      "MCC Island Central Plaza",
+      "Lyuk a Wall Arénában"
+    ]
+  },
+  "mchub": {
+    "tagline": "Népszerű crossplay hálózat a Skyblock, a Prison és a Survival funkciókkal.",
+    "description": "Népszerű crossplay hálózat a Skyblock, a Prison és a Survival funkciókkal. Csatlakozzon a play.mchub.com webhelyen (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.mchub.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Prison, Survival, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "Akciódús OP Prison szerver egyedi csákányokkal, bandákkal és eseményekkel.",
+    "description": "Akciódús OP Prison szerver egyedi csákányokkal, bandákkal és eseményekkel. Csatlakozzon az mcprison.com webhelyen (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mcprison.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Börtön, OP Prison, PvP, Gazdaság"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Népszerű 1.21-es PvP gyakorlóközpont Crystal, Sword, Buzogány és SMP készletekhez.",
+    "description": "Népszerű 1.21-es PvP gyakorlóközpont Crystal, Sword, Buzogány és SMP készletekhez. Csatlakozzon az mcpvp.club webhelyen (Java Edition 1.21–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mcpvp.club",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: PvP, Crystal PvP, SMP, Practice"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "Átalakítja a feltöltött karakterképet vagy fotót egy szabványos 64x64-es Minecraft felületté.",
+    "description": "Az MCSkinTools Image to Minecraft Skin egy böngészőeszköz a Minecraft játékosok számára, amelyek egy fénykép vagy karakterreferencia alapján egyéni skint kezdenek. A képet szabványos 64x64-es bőrré alakítja át, és vágásvezérlőket és 3D előnézetet biztosít. Az új fiókok 3 üdvözlő jóváírást kapnak, és konverziónként 1 jóváírást használnak fel. Az üdvözlő kreditek generálást és előnézetet tesznek lehetővé; A teljes PNG letöltéséhez 1,90 dolláros feloldásra vagy vásárolt hitelcsomagra van szükség. A képeket elküldi a generáló szolgáltatásnak. Az összetett minták manuális szerkesztést igényelhetnek, és a 128x128-as felület exportálása nem támogatott.",
+    "features": [
+      "Átalakítja a feltöltött karakterképet vagy fotót egy szabványos 64x64-es Minecraft felületté.",
+      "Kivágást és forgatható 3D előnézetet kínál az exportálás előtt.",
+      "Az új fiókok 3 üdvözlő jóváírást kapnak; minden konverzió 1 jóváírást használ.",
+      "Az üdvözlő kreditek a generálást és az előnézetet takarják. A teljes PNG-formátumú letöltéshez bőrönként 1,90 USD feloldásra vagy megvásárolt kreditekre van szükség; A csomagok jelenleg 2,99 dollártól kezdődnek, 10 kreditért.",
+      "A referenciaképeket elküldik egy mesterséges intelligencia-generáló szolgáltatásnak; kerülje az érzékeny vagy privát képeket.",
+      "Nem exportál 128x128-as skineket."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "Nagy lakosságú, nem licencelt szerver BedWars, Survival, Anarchy és SkyBlock funkciókkal",
+    "description": "A MineBerry játékosok ezreit látja vendégül anélkül, hogy fizetős fiókra lenne szüksége a BedWars, a Survival, az Anarchy, a SkyBlock és a Duels platformokon.",
+    "features": [
+      "Magas napi játékosszám (3000+)",
+      "Nincs szükség hivatalos engedélyre",
+      "BedWars, Anarchy, Survival és SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Akciódús hálózat, amely tartalmazza a Lifestealt, a Skyblockot, a Frakciókat és a Prisont.",
+    "description": "Akciódús hálózat, amely tartalmazza a Lifestealt, a Skyblockot, a Frakciókat és a Prisont. Csatlakozzon a play.minecadia.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.minecadia.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Frakciók, Skyblock, Lifesteal, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "Pontos elbűvölő asztali esélyek mindhárom nyerőgépre",
+    "description": "Beküldve a gyártó nevében: A Minecraft Enchantment Calculator egy ingyenes böngészőeszköz a Minecraft Java Edition 26.3 Survival játékosok számára. Hasonlítsa össze a pontos elbűvölő táblázat valószínűségeit, mielőtt elkölti a tapasztalatokat és a lapiket, majd tervezzen olcsóbb üllőt, kombinálva a friss vagy korábban megmunkált felszerelések rendeléseit. Az oldal dokumentálja számítási szabályait és támogatott terjedelmét. Nincs szükség fiókra vagy feltöltésre. Független és nem hivatalos; nem áll kapcsolatban a Mojanggal vagy a Microsofttal.",
+    "features": [
+      "Pontos elbűvölő asztali esélyek mindhárom nyerőgépre",
+      "Üllő rendelés tervezés friss vagy korábban megmunkált felszereléshez",
+      "A számítások a böngészőben futnak fiók nélkül"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "Háromszögelje erődítményeit az Eye of Ender, az F3+C (1.13-as verziótól) és ezzel a könnyen használható webalapú eszközzel.  A kezdéshez nyissa meg a https://ens-gijs.github.io/minecraft-stronghold-locator/ oldalt. A böngészője minden megadott adatot megjegyez, amikor visszatér. Bejegyzéseit soha nem küldi el semmilyen szerver, és nem tárolja azok.  A szerzőről: Az IGN-em _Ross__ Főleg vanilla szervereken játszom, ha láttok, üdvözöljetek.",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "Versenyképes Lifesteal SMP klánokkal, aukciókkal és rendszeres eseményekkel.",
+    "description": "Versenyképes Lifesteal SMP klánokkal, aukciókkal és rendszeres eseményekkel. Csatlakozzon a play.mineheart.net oldalon (Java Edition 1.20–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.mineheart.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Lifesteal, SMP, PvP, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "Licenc nélküli cseh szerver a Survival, a Skyblock és a Prison funkciókkal.",
+    "description": "Licenc nélküli cseh szerver a Survival, a Skyblock és a Prison funkciókkal. Csatlakozzon az mc.minehub.cz címen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: mc.minehub.cz",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, Prison, Cseh"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehut": {
+    "tagline": "Hatalmas szerverhálózat és azonnali ingyenes Minecraft szerverkészítő platform",
+    "description": "A Minehut egy innovatív platform, amely több ezer közösség által üzemeltetett Minecraft szervert kapcsol össze egy központi hubbal, lehetővé téve a játékosoknak, hogy perceken belül elindítsák és lejátsszák saját szervereiket.",
+    "features": [
+      "Azonnali ingyenes szerverkészítés",
+      "Több ezer felfedezésre váró közösségi világ",
+      "Zökkenőmentes Java és Bedrock támogatás",
+      "Közvetlen hub-szerver teleportáció"
+    ],
+    "screenshotCaptions": [
+      "Minehut központi előcsarnoka",
+      "Közösségi szerverböngésző"
+    ]
+  },
+  "mineland": {
+    "tagline": "Licenc nélküli kreatív hálózat, amely a Creative+ egyedi játékkódolásáról és minijátékairól híres",
+    "description": "A Mineland kiemelkedik a Creative+-szal, ahol a játékosok saját minijátékaikat kódolják és publikálják vizuális blokkok segítségével, a BedWars és a Survival mellett, engedély nélkül.",
+    "features": [
+      "Kreatív+ vizuális játékkészítési mód",
+      "Offline / nem licencelt kompatibilis",
+      "BedWars, SkyWars és Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "Nagy, nem engedélyezett latin-amerikai hálózat: Survival, Skyblock, Prison, BedWars.",
+    "description": "Nagy, nem engedélyezett latin-amerikai hálózat: Survival, Skyblock, Prison, BedWars. Csatlakozzon a play.minelatino.com webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.minelatino.com",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "Nemzetközi, nem licencelt szerver BedWars, SkyWars és Survival szolgáltatással.",
+    "description": "Nemzetközi, nem licencelt szerver BedWars, SkyWars és Survival szolgáltatással. Csatlakozzon a play.minelegacy.net oldalon (Java Edition 1.8+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.minelegacy.net",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, SkyWars, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "Licenc nélküli nemzetközi hálózat a BedWars, Skyblock, Prison és Survival szolgáltatással.",
+    "description": "Licenc nélküli nemzetközi hálózat a BedWars, Skyblock, Prison és Survival szolgáltatással. Csatlakozzon a play.minemalia.com webhelyen (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.minemalia.com",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Skyblock, Prison, Survival, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "Nagy lakosságú, versenyképes Minecraft PvP gyakorlati és párbajhálózat",
+    "description": "A Minemen Club egy zászlóshajó, licenccel rendelkező Minecraft PvP hálózat, amely rangsorolt párbajoknak, boksznak, NoDebuffnak, BedFightnak és versenyeknek ad otthont egyéni csalás elleni és többrégiós proxykkal.",
+    "features": [
+      "Magas napi játékosszám és azonnali sorok",
+      "Gyakorlás, boksz, BedFight és versenymódok",
+      "Többrégiós proxyk az alacsony késleltetés érdekében"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "Európai minijátékok, túlélési és közösségi események szervere.",
+    "description": "Európai minijátékok, túlélési és közösségi események szervere. Csatlakozzon a play.mineplay.nl oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.mineplay.nl",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: minijátékok, túlélés, holland, események"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "Hangulatos SMP szerver kazamatákkal, főnökökkel, osztályokkal és gazdaságossággal.",
+    "description": "Hangulatos SMP szerver kazamatákkal, főnökökkel, osztályokkal és gazdaságossággal. Csatlakozzon a play.mineraze.net oldalon (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.mineraze.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, SMP, RPG, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "Klasszikus lengyel, nem licencelt szerver Survival, Skyblock és Creative szolgáltatással.",
+    "description": "Klasszikus lengyel, nem licencelt szerver Survival, Skyblock és Creative szolgáltatással. Csatlakozzon a mineserwer.pl oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: mineserwer.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, Creative, Lengyel"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Több módú hálózat, amely Skyblock, Survival, Prison és Creative szolgáltatást kínál.",
+    "description": "Több módú hálózat, amely Skyblock, Survival, Prison és Creative szolgáltatást kínál. Csatlakozzon a hub.minesuperior.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: hub.minesuperior.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Survival, Prison, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "Az egyik leghosszabb ideig működő anarchia- és túlélési hálózat 2011 óta.",
+    "description": "Az egyik leghosszabb ideig működő anarchia- és túlélési hálózat 2011 óta. Csatlakozzon a play.minetexas.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.minetexas.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Anarchy, Survival, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "Egyedülálló, félig anarchikus szerver egyéni műtermékekkel és korlátlan játékmenettel.",
+    "description": "Egyedülálló, félig anarchikus szerver egyéni műtermékekkel és korlátlan játékmenettel. Csatlakozzon a server.minewind.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: server.minewind.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Anarchy, Semi-Anarchy, RPG, Custom Items"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "Rendkívül könnyű, árnyékokkal és tükröződésekkel",
+    "description": "Rendkívül könnyű, árnyékokkal és tükröződésekkel Elérhető a Modrinth for Iris, Optifine, MC 1.10–26.4 modelleken.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.10–26.4",
+      "Címkék: Burgonya, Reflections, Shadows, Iris, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "A Minecraft legrégebbi parkour, puzzle és labirintus szervere, amely 2010 óta működik.",
+    "description": "A Minecraft legrégebbi parkour-, puzzle- és labirintusszervere, amely 2010 óta fut. Csatlakozás a zero.minr.org oldalon (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: zero.minr.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Parkour, Puzzle, Maze, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "All-in-one mod, amely javítja a teljesítményt, csökkenti a memóriahasználatot és számos hibát javít. Kompatibilis az összes kedvenc teljesítménymododdal!",
+    "description": "All-in-one mod, amely javítja a teljesítményt, csökkenti a memóriahasználatot és számos hibát javít. Kompatibilis az összes kedvenc teljesítménymododdal! Elérhető Modrinth for Fabric, Forge, Neoforge, MC 1.16.4–26.1.2.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Címkék: Optimalizálás, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "modmenu": {
+    "tagline": "Tiszta modlistát és konfigurációs hozzáférési képernyőt ad hozzá a Fabric és Quilt számára",
+    "description": "A Mod Menu egy dedikált Mods képernyőt ad a Minecrafthoz Fabric and Quilten, lehetővé téve a telepített modok böngészését, név szerinti keresést, és minden mod konfigurációs képernyő megnyitását.",
+    "features": [
+      "Kereshető lista az összes telepített Fabric/Quilt modról",
+      "Közvetlen hozzáférés a mod konfigurációs képernyőihez",
+      "Nyílt forráskódú MIT licenc alatt"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Gyors, nyílt forráskódú platform Minecraft modokhoz, bővítményekhez, shaderekhez és modpackokhoz",
+    "description": "A Modrinth egy modern, nyílt forráskódú platform a Minecraft modok, bővítmények, shaderek, erőforráscsomagok, adatcsomagok és modpackok közzétételére és felfedezésére, alkotóbarát bevételszerzéssel.",
+    "features": [
+      "Gyors webes felület verzió- és betöltő szűréssel",
+      "Támogatja a szövetet, a kovácsolást, a neoforge-ot, a paplant, a papírt, a purpurt és még sok mást",
+      "Nyílt forráskódú kódbázis és fejlesztőbarát nyilvános API",
+      "Hivatalos Modrinth App és széles körű harmadik féltől származó indító támogatás"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Ukrán címtár és élő monitor Minecraft, Discord és játékszerverekhez",
+    "description": "A Monicore egy ukrán katalógus és élő szerverfigyelő az aktív Discord, Minecraft, Hytale, Rust és GTA közösségekhez. Élő online játékosszámlálást, közösségi értékeléseket, rangsorokat, trendeket és ingyenes szerverbeküldéseket tartalmaz.",
+    "features": [
+      "Élő online megfigyelés az ukrán Minecraft és Discord szerverekhez",
+      "Közösségi vélemények, értékelések és felkapott listák",
+      "Ingyenes szerverbeküldés közösségtulajdonosok számára"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "Javítja a készletkezelést azáltal, hogy különféle funkciókat ad hozzá az egérgombokhoz.",
+    "description": "Javítja a készletkezelést azáltal, hogy különféle funkciókat ad hozzá az egérgombokhoz.  Elérhető: Modrinth for Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3.",
+    "features": [
+      "Támogatott: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
+      "Címkék: Tárolás, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "Klasszikus nyílt forráskódú egyéni Minecraft indító több izolált példány kezeléséhez.",
+    "description": "A MultiMC egy egyedi nyílt forráskódú indítóprogram a Minecraft számára, amely a kiszámíthatóságra, a hosszú távú stabilitásra és az egyszerűségre összpontosít. Könnyen kezelhet több elszigetelt játékpéldányt, modot, erőforráscsomagot és Java-beállításokat.",
+    "features": [
+      "Elszigetelt példányok különálló verziókhoz és modpackokhoz",
+      "Beépített mod-, világ- és erőforráscsomag-kezelés",
+      "Integrált Java verziókezelés és összeomlási naplók",
+      "Több platformon: Windows, macOS és Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "Közösségi szerver a KitPvP, a Prison, a WoolWars és a Survival aláírásával.",
+    "description": "Közösségi szerver a KitPvP, a Prison, a WoolWars és a Survival aláírásával. Csatlakozzon a munchymc.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: munchymc.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: KitPvP, Prison, Survival, Minijátékok"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "Spanyol nem licencelt szerver Survival, Skyblock és Prison funkciókkal.",
+    "description": "Spanyol nem licencelt szerver Survival, Skyblock és Prison funkciókkal. Csatlakozzon a play.nauticmc.net webhelyen (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.nauticmc.net",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: túlélés, Skyblock, börtön, spanyol"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "Az egyik legrégebbi non-profit közösségi PvE túlélési szerver, amely 2010 óta működik.",
+    "description": "Az egyik legrégebbi nonprofit közösségi PvE túlélési szerver, amely 2010 óta működik. Csatlakozzon a p.nerd.nu címen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: p.nerd.nu",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: PvE, Survival, Community, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "Hardcore vanilla anarchy szerver hosszú távú térképpel és gazdag történelemmel.",
+    "description": "Hardcore vanilla anarchy szerver hosszú távú térképpel és gazdag történelemmel. Csatlakozzon az oldfag.org webhelyen (Java Edition 1.21.4+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: oldfag.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Anarchy, Vanilla, Hardcore"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "Élénk, licencelt hálózat, amely OP Prisont, SkyBlockot, Survival SMP-t és Pixelmont kínál",
+    "description": "Az OPBlocks jellegzetes édesség-témájú esztétikát kínál az OP Prison, a SkyBlock, a Survival SMP és a Pixelmon területén, egyéni főnökökkel és küldetésekkel.",
+    "features": [
+      "OP Prison, SkyBlock, SMP és Pixelmon",
+      "Egyedi tárgyak, főnökök és küldetések",
+      "Barátságos moderált közösség"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "Német CityBuild és Skyblock hálózat egyedi cikkekkel és gazdaságossággal.",
+    "description": "Német CityBuild és Skyblock hálózat egyedi cikkekkel és gazdaságossággal. Csatlakozzon az opsucht.net webhelyen (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: opsucht.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: CityBuild, Skyblock, német, gazdaságos"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "Továbbfejlesztett Vanilla Minecraft szerver egyéni biomokkal, mobokkal és modok nélküli birodalmakkal",
+    "description": "Az Origin Realms egy licencelt Java Edition szerver, amely a vanília Minecraftot egyedi biomokkal, mobokkal, bútorokkal, évszakokkal és személyes tartományokkal bővíti egy szerver erőforráscsomag segítségével – nincs szükség kliensmódosításra.",
+    "features": [
+      "Egyedi mobok, elemek és életközösségek ügyfélmódosítások nélkül",
+      "Személyes játékos Birodalmak és szezonális események",
+      "Modern Java Edition támogatás"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "A legszélesebb körben használt nagy teljesítményű, nyílt forráskódú Minecraft szerverszoftver",
+    "description": "A Paper a Spigot nagy teljesítményű forkja, amelyet a szerver teljesítményének javítására, a játékmeneti és biztonsági hibák kijavítására terveztek, valamint gazdag plugin API-t biztosítanak a Minecraft Java Edition szerverei számára.",
+    "features": [
+      "Főbb TPS-ek és darabbetöltési optimalizálások a Vanilla/Spigot felett",
+      "Széles körű Bukkit, Spigot és Paper plugin kompatibilitás",
+      "Gyors biztonsági javítások és nyílt forráskódú fejlesztés"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "Egy poszt-nukleáris világba kerültél, amelyet parazita lények lepnek el, akik arra összpontosítanak, hogy elfogyasszák az emberiség maradékát. A",
+    "description": "Egy poszt-nukleáris világba kerültél, amelyet parazita lények lepnek el, akik arra összpontosítanak, hogy elfogyasszák az emberiség maradékát. A világ a határaidig fog taszítani, miközben a túlélésért küzdesz e szörnyű paraziták könyörtelen támadása ellen.",
+    "features": [
+      "Modloader: Forge",
+      "Kaland",
+      "Kihívó",
+      "Harc"
+    ],
+    "screenshotCaptions": [
+      "Megelőzött városok",
+      "Parazita biome",
+      "Vadon élő ember"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "Beépített mod-katalógus, csomagok forrása, világok, modgyűjtemények, shaderek",
+    "description": "Könnyű és optimalizált indító modulok, erőforrás-csomagok, világok, összeállítások és shader (CurseForge és Modrinth) beépített katalógusával. Működik Fabric, Quilt, Forge és NeoForge termékekkel. A buildek, a fájlimportálás, a verziózott képernyőképgaléria és a kategóriakonzol már be vannak építve az indítóba.",
+    "features": [
+      "Beépített mod-katalógus, csomagok forrása, világok, modgyűjtemények, shaderek",
+      "Curseforge/Modrinth támogatás",
+      "Beépített képernyők az indítóban, verziók szerinti rendezéssel",
+      "Támogatás Quilit, Fabric, Forge, Neoforge",
+      "Gyűjtemények",
+      "Importáljon modokat, összeállításokat, erőforrás-csomagokat, shadereket",
+      "Kategória szerint rendezhető beépített konzol"
+    ],
+    "screenshotCaptions": [
+      "Az indító főmenüje",
+      "Módosítások katalógusa (gyűjtemények, modok stb.)",
+      "A ládák katalógusa",
+      "Gyűjtemények",
+      "konzol"
+    ]
+  },
+  "performium": {
+    "tagline": "Népszerű többmódú hálózat Survival, Skyblock és minijátékokkal.",
+    "description": "Népszerű többmódú hálózat Survival, Skyblock és minijátékokkal. Csatlakozzon az mc.performium.net webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mc.performium.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, Skyblock, SMP, Minijátékok"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "Játékmenetre összpontosító shadercsomag félig valósághű stílussal",
+    "description": "Játékmenetre összpontosító shadercsomag félig valósághű stílussal. Elérhető a Modrinth for Iris, Optifine, MC 1.16.5–26.3 verzióiban.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.16.5–26.3",
+      "Címkék: Atmoszféra, Színes világítás, Félreális, Írisz, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "Az egyik legnagyobb nemzetközi feltört/offline módú szerver BedWars, OP SkyBlock és Lifesteal SMP-vel.",
+    "description": "A PikaNetwork egy jelentős többjátékos szerverhálózat, amelyhez prémium Minecraft fiókkal rendelkező vagy anélküli játékosok is hozzáférhetnek. Aktív BedWarst, Practice PvP-t, OP Factions-t, OP SkyBlock-ot és Lifesteal SMP-t tartalmaz, több ezer egyidejű játékossal naponta.",
+    "features": [
+      "Nincs szükség prémium licencre (crack-barát)",
+      "Versenyképes BedWars, gyakorlat és Lifesteal SMP",
+      "Kiegyensúlyozott egyéni gazdaságosság és szezonális jutalmak"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "Egyedülálló kalóz túlélő szerver működő hajókkal, ágyúkkal és tengeri csatákkal.",
+    "description": "Egyedülálló kalóz túlélő szerver működő hajókkal, ágyúkkal és tengeri csatákkal. Csatlakozzon az mc.piratemc.com webhelyen (Java Edition 1.18.2+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mc.piratemc.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Kalózok, Túlélés, Hajók, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "Készüléken belüli képfeldolgozás és állítható blokkpaletta",
+    "description": "Változtass egy képet lapos Minecraft térképpé beton, gyapjú és terrakotta felhasználásával. Zárja ki azokat a blokkokat, amelyeket nem tud összegyűjteni, állítsa be a kivágást és a ditheringet, majd ellenőrizze az anyaglistát. Osszon fel egy falfestményt egy legfeljebb 4 × 4-es térképből álló rácsra, és töltse le a 128 × 128-as csempéket PNG-ként és Sponge v3 sémaként egyetlen ZIP-fájlban. Ez az ingyenes böngészőeszköz a BlockForge Games gyűjteményünk része.",
+    "features": [
+      "Készüléken belüli képfeldolgozás és állítható blokkpaletta",
+      "Egyedi térképek és falfestmények 512 × 512 blokkig",
+      "A csempék előnézetei, a kapcsolási rajzok és a CSV-anyagok számítanak"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "Több módú hálózat a Survival, a Skyblock, a Prison és a crossplay funkciókkal.",
+    "description": "Több módú hálózat a Survival, a Skyblock, a Prison és a crossplay funkciókkal. Csatlakozzon a play.pixelblockmc.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.pixelblockmc.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, Skyblock, Prison, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "Kreatív Minecraft közösség térképekhez, felszínekhez, textúracsomagokhoz, adatcsomagokhoz és blogokhoz",
+    "description": "A Planet Minecraft az egyik legrégebbi és legnagyobb kreatív Minecraft közösség, amely egyedi térképeket, felületeket, textúracsomagokat, adatcsomagokat, kapcsolási rajzokat, modokat és szerverlistákat tartalmaz.",
+    "features": [
+      "Több ezer egyedi térkép, építmény és kaland",
+      "Hatalmas skin könyvtár beépített skin eszközökkel",
+      "Adatcsomagok, erőforráscsomagok, modok és alkotói blogok",
+      "Közösségi versenyek, bemutatók és szerverlisták"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "Ingyenes CTM ihlette Minecraft MMORPG kazamatakkal, főnökökkel és kézzel készített küldetésekkel.",
+    "description": "Ingyenes CTM ihlette Minecraft MMORPG kazamatakkal, főnökökkel és kézzel készített küldetésekkel. Csatlakozzon a server.playmonumenta.com oldalon (Java Edition 1.20.4+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: server.playmonumenta.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: MMORPG, RPG, CTM, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "Vanilla Pokémon-stílusú szerver, amely modok nélkül játszható egyéni erőforráscsomagon keresztül.",
+    "description": "Vanilla Pokémon-stílusú szerver, amely modok nélkül játszható egyéni erőforráscsomagon keresztül. Csatlakozzon a play.pokefind.co oldalon (Java Edition 1.21.5–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.pokefind.co",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Pokemon, Vanilla, RPG, Minijátékok"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "Hatalmas Pixelmon és Cobblemon hálózat edzőtermekkel, versenyekkel és gazdaságossággal.",
+    "description": "Hatalmas Pixelmon és Cobblemon hálózat edzőtermekkel, versenyekkel és gazdaságossággal. Csatlakozzon a play.pokehub.org webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.pokehub.org",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Pixelmon, Cobblemon, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "A Modpack eredetileg a Pokemon Elysium szerverhez készült, egy Cobblemon-központú csomag, amely a low-tech steampunk jegyeit tartalmazza.",
+    "description": "A Modpack eredetileg a Pokemon Elysium szerverhez készült, egy Cobblemon-központú csomag, amely a low-tech steampunk jegyeit tartalmazza.",
+    "features": [
+      "Modloader: Fabric",
+      "Kaland",
+      "Harc",
+      "Többjátékos"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "Overworld és Nether koordinátakonverzió",
+    "description": "Tervezz meg egy Nether útvonalat a Minecraft bázisok között. Konvertálja az Overworld és a Nether koordinátákat bármelyik irányba, állítsa be külön az egyes portálok magasságát, és hasonlítsa össze a közvetlen és derékszögű útvonalakat. A Java Edition hivatkozási becslése a rögzített portálokat használja a lehetséges ütközések megjelölésére az összeállítás előtt. Ez az ingyenes böngészőeszköz a BlockForge Games gyűjteményünk része.",
+    "features": [
+      "Overworld és Nether koordinátakonverzió",
+      "Nevezett portálpárok és útvonaltérkép",
+      "PNG térkép, CSV koordináták és szerkeszthető JSON atlasz"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "Varázsló RPG-szerver varázslatokkal, küldetésekkel, osztályokkal és szerepjátékokkal.",
+    "description": "Varázsló RPG-szerver varázslatokkal, küldetésekkel, osztályokkal és szerepjátékokkal. Csatlakozzon a play.potterworldmc.com webhelyen (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.potterworldmc.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: RPG, Magic, Szerepjáték, Küldetések"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "Könnyű, nyílt forráskódú Minecraft launcher elszigetelt példányokkal, Modrinth és CurseForge támogatással",
+    "description": "A Prism Launcher egy népszerű ingyenes, nyílt forráskódú (GPL-3.0) Minecraft indító, amely a tiszta példánykezelésre, a Modrinth és CurseForge közvetlen modpack/mod telepítésére, valamint a Windows, macOS és Linux rendszereken futó rugalmas Java-konfigurációra összpontosít.",
+    "features": [
+      "100%-ban nyílt forráskódú (GPL-3.0) a GitHubon",
+      "Beépített Modrinth & CurseForge mod, shader és erőforráscsomag-kezelő",
+      "Elszigetelt játékpéldányok és automatikus Java futásidejű menedzsment"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "Community Arch-alapú Linux disztribúció (KDE, GNOME, Cinnamon, niri) kiváló a Minecraft számára",
+    "description": "A PrismLinux egy nyílt forráskódú, közösség által vezérelt Linux disztribúció, amely Arch Linuxon és a pacman csomagkezelőn alapul. Legfontosabb funkciója egy univerzális ISO-telepítő, amely lehetővé teszi az asztali környezet vagy a kompozíció kiválasztását a telepítés során: KDE Plasma, GNOME, Cinnamon vagy a görgethető Wayland kompozitor niri. A naprakész kernelekkel, illesztőprogramokkal és ésszerű alapértelmezésekkel kiválóan alkalmas a játékokhoz és a Minecraft zökkenőmentes futtatásához Linuxon.",
+    "features": [
+      "Arch Linuxon alapul, pacman csomagkezelővel és friss illesztőprogramokkal",
+      "Egyetlen univerzális ISO, amely KDE Plasmát, GNOME-ot, Cinnamont vagy Niri-t kínál a telepítés során",
+      "Gyakorlati alapbeállítások a játékokhoz, a Minecrafthoz és a napi munkafolyamatokhoz",
+      "Nyílt közösségfejlesztés a GitLabon (GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "Tiszta vanília anarchia hackek nélkül és nulla fizetéssel.",
+    "description": "Tiszta vanília anarchia hackek nélkül és nulla fizetéssel. Csatlakozzon a purityvanilla.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: purityvanilla.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Anarchy, Vanilla, No Hacks"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "Klasszikus licencelt OP Prison hálózat mély gazdaságossággal, egyedi varázslatokkal és banda PvP-vel",
+    "description": "A több mint egy évtizede működő Purple Prison letisztult OP Prison élményt nyújt egyedi csákány varázslatokkal, játékosaknákkal, bandákkal és versenyképes PvP-vel.",
+    "features": [
+      "Ikonikus, régóta működő OP Prison szerver",
+      "Egyedi varázslatok, bányák és bandaháborúk",
+      "Támogatja a Minecraft 1.8 és 1.21+ verzióit"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "Nyílt forráskódú, beugró papírvilla a szerver mélyreható testreszabására és teljesítményére összpontosít",
+    "description": "A Purpur egy nyílt forráskódú Minecraft szerver, amely Paperre és Pufferfish-re épül, és több száz váltható játékmenetet, mob- és teljesítménykonfigurációs lehetőséget kínál, miközben megőrzi a teljes Paper plugin-kompatibilitást.",
+    "features": [
+      "Papír és Pufferfish teljesítményfoltokat tartalmaz",
+      "Több száz játékmenet és mob testreszabási kapcsoló",
+      "MIT licenccel, teljes Paper/Spigot plugin támogatással"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "Vezető licencelt Minecraft szerver modern 1.9+ harci gyakorlatokhoz és egyéni párbajokhoz",
+    "description": "A PvP Legacy a legelső Java Edition gyakorlószerver a modern Minecraft-harcokhoz (1,9–1,21+), egyedi készletszerkesztőkkel, Crystal PvP-vel, Axe/Shield párbajokkal és rangsorolt partnerkereséssel.",
+    "features": [
+      "Egyedi készletszerkesztő és 1v1/csapat párbajok",
+      "Crystal PvP, Axe, Sword, UHC és SMP készletek",
+      "Modern Java Edition harci fókusz"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "Modern 1.21+ PvP szerver párbajokhoz, Crystal PvP-hez és harci gyakorlatokhoz.",
+    "description": "Modern 1.21+ PvP szerver párbajokhoz, Crystal PvP-hez és harci gyakorlatokhoz. Csatlakozzon a pvphub.me webhelyen (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: pvphub.me",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: PvP, Párbaj, Crystal PvP, Gyakorlás"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "PvP gyakorlóhálózat testreszabható PvP-botokkal és klasszikus párbajokkal.",
+    "description": "PvP gyakorlóhálózat testreszabható PvP-botokkal és klasszikus párbajokkal. Csatlakozzon a pvp.land webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: pvp.land",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: PvP, gyakorlat, botpárbaj, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Népszerű versenyhálózat a Skyblock, a Prison és a klasszikus Factions számára.",
+    "description": "Népszerű versenyhálózat a Skyblock, a Prison és a klasszikus Factions számára. Csatlakozzon a play.pvpwars.net oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.pvpwars.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Prison, Factions, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "Lengyel nem licencelt hálózat EarthSMP-vel, BoxPvP-vel és klasszikus túléléssel.",
+    "description": "Lengyel nem licencelt hálózat EarthSMP-vel, BoxPvP-vel és klasszikus túléléssel. Csatlakozzon a pykmc.pl oldalon (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: pykmc.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, BoxPvP, Earth, Lengyel"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "Lengyel nem licencelt szerver BoxPvP-vel, OneBlock-al, Survival-lal és eseményekkel.",
+    "description": "Lengyel nem licencelt szerver BoxPvP-vel, OneBlock-al, Survival-lal és eseményekkel. Csatlakozzon a rapy.pl webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: rapy.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, BoxPvP, OneBlock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "A Minecraft realizmusának magasabb szintre emelése.",
+    "description": "A Minecraft realizmusának magasabb szintre emelése.",
+    "features": [
+      "Modloader: Fabric",
+      "Kaland",
+      "Kihívó"
+    ],
+    "screenshotCaptions": [
+      "Félelmetes hangulat",
+      "Szomjas tendenciák",
+      "Reális előrehaladás"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | Teljesítményű modcsomag, amely megmenti számítógépét a keményítőben gazdag megkettőzéstől a figyelemreméltóan optimalizált c",
+    "description": "1.16.5-26.3 | Nagy teljesítményű modcsomag, amely megóvja számítógépét attól, hogy keményítőben duplájára kerüljön a figyelemreméltóan optimalizált modok gyűjteményével!",
+    "features": [
+      "Modloader: Fabric",
+      "Könnyű",
+      "Többjátékos",
+      "Optimalizálás"
+    ],
+    "screenshotCaptions": [
+      "Figyelemreméltóan optimalizált logó",
+      "Figyelemreméltóan optimalizált szalaghirdetés",
+      "Cseresznyevirág napkelte"
+    ]
+  },
+  "replaymod": {
+    "tagline": "Minecraft Mod, amellyel rögzítheted, átélheted és megoszthatod tapasztalataidat.",
+    "description": "Minecraft Mod, amellyel rögzítheted, átélheted és megoszthatod tapasztalataidat. Elérhető a Modrinth for Fabric-on, Forge, MC 1.10.2–26.3.",
+    "features": [
+      "Támogatott: Fabric, Forge, MC 1.10.2–26.3",
+      "Címkék: Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[WIP] Egy játékmenet-shaderpack, amely a kiegészítő újragondoláson alapul, és színes blokkfénnyel és éles árnyékokkal",
+    "description": "[WIP] Egy komplementer újragondoláson alapuló gameplay shaderpack, amely színes blokkfénnyel és éles árnyékokkal rendelkezik. Elérhető a Modrinth for Iris, Optifine, MC 1.19.2–1.21.9 verziókon.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.19.2–1.21.9",
+      "Címkék: Színes világítás, Árnyékok, Írisz, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "Nagy francia, licenc nélküli minijáték-hálózat BedWars, Practice és Skyblock szolgáltatással.",
+    "description": "Nagy francia, licenc nélküli minijáték-hálózat BedWars, Practice és Skyblock szolgáltatással. Csatlakozzon a play.rinaorc.com webhelyen (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.rinaorc.com",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Minijátékok, BedWars, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "一个红石玩家必备的整合包，轻，快，小，是他的特点！ Kötelező integrációs csomag egy Redstone lejátszóhoz, könnyű, gyors és kicsi.",
+    "description": "一个红石玩家必备的整合包，轻，快，小，是他的特点！ Kötelező integrációs csomag egy Redstone lejátszóhoz, könnyű, gyors és kicsi!",
+    "features": [
+      "Modloader: Fabric",
+      "Könnyű",
+      "Többjátékos",
+      "Optimalizálás"
+    ],
+    "screenshotCaptions": [
+      "效果展示",
+      "效果展示",
+      "效果展示"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "Könnyű PvP kliens magas FPS-sel, beépített HUD modokkal, valamint Microsoft és offline fiókok támogatásával.",
+    "description": "Könnyű PvP kliens magas FPS-sel, beépített HUD modokkal, valamint Microsoft és offline fiókok támogatásával. Platformok: Windows, macOS, Linux.",
+    "features": [
+      "Platformok: Windows, macOS, Linux",
+      "Főbb jellemzők: PvP, FPS Boost, Offline, 1.8–1.21",
+      "Hivatalos weboldal: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Legendás hálózat, amely otthont ad az Annihilation és a MineZ zombi túlélésnek.",
+    "description": "Legendás hálózat az Annihilation és a MineZ zombi túlélésének otthona. Csatlakozzon a play.shotbow.net oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.shotbow.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Annihilation, MineZ, Minijátékok, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "Nagyon optimalizált shaderpack MC-hez: Java kiadás, 2012 óta! Bármilyen hardveren fut, és az 1.7.10 óta minden MC-verziót támogat.",
+    "description": "Nagyon optimalizált shaderpack MC-hez: Java kiadás, 2012 óta! Bármilyen hardveren fut, és az 1.7.10 óta minden MC-verziót támogat. Elérhető Modrinth for Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.10–26.4",
+      "Címkék: Atmoszféra, Fantasy, Félreális, Iris, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Működő hangcsevegés a Minecraftban!",
+    "description": "Működő hangcsevegés a Minecraftban! Elérhető a Modrinth-on Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a számára.",
+    "features": [
+      "Támogatott: Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a",
+      "Címkék: Adventure, Social, Utility, Bukkit, Bungeecord",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "Élő 3D előnézet sétaciklussal",
+    "description": "A Skin Studio egy ingyenes böngészőszerkesztő a klasszikus 64 × 64-es Minecraft skinekhez. Kapucni rajzolásához hajtsa ki a fejet, fesse át a feliratozott felületeket, és fordítsa el a 3D előnézetet a varratok ellenőrzéséhez. Váltson a külső rétegre, és fejhallgatót vagy kalapot adjon hozzá anélkül, hogy az eredeti műalkotást lefedné. A tükörkefe szimmetrikusan tartja az arcot, és a kitöltő eszköz minden arc szélén megáll. A szerkesztő elmenti a piszkozatot a böngészőben, és PNG-t exportál vízjel vagy bejelentkezés nélkül. A klasszikus négy pixeles kar elrendezést használja.",
+    "features": [
+      "Élő 3D előnézet sétaciklussal",
+      "Külön alapot és a külső réteget",
+      "Tükörfestés és archatáros kitöltés",
+      "64×64 PNG export bejelentkezés nélkül"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "A Minecraft szabadalmaztatott indítója VESZÉLYESként megjelölve (vírus/rosszindulatú programok figyelmeztetése)",
+    "description": "Az SKlauncher egy zárt forráskódú Minecraft indító, amely veszélyes/rosszindulatú viselkedésre utaló jelekkel rendelkezik. Használata biztonsági okokból erősen nem javasolt.",
+    "features": [
+      "Zárt forráskódú szabadalmaztatott szoftver",
+      "Aktív biztonsági figyelmeztető jelentés (a bizonyítékokért kattintson a VESZÉLYES jelvényre)"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "Az eredeti hivatalos Skyblock szerver, amely 2012 óta fut.",
+    "description": "Az eredeti, 2012 óta működő hivatalos Skyblock szerver. Csatlakozás a skyblock.net oldalon (Java Edition 1.8+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: skyblock.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Egy Hypixel Skyblock Modpack közös kliensoldali segédprogramokkal, valamint a Skyblocker mod.",
+    "description": "Egy Hypixel Skyblock Modpack közös kliensoldali segédprogramokkal, valamint a Skyblocker mod.",
+    "features": [
+      "Modloader: Fabric",
+      "Könnyű",
+      "Többjátékos"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "A közösség által vezérelt Pixelmon és Cobblemon szerver rendszeres eseményekkel.",
+    "description": "A közösség által vezérelt Pixelmon és Cobblemon szerver rendszeres eseményekkel. Csatlakozzon a play.smashmc.co webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.smashmc.co",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Cobblemon, Pixelmon, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Nyílt forráskódú modern PvP kliens tiszta, anyagok által ihletett felhasználói felülettel és magas FPS-sel.",
+    "description": "Nyílt forráskódú modern PvP kliens tiszta, anyagok által ihletett felhasználói felülettel és magas FPS-sel. Platformok: Windows, macOS, Linux.",
+    "features": [
+      "Platformok: Windows, macOS, Linux",
+      "Főbb jellemzők: nyílt forráskód, PvP, FPS Boost, modern felhasználói felület",
+      "Hivatalos weboldal: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "A zászlóshajó Modrinth optimalizáló mod, amely modernizálja a Minecraft renderelő motorját a hatalmas FPS nyereség érdekében",
+    "description": "A Sodium egy erőteljes renderelés-optimalizáló mod a Minecraft számára (a Fabric, a NeoForge és a Quilt támogatásával), amelyet a CaffeineMC fejlesztett ki, és a Modrinth első számú legtöbbet letöltött modja. Azáltal, hogy a Minecraft régebbi darabmegjelenítési folyamatát teljesen lecseréli a modern, többszálas OpenGL technikákra, a Sodium 2-4-szer nagyobb képkockasebességet biztosít, miközben kiküszöböli a képkocka-kiugrásokat és a késleltetést.  A Sodium megőrzi a teljes vizuális egyenlőséget a vanília Minecrafttal, bevezet egy letisztult, újratervezett Videobeállítások képernyőt, és zökkenőmentesen működik együtt a tágabb ökoszisztémával, beleértve az Iris Shadereket és a Lithiumot.",
+    "features": [
+      "200–400%-os FPS-növelés modern darableképezési csővezeték segítségével",
+      "A képkockaidő-csúcsok és a darabok betöltési akadozásainak drasztikus csökkentése",
+      "Újratervezett Video Settings UI hű, vanília vizuális minőséggel",
+      "Elérhető a Modrinth for Fabric, a NeoForge és a Quilt oldalakon, forrás GitHubon"
+    ],
+    "screenshotCaptions": [
+      "Magas FPS-es darabmegjelenítési teljesítmény nátrium engedélyezésével",
+      "A Sodium újratervezett játékon belüli videóbeállítási felülete",
+      "Sima renderelés nagy renderelési távolságoknál a Minecraftban"
+    ]
+  },
+  "solas-shader": {
+    "tagline": "Modern fantasy stilizált shaderpack színes világítással és lenyűgöző látványvilággal",
+    "description": "Modern fantasy stilizált shaderpack színes világítással és lenyűgöző látványvilággal. Elérhető a Modrinth for Iris, Optifine, MC 1.12–26.3 verzióiban.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.12–26.3",
+      "Címkék: Színes világítás, Fantasy, Pbr, Iris, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "A spark egy teljesítményprofilozó a Minecraft kliensekhez, szerverekhez és proxykhoz.",
+    "description": "A spark egy teljesítményprofilozó a Minecraft kliensekhez, szerverekhez és proxykhoz. Elérhető Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Címkék: Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "Shader csomag, amely a törölt Super Duper Graphics Pack és más népszerű Minecraft játékok stílusának közvetítésére készült.",
+    "description": "Shader csomag, amely a törölt Super Duper Graphics Pack és más népszerű Minecraft játékok stílusának közvetítésére készült. Elérhető Modrinth for Iris, Optifine, MC 1.13–26.4.",
+    "features": [
+      "Támogatott: Iris, Optifine, MC 1.13–26.4",
+      "Címkék: Low, Pbr, Vanilla-like, Iris, Optifine",
+      "Hivatalos Modrinth oldal: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "Spanyol nem licencelt szerver Survival, Skyblock és Prison funkciókkal.",
+    "description": "Spanyol nem licencelt szerver Survival, Skyblock és Prison funkciókkal. Csatlakozzon az mc.supercraft.es oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: mc.supercraft.es",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "Cseh-szlovák nem licencelt hálózat BedWars-szel, minijátékokkal és Survival-lel.",
+    "description": "Cseh-szlovák nem licencelt hálózat BedWars-szel, minijátékokkal és Survival-lel. Csatlakozzon a play.survival-games.cz oldalon (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.survival-games.cz",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Minijátékok, Survival, BedWars, cseh"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Könnyű modpack, amellyel a Lunar Client Simple Voice Chat segítségével egyenesen egy világba ugorhat barátaival.",
+    "description": "Könnyű modpack, amellyel a Lunar Client Simple Voice Chat segítségével egyenesen egy világba ugorhat barátaival.",
+    "features": [
+      "Modloader: Fabric",
+      "Könnyű",
+      "Többjátékos",
+      "Optimalizálás"
+    ],
+    "screenshotCaptions": [
+      "SVC Lunar Clienthez",
+      "Játékon belüli Voice Chat"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "Népszerű lengyel, nem licencelt szerver Survival, BoxPvP és Skyblock kínálattal.",
+    "description": "Népszerű lengyel, nem licencelt szerver Survival, BoxPvP és Skyblock kínálattal. Csatlakozzon a tabmc.pl oldalon (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: tabmc.pl",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, BoxPvP, Skyblock, Lengyel"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "egy horror mod csomag, ami kísérteties",
+    "description": "egy horror mod csomag, ami kísérteties",
+    "features": [
+      "Modloader: Forge",
+      "Kaland",
+      "Kihívó",
+      "Optimalizálás"
+    ],
+    "screenshotCaptions": [
+      "barlangi ember",
+      "herobrine",
+      "a férfi a ködből autista testvér"
+    ]
+  },
+  "theseed": {
+    "tagline": "Nagy Survival SMP és Towny szerver keresztjátékkal és barátságos közösséggel.",
+    "description": "Nagy Survival SMP és Towny szerver keresztjátékkal és barátságos közösséggel. Csatlakozzon a play.theseedmc.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.theseedmc.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, SMP, Towny, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "tlauncher": {
+    "tagline": "A népszerű nem hivatalos Minecraft indító (RU) VESZÉLYES jelöléssel",
+    "description": "A TLauncher egy orosz eredetű, szabadalmaztatott Minecraft indító. Támogatja a Minecraft különféle verzióinak elindítását, a Forge, Fabric, OptiFine, modpackok és egyedi skinek telepítését, de zárt forráskódú, és dokumentált biztonsági aggályok és gyanús viselkedés miatt VESZÉLYESként van megjelölve.",
+    "features": [
+      "Gyors indítás a Minecraft verziókhoz a beépített Forge, Fabric és OptiFine beállítással",
+      "Beépített modok, felületek és erőforráscsomag-katalógus",
+      "Zárt forráskódú szabadalmaztatott szoftver (eredet: Oroszország)",
+      "VESZÉLYESként megjelölve – lásd a videót a veszélyjelentésben"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "Böngésszen a Minecraft modok és textúracsomagok között verzió szerint",
+    "description": "A topmclist egy független webhely a Minecraft modok és textúracsomagok felfedezésére. A játékosok böngészhetnek a projekt típusa és a Minecraft verziója szerint, ellenőrizhetik az alkotói krediteket és a kompatibilitási információkat, és követhetik a letöltési linkeket a projekt oldalain. A PackTok egy csúsztatható feedet ad hozzá a rövid játékon belüli előnézetekhez, beleértve számos textúracsomag előtti és utáni összehasonlítását.",
+    "features": [
+      "Böngésszen a Minecraft modok és textúracsomagok között verzió szerint",
+      "Játékon belüli előzetesek és előtte-utána összehasonlítások",
+      "Projektoldalak alkotói kreditekkel, kompatibilitási és letöltési linkekkel"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "Egyedi minijáték-hálózat testreszabott erőforráscsomagokkal és versenyképes módokkal.",
+    "description": "Egyedi minijáték-hálózat testreszabott erőforráscsomagokkal és versenyképes módokkal. Csatlakozzon a tubnet.gg oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: tubnet.gg",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Minijátékok, Crystal Rush, PvP, események"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "Hangulatos, licencelt Survival SMP szerver földigényekkel, játékos gazdaságossággal és nulla bánattal",
+    "description": "A Tulip Survival nyugodt, bánatmentes Survival SMP élményt kínál földigényléssel, játékosboltokkal, egyedi horgászattal és barátságos közösséggel.",
+    "features": [
+      "Bánatmentes hangulatos Survival SMP",
+      "Földigények és játékosok által vezérelt gazdaság",
+      "Egyedi horgászat és közösségi rendezvények"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "Német minijátékok és BedWars hálózat, amely nem licencelt játékosokat támogat.",
+    "description": "Német minijátékok és BedWars hálózat, amely nem licencelt játékosokat támogat. Csatlakozzon a twerion.net webhelyen (Java Edition 1.7.2–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: twerion.net",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: BedWars, Minijátékok, PvP, német"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "Hatalmas, nem licencelt minijáték-hálózat BedWars, SkyWars, EggWars és ArenaPvP segítségével",
+    "description": "Az UniversoCraft az egyik legnagyobb feltörhető Minecraft hálózat világszerte, amely több ezer egyidejű játékost tartalmaz a BedWars, a SkyWars, a Survival és az ArenaPvP területén.",
+    "features": [
+      "Napi online játékosok ezrei",
+      "Offline / nem engedélyezett barát",
+      "Minijátékok és PvP hatalmas katalógusa"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "Nyílt forráskódú bővítmény, amely lehetővé teszi az újabb Minecraft kliensverziók csatlakozását a szerverhez",
+    "description": "A ViaVersion a Paper, Purpur, Spigot, Velocity és Fabric szabványos nyílt forráskódú többverziós protokollbővítménye, amely lehetővé teszi az újabb Minecraft kliensek számára, hogy a szerver azonnali frissítése nélkül csatlakozzanak.",
+    "features": [
+      "Az első napi támogatás az újabb Minecraft verziókhoz",
+      "Papíron, Purpuron, Velocityn, BungeeCordon és szöveten működik",
+      "Nyílt forráskódú GPL-3.0 alatt"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "Minecraft Java Edition Androidon",
+    "description": "A VMcraft egy Minecraft: Java Edition indítóprogram Androidra. Töltsön le játékverziókat, telepítsen modokat és modpackokat, jelentkezzen be a Microsoft-szal vagy játsszon offline, és testreszabhatja az érintésvezérlőket. Elérhető a RuStore-on és a vmcraft.mineholde.pro webhelyen. Független projekt, nem kapcsolódik a Mojanghoz vagy a Microsofthoz.",
+    "features": [
+      "Minecraft Java Edition Androidon",
+      "Modok és modpackok",
+      "Microsoft és offline fiókok",
+      "Egyedi érintésvezérlés",
+      "RuStore disztribúció"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "Űrtémájú hálózat Skyblock, Prison, OneBlock és Pixelmon segítségével.",
+    "description": "Űrtémájú hálózat Skyblock, Prison, OneBlock és Pixelmon segítségével. Csatlakozzon az mc.vortexnetwork.net webhelyen (Java Edition 1.8–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: mc.vortexnetwork.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Skyblock, Prison, Pixelmon, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "Hat állítható szerkezet 3D-s kivágással",
+    "description": "Tervezz meg egy Minecraft-építést rétegenként. Kezdje egy toronnyal, híddal vagy kupolával, állítsa be a méreteit, majd váltson 3D-s nézetről vízszintes szeletre az egyes blokkok elhelyezéséhez vagy törléséhez. Ellenőrizze az anyagok számát, mielőtt kézzel építené, vagy exportálhat egy Sponge v3 vázlatot a Java Edition számára. Ez az ingyenes böngészőeszköz a BlockForge Games gyűjteményünk része.",
+    "features": [
+      "Hat állítható szerkezet 3D-s kivágással",
+      "Szerkeszthető blokkrétegek és anyagszámok",
+      "Sponge v3 séma, CSV és szerkeszthető projektfájlok"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "Hangulatos PvE Survival hálózat egyedi cikkekkel, munkákkal és több területtel.",
+    "description": "Hangulatos PvE Survival hálózat egyedi cikkekkel, munkákkal és több területtel. Csatlakozzon a play.vulengate.com webhelyen (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.vulengate.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: Survival, SMP, Custom Items, PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "Teleportálj útkőről útkőre, vagy készíts mágikus tekercseket a vetemítéshez.",
+    "description": "Teleportálj útkőről útkőre, vagy készíts mágikus tekercseket a vetemítéshez. Elérhető Modrinth for Fabric, Forge, Neoforge, MC 1.16.5–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Címkék: Kaland, Varázslat, Közlekedés, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "Klasszikus OP Prison szerver egyedi aknákkal, bandákkal és rangsorokkal.",
+    "description": "Klasszikus OP Prison szerver egyedi aknákkal, bandákkal és rangsorokkal. Csatlakozzon a play.wildprison.net oldalon (Java Edition 1.7.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.wildprison.net",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: börtön, OP börtön, gazdaság"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "Hangulatos vanília plusz SMP szerver gazdaságossággal, klánokkal és földigényekkel.",
+    "description": "Hangulatos vanília plusz SMP szerver gazdaságossággal, klánokkal és földigényekkel. Csatlakozzon a play.wildwoodsmp.com webhelyen (Java Edition 1.12.2–1.21+). Hivatalos licencelt Minecraft fiók szükséges.",
+    "features": [
+      "Szerver csatlakozási IP: play.wildwoodsmp.com",
+      "Hivatalos Minecraft (Microsoft) licenccel rendelkező fiók szükséges",
+      "Főbb módok és kiemelések: túlélés, SMP, gazdaságosság, követelések"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "A legnagyobb MMORPG a vaníliás Minecraftban, kliens modok nélkül",
+    "description": "A Wynncraft egy teljes MMORPG-élmény, amely teljes egészében Minecraftra épül. Fedezzen fel hatalmas tartományokat, sajátítson el egyedi kurzusokat egyéni képességfákkal, hódítson meg kihívásokkal teli kazamatákot, és csatlakozzon epikus céhháborúkhoz.",
+    "features": [
+      "Hatalmas, kitartó RPG világ",
+      "Több száz hangos narratív küldetés",
+      "Egyedi osztályos képességfák és varázslatok",
+      "Guild háborúk és raidfőnökök"
+    ],
+    "screenshotCaptions": [
+      "Wynn tartomány",
+      "Dungeon Boss Battle"
+    ]
+  },
+  "xaeros-minimap": {
+    "tagline": "Térképet jelenít meg a közeli világ terepéről, játékosokról, csőcselékről és entitásokról a képernyő sarkában. Lehetővé teszi útpontok létrehozását, amelyek segítenek megtalálni a megjelölt helyeket.",
+    "description": "Térképet jelenít meg a közeli világ terepéről, játékosokról, csőcselékről és entitásokról a képernyő sarkában. Lehetővé teszi útpontok létrehozását, amelyek segítenek megtalálni a megjelölt helyeket. Elérhető Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Címkék: Kaland, Közlekedés, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "Teljes képernyős világtérképet ad hozzá, amely megmutatja, mit fedezett fel a világban. Kiválóan működik együtt a Xaero Minimap programmal.",
+    "description": "Teljes képernyős világtérképet ad hozzá, amely megmutatja, mit fedezett fel a világban. Kiválóan működik együtt a Xaero Minimap programmal. Elérhető Modrinth for Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Támogatott: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Címkék: Kaland, Közlekedés, Utility, Fabric, Forge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "A textúracsomag azoknak, akik utálják a textúracsomagot.",
+    "description": "A textúracsomag azoknak, akik utálják a textúracsomagot. Elérhető Modrinth for Minecraft, MC 1.13–1.21.",
+    "features": [
+      "Támogatott: Minecraft, MC 1.13–1.21",
+      "Címkék: 16x, Environment, Vanilla-like, Minecraft",
+      "Hivatalos Modrinth oldal: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "xmcl": {
+    "tagline": "Modern nyílt forráskódú Minecraft indító Steam Deck, Gamepad, Flathub támogatás és intelligens lemezhivatkozás kezeléssel",
+    "description": "Az X Minecraft Launcher (XMCL) egy modern, többplatformos nyílt forráskódú Minecraft indító, amelyet a kínai Voxelum csapat fejlesztett ki. Kimagasló műszaki jellemzője a tárolási architektúrája: az XMCL minden modot, erőforráscsomagot, shadert és játékelemet egységes központi tárolóban tárol, és az egyes játékpéldányokhoz csatolja őket kemény hivatkozások vagy szimbolikus hivatkozások segítségével. Ez kiküszöböli az ismétlődő fájlokat több modpack között, és gigabájt lemezterületet takarít meg.  Az XMCL hivatalosan elérhető a Flathub for Linux rendszeren, dedikált támogatást nyújt a Steam Deckhez, és tartalmazza a natív Gamepad navigációs támogatást. Biztosítja a Vanilla, Forge, NeoForge, Fabric, Quilt és OptiFine egy kattintással történő telepítését, automatikus Java futásidejű kiépítést, közvetlen letöltést a CurseForge és Modrinth oldalakról, egyenrangú többjátékos hálózatot (XMCL Together a WebRTC-n keresztül), összeomlási naplóelemzést, valamint teljes támogatást a Microsoft-fiókokhoz, valamint a LittleSkin-hez.",
+    "features": [
+      "A Steam Deck, a Gamepad vezérlők és a hivatalos Flathub csomag teljes körű támogatása",
+      "Lemezterület optimalizálása a példányokon átívelő Hardlinks / Symlinks segítségével",
+      "Közvetlen mod és modpack letöltések a Modrinth és a CurseForge kínálatából",
+      "Beépített P2P multiplayer (XMCL Together) és automatikus Java / modloader beállítás"
+    ],
+    "screenshotCaptions": [
+      "XMCL fő irányítópult részletes példányáttekintéssel",
+      "Példány létrehozása és modloader kiválasztása (Fabric, Forge, NeoForge, Quilt)",
+      "Beépített modpack piactér, amelyet a Modrinth és a CurseForge hajt",
+      "Helyi modkezelő csoportosítással és egykattintásos frissítésekkel"
+    ]
+  },
+  "yt-acookiegod": {
+    "tagline": "YouTube-csatorna aCookieGod (@aCookieGod)",
+    "description": "a fura, mély hangú srác hivatalos árubolt: https://acookiegod.com/ üzleti e-mail: cookie@night.co email: acookiegod@gmail.com küldd el a rajongói leveledet: PO BOX 446 Edmonton STN MAIN, AB Canada T5J 2K1",
+    "features": [
+      "Hivatalos @aCookieGod YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube csatorna @bakiUA",
+    "description": "Вітаю! Я - Бакі і якщо ти тут означає тобі подобається дивитися відео про майнкрафт! Підписуйся і став лайк",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube csatorna @Baneronetwo",
+    "description": "мяу-мяу",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube-csatorna Cryptozoology (@Cryptozoology)",
+    "description": "blokkjátékot játszom",
+    "features": [
+      "Hivatalos @Cryptozoology YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube csatorna @dauross",
+    "description": "Я люблю поїсти Привіт друже) Радий бачити тебе на своєму каналі Саме тут ти знайдеш крутезно Майнкрафт, саме УКРАЇНСЬКОЮ МОВОЮ ⚡️Співпраця/реклама➔ daurossforcoop@gmail.com ✨✨Телего. 💸Підтримати мене➔ https://donatello.to/dauross 📱Мій Інстаграм (косплей, крафт)➔ https://www.instagram.com/p/DA_R_45s2Zwpxh/Zigsh=Zwpxh/? ⭐️Мій Тік-Ток➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube csatorna ICEWAS (@icewas)",
+    "description": "Всім привіт! я jég volt. Роблю майнкрафт анімації та знімаю проходжння ігор.",
+    "features": [
+      "Hivatalos @icewa YouTube csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "YouTube-csatorna Imi Kin (@ImiKin-n2x)",
+    "description": "ELŐFIZETÉS ÉS LEGYÉL A CSALÁDOM RÉSZE ❤️ Vállalkozásoknak: paal7592@gmail.com",
+    "features": [
+      "Hivatalos @ImiKin-n2x YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube csatorna @LikaD",
+    "description": "Тут треба щось писати?",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "YouTube-csatorna LockDownLife (@LockDownLife)",
+    "description": "Fekete-fehér kocka kifejezés nélkül, amely a hardcore Minecraftot játssza!  Ha érdekli egy LockDownLife videó szponzorálása, kérjük, forduljon az alábbi e-mail címre!   SponsorLockDownLife@gmail.com",
+    "features": [
+      "Hivatalos @LockDownLife YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "YouTube-csatorna, MrBeast Gaming (@MrBeastGaming)",
+    "description": "Új MrBeast vagy MrBeast Gaming videó minden szombaton keleti idő szerint délben!  MrBeast Gaming – ELŐFIZETÉS VAGY MÁS",
+    "features": [
+      "Hivatalos @MrBeastGaming YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "Knoxy YouTube-csatorna (@PlayzKnoxy)",
+    "description": "👇 Játssz a Knoxy ÚJ JÁTÉKÁVAL👇 👊 Sziasztok! A nevem Knoxy! 🤝 Szenvedélyesen rajongok a Minecraftért és a szórakozás és szórakozás végtelen lehetőségeinek világáért. Mindig is szerettem volna egy saját csatornát, ahol tartalom formájában megoszthatom tapasztalataimat barátaimmal. 🚀 Naponta teszek közzé videókat, és remélem, hogy örömet okoznak az egész Knoxy-közösségnek, amelyet remélem mindenkivel létrehozhatok, aki szereti a videóimat, és foglalkozik velük. ❤️ Remélem, hogy elnyeri tetszését a tartalmaim, és légy te is a #knoxygang részese. Legyen biztonságban!",
+    "features": [
+      "Hivatalos @PlayzKnoxy YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube csatorna @PotomKich_",
+    "description": "Підпишись на якісний український кубізм!",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "YouTube-csatorna ProBoiz 95 (@ProBoiz95)",
+    "description": "HELLO PROGANG!🔥 ELÉRT CÉLOK~ 🎉Csatorna létrehozva – 2020. április 18. 👍🏻100 feliratkozás – befejezve – 2020. július 16. 👑10 000 feliratkozás – teljesítve – teljesítve – 2020. szeptember 21. –💎0 al. 2021. jan. 🏆500 000 feliratkozás – befejezve – 2021. július 10. 🎯1 millió feliratkozás – befejezve – 2021. november 15. 🔱4 millió feliratkozás – befejezve – 2023. november 4. 🚀5 millió feliratkozás – befejezve ☁ 2 6 millió – Június 2. 2025. január 1. 🌍7 millió feliratkozás – befejezve – 2025. június 21. 🌑8 millió feliratkozás – befejezve – 2026. február 1. ☀️9 millió feliratkozás – befejezve – 2026. augusztus 17. 🌌10 millió feliratkozás – ???  9 millió ProGang!!! 🎂 Köszönjük a SZERETETETET 💗 90%-ban ott vagyunk... Készüljön fel... Üzleti megkeresések - proboizofficial@gmail.com",
+    "features": [
+      "Hivatalos @ProBoiz95 YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "PurpleByte Studio YouTube-csatorna (@PurpleByteCreations)",
+    "description": "Mi a Minecraft Bedrock Edition termékeinek létrehozására szakosodott csapat vagyunk.",
+    "features": [
+      "Hivatalos @PurpleByteCreations YouTube-csatorna",
+      "Minecraft és játéktartalom"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube-csatorna @ReTkon18",
+    "description": "Вгадай на яку тему я вкину наступне відео Якщо вгадаєш = одна барбаріска в любу точку світу реклами чи співпраці email: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube csatorna @Sanyaua",
+    "description": "Привіт! Я Саня Мій магазин – https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube csatorna @weezzykk",
+    "description": "просто люблю майнкрафт",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube-csatorna @winord-ua",
+    "description": "Вітаю народ! Я Вінорд. На цьому каналі ви знайдете відео по грі Майнкрафт, по типу виживання в хардкорі а також ва. Стараюся розвивати україномовний ютуб, а тому сподіваюся, що Ви підпишетеся на мій канал! Kapcsolatfelvételi e-mail - winord.contact@gmail.com 🎯 Ціль підписників: ✅ 1000 - 2024.03.01 ✅ 5000 - 2024.05.30 ✅ 10,000 -✅ 10,000 -✅ 20 000 – 2024.11.27. ✅ 50 000 – 2025.07.07 ✅ 80 000 – 2026.10.30. ⏳ 100 000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube csatorna @yazefa",
+    "description": "я ігрун кампутарний питання? Для співпраці/реклами: email: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "Licenc nélküli spanyol szerver Survival, Skyblock és minijátékokkal.",
+    "description": "Licenc nélküli spanyol szerver Survival, Skyblock és minijátékokkal. Csatlakozzon a play.zonecraft.es oldalon (Java Edition 1.8–1.21+). Támogatja a nem licencelt / offline módú Minecraft fiókokat.",
+    "features": [
+      "Szerver csatlakozási IP: play.zonecraft.es",
+      "Támogatja a nem licencelt / offline módú Minecraft klienseket",
+      "Főbb módok és kiemelések: Survival, Skyblock, BedWars, Spanish"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "Egy zoom mód végtelen testreszabhatósággal.",
+    "description": "Egy zoom mód végtelen testreszabhatósággal. Elérhető: Modrinth for Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1.",
+    "features": [
+      "Támogatott: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
+      "Címkék: Utility, Fabric, Neoforge",
+      "Hivatalos Modrinth oldal: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  }
+}

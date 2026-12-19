@@ -1,0 +1,2870 @@
+{
+  "2b2t": {
+    "tagline": "Minecraft 历史上最古老、完全无规则的无政府服务器",
+    "description": "2b2t 是自 2010 年 12 月起持续运行且从未重置地图的传奇无政府服务器。在超过 50 TB 的庞大世界中，玩家将体验完全自由、没有任何游戏规则限制的原始生存玩法。",
+    "features": [
+      "自 2010 年起从未重置的持久化世界",
+      "无任何规则，零管理员干预",
+      "超过 50 TB 的世界存档体积",
+      "传奇的自发形成社区历史"
+    ],
+    "screenshotCaptions": [
+      "2b2t 出生点废墟",
+      "下界高速公路系统"
+    ]
+  },
+  "3d-default": {
+    "tagline": "主要提供原版风格 3D 模型的轻量级资源包",
+    "description": "主要提供原版风格 3D 模型的轻量级资源包。可在 Modrinth 获取，支持 Minecraft，MC 1.14–26.4。",
+    "features": [
+      "支持：Minecraft，MC 1.14–26.4",
+      "标签：方块、模型、原版风格、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "以 3D 效果渲染玩家皮肤外层！",
+    "description": "以 3D 效果渲染玩家皮肤外层！可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.12.2–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.12.2–26.4",
+      "标签：冒险、装饰、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "无需排队、永不重置地图的经典原版无政府服务器。",
+    "description": "无需排队、永不重置地图的经典原版无政府服务器。连接地址：5b5t.org（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：5b5t.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：无政府、原版、无规则"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "支持离线玩家与跨平台联机的大型无规则无政府服务器。",
+    "description": "支持离线玩家与跨平台联机的大型无规则无政府服务器。连接地址：6b6t.org（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：6b6t.org",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：无政府、跨平台联机、无规则"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "长期稳定运行、无规则且无需排队即可进入的正版原版无政府服务器",
+    "description": "自 2016 年起运营的 9b9t 是 2b2t 的优质无规则无政府替代选择，拥有永久保存的世界和免排队的即时进入体验。",
+    "features": [
+      "自 2016 年起的纯正无规则无政府玩法",
+      "无需漫长的入服排队",
+      "丰富的基地与组织历史"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "非氪金（Non-P2W）社区服务器网络，提供生存、创造、小游戏等 15 种以上模式。",
+    "description": "非氪金（Non-P2W）社区服务器网络，提供生存、创造、小游戏等 15 种以上模式。连接地址：mc.advancius.net（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.advancius.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、Skyblock 空岛、创造、小游戏"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2（应用能源 2）：备受欢迎的自动化与存储模组",
+    "description": "AE2（应用能源 2）：备受欢迎的自动化与存储模组。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge，MC 1.18–26.3。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge，MC 1.18–26.3",
+      "标签：存储、科技、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "适用于 Fabric 1.21.1 的写实 / 中世纪 / 渐进式整合包",
+    "description": "适用于 Fabric 1.21.1 的写实 / 中世纪 / 渐进式整合包",
+    "features": [
+      "模组加载器：Fabric",
+      "冒险",
+      "高难度挑战",
+      "战斗"
+    ],
+    "screenshotCaptions": [
+      "主菜单背景",
+      "绝美风景",
+      "初始装备"
+    ]
+  },
+  "akumamc": {
+    "tagline": "包含自定义附魔的快节奏 OP Prison、Skyblock 与 OneBlock 服务器。",
+    "description": "包含自定义附魔的快节奏 OP Prison、Skyblock 与 OneBlock 服务器。连接地址：play.akumamc.net（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.akumamc.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Prison 监狱、Skyblock 空岛、OneBlock 单方块、OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "极致注重细节的 32x 材质资源包",
+    "description": "极致注重细节的 32x 材质资源包。可在 Modrinth 获取，支持 Minecraft，MC 1.15–26.3。",
+    "features": [
+      "支持：Minecraft，MC 1.15–26.3",
+      "标签：32x、环境、模型、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "适用于 Minecraft Java 版与基岩版的现代开源 3D 世界编辑器",
+    "description": "Amulet Map Editor 是 MCEdit 的开源精神续作，支持现代 Minecraft Java 版与基岩版世界，支持 3D 编辑、区块裁剪、原理图传输以及 Java 版与基岩版世界互通转换。",
+    "features": [
+      "支持现代 Java 版与基岩版世界",
+      "支持世界转换、区块裁剪及原理图导入导出",
+      "跨平台开源 3D 地图编辑器"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "波兰最大的非正版服务器之一，主打无政府、BoxPvP 和 SMP 生存模式。",
+    "description": "波兰最大的非正版服务器之一，主打无政府、BoxPvP 和 SMP 生存模式。连接地址：anarchia.gg（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：anarchia.gg",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：无政府、BoxPvP、生存、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "主打 Lifesteal SMP、SkyBlock 和 BoxPvP 的现代正版服务器网络",
+    "description": "AppleMC 汇集了 Lifesteal SMP、SkyBlock 和 BoxPvP 等热门现代 Minecraft 玩法，拥有流畅的服务器性能和活跃的社区活动。",
+    "features": [
+      "活跃的 Lifesteal SMP 生存",
+      "SkyBlock 空岛与 BoxPvP 竞技场",
+      "频繁的赛季内容更新"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "与食物和饥饿值相关的 HUD 界面增强模组",
+    "description": "与食物和饥饿值相关的 HUD 界面增强模组。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.10.2–26.3。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.10.2–26.3",
+      "标签：食物、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "ArdaCraft 服务器专用整合包，致力于在 Minecraft 中重现 J.R.R. 托尔金《魔戒》里的中土世界",
+    "description": "ArdaCraft 服务器专用整合包，致力于在 Minecraft 中重现 J.R.R. 托尔金《魔戒》里的中土世界。",
+    "features": [
+      "模组加载器：Fabric",
+      "多人联机"
+    ],
+    "screenshotCaptions": [
+      "伊多拉斯",
+      "阿苟纳斯巨像",
+      "摩瑞亚矿坑洞穴"
+    ]
+  },
+  "atm9": {
+    "tagline": "CurseForge 旗舰级“大杂烩”整合包，收录 400+ 模组、详尽任务线及自定义 ATM Star 与 Gregstar 终局挑战",
+    "description": "All the Mods 9 (ATM9) 是 CurseForge 上最受欢迎的旗舰级整合包之一（下载量超 1300 万），由 ATMTeam 基于 Minecraft 1.20.1 打造。它整合了 400 多个精心挑选的科技、魔法、探索、自动化与建筑模组，并配有专门编写的配置脚本以保证稳定性。\n\nATM9 拥有庞大的引导式任务书以及真正的自定义终局玩法：玩家需要推进数十条深度科技与魔法分支，最终合成标志性的 ATM Star，或挑战终极工程难题 Gregstar。",
+    "features": [
+      "针对 1.20.1 深度调优，包含 400+ 精选模组、魔改配方与性能优化",
+      "完善的分步引导任务书，新手与老玩家皆宜",
+      "真正的自定义终局体验：合成 ATM Star 并挑战 Gregstar",
+      "在 GitHub 上提供开放的配置仓库与活跃的反馈追踪"
+    ],
+    "screenshotCaptions": [
+      "All the Mods 9 (ATM9) 官方整合包横幅与世界截图",
+      "All the Mods 9 社区与多人服务器横幅"
+    ]
+  },
+  "autcraft": {
+    "tagline": "包容友好的家庭向社区服务器，提供生存、创造与社区活动。",
+    "description": "包容友好的家庭向社区服务器，提供生存、创造与社区活动。连接地址：mc.autcraft.com（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.autcraft.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：家庭友好、生存、创造、社区"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "集大成的 Minecraft 世界编辑全能工具。",
+    "description": "集大成的 Minecraft 世界编辑全能工具。可在 Modrinth 获取，支持 Fabric，MC 1.20–26.4。",
+    "features": [
+      "支持：Fabric，MC 1.20–26.4",
+      "标签：管理、实用工具、Fabric",
+      "Modrinth 官方页面：https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Minecraft 中极佳的“后室”（Backrooms）恐怖探索体验",
+    "description": "Minecraft 中极佳的“后室”（Backrooms）恐怖探索体验",
+    "features": [
+      "模组加载器：Fabric",
+      "冒险",
+      "多人联机"
+    ],
+    "screenshotCaptions": [
+      "Level 0",
+      "Level 1",
+      "Level 2"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "最热门的 PvP 客户端之一，内置 100+ 模组、FPS 优化及 Hypixel 专属预设。",
+    "description": "最热门的 PvP 客户端之一，内置 100+ 模组、FPS 优化及 Hypixel 专属预设。支持平台：Windows、macOS、Linux。",
+    "features": [
+      "支持平台：Windows、macOS、Linux",
+      "核心亮点：PvP、FPS 提升、小游戏、外观饰品",
+      "官方网站：https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "宛如官方宣传片画风的 Minecraft 材质包",
+    "description": "宛如官方宣传片画风的 Minecraft 材质包。可在 Modrinth 获取，支持 Minecraft，MC 1.10–1.9.4。",
+    "features": [
+      "支持：Minecraft，MC 1.10–1.9.4",
+      "标签：16x、简约、原版风格、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "捷克非正版服务器，提供生存、OneBlock 单方块、Skyblock 空岛和经济系统。",
+    "description": "捷克非正版服务器，提供生存、OneBlock 单方块、Skyblock 空岛和经济系统。连接地址：play.basicland.cz（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.basicland.cz",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、OneBlock 单方块、捷克语"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "轻量化 Minecraft 客户端，提供可自定义 HUD 模块、CPS/FPS 计数器与流畅性能。",
+    "description": "轻量化 Minecraft 客户端，提供可自定义 HUD 模块、CPS/FPS 计数器与流畅性能。支持平台：Windows、macOS、Linux。",
+    "features": [
+      "支持平台：Windows、macOS、Linux",
+      "核心亮点：PvP、HUD、FPS 提升、外观饰品",
+      "官方网站：https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "专注于建造与交易的德国热门 CityBuild 服务器。",
+    "description": "专注于建造与交易的德国热门 CityBuild 服务器。连接地址：bausucht.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：bausucht.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：CityBuild、经济、德语、建造"
+    ],
+    "screenshotCaptions": []
+  },
+  "bbsmc": {
+    "tagline": "基于 Modrinth 分支构建的中文开源 Minecraft 资源门户",
+    "description": "BBSMC (bbsmc.net) 是一个广受欢迎的开源 Minecraft 资源门户与社区（基于 Modrinth 分支），汇集了模组、整合包、地图、光影、资源包、服务器插件以及客户端工具。",
+    "features": [
+      "基于 Modrinth 的开源分支（代码托管于 GitHub）",
+      "收录丰富的 Minecraft 模组、整合包和客户端",
+      "涵盖光影、材质包、地图与服务端插件",
+      "活跃的玩家与创作者社区"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "专注于搭路、救场与落地水（MLG）练习的 BedWars 专项训练服务器。",
+    "description": "专注于搭路、救场与落地水（MLG）练习的 BedWars 专项训练服务器。连接地址：bedwarspractice.club（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：bedwarspractice.club",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：BedWars 起床战争、练习、搭路、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "优化灯笼与锁链模型，提供更具沉浸感的 3D 立体外观。",
+    "description": "优化灯笼与锁链模型，提供更具沉浸感的 3D 立体外观。可在 Modrinth 获取，支持 Minecraft，MC 1.19–26.4。",
+    "features": [
+      "支持：Minecraft，MC 1.19–26.4",
+      "标签：16x、微调、原版风格、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "新增 50 多种独特生物群系以及全新的树木、花卉等内容，丰富你的游戏世界！",
+    "description": "新增 50 多种独特生物群系以及全新的树木、花卉等内容，丰富你的游戏世界！可在 Modrinth 获取，支持 Fabric、Forge、NeoForge，MC 1.10–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge，MC 1.10–26.4",
+      "标签：冒险、装饰、世界生成、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "兼顾优异性能与高度可定制性的奇幻风格光影包，注重多样化的场景氛围表现。",
+    "description": "兼顾优异性能与高度可定制性的奇幻风格光影包，注重多样化的场景氛围表现。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.17–26.4。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.17–26.4",
+      "标签：氛围、奇幻、中配、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "标记你想要保留的模组。",
+    "description": "在不放弃常用模组的前提下，你可以升级到哪个 Minecraft Java 版？粘贴你的 Modrinth 项目列表，选择加载器，并标记想要保留的模组。最多可同时对比六个游戏版本，查看各版本缺少哪些模组的发布版本。例如，在升级 Fabric 实例前，你可以同时检查 Iris 和 Sodium 的兼容情况。该工具仅检查已发布的版本与声明的直接依赖项，无法保证整合包一定能正常启动。",
+    "features": [
+      "标记你想要保留的模组。",
+      "在同一加载器下跨最多六个游戏版本对比 Modrinth 发布状态。",
+      "查看声明的直接依赖项。"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "热门非正版 PvP 小游戏网络，主打 BedWars、SkyWars 和 Duels 决斗",
+    "description": "BlocksMC 专注于快节奏 PvP 小游戏，包括 BedWars 起床战争、SkyWars 空岛战争、EggWars 蛋战、Gravity 和 Duels 决斗，拥有低延迟的欧洲节点且无需正版账号。",
+    "features": [
+      "支持离线 / 非正版账号",
+      "BedWars、SkyWars、EggWars 与 Duels 决斗",
+      "欧洲地区低延迟体验"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "轻松惬意的樱花主题 Survival SMP 服务器，带有经济与领地保护系统。",
+    "description": "轻松惬意的樱花主题 Survival SMP 服务器，带有经济与领地保护系统。连接地址：play.blossomcraft.org（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.blossomcraft.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、SMP、经济、休闲温馨"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "突破服务器视距限制，实现更远的客户端渲染距离",
+    "description": "突破服务器视距限制，实现更远的客户端渲染距离。可在 Modrinth 获取，支持 Fabric，MC 1.16.2–26.4。",
+    "features": [
+      "支持：Fabric，MC 1.16.2–26.4",
+      "标签：Fabric",
+      "Modrinth 官方页面：https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "针对移动端优化并翻译为巴西葡萄牙语（PT-BR）的模组，专为通过 Pojav 在手机上运行 Cobblemon 而制作。",
+    "description": "针对移动端优化并翻译为巴西葡萄牙语（PT-BR）的模组，专为通过 Pojav 在手机上运行 Cobblemon 而制作。",
+    "features": [
+      "模组加载器：Fabric",
+      "冒险"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil 出生点"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "适用于 Minecraft Java 版的光影包，画面明亮、色彩绚丽且风格独特。",
+    "description": "适用于 Minecraft Java 版的光影包，画面明亮、色彩绚丽且风格独特。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.10–26.3。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.10–26.3",
+      "标签：泛光、卡通、低配、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "面向建筑师的专业创造服务器，配备 WorldEdit、VoxelSniper 和 goBrush 等建筑工具。",
+    "description": "面向建筑师的专业创造服务器，配备 WorldEdit、VoxelSniper 和 goBrush 等建筑工具。连接地址：mc.buildersrefuge.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.buildersrefuge.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：创造、建筑、WorldEdit、地皮"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "在 Minecraft 中按 1:1 比例重现整个地球的全球协作建筑项目。",
+    "description": "在 Minecraft 中按 1:1 比例重现整个地球的全球协作建筑项目。连接地址：buildtheearth.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：buildtheearth.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：创造、建筑、1:1 地球、社区"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "温馨和谐的服务器网络，提供生存、地球、Skyblock 空岛、创造与社区活动。",
+    "description": "温馨和谐的服务器网络，提供生存、地球、Skyblock 空岛、创造与社区活动。连接地址：play.bumblecraft.net（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.bumblecraft.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、Skyblock 空岛、创造、地球服"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "氛围友好的 Survival SMP 服务器，包含职业系统、自定义物品与跨平台联机。",
+    "description": "氛围友好的 Survival SMP 服务器，包含职业系统、自定义物品与跨平台联机。连接地址：play.catcraft.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.catcraft.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、SMP、职业系统、跨平台联机"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "地缘政治国家战争服务器，包含地球地图、Movecraft 载具战舰与战争系统。",
+    "description": "地缘政治国家战争服务器，包含地球地图、Movecraft 载具战舰与战争系统。连接地址：play.ccnetmc.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.ccnetmc.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：地球服、Towny 城镇、Movecraft、国家战争"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "快速且高效地预生成世界区块",
+    "description": "快速且高效地预生成世界区块。可在 Modrinth 获取，支持 Bukkit、Fabric、Folia、Forge，MC 1.13.2–26.4。",
+    "features": [
+      "支持：Bukkit、Fabric、Folia、Forge，MC 1.13.2–26.4",
+      "标签：优化、实用工具、世界生成、Bukkit、Fabric",
+      "Modrinth 官方页面：https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "支持 Microsoft 账号、LittleSkin 与离线配置登录",
+    "description": "CLegendary Launcher 是一款基于 Avalonia UI 构建的现代、高速且模块化的跨平台 Minecraft 启动器，支持 Windows、Linux 和 macOS。\n\n核心功能：\n• 全面支持 Vanilla、Fabric、Forge、NeoForge 和 Quilt 加载器。\n• 内置模组与整合包管理器，支持 CurseForge 与本地压缩包导入。\n• 通过 e4mc 隧道实现与好友 P2P 联机（同时支持原版与整合包），无需端口映射。\n• 支持历史 BetaCraft 版本（Pre-Classic、Classic、Indev、Infdev、Alpha、Beta），配备独立隔离目录与自动 Java 检测。\n• 多账号系统：支持 Microsoft OAuth、LittleSkin 以及离线配置。\n• 自动世界备份、AI 驱动的崩溃日志诊断、实时服务器目录与 Discord Rich Presence 状态显示。",
+    "features": [
+      "支持 Microsoft Account、LittleSkin 授权及离线档案",
+      "支持 Forge、Fabric、Quilt、NeoForge、OptiFine 等多种加载器",
+      "深度集成 Modrinth 与 CurseForge，支持搜索模组及创建自定义整合包",
+      "内置 P2P 多人联机功能，轻松与好友一起游玩",
+      "支持 Minecraft 历史经典版本",
+      "Minecraft 世界存档自动备份",
+      "借助 AI 分析游戏崩溃与错误日志"
+    ],
+    "screenshotCaptions": [
+      "启动器主界面",
+      "启动器加载界面"
+    ]
+  },
+  "cloth-config": {
+    "tagline": "被数百款 Minecraft 模组广泛使用的配置界面库",
+    "description": "Cloth Config API 是面向 Fabric、Forge 和 NeoForge 模组的常用客户端配置界面库，可为模组提供简洁直观的游戏内设置页面。",
+    "features": [
+      "为数百款模组提供整洁的游戏内配置界面",
+      "支持 Fabric、Forge 和 NeoForge",
+      "基于 LGPL-3.0 协议开源"
+    ],
+    "screenshotCaptions": []
+  },
+  "cm-client": {
+    "tagline": "专为低配电脑极限优化 FPS 的欧洲热门 1.8.8 PvP 客户端。",
+    "description": "专为低配电脑极限优化 FPS 的欧洲热门 1.8.8 PvP 客户端。支持平台：Windows、Linux、macOS。",
+    "features": [
+      "支持平台：Windows、Linux、macOS",
+      "核心亮点：PvP、FPS 提升、1.8.8、低配电脑优化",
+      "官方网站：https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "包含锦标赛、自定义 Boss 与经济系统的现代 Cobblemon 服务器。",
+    "description": "包含锦标赛、自定义 Boss 与经济系统的现代 Cobblemon 服务器。连接地址：play.cobblemon.gg（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.cobblemon.gg",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Cobblemon、模组服、生存、活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "热门 Cobblemon 服务器，拥有群岛地图、锦标赛与自定义地区。",
+    "description": "热门 Cobblemon 服务器，拥有群岛地图、锦标赛与自定义地区。连接地址：play.cobblemonislands.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.cobblemonislands.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Cobblemon、模组服、生存、RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "低延迟且提供排位赛匹配的竞技向 1.8 PvP 练习服务器。",
+    "description": "低延迟且提供排位赛匹配的竞技向 1.8 PvP 练习服务器。连接地址：coldpvp.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：coldpvp.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：PvP、练习、决斗、1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "在保留 Minecraft 原版核心要素的同时，呈现卓越画质、细腻细节与出色性能。",
+    "description": "在保留 Minecraft 原版核心要素的同时，呈现卓越画质、细腻细节与出色性能。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.10–26.4。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.10–26.4",
+      "标签：彩色光照、原版风格、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "以卓越画质、丰富细节与优异性能全面革新 Minecraft 视觉表现。",
+    "description": "以卓越画质、丰富细节与优异性能全面革新 Minecraft 视觉表现。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.10–26.4。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.10–26.4",
+      "标签：彩色光照、奇幻、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "汇集 Pixelmon、Skyblock 空岛与生存玩法的旗舰级 Minecraft 服务器网络",
+    "description": "Complex Gaming 拥有庞大的服务器矩阵，涵盖带有道馆挑战的大型 Pixelmon 服务器、定制 Skyblock 空岛、Prison 监狱、Factions 派系以及增强版生存世界。",
+    "features": [
+      "顶级 Pixelmon 服务器网络",
+      "定制 Skyblock 与 Prison 进阶体系",
+      "拥有激烈抄家玩法的 Factions 派系",
+      "每日奖励与丰富的社区活动"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon 对战竞技场",
+      "定制 Skyblock 空岛"
+    ]
+  },
+  "constantiam": {
+    "tagline": "自 2016 年起运行、零地图重置的经典正版半原版无政府服务器",
+    "description": "Constantiam 是一座备受推崇的欧洲无政府服务器，运行于现代 1.21+（Folia）核心之上，拥有永久世界、零氪金特权以及极低的人为干预。",
+    "features": [
+      "自 2016 年起的永久世界",
+      "完全零氪金（Zero P2W）",
+      "基于现代 1.21+ Folia 核心的高性能表现"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "高效实现方块连接纹理效果的 Minecraft 模组",
+    "description": "高效实现方块连接纹理效果的 Minecraft 模组。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.17.1–26.3。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.17.1–26.3",
+      "标签：装饰、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "意大利最大的非正版服务器，提供 BedWars、Practice 练习和生存模式。",
+    "description": "意大利最大的非正版服务器，提供 BedWars、Practice 练习和生存模式。连接地址：play.coralmc.it（Java 版 1.7–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.coralmc.it",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、练习、生存、意大利语"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "专为 Factions、Skyblock 和 Prison 打造的专用 PvP 客户端，具备自定义 HUD 组件与 FPS 提升功能。",
+    "description": "专为 Factions、Skyblock 和 Prison 打造的专用 PvP 客户端，具备自定义 HUD 组件与 FPS 提升功能。支持平台：Windows、macOS。",
+    "features": [
+      "支持平台：Windows、macOS",
+      "核心亮点：PvP、Factions 派系、Skyblock 空岛、Prison 监狱",
+      "官方网站：https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "包含帮派、自定义附魔与 PvP 矿区的硬核 Prison 监狱服务器。",
+    "description": "包含帮派、自定义附魔与 PvP 矿区的硬核 Prison 监狱服务器。连接地址：cosmicprisons.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：cosmicprisons.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Prison 监狱、PvP、帮派、经济"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "带有定制空岛、Boss 战和 PvP 玩法的竞技向 Skyblock 服务器。",
+    "description": "带有定制空岛、Boss 战和 PvP 玩法的竞技向 Skyblock 服务器。连接地址：cosmicsky.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：cosmicsky.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、PvP、岛屿、定制内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "提供定制 Skyblock、Prison、Lifesteal 和 OneBlock 玩法的服务器网络。",
+    "description": "提供定制 Skyblock、Prison、Lifesteal 和 OneBlock 玩法的服务器网络。连接地址：play.cosmosmc.org（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.cosmosmc.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、Prison 监狱、Lifesteal、OneBlock 单方块"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "缤纷多彩的 Survival SMP 服务器，拥有自定义物品、宠物和玩家经济系统。",
+    "description": "缤纷多彩的 Survival SMP 服务器，拥有自定义物品、宠物和玩家经济系统。连接地址：play.craftadia.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.craftadia.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、SMP、自定义物品、经济"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "波兰知名非正版服务器网络：包含 FreeBuild、Skyblock 和 Survival Extreme 模式。",
+    "description": "波兰知名非正版服务器网络：包含 FreeBuild、Skyblock 和 Survival Extreme 模式。连接地址：crafted.pl（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：crafted.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、FreeBuild 自由建造、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "波兰最大的非正版服务器之一，提供生存、BedWars 和 Skyblock 模式。",
+    "description": "波兰最大的非正版服务器之一，提供生存、BedWars 和 Skyblock 模式。连接地址：craftmc.pl（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：craftmc.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、BedWars 起床战争、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "提供 BedWars、生存、Skyblock 和小游戏的波兰非正版服务器网络。",
+    "description": "提供 BedWars、生存、Skyblock 和小游戏的波兰非正版服务器网络。连接地址：craftplay.pl（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：craftplay.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、生存、Skyblock 空岛、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "专注于 Towny 城镇、生存和 Skyblock 空岛的非正版服务器。",
+    "description": "专注于 Towny 城镇、生存和 Skyblock 空岛的非正版服务器。连接地址：play.craftyourtown.com（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.craftyourtown.com",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Towny 城镇、Skyblock 空岛"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "赋予玩家无限创造力的美学机械科技模组",
+    "description": "赋予玩家无限创造力的美学机械科技模组。可在 Modrinth 获取，支持 Forge、NeoForge，MC 1.18.2–1.21.1。",
+    "features": [
+      "支持：Forge、NeoForge，MC 1.18.2–1.21.1",
+      "标签：装饰、科技、实用工具、Forge、NeoForge",
+      "Modrinth 官方页面：https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "简洁、优化的 Vanilla+ 整合包，特别收录 Create（机械动力）及其附属模组，现已加入 Create: Aeronautics！",
+    "description": "简洁、优化的 Vanilla+ 整合包，特别收录 Create（机械动力）及其附属模组，现已加入 Create: Aeronautics！",
+    "features": [
+      "模组加载器：Forge、NeoForge",
+      "轻量化",
+      "多人联机",
+      "科技"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "提供超大建筑地皮、建造工具与角色扮演玩法的大型创造服务器。",
+    "description": "提供超大建筑地皮、建造工具与角色扮演玩法的大型创造服务器。连接地址：play.creativefun.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.creativefun.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：创造、地皮、角色扮演、建筑"
+    ],
+    "screenshotCaptions": []
+  },
+  "cubecraft": {
+    "tagline": "全球最受欢迎的 Java 版与基岩版跨平台小游戏网络之一，EggWars、SkyWars 和 Lucky Islands 的发源地。",
+    "description": "CubeCraft Games 是全球规模最大的 Minecraft 服务器网络之一，也是官方认证的 Minecraft 基岩版合作伙伴。CubeCraft 因首创 EggWars 蛋战而闻名，提供高品质、低延迟的 SkyWars、Lucky Islands、Tower Defence 塔防以及跑酷挑战等玩法。",
+    "features": [
+      "EggWars 蛋战玩法的原创缔造者",
+      "Java 版与基岩版跨平台联机",
+      "丰富多样的定制地图与小游戏模式"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "全球规模最大的 Minecraft 模组、整合包、光影与资源包资源库",
+    "description": "CurseForge 是发现和下载 Minecraft 模组、整合包、地图存档、资源包及光影的热门平台之一，全面支持 Forge、NeoForge、Fabric 和 Quilt。",
+    "features": [
+      "海量的模组与整合包资源库",
+      "支持 Forge、NeoForge、Fabric 和 Quilt",
+      "提供地图、材质包、光影与数据包",
+      "支持桌面客户端及各类第三方启动器集成"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "著名的德国小游戏网络，包含 Mario Party、BedWars 和 Skyblock 模式。",
+    "description": "著名的德国小游戏网络，包含 Mario Party、BedWars 和 Skyblock 模式。连接地址：cytooxien.de（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：cytooxien.de",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：小游戏、Mario Party、Skyblock 空岛、德语"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "在不损害游戏性能的前提下大幅提升视距。",
+    "description": "在不损害游戏性能的前提下大幅提升视距。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge，MC 1.12.2–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge，MC 1.12.2–26.4",
+      "标签：优化、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "稳定、100% 可用的 Distant Horizons 与 Iris Shaders 兼容整合包。",
+    "description": "稳定、100% 可用的 Distant Horizons 与 Iris Shaders 兼容整合包。",
+    "features": [
+      "模组加载器：Fabric、NeoForge",
+      "优化",
+      "科技"
+    ],
+    "screenshotCaptions": [
+      "128 区块视距，搭配 Complementary 光影",
+      "WWEE + DH + Iris 组合效果",
+      "尝试加载 1024 区块视距（未能成功）"
+    ]
+  },
+  "donutsmp": {
+    "tagline": "主打激烈 PvP 与抄家对抗的顶尖硬核 Lifesteal SMP 服务器",
+    "description": "DonutSMP 是全球最受欢迎的硬核 SMP 服务器之一，采用独特的 Lifesteal 生命窃取机制——击杀玩家即可夺取最大生命值上限。建造基地、发起部族战争，在高风险 PvP 环境中生存下来。",
+    "features": [
+      "Lifesteal 击杀窃取生命值机制",
+      "基地抄家与部族战争",
+      "Java 版与基岩版无缝跨平台联机",
+      "活跃的视频创作者社区"
+    ],
+    "screenshotCaptions": [
+      "DonutSMP PvP 竞技场",
+      "定制出生点区域"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Dramatic Skys 是一款附加资源包，能为你的游戏带来高清天空、逼真云层与光影效果。可与任意其他资源包兼容，只需在选择界面将其置顶覆盖即可！",
+    "description": "Dramatic Skys 是一款附加资源包，能为你的游戏带来高清天空、逼真云层与光影效果。可与任意其他资源包兼容，只需在选择界面将其置顶覆盖即可！可在 Modrinth 获取，支持 Minecraft，MC 1.10–26.4-snapshot-9。",
+    "features": [
+      "支持：Minecraft，MC 1.10–26.4-snapshot-9",
+      "标签：环境、写实、微调、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "在等比例缩小的地球地图上运行的地缘政治 Towny 城镇服务器",
+    "description": "EarthMC 是规模最大的地缘政治 Minecraft 服务器之一，背景设定在逼真的地球地图上。玩家可以在其中建立城镇与国家、使用黄金经济体系进行贸易，并影响全球外交格局。",
+    "features": [
+      "Minecraft Java 版中的等比例地球地图",
+      "Towny 国家系统、外交与黄金经济",
+      "实时交互式网页世界地图"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "自 2011 年起运营、拥有城镇与玩家市场的传奇经济生存服务器。",
+    "description": "自 2011 年起运营、拥有城镇与玩家市场的传奇经济生存服务器。连接地址：play.ecocitycraft.com（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.ecocitycraft.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：经济、生存、Skyblock 空岛、经典"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "面向 NeoForge 的强大、模组友好型开源（FOSS）客户端性能优化模组",
+    "description": "面向 NeoForge 的强大、模组友好型开源（FOSS）客户端性能优化模组。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge，MC 1.16.5–24w14potato。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge，MC 1.16.5–24w14potato",
+      "标签：优化、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "功能丰富且易用的物品与配方查看器",
+    "description": "功能丰富且易用的物品与配方查看器。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.18.2–1.21.1。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.18.2–1.21.1",
+      "标签：前置库、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "entityculling": {
+    "tagline": "利用异步路径追踪跳过渲染被遮挡的方块与实体，显著提升 FPS",
+    "description": "Entity Culling 在独立的 CPU 线程上执行异步路径追踪，跳过渲染隐藏在墙体后方、处于玩家视野之外的方块实体与生物。",
+    "features": [
+      "在主渲染线程之外进行异步可见性检测",
+      "在大型基地和刷怪塔附近大幅提升帧率",
+      "支持 Fabric、Forge、NeoForge 和 Quilt"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "社交向客户端模组，支持免费与好友联机存档、游戏内聊天及截图工具。",
+    "description": "社交向客户端模组，支持免费与好友联机存档、游戏内聊天及截图工具。支持平台：Windows、macOS、Linux、Fabric、Forge、NeoForge。",
+    "features": [
+      "支持平台：Windows、macOS、Linux、Fabric、Forge、NeoForge",
+      "核心亮点：多人联机、好友系统、外观饰品、截图工具",
+      "官方网站：https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "提供 Skyblock、BedWars、Prison 和生存的多模式非正版服务器网络。",
+    "description": "提供 Skyblock、BedWars、Prison 和生存的多模式非正版服务器网络。连接地址：play.extremecraft.net（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.extremecraft.net",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：Skyblock 空岛、生存、Prison 监狱、BedWars 起床战争"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "轻量且模块化的 API，为基于 Fabric 工具链开发的模组提供通用挂钩与兼容性支持。",
+    "description": "轻量且模块化的 API，为基于 Fabric 工具链开发的模组提供通用挂钩与兼容性支持。可在 Modrinth 获取，支持 Fabric，MC 1.14–26w14a。",
+    "features": [
+      "支持：Fabric，MC 1.14–26w14a",
+      "标签：前置库、Fabric",
+      "Modrinth 官方页面：https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "在一个简洁的整合包中兼具精美画面、极速性能与熟悉的功能特性。Wilderness Bound 测试版！",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "性能优化",
+      "轻量化",
+      "简洁易用"
+    ]
+  },
+  "fadecloud": {
+    "tagline": "充满活力的服务器网络，主打 OP Prison、Skyblock、Gens 和 OneBlock 模式。",
+    "description": "充满活力的服务器网络，主打 OP Prison、Skyblock、Gens 和 OneBlock 模式。连接地址：play.fadecloud.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.fadecloud.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Prison 监狱、Skyblock 空岛、OneBlock 单方块、Gens 生成器"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "保留原版 Minecraft 质感，分辨率翻倍，乐趣加倍！",
+    "description": "保留原版 Minecraft 质感，分辨率翻倍，乐趣加倍！可在 Modrinth 获取，支持 Minecraft，MC 1.10–b1.7.3。",
+    "features": [
+      "支持：Minecraft，MC 1.10–b1.7.3",
+      "标签：32x、原版风格、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "热门非正版服务器，提供 Skyblock、BedWars、SkyWars 和 Duels 决斗模式。",
+    "description": "热门非正版服务器，提供 Skyblock、BedWars、SkyWars 和 Duels 决斗模式。连接地址：mc.fakepixel.fun（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.fakepixel.fun",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：Skyblock 空岛、BedWars 起床战争、小游戏"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmers-delight": {
+    "tagline": "为农业种植与烹饪系统带来温馨丰富的拓展内容！（农夫乐事）",
+    "description": "为农业种植与烹饪系统带来温馨丰富的拓展内容！（农夫乐事）可在 Modrinth 获取，支持 Forge、NeoForge，MC 1.18.2–1.21.1。",
+    "features": [
+      "支持：Forge、NeoForge，MC 1.18.2–1.21.1",
+      "标签：装饰、装备、食物、Forge、NeoForge",
+      "Modrinth 官方页面：https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "让草方块及相关方块的侧面同样使用顶部纹理，可与其他资源包兼容搭配！",
+    "description": "让草方块及相关方块的侧面同样使用顶部纹理，可与其他资源包兼容搭配！可在 Modrinth 获取，支持 Minecraft，MC 1.19–26.4。",
+    "features": [
+      "支持：Minecraft，MC 1.19–26.4",
+      "标签：装饰、模型、微调、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "意大利非正版小游戏服务器网络，包含 BedWars、SkyWars 和生存模式。",
+    "description": "意大利非正版小游戏服务器网络，包含 BedWars、SkyWars 和生存模式。连接地址：mc.feargames.it（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.feargames.it",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：小游戏、BedWars 起床战争、SkyWars 空岛战争、意大利语"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "集成了内置 PvP/FPS 模组、自定义 Fabric/Forge 模组支持及免费世界托管的热门 Minecraft 客户端。",
+    "description": "集成了内置 PvP/FPS 模组、自定义 Fabric/Forge 模组支持及免费世界托管的热门 Minecraft 客户端。支持平台：Windows、macOS、Linux、Fabric、Forge。",
+    "features": [
+      "支持平台：Windows、macOS、Linux、Fabric、Forge",
+      "核心亮点：PvP、FPS 提升、模组、语音聊天、世界托管",
+      "官方网站：https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "ferritecore": {
+    "tagline": "面向 Minecraft 客户端与服务端的内存（RAM）占用优化模组",
+    "description": "FerriteCore 通过优化方块状态存储、模型缓存及内部数据结构，大幅降低 Minecraft 客户端与服务端的内存占用。",
+    "features": [
+      "显著减少大型整合包的内存占用",
+      "同时适用于客户端与服务端",
+      "基于 MIT 协议开源"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "专注于 BedWars、SkyWars 与 PvP 玩法的巴西非正版服务器。",
+    "description": "专注于 BedWars、SkyWars 与 PvP 玩法的巴西非正版服务器。连接地址：flamemc.com.br（Java 版 1.7+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：flamemc.com.br",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、PvP、SkyWars 空岛战争"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "简洁轻量",
+    "description": "一款简洁且极为轻量的启动器，支持通过 Microsoft Store 集成，并能很好地适配 Windows 系统风格。",
+    "features": [
+      "简洁易用",
+      "已通过 Microsoft Store 验证",
+      "拥有如 Windows 11 般的现代界面风格"
+    ],
+    "screenshotCaptions": [
+      "启动器封面图"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "让游戏画面宛如官方宣传片！为生物添加生动流畅的动态动画，焕新你的 Minecraft 体验。",
+    "description": "让游戏画面宛如官方宣传片！为生物添加生动流畅的动态动画，焕新你的 Minecraft 体验。可在 Modrinth 获取，支持 Minecraft，MC 1.13.2–26.4。",
+    "features": [
+      "支持：Minecraft，MC 1.13.2–26.4",
+      "标签：实体、微调、原版风格、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "在保持纯客户端运行的前提下，让 Minecraft 尽可能拥有鲜活流畅的动画效果（风格类似 Actions & Stuff 资源包）",
+    "description": "在保持纯客户端运行的前提下，让 Minecraft 尽可能拥有鲜活流畅的动画效果（风格类似 Actions & Stuff 资源包）",
+    "features": [
+      "模组加载器：Fabric、NeoForge",
+      "冒险",
+      "轻量化",
+      "优化"
+    ],
+    "screenshotCaptions": [
+      "Fresh & Smooth",
+      "Fresh & Smooth",
+      "发光盔甲纹饰"
+    ]
+  },
+  "gamster": {
+    "tagline": "提供 BedWars、SkyPvP、生存与 SkyBlock 玩法的欧洲非正版服务器网络",
+    "description": "Gamster 是一个长期运营的欧洲 Minecraft 服务器网络，支持离线账号游玩，提供 BedWars、SkyPvP、生存与 SkyBlock 模式。",
+    "features": [
+      "无需正版账号",
+      "BedWars、SkyPvP、生存与 SkyBlock",
+      "稳定的欧洲玩家社区"
+    ],
+    "screenshotCaptions": []
+  },
+  "geysermc": {
+    "tagline": "让 Minecraft 基岩版玩家能够加入 Java 版服务器的开源桥梁插件",
+    "description": "GeyserMC 是一个开源协议转换器，使移动端、主机端及 Windows 上的 Minecraft 基岩版玩家能够直接加入并游玩 Minecraft Java 版服务器。",
+    "features": [
+      "实现基岩版与 Java 版之间的无缝跨平台联机",
+      "支持作为 Paper/Purpur/Velocity 插件或独立代理端运行",
+      "基于 MIT 协议开源"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "来自乌克兰的快速、现代开源 Minecraft 启动器（MIT 协议），支持 Modrinth 与 CurseForge。",
+    "description": "由 TensaCraft 开发的 GileaLauncher 是一款快速、现代的开源（MIT 协议）Minecraft 启动器，支持 Windows、Linux 和 macOS，支持 Modrinth 与 CurseForge 整合包及模组、Forge、NeoForge、Fabric 和 Quilt 加载器，并支持 Microsoft 正版与离线账号。",
+    "features": [
+      "支持 Windows、Linux 和 macOS 的快速现代界面",
+      "支持 Modrinth 与 CurseForge 整合包及模组",
+      "支持 Forge、NeoForge、Fabric 和 Quilt 加载器",
+      "支持 Microsoft 与离线账号（MIT 开源协议）"
+    ],
+    "screenshotCaptions": [
+      "GileaLauncher 主界面"
+    ]
+  },
+  "gladmc": {
+    "tagline": "巴西热门非正版服务器，主打 Factions、RankUP 和生存模式。",
+    "description": "巴西热门非正版服务器，主打 Factions、RankUP 和生存模式。连接地址：jogar.gladmc.com（Java 版 1.8+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：jogar.gladmc.com",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：Factions 派系、RankUP 升级、生存"
+    ],
+    "screenshotCaptions": []
+  },
+  "gommehd": {
+    "tagline": "德语区最大的 Minecraft 服务器网络，以高竞技水准的 BedWars 闻名",
+    "description": "GommeHD.net 是欧洲首屈一指的竞技型 Minecraft 服务器网络，以奠定欧洲 BedWars 战术潮流以及 TTT、CityBuild 和刺激的 PvP 游戏模式而享誉盛名。",
+    "features": [
+      "高竞技水准的欧洲 BedWars 起床战争",
+      "TTT 与 EnderGames 等特色模式",
+      "充满活力的 CityBuild 经济系统",
+      "覆盖欧洲的低延迟连接体验"
+    ],
+    "screenshotCaptions": [
+      "GommeHD 主大厅",
+      "BedWars 对战中"
+    ]
+  },
+  "griefergames": {
+    "tagline": "德国规模最大的 CityBuild 服务器网络，拥有庞大的玩家经济体系与地皮系统。",
+    "description": "德国规模最大的 CityBuild 服务器网络，拥有庞大的玩家经济体系与地皮系统。连接地址：griefergames.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：griefergames.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：CityBuild、经济、德语、交易"
+    ],
+    "screenshotCaptions": []
+  },
+  "grubielauncher": {
+    "tagline": "乌克兰开源 Minecraft 启动器，支持 Modrinth、CurseForge、崩溃分析与好友联机。",
+    "description": "GrubieLauncher 是一款适用于 Windows、macOS 和 Linux 的现代开源（GPL-3.0）Minecraft 启动器，支持 CurseForge 与 Modrinth 模组/整合包、Forge、NeoForge、Fabric、Quilt，以及崩溃分析、好友系统、语音聊天与一键联机功能。",
+    "features": [
+      "支持 CurseForge 与 Modrinth 模组及整合包",
+      "支持 Forge、NeoForge、Fabric、Quilt 及经典加载器",
+      "集成崩溃分析、好友、语音聊天与联机游玩功能",
+      "跨平台支持：Windows、macOS、Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "包含 BedWars、Skyblock 与生存模式的亚洲热门非正版服务器网络。",
+    "description": "包含 BedWars、Skyblock 与生存模式的亚洲热门非正版服务器网络。连接地址：heromc.net（Java 版 1.8+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：heromc.net",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、Skyblock 空岛、生存、亚洲区"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "拥有十余年历史的传奇轻量化跨平台 JavaFX 启动器，在 GitHub、CNB 与 Gitee 均设有开源仓库",
+    "description": "Hello Minecraft! Launcher (HMCL) 是历史最悠久、最可靠的开源 Minecraft 启动器之一（采用 GPLv3 协议），由中国开发者 huanghongxun 与 HMCL-dev 社区共同打造。自 2013 年起持续活跃开发，其官方源码仓库同步托管于 GitHub、CNB (cnb.cool) 和 Gitee，几乎支持所有桌面操作系统与 CPU 架构（Windows、Linux、macOS，涵盖 x86_64、ARM64、RISC-V 及龙芯 LoongArch）。\n\nHMCL 基于 JavaFX 构建，而非笨重的内嵌网页浏览器，以精巧的单文件可执行程序形式分发，启动迅速且内存占用极低。它支持 Vanilla、Forge、NeoForge、Fabric、Quilt、LiteLoader 和 OptiFine 的自动安装，并原生支持导入和导出 CurseForge、Modrinth、MultiMC 与 MCBBS 格式的整合包。",
+    "features": [
+      "开源代码仓库同步托管于 GitHub、CNB 与 Gitee",
+      "极致轻量的独立 JavaFX 可执行文件，内存占用极低",
+      "广泛的平台与架构支持：Windows、Linux、macOS（x86_64、ARM64、RISC-V、LoongArch）",
+      "支持导入与导出 CurseForge、Modrinth、MultiMC 和 MCBBS 整合包"
+    ],
+    "screenshotCaptions": [
+      "Hello Minecraft! Launcher (HMCL) 主界面",
+      "游戏版本、Forge、Fabric、Quilt 与 OptiFine 自动安装页面",
+      "个性化设置、配色方案与启动器外观自定义"
+    ]
+  },
+  "homestead": {
+    "tagline": "欢迎来到 Homestead，一个充满丰富任务、绚丽风景与无限建造可能的手工打造世界",
+    "description": "欢迎来到 Homestead，一个充满丰富任务、绚丽风景与无限建造可能的手工打造世界。安顿下来、尽情探索，亲手营造你梦寐以求的惬意生活！",
+    "features": [
+      "模组加载器：Fabric",
+      "冒险",
+      "多人联机",
+      "任务系统"
+    ],
+    "screenshotCaptions": [
+      "主菜单界面",
+      "主菜单（夜间模式）",
+      "无 FTB 界面"
+    ]
+  },
+  "hoplite": {
+    "tagline": "包含传奇武器与文明玩法的快节奏正版大逃杀服务器",
+    "description": "Hoplite 是一款现代正版 PvP 服务器，提供带有定制传奇武器、神话合成以及文明（Civilizations）赛事的 100 人大逃杀对局。",
+    "features": [
+      "配备定制装备的 100 人大逃杀玩法",
+      "现代 1.20+ 版本战斗机制",
+      "频繁举办的文明（Civilizations）赛事"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "专为通过 Lunar Client 游玩 Hoplite 打造的精选热门模组列表，包含游戏内近距离语音聊天等功能",
+    "description": "专为通过 Lunar Client 游玩 Hoplite 打造的精选热门模组列表，包含游戏内近距离语音聊天功能。",
+    "features": [
+      "模组加载器：Fabric",
+      "战斗",
+      "多人联机",
+      "优化"
+    ],
+    "screenshotCaptions": [
+      "Hoplite 服务器",
+      "游戏内语音聊天",
+      "定制传奇武器"
+    ]
+  },
+  "hycraft": {
+    "tagline": "西班牙语非正版服务器，提供 BedWars、Skyblock、Practice 练习和生存模式。",
+    "description": "西班牙语非正版服务器，提供 BedWars、Skyblock、Practice 练习和生存模式。连接地址：play.hycraft.us（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.hycraft.us",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、Skyblock 空岛、生存"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "提供 BedWars、Duels 决斗和 SkyWars 的拉美非正版服务器。",
+    "description": "提供 BedWars、Duels 决斗和 SkyWars 的拉美非正版服务器。连接地址：hylex.net（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：hylex.net",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、SkyWars 空岛战争、决斗"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "面向 BedWars、SkyWars 和 PvP 练习的国际非正版服务器网络。",
+    "description": "面向 BedWars、SkyWars 和 PvP 练习的国际非正版服务器网络。连接地址：play.hylexmc.net（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.hylexmc.net",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、练习、SkyWars 空岛战争"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "提供定制 Skyblock、OneBlock 和生存玩法的法国热门服务器。",
+    "description": "提供定制 Skyblock、OneBlock 和生存玩法的法国热门服务器。连接地址：play.hyping.fr（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.hyping.fr",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、生存、法语、定制内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "hypixel": {
+    "tagline": "全球规模最大的 Minecraft 小游戏与 SkyBlock 服务器网络",
+    "description": "Hypixel Network 是屡创纪录的 Minecraft 服务器网络，拥有 BedWars 起床战争、SkyWars 空岛战争、Hypixel SkyBlock、密室杀手（Murder Mystery）以及数十款定制小游戏和庞大的全球玩家社区。",
+    "features": [
+      "超过 30 款独具特色的定制小游戏",
+      "极具深度的 Hypixel SkyBlock RPG 玩法机制",
+      "全球锦标赛赛季制",
+      "完善的反作弊与公会系统"
+    ],
+    "screenshotCaptions": [
+      "Hypixel 主大厅",
+      "BedWars 竞技场"
+    ]
+  },
+  "icons-rp": {
+    "tagline": "为游戏内各个界面元素引入清晰直观的图标设计",
+    "description": "为游戏内各个界面元素引入清晰直观的图标设计。可在 Modrinth 获取，支持 Minecraft，MC 1.17.1–26.3。",
+    "features": [
+      "支持：Minecraft，MC 1.17.1–26.3",
+      "标签：GUI 界面、实用工具、原版风格、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "全面加速 Minecraft 中的即时模式渲染效率",
+    "description": "全面加速 Minecraft 中的即时模式渲染效率。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.18.2–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.18.2–26.4",
+      "标签：优化、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "历史悠久的 Minecraft 服务器网络，包含 Factions、Skyblock、生存和 Prison 模式。",
+    "description": "历史悠久的 Minecraft 服务器网络，包含 Factions、Skyblock、生存和 Prison 模式。连接地址：play.insanitycraft.net（Java 版 1.7+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.insanitycraft.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Factions 派系、Skyblock 空岛、生存、Prison 监狱"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "以 KitPvP、Skyblock、生存与社区活动闻名的服务器网络。",
+    "description": "以 KitPvP、Skyblock、生存与社区活动闻名的服务器网络。连接地址：invadedlands.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：invadedlands.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：KitPvP、生存、Skyblock 空岛、活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "iris": {
+    "tagline": "兼容 Sodium 与 OptiFine 光影包的现代 Minecraft 光影加载器",
+    "description": "Iris Shaders 是一款面向 Minecraft Java 版的开源光影包加载器，专为高性能打造，并可与 Sodium 协同工作同时兼容现有的 OptiFine 光影包。",
+    "features": [
+      "卓越的性能表现与 Sodium 完美兼容",
+      "兼容现有 OptiFine 光影包",
+      "基于 LGPL-3.0 协议开源"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "显示你当前准星所指方块或实体的详细信息。（适用于 Minecraft 1.16+ 的 Hwyla/Waila 分支）",
+    "description": "显示你当前准星所指方块或实体的详细信息。（适用于 Minecraft 1.16+ 的 Hwyla/Waila 分支）可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.16.4–26w14a。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.16.4–26w14a",
+      "标签：实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "提供 BedWars、SkyWars、Prison 和 SkyBlock 的欧洲大型非正版服务器网络",
+    "description": "JartexNetwork 是欧洲规模最大的支持离线玩家的 Minecraft 服务器网络之一，提供 BedWars、SkyWars、Practice PvP、OP Prison、SkyBlock、生存以及赛季制 Factions 派系玩法。",
+    "features": [
+      "无需正版授权（支持离线模式）",
+      "BedWars、SkyWars、Practice PvP 与 OP Prison",
+      "频繁的赛季重置与社区活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "便捷查看游戏内的物品与合成配方（JEI）",
+    "description": "便捷查看游戏内的物品与合成配方（JEI）。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge，MC 1.10–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge，MC 1.10–26.4",
+      "标签：前置库、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "在探索世界的同时，支持在游戏内或浏览器中实时绘制地图。",
+    "description": "在探索世界的同时，支持在游戏内或浏览器中实时绘制地图。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Paper，MC 1.12.2–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Paper，MC 1.12.2–26.4",
+      "标签：冒险、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "兼具高画质写实感与独特风格化表现的光影包。",
+    "description": "兼具高画质写实感与独特风格化表现的光影包。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.16–1.21.4。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.16–1.21.4",
+      "标签：氛围、彩色光照、PBR 物理材质、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "提供 BoxPvP、生存与无政府玩法的波兰热门非正版服务器。",
+    "description": "提供 BoxPvP、生存与无政府玩法的波兰热门非正版服务器。连接地址：kokscraft.pl（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：kokscraft.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、BoxPvP、无政府、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "内置丰富插件与性能优化的热门 PvP 及实用功能 Minecraft 客户端",
+    "description": "LabyMod 是源自德国的知名 Minecraft Java 版客户端，集 FPS 性能优化、PvP HUD 组件、游戏内插件商店、语音聊天、好友系统以及深度界面自定义于一身。",
+    "features": [
+      "内置插件管理器与可自定义的 HUD 组件",
+      "出色的性能优化与 FPS 帧率提升",
+      "集成语音聊天、好友列表与服务器专属功能",
+      "兼容现代与经典各版本 Minecraft Java 版"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "为 Minecraft 添加动态光源效果，是目前功能最完善且经过深度优化的动态光影模组。",
+    "description": "为 Minecraft 添加动态光源效果，是目前功能最完善且经过深度优化的动态光影模组。可在 Modrinth 获取，支持 Fabric、NeoForge、Quilt，MC 1.16.2–26.4。",
+    "features": [
+      "支持：Fabric、NeoForge、Quilt，MC 1.16.2–26.4",
+      "标签：冒险、装饰、实用工具、Fabric、NeoForge",
+      "Modrinth 官方页面：https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "投身我们的整合包展开冒险！探索 Terralith 地形，领略 YUNG's、MES 与 MVS 结构；体验经典的 Create 机械动力及其附属，畅享顶级性能模组与精彩任务线！",
+    "description": "投身我们的整合包展开冒险！探索 Terralith 地形，领略 YUNG's、MES 与 MVS 结构；体验经典的 Create 机械动力及其附属模组，搭配纯净高效的性能优化模组，踏上扣人心弦的任务旅程，还有更多精彩内容等你发掘！",
+    "features": [
+      "模组加载器：Fabric",
+      "冒险",
+      "优化",
+      "任务系统"
+    ],
+    "screenshotCaptions": [
+      "起始之镇",
+      "远古神殿",
+      "红石高原"
+    ]
+  },
+  "legacy-launcher": {
+    "tagline": "专有闭源 Minecraft 启动器（原名 TL Legacy，俄罗斯）—— 被标记为不安全（UNSAFE）",
+    "description": "Legacy Launcher（原名 TL Legacy）是一款源自俄罗斯的闭源专有 Minecraft 启动器。尽管它支持启动原版与模组版本（Forge、Fabric、NeoForge、OptiFine）以及账号管理，但它并非自由/开源软件，且因存在已记录的安全风险而被标记为不安全（UNSAFE）。",
+    "features": [
+      "支持原版 Minecraft、Forge、Fabric、NeoForge 和 OptiFine",
+      "支持 Microsoft、Ely.by 与离线档案的账号管理",
+      "闭源专有软件（来源：俄罗斯）",
+      "已被标记为不安全（UNSAFE）—— 请查看项目卡片中的视频证据"
+    ],
+    "screenshotCaptions": []
+  },
+  "lemoncloud": {
+    "tagline": "包含 Skyblock、OP Prison、生存与创造模式的经典多模式服务器网络。",
+    "description": "包含 Skyblock、OP Prison、生存与创造模式的经典多模式服务器网络。连接地址：play.lemoncloud.org（Java 版 1.20–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.lemoncloud.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、Prison 监狱、生存、创造"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "包含 BedWars、SkyWars 与生存模式的大型西班牙语非正版服务器网络。",
+    "description": "包含 BedWars、SkyWars 与生存模式的大型西班牙语非正版服务器网络。连接地址：librecraft.com（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：librecraft.com",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、SkyWars 空岛战争、生存、西班牙语"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "一款纯客户端投影原理图模组，为创造模式建造提供丰富的实用功能",
+    "description": "一款纯客户端投影原理图模组，为创造模式建造提供丰富的实用功能。可在 Modrinth 获取，支持 Fabric、Forge、LiteLoader、Ornithe，MC 1.12–26.4。",
+    "features": [
+      "支持：Fabric、Forge、LiteLoader、Ornithe，MC 1.12–26.4",
+      "标签：实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "毫不妥协的游戏逻辑性能优化模组，同时适用于单人游戏与多人服务器。",
+    "description": "毫不妥协的游戏逻辑性能优化模组，同时适用于单人游戏与多人服务器。可在 Modrinth 获取，支持 Fabric、NeoForge、Quilt，MC 1.16.2–26.4。",
+    "features": [
+      "支持：Fabric、NeoForge、Quilt，MC 1.16.2–26.4",
+      "标签：优化、Fabric、NeoForge",
+      "Modrinth 官方页面：https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "独特的领土征服、城镇建设、PvP 竞技场与拥有丰富世界观设定的服务器。",
+    "description": "独特的领土征服、城镇建设、PvP 竞技场与拥有丰富世界观设定的服务器。连接地址：play.lokamc.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.lokamc.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：PvP、城镇、领土征服、RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "包含 Mega Survival、Skyblock 和各类社区活动的热门社区服务器。",
+    "description": "包含 Mega Survival、Skyblock 和各类社区活动的热门社区服务器。连接地址：play.loverfella.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.loverfella.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、Skyblock 空岛、MegaSurvival 大型生存、经济"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "降低屏幕火焰遮挡高度！原版风格友好",
+    "description": "降低屏幕火焰遮挡高度！原版风格友好。可在 Modrinth 获取，支持 Minecraft，MC 1.10–26.3-snapshot-9。",
+    "features": [
+      "支持：Minecraft，MC 1.10–26.3-snapshot-9",
+      "标签：16x、微调、实用工具、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "提供生存、Skyblock 和小游戏的亚洲大型非正版服务器。",
+    "description": "提供生存、Skyblock 和小游戏的亚洲大型非正版服务器。连接地址：luckyvn.com（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：luckyvn.com",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：Skyblock 空岛、生存、BedWars 起床战争、亚洲区"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "深受 PvP 与生存玩家喜爱的一站式 Minecraft 客户端，内置 65+ 模组并显著提升帧率",
+    "description": "Lunar Client 是由 Moonsworth, LLC（美国）开发的广受欢迎的专有一站式 Minecraft 客户端。它支持 Windows、macOS 和 Linux 一键安装，覆盖从经典 PvP 版本（1.7、1.8.9）到最新现代版本的所有主流 Minecraft 版本。\n\n客户端内置超过 65 款可自定义的实用模组（包括按键显示、护甲状态、ReplayMod、路径点、准星及 HUD 编辑器），均可通过统一的游戏内菜单轻松调整，同时原生支持加载 Fabric 模组并提供帧率优化。",
+    "features": [
+      "内置 65+ 模组，可通过统一的游戏内 HUD 编辑器直接配置",
+      "单次安装即可支持所有主流 Minecraft 版本（1.7、1.8.9、1.16–1.21+）",
+      "支持在现代游戏版本上加载自定义 Fabric 模组",
+      "适用于 Windows、macOS 和 Linux 的跨平台独立启动器"
+    ],
+    "screenshotCaptions": [
+      "Lunar Client 启动器主窗口与版本选择器",
+      "Lunar Client 游戏内模组菜单与 HUD 自定义",
+      "Lunar Client 视觉定制与外观饰品展示"
+    ]
+  },
+  "makeup-ultra-fast": {
+    "tagline": "MakeUp 致力于提供最佳的画质与性能比，打造一款能适配各种硬件配置的光影。",
+    "description": "MakeUp 致力于提供最佳的画质与性能比，打造一款能适配各种硬件配置的光影。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.12.2–26.3。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.12.2–26.3",
+      "标签：超低配、半写实、阴影、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "以 Parkour 跑酷、Earth SMP、SkyBlock 和 Prison 闻名的顶级正版服务器网络",
+    "description": "ManaCube 是一家旗舰级正版 Minecraft 服务器网络，以庞大的社区 Parkour 跑酷领域以及精心打磨的 Earth 地球服、SkyBlock 空岛、Prison 监狱与生存模式而闻名。",
+    "features": [
+      "拥有数千张地图的大型 Parkour 跑酷领域",
+      "Earth SMP、SkyBlock、Prison 与生存模式",
+      "活跃的社区活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "老牌 Minecraft 服务器网络，提供 Prison、Skyblock、Survival Games 与 Factions 模式。",
+    "description": "老牌 Minecraft 服务器网络，提供 Prison、Skyblock、Survival Games 与 Factions 模式。连接地址：mccentral.org（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mccentral.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：小游戏、Skyblock 空岛、Prison 监狱、Factions 派系"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "适用于 Minecraft Java 版与基岩版的史莱姆区块地图工具",
+    "description": "MC Seed Kit 为 Minecraft 世界提供免费的浏览器在线工具。其史莱姆区块查找器（Slime Chunk Finder）可为 Java 版和基岩版绘制玩家坐标附近的史莱姆区块地图，列出最近区块的方块边界与距离，并支持分享地图链接。Java 版需输入世界种子；基岩版仅需 X 与 Z 坐标。所有计算均在浏览器本地运行，无需安装软件或登录账号。玩家还可以检测基地是否位于史莱姆区块内，并在设备本地保存世界配置。MC Seed Kit 为独立粉丝项目，与 Mojang 或 Microsoft 无关。",
+    "features": [
+      "适用于 Minecraft Java 版与基岩版的史莱姆区块地图",
+      "显示最近的史莱姆区块及其方块边界与距离",
+      "支持生成包含种子与坐标的可分享地图链接",
+      "纯客户端本地计算，无需安装或注册账号",
+      "支持在浏览器本地保存世界信息"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "由 Noxcrew 打造、灵感源自 MC Championship 的官方公共服务器",
+    "description": "MCC Island 是 Noxcrew 为闻名全球的 MC Championship（MCC）锦标赛打造的官方公共服务器。玩家可在此体验 TGTTOS、Battle Box、Hole in the Wall 和 Parkour Warrior 等经典招牌游戏。",
+    "features": [
+      "官方 MC Championship 经典小游戏",
+      "定制模型与无缝加载的服务器资源包",
+      "Parkour Warrior 与 TGTTOS 等招牌模式",
+      "赛季排位赛与外观饰品系统"
+    ],
+    "screenshotCaptions": [
+      "MCC Island 中央广场",
+      "Hole in the Wall 竞技场"
+    ]
+  },
+  "mchub": {
+    "tagline": "支持跨平台联机的热门服务器网络，提供 Skyblock、Prison 和生存模式。",
+    "description": "支持跨平台联机的热门服务器网络，提供 Skyblock、Prison 和生存模式。连接地址：play.mchub.com（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.mchub.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、Prison 监狱、生存、跨平台联机"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "包含自定义镐子、帮派和丰富活动的快节奏 OP Prison 服务器。",
+    "description": "包含自定义镐子、帮派和丰富活动的快节奏 OP Prison 服务器。连接地址：mcprison.com（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mcprison.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Prison 监狱、OP Prison、PvP、经济"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "热门 1.21 PvP 练习中心，提供水晶（Crystal）、剑术（Sword）、重锤（Mace）和 SMP 套件模式。",
+    "description": "热门 1.21 PvP 练习中心，提供水晶（Crystal）、剑术（Sword）、重锤（Mace）和 SMP 套件模式。连接地址：mcpvp.club（Java 版 1.21–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mcpvp.club",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：PvP、Crystal PvP 水晶、SMP、练习"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "将上传的角色图片或照片转换为标准的 64x64 Minecraft 皮肤。",
+    "description": "MCSkinTools Image to Minecraft Skin 是一款面向 Minecraft 玩家的浏览器在线工具，帮助用户从照片或角色参考图快速起步制作自定义皮肤。它可将图片转换为标准的 64x64 皮肤，并提供裁剪控制与 3D 预览功能。新账号可获赠 3 个欢迎积分，每次转换消耗 1 个积分。欢迎积分支持生成与预览；下载完整 PNG 皮肤文件需支付 $1.90 单次解锁或使用购买的积分包。图片会发送至生成服务进行处理。复杂图案可能需要手动微调，且暂不支持导出 128x128 皮肤。",
+    "features": [
+      "将上传的角色图片或照片转换为标准的 64x64 Minecraft 皮肤。",
+      "导出前提供裁剪工具与可旋转的 3D 预览。",
+      "新账号可获得 3 个欢迎积分；每次转换消耗 1 个积分。",
+      "欢迎积分可用于生成与预览。下载完整 PNG 需 $1.90 单皮肤解锁或购买积分；积分包目前起价为 $2.99（10 积分）。",
+      "参考图片将发送至 AI 生成服务；请避免上传敏感或隐私图片。",
+      "不支持导出 128x128 分辨率皮肤。"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "高在线人数的非正版服务器，提供 BedWars、生存、无政府与 SkyBlock 模式",
+    "description": "MineBerry 无需付费正版账号即可游玩，在 BedWars、生存、无政府、SkyBlock 和 Duels 决斗模式中汇聚了数千名玩家。",
+    "features": [
+      "日均高在线人数（3,000+）",
+      "无需正版授权",
+      "BedWars、无政府、生存与 SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "包含 Lifesteal、Skyblock、Factions 和 Prison 玩法的快节奏服务器网络。",
+    "description": "包含 Lifesteal、Skyblock、Factions 和 Prison 玩法的快节奏服务器网络。连接地址：play.minecadia.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.minecadia.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Factions 派系、Skyblock 空岛、Lifesteal、Prison 监狱"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "精准计算附魔台全部三个槽位的附魔概率",
+    "description": "由创作者委托提交：Minecraft Enchantment Calculator 是一款面向原版 Minecraft Java 版 26.3 生存玩家的免费浏览器工具。在消耗经验与青金石之前即可对比附魔台的精确出现概率，并针对全新或已加工过的装备规划最低经验消耗的铁砧合并顺序。网站内附有详细的计算规则与支持范围说明。无需账号或上传文件。独立非官方项目，与 Mojang 或 Microsoft 无关。",
+    "features": [
+      "精准计算附魔台全部三个槽位的附魔概率",
+      "为全新或已修复过的装备规划铁砧合并顺序",
+      "计算全部在浏览器内完成，无需登录账号"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "使用末影之眼、F3+C（1.13 及以上版本）以及这款简单易用的网页工具，通过三角测量精准定位要塞坐标。\n\n打开 https://ens-gijs.github.io/minecraft-stronghold-locator/ 即可开始使用。所有输入的数据都会保存在你的浏览器本地，方便下次回来继续查看，绝不会发送或存储至任何服务器。\n\n关于作者：我的游戏 ID 是 _Ross__，平时主要游玩原版服务器，在服务器里遇到的话欢迎随时打招呼。",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "包含部族、拍卖行与定期活动的竞技向 Lifesteal SMP 服务器。",
+    "description": "包含部族、拍卖行与定期活动的竞技向 Lifesteal SMP 服务器。连接地址：play.mineheart.net（Java 版 1.20–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.mineheart.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Lifesteal、SMP、PvP、经济"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "提供生存、Skyblock 与 Prison 玩法的捷克非正版服务器。",
+    "description": "提供生存、Skyblock 与 Prison 玩法的捷克非正版服务器。连接地址：mc.minehub.cz（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.minehub.cz",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、Prison 监狱、捷克语"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehut": {
+    "tagline": "大型服务器网络及即时免费 Minecraft 开服平台",
+    "description": "Minehut 是一个创新平台，将数以千计的社区托管 Minecraft 服务器连接到统一中心大厅，让玩家能在几分钟内创建并畅玩属于自己的服务器。",
+    "features": [
+      "即时免费创建个人服务器",
+      "数千个社区世界可供探索",
+      "无缝支持 Java 版与基岩版",
+      "从主大厅直接传送进入各服务器"
+    ],
+    "screenshotCaptions": [
+      "Minehut 中央大厅",
+      "社区服务器浏览器"
+    ]
+  },
+  "mineland": {
+    "tagline": "以 Creative+ 积木编程小游戏闻名的非正版创造服务器网络",
+    "description": "Mineland 凭借其独特的 Creative+ 模式脱颖而出，玩家可使用可视化方块编写并发布自己的小游戏，同时无需正版账号即可游玩 BedWars 与生存模式。",
+    "features": [
+      "Creative+ 可视化小游戏创作模式",
+      "支持离线 / 非正版账号",
+      "BedWars、SkyWars 与生存模式"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "大型拉美非正版服务器网络：生存、Skyblock、Prison、BedWars。",
+    "description": "大型拉美非正版服务器网络：生存、Skyblock、Prison、BedWars。连接地址：play.minelatino.com（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.minelatino.com",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、Prison 监狱、BedWars 起床战争"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "提供 BedWars、SkyWars 和生存模式的国际非正版服务器。",
+    "description": "提供 BedWars、SkyWars 和生存模式的国际非正版服务器。连接地址：play.minelegacy.net（Java 版 1.8+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.minelegacy.net",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、SkyWars 空岛战争、生存"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "包含 BedWars、Skyblock、Prison 和生存模式的国际非正版服务器网络。",
+    "description": "包含 BedWars、Skyblock、Prison 和生存模式的国际非正版服务器网络。连接地址：play.minemalia.com（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.minemalia.com",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：Skyblock 空岛、Prison 监狱、生存、BedWars 起床战争"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "高在线人数的竞技向 Minecraft PvP 练习与决斗服务器网络",
+    "description": "Minemen Club 是旗舰级正版 Minecraft PvP 服务器网络，提供排位决斗、Boxing、NoDebuff、BedFight 与锦标赛玩法，配备定制反作弊与多区域低延迟节点。",
+    "features": [
+      "高日活人数与秒级匹配队列",
+      "Practice 练习、Boxing、BedFight 与锦标赛模式",
+      "多地区代理节点保障低延迟体验"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "提供小游戏、生存与社区活动的欧洲服务器。",
+    "description": "提供小游戏、生存与社区活动的欧洲服务器。连接地址：play.mineplay.nl（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.mineplay.nl",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：小游戏、生存、荷兰语、活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "极具氛围感的 SMP 服务器，包含地下城、Boss、职业系统与经济体系。",
+    "description": "极具氛围感的 SMP 服务器，包含地下城、Boss、职业系统与经济体系。连接地址：play.mineraze.net（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.mineraze.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、SMP、RPG、地下城"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "提供生存、Skyblock 与创造模式的经典波兰非正版服务器。",
+    "description": "提供生存、Skyblock 与创造模式的经典波兰非正版服务器。连接地址：mineserwer.pl（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mineserwer.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、创造、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "提供 Skyblock、生存、Prison 和创造的多模式服务器网络。",
+    "description": "提供 Skyblock、生存、Prison 和创造的多模式服务器网络。连接地址：hub.minesuperior.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：hub.minesuperior.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、生存、Prison 监狱、创造"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "自 2011 年起运营、历史最悠久的无政府与生存服务器网络之一。",
+    "description": "自 2011 年起运营、历史最悠久的无政府与生存服务器网络之一。连接地址：play.minetexas.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.minetexas.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：无政府、生存、经济、经典"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "独特的半无政府服务器，拥有定制神器与高度自由的玩法。",
+    "description": "独特的半无政府服务器，拥有定制神器与高度自由的玩法。连接地址：server.minewind.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：server.minewind.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：无政府、半无政府、RPG、定制物品"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "极为轻量化，同时提供阴影与水面反射效果的光影包",
+    "description": "极为轻量化，同时提供阴影与水面反射效果的光影包。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.10–26.4。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.10–26.4",
+      "标签：超低配、反射、阴影、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "Minecraft 中历史最悠久的跑酷、解谜与迷宫服务器，自 2010 年起持续运行。",
+    "description": "Minecraft 中历史最悠久的跑酷、解谜与迷宫服务器，自 2010 年起持续运行。连接地址：zero.minr.org（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：zero.minr.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：跑酷、解谜、迷宫、经典"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "一站式性能优化模组，提升帧率、降低内存占用并修复大量游戏漏洞，全面兼容你常用的各类优化模组！",
+    "description": "一站式性能优化模组，提升帧率、降低内存占用并修复大量游戏漏洞，全面兼容你常用的各类优化模组！可在 Modrinth 获取，支持 Fabric、Forge、NeoForge，MC 1.16.4–26.1.2。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge，MC 1.16.4–26.1.2",
+      "标签：优化、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "modmenu": {
+    "tagline": "为 Fabric 和 Quilt 添加整洁的模组列表及配置入口界面",
+    "description": "Mod Menu 为 Fabric 和 Quilt 版 Minecraft 添加了专属的 Mods 界面，方便浏览已安装的模组、按名称搜索并直接打开各模组的配置页面。",
+    "features": [
+      "支持搜索的全部已安装 Fabric/Quilt 模组列表",
+      "一键直达各模组的配置设置界面",
+      "基于 MIT 协议开源"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "快速、开源的 Minecraft 模组、插件、光影与整合包平台",
+    "description": "Modrinth 是一个现代化的开源平台，用于发布和发现 Minecraft 模组、插件、光影、资源包、数据包及整合包，并为创作者提供友好的收益分成机制。",
+    "features": [
+      "响应迅速的网页界面，支持按版本与加载器筛选",
+      "支持 Fabric、Forge、NeoForge、Quilt、Paper、Purpur 等多种核心",
+      "开源代码库与开发者友好的公开 API",
+      "官方 Modrinth App 及广泛的第三方启动器支持"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "乌克兰语区 Minecraft、Discord 与游戏服务器目录及实时在线监测平台",
+    "description": "Monicore 是一个面向活跃的 Discord、Minecraft、Hytale、Rust 和 GTA 社区的乌克兰服务器目录与实时在线监测平台。提供实时在线人数统计、社区评价、排行榜、趋势榜单以及免费提交服务器入口。",
+    "features": [
+      "乌克兰 Minecraft 与 Discord 服务器的实时在线监测",
+      "社区评价、评分与热门趋势榜单",
+      "面向社区服主的免费服务器收录提交"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "通过为鼠标按键添加多种快捷操作功能，大幅增强物品栏管理体验。",
+    "description": "通过为鼠标按键添加多种快捷操作功能，大幅增强物品栏管理体验。可在 Modrinth 获取，支持 Fabric、Forge、ModLoader、NeoForge，MC 1.16.2–b1.7.3。",
+    "features": [
+      "支持：Fabric、Forge、ModLoader、NeoForge，MC 1.16.2–b1.7.3",
+      "标签：存储、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "经典的开源自定义 Minecraft 启动器，专注管理多个相互隔离的游戏实例。",
+    "description": "MultiMC 是一款注重可预测性、长期稳定性与简洁性的开源自定义 Minecraft 启动器。可轻松管理多个独立隔离的游戏实例、模组、资源包与 Java 设置。",
+    "features": [
+      "为不同版本与整合包提供相互隔离的游戏实例",
+      "内置模组、世界存档与资源包管理功能",
+      "集成 Java 版本管理与崩溃日志查看",
+      "跨平台支持：Windows、macOS 和 Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "包含招牌 KitPvP、Prison、WoolWars 和生存玩法的社区服务器。",
+    "description": "包含招牌 KitPvP、Prison、WoolWars 和生存玩法的社区服务器。连接地址：munchymc.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：munchymc.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：KitPvP、Prison 监狱、生存、小游戏"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "提供生存、Skyblock 与 Prison 玩法的西班牙语非正版服务器。",
+    "description": "提供生存、Skyblock 与 Prison 玩法的西班牙语非正版服务器。连接地址：play.nauticmc.net（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.nauticmc.net",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、Prison 监狱、西班牙语"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "自 2010 年起运行、历史最悠久的非营利社区 PvE 生存服务器之一。",
+    "description": "自 2010 年起运行、历史最悠久的非营利社区 PvE 生存服务器之一。连接地址：p.nerd.nu（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：p.nerd.nu",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：PvE、生存、社区、经典"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "拥有悠久地图档案与丰富历史底蕴的硬核原版无政府服务器。",
+    "description": "拥有悠久地图档案与丰富历史底蕴的硬核原版无政府服务器。连接地址：oldfag.org（Java 版 1.21.4+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：oldfag.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：无政府、原版、硬核"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "充满活力的正版服务器网络，提供 OP Prison、SkyBlock、Survival SMP 和 Pixelmon 玩法",
+    "description": "OPBlocks 以标志性的糖果主题画风著称，涵盖 OP Prison、SkyBlock、Survival SMP 和 Pixelmon 模式，并配有定制 Boss 与任务系统。",
+    "features": [
+      "OP Prison、SkyBlock、SMP 与 Pixelmon",
+      "定制物品、Boss 与任务系统",
+      "管理有序的友好社区氛围"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "包含自定义物品与经济系统的德国 CityBuild 和 Skyblock 服务器网络。",
+    "description": "包含自定义物品与经济系统的德国 CityBuild 和 Skyblock 服务器网络。连接地址：opsucht.net（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：opsucht.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：CityBuild、Skyblock 空岛、德语、经济"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "无需客户端模组即可体验定制群系、生物与专属领域的增强原版 Minecraft 服务器",
+    "description": "Origin Realms 是一款正版 Java 版服务器，通过服务器资源包大幅拓展了原版 Minecraft 的内容——包含定制生物群系、生物、家具、四季变化以及个人专属领域，全程无需安装任何客户端模组。",
+    "features": [
+      "无需客户端模组即可畅玩定制生物、物品与群系",
+      "个人玩家专属领域（Realms）与季节性活动",
+      "支持现代 Java 版客户端"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "应用最广泛的高性能开源 Minecraft 服务端软件",
+    "description": "Paper 是基于 Spigot 的高性能服务端分支，旨在全面提升服务器运行性能、修复游戏漏洞与安全隐患，并为 Minecraft Java 版服务器提供丰富的插件 API。",
+    "features": [
+      "相较原版及 Spigot 大幅优化 TPS 与区块加载性能",
+      "广泛兼容 Bukkit、Spigot 与 Paper 插件生态",
+      "快速的安全补丁响应与活跃的开源开发"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "你被抛入一个被寄生怪物占领的核后废土世界，它们一心吞噬人类仅存的一切",
+    "description": "你被抛入一个被寄生怪物占领的核后废土世界，它们一心吞噬人类仅存的一切。面对这些恐怖寄生体的无情围攻，这个世界将把你的生存意志逼向极限。",
+    "features": [
+      "模组加载器：Forge",
+      "冒险",
+      "高难度挑战",
+      "战斗"
+    ],
+    "screenshotCaptions": [
+      "沦陷的城镇",
+      "寄生生物群系",
+      "狂暴化人类"
+    ]
+  },
+  "performium": {
+    "tagline": "提供生存、Skyblock 与小游戏的热门多模式服务器网络。",
+    "description": "提供生存、Skyblock 与小游戏的热门多模式服务器网络。连接地址：mc.performium.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.performium.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、Skyblock 空岛、SMP、小游戏"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "注重实际游玩体验的半写实风格光影包",
+    "description": "注重实际游玩体验的半写实风格光影包。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.16.5–26.3。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.16.5–26.3",
+      "标签：氛围、彩色光照、半写实、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "全球规模最大的国际离线/非正版服务器之一，包含 BedWars、OP SkyBlock 与 Lifesteal SMP。",
+    "description": "PikaNetwork 是一座大型多人服务器网络，无论是否拥有正版 Minecraft 账号均可畅玩。提供活跃的 BedWars 起床战争、Practice PvP、OP Factions、OP SkyBlock 和 Lifesteal SMP 等模式，每日拥有数千名同时在线玩家。",
+    "features": [
+      "无需正版授权（支持离线模式）",
+      "竞技向 BedWars、Practice 练习与 Lifesteal SMP",
+      "平衡的定制经济体系与赛季奖励"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "独特的海盗主题生存服务器，包含可驾驶船只、大炮与海战玩法。",
+    "description": "独特的海盗主题生存服务器，包含可驾驶船只、大炮与海战玩法。连接地址：mc.piratemc.com（Java 版 1.18.2+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.piratemc.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：海盗、生存、船只、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "支持本地图像处理与可调节方块调色板",
+    "description": "使用混凝土、羊毛和陶瓦将任意图片转换为平面 Minecraft 地图画。你可以排除难以收集的方块、调整裁剪区域与抖动算法，并查看所需材料清单。还支持将壁画拆分为最高 4 × 4 的地图网格，并将 128 × 128 图块打包为 PNG 与 Sponge v3 原理图，一键下载单个 ZIP 压缩包。这款免费浏览器工具属于我们的 BlockForge Games 合集。",
+    "features": [
+      "本地设备端图像处理与可调节方块调色板",
+      "支持单张地图画及最大 512 × 512 方块的拼图壁画",
+      "提供图块预览、原理图导出及 CSV 材料数量统计"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "提供生存、Skyblock、Prison 与跨平台联机的多模式服务器网络。",
+    "description": "提供生存、Skyblock、Prison 与跨平台联机的多模式服务器网络。连接地址：play.pixelblockmc.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.pixelblockmc.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、Skyblock 空岛、Prison 监狱、跨平台联机"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "汇集地图、皮肤、材质包、数据包与创作博客的创意向 Minecraft 社区",
+    "description": "Planet Minecraft 是历史最悠久、规模最庞大的创意向 Minecraft 社区之一，收录了海量定制地图、皮肤、材质包、数据包、原理图、模组及服务器列表。",
+    "features": [
+      "数千张定制地图、建筑作品与冒险关卡",
+      "庞大的皮肤库及内置皮肤制作工具",
+      "数据包、资源包、模组与创作者博客专栏",
+      "社区建筑竞赛、作品展示与服务器榜单"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "受 CTM 玩法启发的免费 Minecraft MMORPG 服务器，包含地下城、Boss 战与手工打造的任务线。",
+    "description": "受 CTM 玩法启发的免费 Minecraft MMORPG 服务器，包含地下城、Boss 战与手工打造的任务线。连接地址：server.playmonumenta.com（Java 版 1.20.4+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：server.playmonumenta.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：MMORPG、RPG、CTM、地下城"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "无需任何客户端模组，通过定制资源包即可游玩的原版宝可梦风格服务器。",
+    "description": "无需任何客户端模组，通过定制资源包即可游玩的原版宝可梦风格服务器。连接地址：play.pokefind.co（Java 版 1.21.5–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.pokefind.co",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Pokemon 宝可梦、原版、RPG、小游戏"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "拥有道馆、锦标赛与经济系统的 Pixelmon 和 Cobblemon 大型服务器网络。",
+    "description": "拥有道馆、锦标赛与经济系统的 Pixelmon 和 Cobblemon 大型服务器网络。连接地址：play.pokehub.org（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.pokehub.org",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Pixelmon、Cobblemon、生存"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "最初专为 Pokemon Elysium 服务器制作的整合包，以 Cobblemon 为核心并融入轻度低科技蒸汽朋克元素。",
+    "description": "最初专为 Pokemon Elysium 服务器制作的整合包，以 Cobblemon 为核心并融入轻度低科技蒸汽朋克元素。",
+    "features": [
+      "模组加载器：Fabric",
+      "冒险",
+      "战斗",
+      "多人联机"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "主世界与下界传送门坐标换算",
+    "description": "规划 Minecraft 基地之间的下界交通路线。支持双向换算主世界与下界坐标、单独设置每个传送门的高度，并对比直线与直角路径方案。Java 版链接预估功能可根据你记录的传送门数据，在建造前提示潜在的链接冲突。这款免费浏览器工具属于我们的 BlockForge Games 合集。",
+    "features": [
+      "主世界与下界坐标双向换算",
+      "支持命名传送门配对并生成路线图",
+      "支持导出 PNG 地图、CSV 坐标表及可编辑的 JSON 图集"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "包含法术施放、任务、课程与角色扮演的魔法学院主题 RPG 服务器。",
+    "description": "包含法术施放、任务、课程与角色扮演的魔法学院主题 RPG 服务器。连接地址：play.potterworldmc.com（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.potterworldmc.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：RPG、魔法、角色扮演、任务"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "轻量化开源 Minecraft 启动器，支持独立游戏实例以及 Modrinth 和 CurseForge 集成",
+    "description": "Prism Launcher 是一款广受欢迎的免费开源（GPL-3.0）Minecraft 启动器，专注于整洁的实例管理、直接从 Modrinth 和 CurseForge 安装整合包与模组，以及适用于 Windows、macOS 和 Linux 的灵活 Java 配置。",
+    "features": [
+      "代码在 GitHub 上 100% 开源（GPL-3.0）",
+      "内置 Modrinth 与 CurseForge 模组、光影和资源包管理器",
+      "相互隔离的游戏实例与自动 Java 运行时管理"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "基于 Arch 的社区 Linux 发行版（可选 KDE、GNOME、Cinnamon、niri），非常适合运行 Minecraft",
+    "description": "PrismLinux 是一款基于 Arch Linux 和 pacman 包管理器的开源社区驱动型 Linux 发行版。其最大特色在于提供统一的通用 ISO 安装器，让你在安装过程中自由选择桌面环境或合成器：KDE Plasma、GNOME、Cinnamon，或可滚动平铺的 Wayland 合成器 niri。凭借最新的内核、驱动与合理默认配置，非常适合日常游戏及在 Linux 上流畅运行 Minecraft。",
+    "features": [
+      "基于 Arch Linux，配备 pacman 包管理器与最新硬件驱动",
+      "单一通用 ISO 镜像，安装时可选 KDE Plasma、GNOME、Cinnamon 或 niri",
+      "针对游戏、Minecraft 与日常工作流优化的开箱即用默认配置",
+      "在 GitLab 上进行开放的社区协作开发（GPL-3.0）"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "严禁外挂且完全零氪金的纯正原版无政府服务器。",
+    "description": "严禁外挂且完全零氪金的纯正原版无政府服务器。连接地址：purityvanilla.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：purityvanilla.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：无政府、原版、禁止外挂"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "拥有深度经济体系、自定义附魔与帮派 PvP 的经典正版 OP Prison 服务器网络",
+    "description": "运营超过十年的 Purple Prison 提供了高度打磨的 OP Prison 监狱风云体验，包含自定义镐子附魔、玩家矿区、帮派系统与竞技 PvP。",
+    "features": [
+      "运营十余年的标志性 OP Prison 服务器",
+      "自定义附魔、矿区与帮派战争",
+      "支持 Minecraft 1.8 至 1.21+ 版本"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "专注于深度服务端自定义与性能优化的即插即用型开源 Paper 分支",
+    "description": "Purpur 是一款基于 Paper 和 Pufferfish 构建的开源 Minecraft 服务端，在保持完全兼容 Paper 插件的同时，提供了数百项可自由开关的游戏机制、生物行为与性能配置选项。",
+    "features": [
+      "集成 Paper 与 Pufferfish 的性能优化补丁",
+      "提供数百项游戏机制与生物行为自定义开关",
+      "基于 MIT 协议开源，全面兼容 Paper/Spigot 插件"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "主打现代 1.9+ 战斗练习与自定义决斗的顶尖正版 Minecraft 服务器",
+    "description": "PvP Legacy 是面向现代 Minecraft 战斗系统（1.9–1.21+）的顶级 Java 版练习服务器，提供自定义套件编辑器、水晶 PvP（Crystal PvP）、斧盾决斗以及排位匹配赛。",
+    "features": [
+      "自定义套件编辑器与 1v1/团队决斗",
+      "支持 Crystal PvP、斧盾、剑术、UHC 与 SMP 套件",
+      "专注于现代 Java 版战斗体验"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "面向决斗、水晶 PvP 与战斗训练的现代 1.21+ PvP 服务器。",
+    "description": "面向决斗、水晶 PvP 与战斗训练的现代 1.21+ PvP 服务器。连接地址：pvphub.me（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：pvphub.me",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：PvP、决斗、Crystal PvP 水晶、练习"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "提供可自定义 PvP 机器人与经典决斗模式的 PvP 练习服务器网络。",
+    "description": "提供可自定义 PvP 机器人与经典决斗模式的 PvP 练习服务器网络。连接地址：pvp.land（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：pvp.land",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：PvP、练习、机器人决斗、1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "主打 Skyblock、Prison 与经典 Factions 玩法的热门竞技服务器网络。",
+    "description": "主打 Skyblock、Prison 与经典 Factions 玩法的热门竞技服务器网络。连接地址：play.pvpwars.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.pvpwars.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、Prison 监狱、Factions 派系、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "提供 EarthSMP、BoxPvP 与经典生存的波兰非正版服务器网络。",
+    "description": "提供 EarthSMP、BoxPvP 与经典生存的波兰非正版服务器网络。连接地址：pykmc.pl（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：pykmc.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、BoxPvP、地球服、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "提供 BoxPvP、OneBlock、生存与社区活动的波兰非正版服务器。",
+    "description": "提供 BoxPvP、OneBlock、生存与社区活动的波兰非正版服务器。连接地址：rapy.pl（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：rapy.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、BoxPvP、OneBlock 单方块、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "将 Minecraft 的真实感提升到全新高度。",
+    "description": "将 Minecraft 的真实感提升到全新高度。",
+    "features": [
+      "模组加载器：Fabric",
+      "冒险",
+      "高难度挑战"
+    ],
+    "screenshotCaptions": [
+      "令人胆寒的环境氛围",
+      "口渴度生存挑战",
+      "写实向进阶体验"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | 一款经过深度优化的性能整合包，让你的电脑告别变成“烤土豆”的命运！",
+    "description": "1.16.5-26.3 | 一款经过深度优化的性能整合包，精选高效模组组合，让你的电脑告别卡顿！",
+    "features": [
+      "模组加载器：Fabric",
+      "轻量化",
+      "多人联机",
+      "优化"
+    ],
+    "screenshotCaptions": [
+      "Remarkably Optimized 标志",
+      "Remarkably Optimized 横幅",
+      "樱花林日出"
+    ]
+  },
+  "replaymod": {
+    "tagline": "用于录制、回放并分享你游戏精彩瞬间的 Minecraft 模组。",
+    "description": "用于录制、回放并分享你游戏精彩瞬间的 Minecraft 模组。可在 Modrinth 获取，支持 Fabric、Forge，MC 1.10.2–26.3。",
+    "features": [
+      "支持：Fabric、Forge，MC 1.10.2–26.3",
+      "标签：实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[开发中] 基于 Complementary Reimagined 打造的游戏光影包，支持彩色方块光源与锐利阴影",
+    "description": "[开发中] 基于 Complementary Reimagined 打造的游戏光影包，支持彩色方块光源与锐利阴影。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.19.2–1.21.9。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.19.2–1.21.9",
+      "标签：彩色光照、阴影、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "提供 BedWars、Practice 练习和 Skyblock 的大型法语非正版小游戏服务器网络。",
+    "description": "提供 BedWars、Practice 练习和 Skyblock 的大型法语非正版小游戏服务器网络。连接地址：play.rinaorc.com（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.rinaorc.com",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：小游戏、BedWars 起床战争、Skyblock 空岛"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "一个红石玩家必备的整合包，轻、快、小是它的特点！",
+    "description": "一个红石玩家必备的整合包，轻、快、小是它的特点！",
+    "features": [
+      "模组加载器：Fabric",
+      "轻量化",
+      "多人联机",
+      "优化"
+    ],
+    "screenshotCaptions": [
+      "效果展示",
+      "效果展示",
+      "效果展示"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "高帧率轻量 PvP 客户端，内置 HUD 模组并支持 Microsoft 正版与离线账号。",
+    "description": "高帧率轻量 PvP 客户端，内置 HUD 模组并支持 Microsoft 正版与离线账号。支持平台：Windows、macOS、Linux。",
+    "features": [
+      "支持平台：Windows、macOS、Linux",
+      "核心亮点：PvP、FPS 提升、支持离线、1.8–1.21",
+      "官方网站：https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "以 Annihilation（攻城战）和 MineZ 僵尸生存闻名的传奇服务器网络。",
+    "description": "以 Annihilation（攻城战）和 MineZ 僵尸生存闻名的传奇服务器网络。连接地址：play.shotbow.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.shotbow.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Annihilation、MineZ、小游戏、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "自 2012 年起备受喜爱的高度优化 Minecraft Java 版光影包！\n可在各类硬件上流畅运行，支持自 1.7.10 起的全部 MC 版本。",
+    "description": "自 2012 年起备受喜爱的高度优化 Minecraft Java 版光影包！\n可在各类硬件上流畅运行，支持自 1.7.10 起的全部 MC 版本。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.10–26.4。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.10–26.4",
+      "标签：氛围、奇幻、半写实、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "在 Minecraft 中实现流畅好用的游戏内语音聊天！",
+    "description": "在 Minecraft 中实现流畅好用的游戏内语音聊天！可在 Modrinth 获取，支持 Bukkit、BungeeCord、Fabric、Folia，MC 1.12–26w14a。",
+    "features": [
+      "支持：Bukkit、BungeeCord、Fabric、Folia，MC 1.12–26w14a",
+      "标签：冒险、社交、实用工具、Bukkit、BungeeCord",
+      "Modrinth 官方页面：https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "支持行走动作循环的实时 3D 预览",
+    "description": "Skin Studio 是一款用于编辑经典 64×64 Minecraft 皮肤的免费浏览器编辑器。想要绘制兜帽时，只需展开头部各面，在带标注的画布上绘制并旋转 3D 预览检查接缝效果。切换到外层即可添加耳机或帽子，不会覆盖底层原画。镜像画笔可保持面部对称，填充工具则会自动限制在每个面的边界内。编辑器会自动在浏览器中保存草稿，无需登录即可导出无水印 PNG 皮肤文件，支持经典的 4 像素手臂布局。",
+    "features": [
+      "支持行走动作循环的实时 3D 预览",
+      "独立的基础层与外层绘制",
+      "镜像绘制与面边界限制填充工具",
+      "无需登录即可导出 64×64 PNG 皮肤"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "被标记为危险（DANGEROUS）的专有闭源 Minecraft 启动器（病毒/恶意软件警告）",
+    "description": "SKlauncher 是一款闭源 Minecraft 启动器，已有证据报告其存在危险或恶意行为。出于安全原因，强烈建议不要使用。",
+    "features": [
+      "闭源专有软件",
+      "存在生效中的安全警告报告（点击 DANGEROUS 标签查看证据）"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "自 2012 年起运营的初代官方 Skyblock 空岛生存服务器。",
+    "description": "自 2012 年起运营的初代官方 Skyblock 空岛生存服务器。连接地址：skyblock.net（Java 版 1.8+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：skyblock.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、经济、经典"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "专为 Hypixel Skyblock 打造的整合包，集成常用客户端实用模组与 Skyblocker 模组。",
+    "description": "专为 Hypixel Skyblock 打造的整合包，集成常用客户端实用模组与 Skyblocker 模组。",
+    "features": [
+      "模组加载器：Fabric",
+      "轻量化",
+      "多人联机"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "定期举办社区活动的社区驱动型 Pixelmon 和 Cobblemon 服务器。",
+    "description": "定期举办社区活动的社区驱动型 Pixelmon 和 Cobblemon 服务器。连接地址：play.smashmc.co（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.smashmc.co",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Cobblemon、Pixelmon、生存、活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "开源现代 PvP 客户端，拥有简洁的 Material 风格界面与高帧率表现。",
+    "description": "开源现代 PvP 客户端，拥有简洁的 Material 风格界面与高帧率表现。支持平台：Windows、macOS、Linux。",
+    "features": [
+      "支持平台：Windows、macOS、Linux",
+      "核心亮点：开源、PvP、FPS 提升、现代界面",
+      "官方网站：https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Modrinth 旗舰级性能优化模组，全面革新 Minecraft 渲染引擎以实现海量帧率提升",
+    "description": "Sodium（钠）是由 CaffeineMC 开发的强大 Minecraft 渲染优化模组（支持 Fabric、NeoForge 和 Quilt），也是 Modrinth 上下载量排名第一的模组。通过使用现代多线程 OpenGL 技术彻底重构 Minecraft 传统的区块渲染管线，Sodium 可实现 2 到 4 倍的帧率提升，并消除掉帧卡顿与延迟抖动。\n\nSodium 在保持与原版 Minecraft 完全一致的视觉效果的同时，引入了简洁直观的全新视频设置界面，并可与 Iris Shaders、Lithium 等生态模组无缝协同工作。",
+    "features": [
+      "凭借现代区块渲染管线实现 200%–400% 的 FPS 提升",
+      "大幅减少帧时间波动与区块加载卡顿",
+      "重新设计的视频设置界面，同时忠实保留原版画质",
+      "在 Modrinth 提供 Fabric、NeoForge 和 Quilt 版本，源码托管于 GitHub"
+    ],
+    "screenshotCaptions": [
+      "启用 Sodium 后的高帧率区块渲染性能展示",
+      "Sodium 重新设计的游戏内视频设置界面",
+      "在高视距下依然流畅的 Minecraft 渲染表现"
+    ]
+  },
+  "solas-shader": {
+    "tagline": "拥有彩色光照与惊艳视觉表现的现代奇幻风格光影包",
+    "description": "拥有彩色光照与惊艳视觉表现的现代奇幻风格光影包。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.12–26.3。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.12–26.3",
+      "标签：彩色光照、奇幻、PBR 物理材质、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "spark 是一款面向 Minecraft 客户端、服务端和代理端的性能分析器。",
+    "description": "spark 是一款面向 Minecraft 客户端、服务端和代理端的性能分析器。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.16.5–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.16.5–26.4",
+      "标签：实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "旨在重现已取消的 Super Duper Graphics Pack 及其他热门 Minecraft 衍生作品画风的光影包。",
+    "description": "旨在重现已取消的 Super Duper Graphics Pack 及其他热门 Minecraft 衍生作品画风的光影包。可在 Modrinth 获取，支持 Iris、OptiFine，MC 1.13–26.4。",
+    "features": [
+      "支持：Iris、OptiFine，MC 1.13–26.4",
+      "标签：低配、PBR 物理材质、原版风格、Iris、OptiFine",
+      "Modrinth 官方页面：https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "提供生存、Skyblock 与 Prison 玩法的西班牙语非正版服务器。",
+    "description": "提供生存、Skyblock 与 Prison 玩法的西班牙语非正版服务器。连接地址：mc.supercraft.es（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.supercraft.es",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、Prison 监狱"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "包含 BedWars、小游戏与生存模式的捷克-斯洛伐克非正版服务器网络。",
+    "description": "包含 BedWars、小游戏与生存模式的捷克-斯洛伐克非正版服务器网络。连接地址：play.survival-games.cz（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.survival-games.cz",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：小游戏、生存、BedWars 起床战争、捷克语"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "一款轻量化整合包，让你通过 Lunar Client 配合 Simple Voice Chat 立即与好友一起进入世界冒险。",
+    "description": "一款轻量化整合包，让你通过 Lunar Client 配合 Simple Voice Chat 立即与好友一起进入世界冒险。",
+    "features": [
+      "模组加载器：Fabric",
+      "轻量化",
+      "多人联机",
+      "优化"
+    ],
+    "screenshotCaptions": [
+      "SVC for Lunar Client",
+      "游戏内语音聊天"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "提供生存、BoxPvP 和 Skyblock 玩法的波兰热门非正版服务器。",
+    "description": "提供生存、BoxPvP 和 Skyblock 玩法的波兰热门非正版服务器。连接地址：tabmc.pl（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：tabmc.pl",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、BoxPvP、Skyblock 空岛、波兰语"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "令人毛骨悚然的恐怖主题模组整合包",
+    "description": "令人毛骨悚然的恐怖主题模组整合包",
+    "features": [
+      "模组加载器：Forge",
+      "冒险",
+      "高难度挑战",
+      "优化"
+    ],
+    "screenshotCaptions": [
+      "洞穴人",
+      "Herobrine",
+      "迷雾之人的古怪兄弟"
+    ]
+  },
+  "theseed": {
+    "tagline": "支持跨平台联机、氛围友好的大型生存 SMP 与 Towny 城镇服务器。",
+    "description": "支持跨平台联机、氛围友好的大型生存 SMP 与 Towny 城镇服务器。连接地址：play.theseedmc.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.theseedmc.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、SMP、Towny 城镇、跨平台联机"
+    ],
+    "screenshotCaptions": []
+  },
+  "tlauncher": {
+    "tagline": "热门非官方 Minecraft 启动器（俄罗斯），被标记为危险（DANGEROUS）",
+    "description": "TLauncher 是一款源自俄罗斯的专有 Minecraft 启动器。尽管它支持启动各版本 Minecraft、安装 Forge、Fabric、OptiFine、整合包和自定义皮肤，但该软件闭源，且因存在已记录的安全隐患与可疑行为而被标记为危险（DANGEROUS）。",
+    "features": [
+      "快速启动各类 Minecraft 版本，内置 Forge、Fabric 和 OptiFine 安装",
+      "内置模组、皮肤与资源包目录",
+      "闭源专有软件（来源：俄罗斯）",
+      "被标记为危险（DANGEROUS）—— 请查看危险报告中的视频证据"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "按游戏版本浏览 Minecraft 模组与材质包",
+    "description": "topmclist 是一个用于发现 Minecraft 模组与材质包的独立网站。玩家可以按项目类型和 Minecraft 版本进行筛选浏览，查看创作者署名及兼容性信息，并通过项目页面的下载链接获取资源。此外，PackTok 功能提供了可滑动浏览的游戏内短视频预览流，许多材质包还附带前后画质对比效果。",
+    "features": [
+      "按游戏版本浏览 Minecraft 模组与材质包",
+      "支持游戏内效果预览与前后对比展示",
+      "项目页面提供创作者署名、兼容性及下载链接"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "拥有定制资源包与竞技模式的自定义小游戏服务器网络。",
+    "description": "拥有定制资源包与竞技模式的自定义小游戏服务器网络。连接地址：tubnet.gg（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：tubnet.gg",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：小游戏、Crystal Rush、PvP、活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "带有领地保护、玩家经济且严禁破坏（Zero Griefing）的温馨正版 Survival SMP 服务器",
+    "description": "Tulip Survival 提供轻松无恶意破坏的 Survival SMP 生存体验，包含领地圈地、玩家商店、自定义钓鱼以及热情友好的社区。",
+    "features": [
+      "无恶意破坏的温馨 Survival SMP",
+      "领地保护与玩家驱动经济系统",
+      "自定义钓鱼与社区活动"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "支持非正版玩家的德国小游戏与 BedWars 服务器网络。",
+    "description": "支持非正版玩家的德国小游戏与 BedWars 服务器网络。连接地址：twerion.net（Java 版 1.7.2–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：twerion.net",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：BedWars 起床战争、小游戏、PvP、德语"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "包含 BedWars、SkyWars、EggWars 与 ArenaPvP 的大型非正版小游戏服务器网络",
+    "description": "UniversoCraft 是全球规模最大的支持离线玩家的 Minecraft 服务器网络之一，在 BedWars、SkyWars、生存以及 ArenaPvP 模式中汇聚了数千名同时在线玩家。",
+    "features": [
+      "每日数千名在线玩家",
+      "支持离线 / 非正版账号",
+      "海量小游戏与 PvP 模式库"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "让新版 Minecraft 客户端能够加入旧版服务器的开源跨版本协议插件",
+    "description": "ViaVersion 是适用于 Paper、Purpur、Spigot、Velocity 和 Fabric 的标准开源多版本协议插件，无需立即升级服务端核心即可允许更新版本的 Minecraft 客户端加入。",
+    "features": [
+      "新版 Minecraft 发布首日即提供兼容支持",
+      "支持 Paper、Purpur、Velocity、BungeeCord 和 Fabric",
+      "基于 GPL-3.0 协议开源"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "在 Android 上畅玩 Minecraft Java 版",
+    "description": "VMcraft 是一款面向 Android 的 Minecraft: Java 版启动器。支持下载游戏版本、安装模组与整合包、使用 Microsoft 账号登录或离线游玩，并可自定义触控按键布局。已在 RuStore 与 vmcraft.mineholde.pro 发布。独立开发项目，与 Mojang 或 Microsoft 无关。",
+    "features": [
+      "在 Android 设备上运行 Minecraft Java 版",
+      "支持安装模组与整合包",
+      "支持 Microsoft 与离线账号",
+      "支持自定义触控操作按键",
+      "通过 RuStore 分发"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "太空主题服务器网络，包含 Skyblock、Prison、OneBlock 与 Pixelmon 玩法。",
+    "description": "太空主题服务器网络，包含 Skyblock、Prison、OneBlock 与 Pixelmon 玩法。连接地址：mc.vortexnetwork.net（Java 版 1.8–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：mc.vortexnetwork.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Skyblock 空岛、Prison 监狱、Pixelmon、OneBlock 单方块"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "配备 3D 剖视图的六种可调结构建造规划工具",
+    "description": "逐层规划你的 Minecraft 建筑。从高塔、桥梁或穹顶入手，调整尺寸后，即可从 3D 视图切换到水平切片逐格放置或擦除方块。在动手建造前可随时核对材料数量，或直接导出适用于 Java 版的 Sponge v3 原理图。这款免费浏览器工具属于我们的 BlockForge Games 合集。",
+    "features": [
+      "配备 3D 剖视图的六种可调节建筑结构",
+      "可逐层编辑的方块图层与材料数量统计",
+      "支持 Sponge v3 原理图、CSV 与可编辑项目文件导出"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "包含自定义物品、职业系统与多个世界的温馨 PvE 生存服务器网络。",
+    "description": "包含自定义物品、职业系统与多个世界的温馨 PvE 生存服务器网络。连接地址：play.vulengate.com（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.vulengate.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、SMP、自定义物品、PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "在各个传送石碑之间快速传送，或合成魔法卷轴进行空间折跃。",
+    "description": "在各个传送石碑之间快速传送，或合成魔法卷轴进行空间折跃。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge，MC 1.16.5–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge，MC 1.16.5–26.4",
+      "标签：冒险、魔法、交通运输、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "包含自定义矿区、帮派与声望等级的经典 OP Prison 服务器。",
+    "description": "包含自定义矿区、帮派与声望等级的经典 OP Prison 服务器。连接地址：play.wildprison.net（Java 版 1.7.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.wildprison.net",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：Prison 监狱、OP Prison、经济"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "包含经济、部族与领地保护的温馨原版增强向 SMP 服务器。",
+    "description": "包含经济、部族与领地保护的温馨原版增强向 SMP 服务器。连接地址：play.wildwoodsmp.com（Java 版 1.12.2–1.21+）。需要正版 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.wildwoodsmp.com",
+      "需要正版 Minecraft（Microsoft）账号",
+      "主要模式与特色：生存、SMP、经济、领地保护"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "无需任何客户端模组的纯原版最大型 Minecraft MMORPG 服务器",
+    "description": "Wynncraft 是在 Minecraft 中完全独立构建的完整 MMORPG 体验。探索广阔的各大行省、掌握拥有专属技能树的独特职业、攻克极具挑战性的地下城，并加入史诗级的公会战争。",
+    "features": [
+      "宏大且持久的 RPG 开放世界",
+      "数百个配有语音配音的剧情任务",
+      "自定义职业技能树与法术体系",
+      "公会战争与团队副本 Boss 战"
+    ],
+    "screenshotCaptions": [
+      "Wynn 行省",
+      "地下城 Boss 战"
+    ]
+  },
+  "xaeros-minimap": {
+    "tagline": "在屏幕角落显示周围世界地形、玩家、生物与实体的实时小地图，并支持创建路径点帮你轻松找到已标记的位置。",
+    "description": "在屏幕角落显示周围世界地形、玩家、生物与实体的实时小地图，并支持创建路径点帮你轻松找到已标记的位置。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.12.2–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.12.2–26.4",
+      "标签：冒险、交通运输、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "添加全屏世界地图，直观展示你已探索的世界区域。与 Xaero's Minimap 搭配使用效果极佳。",
+    "description": "添加全屏世界地图，直观展示你已探索的世界区域。与 Xaero's Minimap 搭配使用效果极佳。可在 Modrinth 获取，支持 Fabric、Forge、NeoForge、Quilt，MC 1.12.2–26.4。",
+    "features": [
+      "支持：Fabric、Forge、NeoForge、Quilt，MC 1.12.2–26.4",
+      "标签：冒险、交通运输、实用工具、Fabric、Forge",
+      "Modrinth 官方页面：https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "专为不喜欢改变原版画风的玩家打造的微调增强材质包。",
+    "description": "专为不喜欢改变原版画风的玩家打造的微调增强材质包。可在 Modrinth 获取，支持 Minecraft，MC 1.13–1.21。",
+    "features": [
+      "支持：Minecraft，MC 1.13–1.21",
+      "标签：16x、环境、原版风格、Minecraft",
+      "Modrinth 官方页面：https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "xmcl": {
+    "tagline": "现代开源 Minecraft 启动器，支持 Steam Deck、手柄操控、Flathub 以及智能磁盘链接管理",
+    "description": "X Minecraft Launcher (XMCL) 是由中国开发团队 Voxelum 打造的现代化跨平台开源 Minecraft 启动器。其最突出的技术特性在于存储架构：XMCL 将所有模组、资源包、光影和游戏资源统一保存在中央仓库中，并通过硬链接或符号链接挂载到各个独立游戏实例，从而彻底消除多整合包之间的重复文件，节省数 GB 磁盘空间。\n\nXMCL 已正式上架 Linux Flathub，针对 Steam Deck 提供专属适配，并原生支持游戏手柄操作。它支持一键安装 Vanilla、Forge、NeoForge、Fabric、Quilt 和 OptiFine，同时具备自动 Java 运行时配置、从 CurseForge 和 Modrinth 直接下载、点对点多人联机（基于 WebRTC 的 XMCL Together）、崩溃日志分析，以及对 Microsoft 账号、Ely.by 和 LittleSkin 的完整支持。",
+    "features": [
+      "全面支持 Steam Deck、手柄控制与官方 Flathub 安装包",
+      "通过硬链接 / 符号链接在多实例间共享文件，大幅节省磁盘空间",
+      "支持从 Modrinth 与 CurseForge 直接下载模组与整合包",
+      "内置 P2P 多人联机（XMCL Together）与自动 Java / 模组加载器配置"
+    ],
+    "screenshotCaptions": [
+      "XMCL 主控制台与详细实例概览",
+      "游戏实例创建与模组加载器选择（Fabric、Forge、NeoForge、Quilt）",
+      "由 Modrinth 和 CurseForge 驱动的内置整合包市场",
+      "支持分组与一键更新的本地模组管理器"
+    ]
+  },
+  "yt-acookiegod": {
+    "tagline": "YouTube 频道 aCookieGod (@aCookieGod)",
+    "description": "一个声音低沉的奇怪家伙\n官方周边商店：https://acookiegod.com/\n\n商务邮箱：cookie@night.co\n联系邮箱：acookiegod@gmail.com\n\n粉丝来信邮寄地址：\nPO BOX 446\nEdmonton STN MAIN, AB\nCanada\nT5J 2K1",
+    "features": [
+      "@aCookieGod 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube 频道 @bakiUA",
+    "description": "你好！我是 Baki，如果你来到这里，说明你喜欢看 Minecraft 视频！欢迎订阅并点赞支持",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube 频道 @Baneronetwo",
+    "description": "喵喵",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube 频道 Cryptozoology (@Cryptozoology)",
+    "description": "我只玩方块游戏",
+    "features": [
+      "@Cryptozoology 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube 频道 @dauross",
+    "description": "我超爱吃东西！嗨朋友）很高兴在我的频道见到你，在这里你能找到超棒的乌克兰语 Minecraft 视频 ⚡️商务合作/广告推广➔ daurossforcoop@gmail.com ✨Telegram 频道➔ https://t.me/daurossua 💸支持赞助我➔ https://donatello.to/dauross 📱我的 Instagram（Cosplay、手工）➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️我的 TikTok➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube 频道 ICEWAS (@icewas)",
+    "description": "大家好！我是 icewas。我制作 Minecraft 动画并拍摄游戏通关实况视频。",
+    "features": [
+      "@icewas 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "YouTube 频道 Imi Kin (@ImiKin-n2x)",
+    "description": "欢迎订阅，成为我大家庭的一员 ❤️\n\n商务联系：paal7592@gmail.com",
+    "features": [
+      "@ImiKin-n2x 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube 频道 @LikaD",
+    "description": "这里需要写点什么吗？",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "YouTube 频道 LockDownLife (@LockDownLife)",
+    "description": "一个毫无表情、游玩极限生存（Hardcore）Minecraft 的黑白方块！\n\n如果你有兴趣赞助 LockDownLife 视频，请通过以下邮箱联系：\n\n SponsorLockDownLife@gmail.com",
+    "features": [
+      "@LockDownLife 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "YouTube 频道 MrBeast Gaming (@MrBeastGaming)",
+    "description": "每周六美国东部时间中午准时更新全新 MrBeast 或 MrBeast Gaming 视频！\n\nMrBeast Gaming - 不订阅就完蛋啦",
+    "features": [
+      "@MrBeastGaming 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "YouTube 频道 Knoxy (@PlayzKnoxy)",
+    "description": "👇 来玩 Knoxy 的新游戏 👇\n\n👊 嗨大家好！我叫 Knoxy！\n🤝 我对 Minecraft 以及它那充满无限乐趣与娱乐可能性的世界充满热情。我一直希望能拥有自己的频道，把和朋友们游玩的欢乐经历做成视频分享给大家。\n🚀 我会每天更新视频，希望能为整个 Knoxy 社区带来快乐，期待和每一位喜欢并互动的观众一起打造这个大家庭。\n❤️ 希望你们喜欢我的内容，欢迎加入 #knoxygang。保重！",
+    "features": [
+      "@PlayzKnoxy 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube 频道 @PotomKich_",
+    "description": "欢迎订阅优质的乌克兰方块频道！",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "YouTube 频道 ProBoiz 95 (@ProBoiz95)",
+    "description": "PROGANG 大家好！🔥\n\n已达成目标~\n🎉频道创建 - 2020 年 4 月 18 日\n👍🏻100 订阅 - 达成 - 2020 年 7 月 16 日\n👑10,000 订阅 - 达成 - 2020 年 9 月 21 日\n💎100,000 订阅 - 达成 - 2021 年 1 月 4 日\n🏆500,000 订阅 - 达成 - 2021 年 7 月 10 日\n🎯100 万订阅 - 达成 - 2021 年 11 月 15 日\n🔱400 万订阅 - 达成 - 2023 年 11 月 4 日\n🚀500 万订阅 - 达成 - 2024 年 6 月 18 日\n☁️600 万订阅 - 达成 - 2025 年 1 月 1 日\n🌍700 万订阅 - 达成 - 2025 年 6 月 21 日\n🌑800 万订阅 - 达成 - 2026 年 2 月 1 日\n☀️900 万订阅 - 达成 - 2026 年 8 月 17 日\n🌌1000 万订阅 - ???\n\n900 万 ProGang 了！！！🎂 感谢你们的喜爱与支持 💗\n我们已经完成了 90%……\n准备好迎接下一个里程碑吧……\n\n商务合作咨询 - proboizofficial@gmail.com",
+    "features": [
+      "@ProBoiz95 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "YouTube 频道 PurpleByte Studio (@PurpleByteCreations)",
+    "description": "我们是一支专注于为 Minecraft 基岩版创作精品内容的团队。",
+    "features": [
+      "@PurpleByteCreations 官方 YouTube 频道",
+      "Minecraft 与游戏相关内容"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube 频道 @ReTkon18",
+    "description": "猜猜我下一期视频会发什么主题，猜中就送你一颗邮寄到世界任何角落的 Barbariska 糖果 ✅ 广告或合作事宜请联系邮箱：luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube 频道 @Sanyaua",
+    "description": "嗨！我是 Sanya 我的商店 - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube 频道 @weezzykk",
+    "description": "只是单纯热爱 Minecraft",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube 频道 @winord-ua",
+    "description": "大家好！我是 Winord。在这个频道你会看到各种 Minecraft 游戏视频，比如极限模式生存和 100 天生存挑战。我一直在努力发展乌克兰语 YouTube 社区，所以希望大家能订阅我的频道！联系邮箱 - winord.contact@gmail.com 🎯 订阅目标：✅ 1,000 - 01.03.2024 ✅ 5,000 - 30.05.2024 ✅ 10,000 - 12.08.2024 ✅ 20,000 - 27.11.2024 ✅ 50,000 - 07.07.2025 ✅ 80,000 - 30.10.2026 ⏳ 100,000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube 频道 @yazefa",
+    "description": "我是电脑游戏玩家 有问题吗？商务合作/广告联系：邮箱：zefushkinn@gmail.com Telegram：@zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "提供生存、Skyblock 与小游戏的西班牙语非正版服务器。",
+    "description": "提供生存、Skyblock 与小游戏的西班牙语非正版服务器。连接地址：play.zonecraft.es（Java 版 1.8–1.21+）。支持非正版 / 离线模式 Minecraft 账号。",
+    "features": [
+      "服务器连接 IP：play.zonecraft.es",
+      "支持非正版 / 离线模式 Minecraft 客户端",
+      "主要模式与特色：生存、Skyblock 空岛、BedWars 起床战争、西班牙语"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "一款支持无限自定义的视角缩放模组。",
+    "description": "一款支持无限自定义的视角缩放模组。可在 Modrinth 获取，支持 Fabric、NeoForge、Quilt，MC 1.18–26.4-snapshot-1。",
+    "features": [
+      "支持：Fabric、NeoForge、Quilt，MC 1.18–26.4-snapshot-1",
+      "标签：实用工具、Fabric、NeoForge",
+      "Modrinth 官方页面：https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "聪慧机智",
+    "description": "我是一名乌克兰的 Minecraft 主播和 YouTuber，经常在直播里搞各种酷炫的整活，虽然大部分直播内容纯属瞎闹胡扯。不过我觉得不少观众肯定想看这个，所以你们必须把我的频道加进目录里 :)",
+    "features": [
+      "聪慧机智",
+      "狐狸",
+      "炫酷",
+      "专治“卸载 Minecraft”"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "gdlauncher": {
+    "tagline": "内置 CurseForge 与 Modrinth 模组及整合包目录",
+    "description": "GDLauncher 是一款专为 Minecraft: Java 版打造的第三方启动器，旨在让安装、配置和启动模组与整合包变得尽可能简单。该程序的主要目标是为普通玩家与整合包作者简化模组版 Minecraft 的管理。启动器会全权接管繁琐的技术流程：查找所需前置库、安装模组加载器、选择兼容的 Java 版本以及隔离不同游戏配置的文件。该项目仅支持正版 Microsoft 账号。",
+    "features": [
+      "内置 CurseForge 与 Modrinth 模组及整合包目录",
+      "支持 Forge、Fabric、NeoForge 和 Quilt 加载器",
+      "自动下载并配置所需的 Java 版本",
+      "为每个整合包提供独立隔离的配置档案（实例），避免文件冲突",
+      "低配电脑（Potato PC）模式，优化在老旧设备上的运行体验",
+      "内置带实时控制台的服务器管理器",
+      "支持通过专属分享码快速与好友分享整合包配置",
+      "灵活设置分配内存大小与 JVM 启动参数"
+    ],
+    "screenshotCaptions": [
+      "启动器主窗口",
+      "整合包选择菜单",
+      "模式选择菜单"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "内置模组、资源包、世界存档、模组合集与光影目录",
+    "description": "一款轻量化且经过优化的启动器，内置模组、资源包、世界存档、整合包和光影目录（接入 CurseForge 与 Modrinth）。支持 Fabric、Quilt、Forge 和 NeoForge。启动器内已直接集成整合包构建、文件导入、按版本分类的截图图库以及分类控制台。",
+    "features": [
+      "内置模组、资源包、世界存档、模组合集与光影目录",
+      "支持 CurseForge / Modrinth",
+      "启动器内置按版本排序的截图浏览界面",
+      "支持 Quilt、Fabric、Forge、NeoForge",
+      "支持合集管理",
+      "支持导入模组、整合包、资源包与光影",
+      "内置支持按类别筛选的控制台"
+    ],
+    "screenshotCaptions": [
+      "启动器主菜单",
+      "修改内容目录（合集、模组等）",
+      "资源宝库目录",
+      "合集列表",
+      "控制台"
+    ]
+  }
+}

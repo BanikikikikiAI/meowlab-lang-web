@@ -1,0 +1,2870 @@
+{
+  "2b2t": {
+    "tagline": "Cel mai vechi server de anarhie din istoria Minecraft, cu zero reguli",
+    "description": "2b2t este legendarul server de anarhie care funcționează continuu din decembrie 2010, fără resetări ale hărții. Cu peste 50 de terabytes de teren generat, jucătorii experimentează o supraviețuire brută, cu libertate totală și fără reguli de joc.",
+    "features": [
+      "Lume persistentă, neresetată din 2010",
+      "Fără reguli și zero moderare",
+      "Dimensiune a hărții de peste 50 TB",
+      "Istorie legendară creată de comunitate"
+    ],
+    "screenshotCaptions": [
+      "Ruinele Spawn-ului 2b2t",
+      "Sistemul de autostrăzi din Nether"
+    ]
+  },
+  "3d-default": {
+    "tagline": "Un pachet de resurse ușor care oferă în principal modele 3D cu aspect vanilla",
+    "description": "Un pachet de resurse ușor care oferă în principal modele 3D cu aspect vanilla. Disponibil pe Modrinth pentru Minecraft, MC 1.14–26.4.",
+    "features": [
+      "Suportat: Minecraft, MC 1.14–26.4",
+      "Etichete: Blocuri, Modele, Vanilla-like, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "Redă stratul exterior al skin-ului jucătorului în 3D!",
+    "description": "Redă stratul exterior al skin-ului jucătorului în 3D! Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Etichete: Aventură, Decorațiuni, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "Server clasic de anarhie vanilla fără coadă de așteptare și fără resetări ale hărții.",
+    "description": "Server clasic de anarhie vanilla fără coadă de așteptare și fără resetări ale hărții. Conectare la 5b5t.org (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: 5b5t.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Anarhie, Vanilla, Fără reguli"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "Server mare de anarhie fără reguli, care suportă atât jucători fără licență, cât și crossplay.",
+    "description": "Server mare de anarhie fără reguli, care suportă atât jucători fără licență, cât și crossplay. Conectare la 6b6t.org (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: 6b6t.org",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Anarhie, Crossplay, Fără reguli"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "Server longeviv de anarhie vanilla cu licență, fără reguli și fără coadă de intrare",
+    "description": "Activ din 2016, 9b9t este o alternativă de top la 2b2t fără reguli, cu o lume permanentă și intrare instantanee, fără coadă de așteptare.",
+    "features": [
+      "Anarhie pură fără reguli din 2016",
+      "Fără cozi lungi de așteptare",
+      "Istorie bogată de baze și grupări"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "Rețea comunitară fără Pay-to-Win, cu peste 15 moduri inclusiv Survival, Creative și Minigames.",
+    "description": "Rețea comunitară fără Pay-to-Win, cu peste 15 moduri inclusiv Survival, Creative și Minigames. Conectare la mc.advancius.net (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mc.advancius.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, Skyblock, Creative, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2: Un mod popular de automatizare și stocare",
+    "description": "AE2: Un mod popular de automatizare și stocare. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, MC 1.18–26.3.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Etichete: Stocare, Tehnologie, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "modpack realist / medieval / bazat pe progresie pentru Fabric 1.21.1",
+    "description": "modpack realist / medieval / bazat pe progresie pentru Fabric 1.21.1",
+    "features": [
+      "Modloader: Fabric",
+      "Aventură",
+      "Dificil",
+      "Luptă"
+    ],
+    "screenshotCaptions": [
+      "Fundal meniu principal",
+      "Peisaj superb",
+      "Kit de început"
+    ]
+  },
+  "akumamc": {
+    "tagline": "Server rapid de OP Prison, Skyblock și OneBlock cu descântece personalizate.",
+    "description": "Server rapid de OP Prison, Skyblock și OneBlock cu descântece personalizate. Conectare la play.akumamc.net (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.akumamc.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Prison, Skyblock, OneBlock, OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "Pachet de resurse 32x cu o atenție incredibilă la detalii",
+    "description": "Pachet de resurse 32x cu o atenție incredibilă la detalii. Disponibil pe Modrinth pentru Minecraft, MC 1.15–26.3.",
+    "features": [
+      "Suportat: Minecraft, MC 1.15–26.3",
+      "Etichete: 32x, Mediu, Modele, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Editor 3D modern și open-source de lumi Minecraft pentru Java și Bedrock Edition",
+    "description": "Amulet Map Editor este succesorul spiritual open-source al MCEdit, compatibil cu lumile moderne Minecraft Java și Bedrock, permițând editare 3D, curățarea chunk-urilor, transfer de schematice și conversie Java ↔ Bedrock.",
+    "features": [
+      "Suportă lumi moderne Java și Bedrock Edition",
+      "Conversie de lumi, curățare chunk-uri și import/export de schematice",
+      "Editor 3D open-source multiplatformă"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Unul dintre cele mai mari servere fără licență din Polonia, cu Anarchy, BoxPvP și SMP.",
+    "description": "Unul dintre cele mai mari servere fără licență din Polonia, cu Anarchy, BoxPvP și SMP. Conectare la anarchia.gg (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: anarchia.gg",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Anarhie, BoxPvP, Survival, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Rețea modernă cu licență care oferă Lifesteal SMP, SkyBlock și BoxPvP",
+    "description": "AppleMC reunește moduri populare și moderne de Minecraft, inclusiv Lifesteal SMP, SkyBlock și BoxPvP, cu performanță fluidă și evenimente active.",
+    "features": [
+      "Lifesteal SMP activ",
+      "Arene de SkyBlock și BoxPvP",
+      "Actualizări sezoniere frecvente"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "Îmbunătățiri ale interfeței HUD legate de mâncare și foame",
+    "description": "Îmbunătățiri ale interfeței HUD legate de mâncare și foame. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Etichete: Mâncare, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "Modpack-ul serverului ArdaCraft, un proiect Lord of the Rings care recreează Pământul de Mijloc al lui J.R.R. Tolkien în Minecraft",
+    "description": "Modpack-ul serverului ArdaCraft, un proiect Lord of the Rings care recreează Pământul de Mijloc al lui J.R.R. Tolkien în Minecraft.",
+    "features": [
+      "Modloader: Fabric",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": [
+      "Edoras",
+      "Argonath",
+      "Peșterile din Moria"
+    ]
+  },
+  "atm9": {
+    "tagline": "Modpack emblematic de tip kitchen-sink pe CurseForge cu peste 400 de moduri, quest-uri extinse și endgame personalizat ATM Star & Gregstar",
+    "description": "All the Mods 9 (ATM9) este unul dintre cele mai populare modpack-uri emblematice de pe CurseForge (cu peste 13 milioane de descărcări), creat pentru Minecraft 1.20.1 de echipa ATMTeam. Reunește peste 400 de moduri de tehnologie, magie, explorare, automatizare și construcții atent selectate, împreună cu scripturi personalizate pentru stabilitate.\n\nATM9 include o carte masivă de quest-uri ghidate și un endgame autentic: jucătorii progresează prin zeci de ramuri complexe de tehnologie și magie pentru a fabrica emblematica ATM Star sau acceptă provocarea supremă de inginerie a lui Gregstar.",
+    "features": [
+      "Peste 400 de moduri selectate cu rețete personalizate și optimizări pentru 1.20.1",
+      "Carte de quest-uri detaliată pas cu pas, potrivită atât pentru începători, cât și pentru veterani",
+      "Endgame personalizat autentic: fabrică ATM Star și acceptă provocarea Gregstar",
+      "Repository de configurare deschis și urmărire activă a problemelor pe GitHub"
+    ],
+    "screenshotCaptions": [
+      "Banner și lume oficială a modpack-ului All the Mods 9 (ATM9)",
+      "Banner pentru comunitatea și serverul multiplayer All the Mods 9"
+    ]
+  },
+  "autcraft": {
+    "tagline": "Server comunitar incluziv și prietenos pentru familii, cu survival, creative și evenimente.",
+    "description": "Server comunitar incluziv și prietenos pentru familii, cu survival, creative și evenimente. Conectare la mc.autcraft.com (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mc.autcraft.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Prietenos cu familia, Survival, Creative, Comunitate"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "Instrumentul complet pentru editarea lumilor Minecraft.",
+    "description": "Instrumentul complet pentru editarea lumilor Minecraft. Disponibil pe Modrinth pentru Fabric, MC 1.20–26.4.",
+    "features": [
+      "Suportat: Fabric, MC 1.20–26.4",
+      "Etichete: Administrare, Utilitare, Fabric",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Cea mai bună experiență Backrooms pentru Minecraft",
+    "description": "Cea mai bună experiență Backrooms pentru Minecraft",
+    "features": [
+      "Modloader: Fabric",
+      "Aventură",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": [
+      "Nivelul 0",
+      "Nivelul 1",
+      "Nivelul 2"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "Unul dintre cei mai populari clienți PvP cu peste 100 de moduri integrate, optimizare FPS și profiluri gata pentru Hypixel.",
+    "description": "Unul dintre cei mai populari clienți PvP cu peste 100 de moduri integrate, optimizare FPS și profiluri gata pentru Hypixel. Platforme: Windows, macOS, Linux.",
+    "features": [
+      "Platforme: Windows, macOS, Linux",
+      "Puncte forte: PvP, Creștere FPS, Minigames, Cosmetice",
+      "Site oficial: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "Minecraft în stilul trailerelor oficiale",
+    "description": "Minecraft în stilul trailerelor oficiale. Disponibil pe Modrinth pentru Minecraft, MC 1.10–1.9.4.",
+    "features": [
+      "Suportat: Minecraft, MC 1.10–1.9.4",
+      "Etichete: 16x, Simplistic, Vanilla-like, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "Server ceh fără licență cu Survival, OneBlock, Skyblock și economie.",
+    "description": "Server ceh fără licență cu Survival, OneBlock, Skyblock și economie. Conectare la play.basicland.cz (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.basicland.cz",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, OneBlock, Ceh"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "Client Minecraft ușor cu module HUD personalizabile, contoare CPS/FPS și performanță fluidă.",
+    "description": "Client Minecraft ușor cu module HUD personalizabile, contoare CPS/FPS și performanță fluidă. Platforme: Windows, macOS, Linux.",
+    "features": [
+      "Platforme: Windows, macOS, Linux",
+      "Puncte forte: PvP, HUD, Creștere FPS, Cosmetice",
+      "Site oficial: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "Server german popular de CityBuild axat pe construcții și comerț.",
+    "description": "Server german popular de CityBuild axat pe construcții și comerț. Conectare la bausucht.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: bausucht.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: CityBuild, Economie, German, Construcții"
+    ],
+    "screenshotCaptions": []
+  },
+  "bbsmc": {
+    "tagline": "Portal chinez open-source de resurse Minecraft creat ca un fork al Modrinth",
+    "description": "BBSMC (bbsmc.net) este un portal și o comunitate populară open-source de resurse Minecraft (fork al Modrinth) care găzduiește moduri, modpack-uri, hărți, shadere, pachete de resurse, plugin-uri de server și unelte pentru clienți.",
+    "features": [
+      "Fork open-source al Modrinth (cod pe GitHub)",
+      "Director de moduri, modpack-uri și clienți Minecraft",
+      "Shadere, pachete de texturi, hărți și plugin-uri pentru servere",
+      "Comunitate activă de jucători și creatori"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "Server dedicat antrenamentului de BedWars pentru bridging, clutching și exerciții MLG.",
+    "description": "Server dedicat antrenamentului de BedWars pentru bridging, clutching și exerciții MLG. Conectare la bedwarspractice.club (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: bedwarspractice.club",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: BedWars, Antrenament, Bridging, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "Îmbunătățește modelele felinarelor și lanțurilor cu un aspect 3D rafinat pentru o experiență mai imersivă.",
+    "description": "Îmbunătățește modelele felinarelor și lanțurilor cu un aspect 3D rafinat pentru o experiență mai imersivă. Disponibil pe Modrinth pentru Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Suportat: Minecraft, MC 1.19–26.4",
+      "Etichete: 16x, Ajustări, Vanilla-like, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "Adaugă peste 50 de biomuri unice pentru a-ți îmbogăți lumea, cu copaci noi, flori și multe altele!",
+    "description": "Adaugă peste 50 de biomuri unice pentru a-ți îmbogăți lumea, cu copaci noi, flori și multe altele! Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Etichete: Aventură, Decorațiuni, Generare lume, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "Un shaderpack în stil fantasy cu performanță bună, axat pe variația scenelor și personalizare.",
+    "description": "Un shaderpack în stil fantasy cu performanță bună, axat pe variația scenelor și personalizare. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.17–26.4.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.17–26.4",
+      "Etichete: Atmosferă, Fantasy, Mediu, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "Marchează modurile pe care vrei să le păstrezi.",
+    "description": "La ce versiune de Minecraft Java poți trece fără să renunți la modurile tale preferate? Lipește lista ta de proiecte Modrinth, alege un loader și marchează modurile pe care vrei să le păstrezi. Compară până la șase versiuni ale jocului pentru a vedea ce moduri nu au o versiune lansată pentru fiecare. De exemplu, poți verifica Iris și Sodium împreună înainte de a actualiza o instanță Fabric. Instrumentul verifică versiunile publicate și dependențele directe declarate. Nu poate garanta că un modpack va porni.",
+    "features": [
+      "Marchează modurile pe care vrei să le păstrezi.",
+      "Compară lansările Modrinth pe până la șase versiuni ale jocului pentru același loader.",
+      "Verifică dependențele directe declarate."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "Rețea populară de minigame-uri PvP fără licență, cu BedWars, SkyWars și Duels",
+    "description": "BlocksMC se concentrează pe minigame-uri PvP rapide, inclusiv BedWars, SkyWars, EggWars, Gravity și Duels, cu ping scăzut în Europa și fără cerință de licență.",
+    "features": [
+      "Compatibil cu conturi cracked / offline",
+      "BedWars, SkyWars, EggWars și Duels",
+      "Ping scăzut în Europa"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "Server relaxant de Survival SMP cu tematică florală, economie și protecția terenurilor.",
+    "description": "Server relaxant de Survival SMP cu tematică florală, economie și protecția terenurilor. Conectare la play.blossomcraft.org (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.blossomcraft.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, SMP, Economie, Relaxant"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "Permite distanțe de randare mai mari decât view-distance-ul serverului",
+    "description": "Permite distanțe de randare mai mari decât view-distance-ul serverului. Disponibil pe Modrinth pentru Fabric, MC 1.16.2–26.4.",
+    "features": [
+      "Suportat: Fabric, MC 1.16.2–26.4",
+      "Etichete: Fabric",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "Mod optimizat și tradus în PT-BR, creat pentru a rula Cobblemon pe mobil cu Pojav.",
+    "description": "Mod optimizat și tradus în PT-BR, creat pentru a rula Cobblemon pe mobil cu Pojav.",
+    "features": [
+      "Modloader: Fabric",
+      "Aventură"
+    ],
+    "screenshotCaptions": [
+      "Spawn Cobblemon Brasil"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "Shaderpack pentru Minecraft: Java Edition. Este luminos, colorat și distinct.",
+    "description": "Shaderpack pentru Minecraft: Java Edition. Este luminos, colorat și distinct. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.10–26.3.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.10–26.3",
+      "Etichete: Bloom, Cartoon, Scăzut, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "Server Creative profesional pentru constructori cu WorldEdit, VoxelSniper și goBrush.",
+    "description": "Server Creative profesional pentru constructori cu WorldEdit, VoxelSniper și goBrush. Conectare la mc.buildersrefuge.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mc.buildersrefuge.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Creative, Construcții, WorldEdit, Parcele"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "Proiect colaborativ global care recreează planeta Pământ la scară 1:1 în Minecraft.",
+    "description": "Proiect colaborativ global care recreează planeta Pământ la scară 1:1 în Minecraft. Conectare la buildtheearth.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: buildtheearth.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Creative, Construcții, Pământ 1:1, Comunitate"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "Rețea primitoare care oferă Survival, Earth, Skyblock, Creative și evenimente.",
+    "description": "Rețea primitoare care oferă Survival, Earth, Skyblock, Creative și evenimente. Conectare la play.bumblecraft.net (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.bumblecraft.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, Skyblock, Creative, Earth"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "Server prietenos de Survival SMP cu joburi, obiecte personalizate și crossplay.",
+    "description": "Server prietenos de Survival SMP cu joburi, obiecte personalizate și crossplay. Conectare la play.catcraft.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.catcraft.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, SMP, Joburi, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "Server geopolitic Nations cu hartă a Pământului, nave Movecraft și războaie.",
+    "description": "Server geopolitic Nations cu hartă a Pământului, nave Movecraft și războaie. Conectare la play.ccnetmc.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.ccnetmc.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Earth, Towny, Movecraft, Națiuni"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "Pre-generează chunk-uri, rapid și eficient",
+    "description": "Pre-generează chunk-uri, rapid și eficient. Disponibil pe Modrinth pentru Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4.",
+    "features": [
+      "Suportat: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
+      "Etichete: Optimizare, Utilitare, Generare lume, Bukkit, Fabric",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Autentificare Microsoft Account, LittleSkin și profiluri offline",
+    "description": "CLegendary Launcher este un launcher Minecraft modern, rapid și modular, multiplatformă, construit cu Avalonia UI pentru Windows, Linux și macOS.\n\nFuncții principale:\n• Suport complet pentru loaderele Vanilla, Fabric, Forge, NeoForge și Quilt.\n• Manager integrat de moduri și modpack-uri cu suport pentru CurseForge și arhive locale.\n• Joacă cu prietenii (P2P) prin tuneluri e4mc atât pentru vanilla, cât și pentru modpack-uri, fără port forwarding.\n• Versiuni istorice BetaCraft (Pre-Classic, Classic, Indev, Infdev, Alpha, Beta) cu directoare izolate și detectare automată a Java.\n• Sistem multi-cont: Microsoft OAuth, LittleSkin și profiluri offline.\n• Backup-uri automate ale lumilor, diagnosticare a erorilor asistată de AI, director live de servere și Discord Rich Presence.",
+    "features": [
+      "Autentificare Microsoft Account, LittleSkin și profiluri offline",
+      "Loadere suportate: Forge, Fabric, Quilt, NeoForge, OptiFine și altele",
+      "Moduri și modpack-uri: integrare cu Modrinth și CurseForge, căutare de moduri și creare de colecții proprii",
+      "Multiplayer P2P cu posibilitatea de a juca împreună cu prietenii",
+      "Suport pentru versiuni istorice de Minecraft",
+      "Copiere de rezervă a lumilor Minecraft",
+      "Analiza erorilor de joc cu ajutorul AI"
+    ],
+    "screenshotCaptions": [
+      "Fereastra principală a launcher-ului",
+      "Fereastra de descărcare a launcher-ului"
+    ]
+  },
+  "cloth-config": {
+    "tagline": "Bibliotecă pentru ecrane de configurare utilizată de sute de moduri Minecraft",
+    "description": "Cloth Config API este o bibliotecă de configurare pe client folosită pe scară largă de modurile Minecraft pe Fabric, Forge și NeoForge, oferind ecrane curate de setări în joc.",
+    "features": [
+      "Interfață curată de configurare în joc pentru sute de moduri",
+      "Suportă Fabric, Forge și NeoForge",
+      "Open-source sub licența LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "cm-client": {
+    "tagline": "Client PvP european popular pentru 1.8.8, optimizat pentru FPS maxim pe PC-uri slabe.",
+    "description": "Client PvP european popular pentru 1.8.8, optimizat pentru FPS maxim pe PC-uri slabe. Platforme: Windows, Linux, macOS.",
+    "features": [
+      "Platforme: Windows, Linux, macOS",
+      "Puncte forte: PvP, Creștere FPS, 1.8.8, PC slab",
+      "Site oficial: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "Server modern de Cobblemon cu turnee, boși personalizați și economie.",
+    "description": "Server modern de Cobblemon cu turnee, boși personalizați și economie. Conectare la play.cobblemon.gg (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.cobblemon.gg",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Cobblemon, Modded, Survival, Evenimente"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "Server popular de Cobblemon cu insule, turnee și regiuni personalizate.",
+    "description": "Server popular de Cobblemon cu insule, turnee și regiuni personalizate. Conectare la play.cobblemonislands.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.cobblemonislands.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Cobblemon, Modded, Survival, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "Server competitiv de antrenament PvP 1.8 cu latență redusă și cozi ranked.",
+    "description": "Server competitiv de antrenament PvP 1.8 cu latență redusă și cozi ranked. Conectare la coldpvp.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: coldpvp.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: PvP, Antrenament, Duels, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "Păstrează elementele Minecraft cu o calitate, un nivel de detaliu și o performanță excepționale.",
+    "description": "Păstrează elementele Minecraft cu o calitate, un nivel de detaliu și o performanță excepționale. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.10–26.4",
+      "Etichete: Iluminare colorată, Vanilla-like, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "Transformă aspectul vizual al Minecraft cu o calitate, un nivel de detaliu și o performanță excepționale.",
+    "description": "Transformă aspectul vizual al Minecraft cu o calitate, un nivel de detaliu și o performanță excepționale. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.10–26.4",
+      "Etichete: Iluminare colorată, Fantasy, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Rețea Minecraft completă cu Pixelmon, Skyblock și Survival",
+    "description": "Complex Gaming oferă o rețea extinsă care include servere masive de Pixelmon cu săli de antrenament, Skyblock personalizat, Prison, Factions și lumi Survival îmbunătățite.",
+    "features": [
+      "Rețea de top pentru servere Pixelmon",
+      "Progresie personalizată pe Skyblock și Prison",
+      "Factions cu raid-uri active",
+      "Recompense zilnice și evenimente comunitare"
+    ],
+    "screenshotCaptions": [
+      "Arena de luptă Pixelmon",
+      "Insulă Skyblock personalizată"
+    ]
+  },
+  "constantiam": {
+    "tagline": "Server clasic de anarhie semi-vanilla cu licență, activ din 2016 cu zero resetări ale hărții",
+    "description": "Constantiam este un server european respectat de anarhie pe versiunea modernă 1.21+ (Folia), cu o lume permanentă, zero avantaje pay-to-win și interferență minimă.",
+    "features": [
+      "Lume permanentă din 2016",
+      "Zero pay-to-win",
+      "Performanță modernă pe 1.21+ Folia"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "Un mod Minecraft care permite texturi conectate eficiente",
+    "description": "Un mod Minecraft care permite texturi conectate eficiente. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Etichete: Decorațiuni, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "Cel mai mare server fără licență din Italia, cu BedWars, Practice și Survival.",
+    "description": "Cel mai mare server fără licență din Italia, cu BedWars, Practice și Survival. Conectare la play.coralmc.it (Java Edition 1.7–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.coralmc.it",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, Practice, Survival, Italian"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Client PvP specializat pentru Factions, Skyblock și Prison, cu widget-uri HUD personalizate și creștere FPS.",
+    "description": "Client PvP specializat pentru Factions, Skyblock și Prison, cu widget-uri HUD personalizate și creștere FPS. Platforme: Windows, macOS.",
+    "features": [
+      "Platforme: Windows, macOS",
+      "Puncte forte: PvP, Factions, Skyblock, Prison",
+      "Site oficial: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "Server hardcore de Prison cu bande, descântece personalizate și mine PvP.",
+    "description": "Server hardcore de Prison cu bande, descântece personalizate și mine PvP. Conectare la cosmicprisons.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: cosmicprisons.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Prison, PvP, Bande, Economie"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "Server competitiv de Skyblock cu insule personalizate, boși și PvP.",
+    "description": "Server competitiv de Skyblock cu insule personalizate, boși și PvP. Conectare la cosmicsky.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: cosmicsky.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, PvP, Insule, Personalizat"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "Rețea de servere cu Skyblock, Prison, Lifesteal și OneBlock personalizate.",
+    "description": "Rețea de servere cu Skyblock, Prison, Lifesteal și OneBlock personalizate. Conectare la play.cosmosmc.org (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.cosmosmc.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Prison, Lifesteal, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "Server colorat de Survival SMP cu obiecte personalizate, animale de companie și economie între jucători.",
+    "description": "Server colorat de Survival SMP cu obiecte personalizate, animale de companie și economie între jucători. Conectare la play.craftadia.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.craftadia.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, SMP, Obiecte personalizate, Economie"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "Rețea poloneză renumită fără licență: FreeBuild, Skyblock, Survival Extreme.",
+    "description": "Rețea poloneză renumită fără licență: FreeBuild, Skyblock, Survival Extreme. Conectare la crafted.pl (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: crafted.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, FreeBuild, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "Unul dintre cele mai mari servere fără licență din Polonia cu Survival, BedWars și Skyblock.",
+    "description": "Unul dintre cele mai mari servere fără licență din Polonia cu Survival, BedWars și Skyblock. Conectare la craftmc.pl (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: craftmc.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, BedWars, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "Rețea poloneză fără licență cu BedWars, Survival, Skyblock și minigame-uri.",
+    "description": "Rețea poloneză fără licență cu BedWars, Survival, Skyblock și minigame-uri. Conectare la craftplay.pl (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: craftplay.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, Survival, Skyblock, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Server fără licență axat pe Towny, Survival și Skyblock.",
+    "description": "Server fără licență axat pe Towny, Survival și Skyblock. Conectare la play.craftyourtown.com (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.craftyourtown.com",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Towny, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "Tehnologie estetică ce oferă putere jucătorului",
+    "description": "Tehnologie estetică ce oferă putere jucătorului. Disponibil pe Modrinth pentru Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Suportat: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Etichete: Decorațiuni, Tehnologie, Utilitare, Forge, Neoforge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Un pachet Vanilla+ simplu și optimizat, cu excepția specială a modului Create (și addon-urilor sale). Acum cu Create: Aeronautics!",
+    "description": "Un pachet Vanilla+ simplu și optimizat, cu excepția specială a modului Create (și addon-urilor sale). Acum cu Create: Aeronautics!",
+    "features": [
+      "Modloader: Forge, Neoforge",
+      "Ușor",
+      "Multiplayer",
+      "Tehnologie"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "Server mare de Creative cu parcele uriașe, unelte de construcție și roleplay.",
+    "description": "Server mare de Creative cu parcele uriașe, unelte de construcție și roleplay. Conectare la play.creativefun.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.creativefun.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Creative, Parcele, Roleplay, Construcții"
+    ],
+    "screenshotCaptions": []
+  },
+  "cubecraft": {
+    "tagline": "Una dintre cele mai populare rețele de minigame-uri din lume pentru Java și Bedrock, casa EggWars, SkyWars și Lucky Islands.",
+    "description": "CubeCraft Games este una dintre cele mai mari rețele de servere Minecraft din lume și partener oficial Minecraft Bedrock. Celebru pentru inventarea EggWars, CubeCraft oferă SkyWars de înaltă calitate, Lucky Islands, Tower Defence și provocări parkour cu latență scăzută.",
+    "features": [
+      "Creatorii originali ai EggWars",
+      "Crossplay între Java și Bedrock",
+      "Selecție variată de minigame-uri și hărți personalizate"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "Cel mai mare depozit de moduri, modpack-uri, shadere și pachete de resurse pentru Minecraft",
+    "description": "CurseForge este una dintre cele mai populare platforme pentru descoperirea și descărcarea modurilor, modpack-urilor, lumilor, pachetelor de resurse și shaderelor Minecraft pe Forge, NeoForge, Fabric și Quilt.",
+    "features": [
+      "Bibliotecă masivă de moduri și modpack-uri",
+      "Suport pentru Forge, NeoForge, Fabric și Quilt",
+      "Hărți, pachete de texturi, shadere și data pack-uri",
+      "Aplicație desktop și integrare cu launchere terțe"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Rețea germană celebră de minigame-uri cu Mario Party, BedWars și Skyblock.",
+    "description": "Rețea germană celebră de minigame-uri cu Mario Party, BedWars și Skyblock. Conectare la cytooxien.de (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: cytooxien.de",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Minigames, Mario Party, Skyblock, German"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "Crește masiv distanța de randare fără a afecta performanța.",
+    "description": "Crește masiv distanța de randare fără a afecta performanța. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, MC 1.12.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Etichete: Optimizare, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "Un modpack STABIL, 100% FUNCȚIONAL pentru compatibilitatea dintre Distant Horizons și Iris Shaders.",
+    "description": "Un modpack STABIL, 100% FUNCȚIONAL pentru compatibilitatea dintre Distant Horizons și Iris Shaders.",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Optimizare",
+      "Tehnologie"
+    ],
+    "screenshotCaptions": [
+      "Distanță de randare de 128 de chunk-uri, shadere Complementary",
+      "WWEE + DH + Iris",
+      "Am încercat să încarc o distanță de randare de 1024 de chunk-uri, NU A MERS"
+    ]
+  },
+  "donutsmp": {
+    "tagline": "Server de top Hardcore Lifesteal SMP cu PvP intens și raid-uri",
+    "description": "DonutSMP este cel mai popular server Hardcore SMP din lume, cu mecanici Lifesteal în care furi inimi maxime la eliminări. Construiește baze, poartă războaie între clanuri și supraviețuiește în PvP cu miză mare.",
+    "features": [
+      "Mecanici Lifesteal de furt de inimi",
+      "Raid-uri la baze și războaie între clanuri",
+      "Crossplay fluid între Java și Bedrock",
+      "Comunitate activă de creatori de conținut"
+    ],
+    "screenshotCaptions": [
+      "Arena PvP DonutSMP",
+      "Zonă de Spawn personalizată"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Dramatic Skys este un pachet suplimentar care face cerul din joc HD, cu nori și iluminare realiste. Acest pachet funcționează cu orice alt pachet de resurse — pur și simplu adaugă-l deasupra oricărui alt pachet din ecranul de selecție!",
+    "description": "Dramatic Skys este un pachet suplimentar care face cerul din joc HD, cu nori și iluminare realiste. Acest pachet funcționează cu orice alt pachet de resurse — pur și simplu adaugă-l deasupra oricărui alt pachet din ecranul de selecție! Disponibil pe Modrinth pentru Minecraft, MC 1.10–26.4-snapshot-9.",
+    "features": [
+      "Suportat: Minecraft, MC 1.10–26.4-snapshot-9",
+      "Etichete: Mediu, Realist, Ajustări, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "Server geopolitic Towny Minecraft pe o hartă la scară a Pământului",
+    "description": "EarthMC este unul dintre cele mai mari servere geopolitice Minecraft, plasat pe o hartă realistă a Pământului, unde jucătorii întemeiază orașe și națiuni, fac comerț cu o economie bazată pe aur și modelează diplomația globală.",
+    "features": [
+      "Hartă la scară a Pământului în Minecraft Java Edition",
+      "Națiuni Towny, diplomație și economie pe bază de aur",
+      "Hartă interactivă a lumii în timp real"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "Server legendar de survival cu economie, orașe și piețe ale jucătorilor din 2011.",
+    "description": "Server legendar de survival cu economie, orașe și piețe ale jucătorilor din 2011. Conectare la play.ecocitycraft.com (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.ecocitycraft.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Economie, Survival, Skyblock, Clasic"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "Un mod puternic de performanță pe client, FOSS și prietenos cu modurile, pentru NeoForge",
+    "description": "Un mod puternic de performanță pe client, FOSS și prietenos cu modurile, pentru NeoForge. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, MC 1.16.5–24w14potato.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, MC 1.16.5–24w14potato",
+      "Etichete: Optimizare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "Un vizualizator de obiecte și rețete bogat în funcții și accesibil",
+    "description": "Un vizualizator de obiecte și rețete bogat în funcții și accesibil. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Etichete: Bibliotecă, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "entityculling": {
+    "tagline": "Path-tracing asincron pentru a omite randarea blocurilor/entităților ascunse, pentru FPS mai mare",
+    "description": "Entity Culling folosește path-tracing asincron pe un fir de execuție CPU separat pentru a omite randarea entităților de bloc și a mob-ilor ascunși după pereți, în afara câmpului vizual al jucătorului.",
+    "features": [
+      "Verificări asincrone de vizibilitate în afara firului principal de randare",
+      "Creștere semnificativă a FPS-ului lângă baze și ferme dense",
+      "Disponibil pentru Fabric, Forge, NeoForge și Quilt"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "Mod social pe client pentru găzduirea gratuită a lumilor cu prietenii, mesagerie în joc și unelte pentru capturi de ecran.",
+    "description": "Mod social pe client pentru găzduirea gratuită a lumilor cu prietenii, mesagerie în joc și unelte pentru capturi de ecran. Platforme: Windows, macOS, Linux, Fabric, Forge, NeoForge.",
+    "features": [
+      "Platforme: Windows, macOS, Linux, Fabric, Forge, NeoForge",
+      "Puncte forte: Multiplayer, Prieteni, Cosmetice, Capturi de ecran",
+      "Site oficial: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Rețea multi-mod fără licență cu Skyblock, BedWars, Prison și Survival.",
+    "description": "Rețea multi-mod fără licență cu Skyblock, BedWars, Prison și Survival. Conectare la play.extremecraft.net (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.extremecraft.net",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Skyblock, Survival, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "API ușor și modular care oferă hook-uri comune și măsuri de intercompatibilitate utilizate de modurile ce folosesc toolchain-ul Fabric.",
+    "description": "API ușor și modular care oferă hook-uri comune și măsuri de intercompatibilitate utilizate de modurile ce folosesc toolchain-ul Fabric. Disponibil pe Modrinth pentru Fabric, MC 1.14–26w14a.",
+    "features": [
+      "Suportat: Fabric, MC 1.14–26w14a",
+      "Etichete: Bibliotecă, Fabric",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "Grafică superbă, performanță rapidă și funcții familiare într-un pachet simplu. Beta Wilderness Bound!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "Optimizare",
+      "Ușurință",
+      "Simplitate"
+    ]
+  },
+  "fadecloud": {
+    "tagline": "Rețea vibrantă cu OP Prison, Skyblock, Gens și OneBlock.",
+    "description": "Rețea vibrantă cu OP Prison, Skyblock, Gens și OneBlock. Conectare la play.fadecloud.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.fadecloud.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Prison, Skyblock, OneBlock, Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "Senzația originală a texturilor Minecraft, cu rezoluție dublă și distracție dublă!",
+    "description": "Senzația originală a texturilor Minecraft, cu rezoluție dublă și distracție dublă! Disponibil pe Modrinth pentru Minecraft, MC 1.10–b1.7.3.",
+    "features": [
+      "Suportat: Minecraft, MC 1.10–b1.7.3",
+      "Etichete: 32x, Vanilla-like, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Server popular fără licență cu Skyblock, BedWars, SkyWars și Duels.",
+    "description": "Server popular fără licență cu Skyblock, BedWars, SkyWars și Duels. Conectare la mc.fakepixel.fun (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: mc.fakepixel.fun",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Skyblock, BedWars, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmers-delight": {
+    "tagline": "O expansiune plăcută pentru agricultură și gătit!",
+    "description": "O expansiune plăcută pentru agricultură și gătit! Disponibil pe Modrinth pentru Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Suportat: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Etichete: Decorațiuni, Echipament, Mâncare, Forge, Neoforge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "Face ca iarba și blocurile înrudite să folosească textura de sus și pe laterale. Funcționează cu alte pachete de resurse!",
+    "description": "Face ca iarba și blocurile înrudite să folosească textura de sus și pe laterale. Funcționează cu alte pachete de resurse! Disponibil pe Modrinth pentru Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Suportat: Minecraft, MC 1.19–26.4",
+      "Etichete: Decorațiuni, Modele, Ajustări, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "Rețea italiană de minigame-uri fără licență cu BedWars, SkyWars și Survival.",
+    "description": "Rețea italiană de minigame-uri fără licență cu BedWars, SkyWars și Survival. Conectare la mc.feargames.it (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: mc.feargames.it",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Minigames, BedWars, SkyWars, Italian"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "Client Minecraft popular care combină moduri PvP/FPS integrate, suport pentru moduri personalizate Fabric/Forge și găzduire gratuită a lumilor.",
+    "description": "Client Minecraft popular care combină moduri PvP/FPS integrate, suport pentru moduri personalizate Fabric/Forge și găzduire gratuită a lumilor. Platforme: Windows, macOS, Linux, Fabric, Forge.",
+    "features": [
+      "Platforme: Windows, macOS, Linux, Fabric, Forge",
+      "Puncte forte: PvP, Creștere FPS, Moduri, Chat vocal, Găzduire",
+      "Site oficial: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "ferritecore": {
+    "tagline": "Optimizări ale consumului de memorie (RAM) pentru clienți și servere Minecraft",
+    "description": "FerriteCore reduce semnificativ consumul de memorie în clienții și serverele Minecraft prin optimizarea stocării blockstate-urilor, a cache-urilor de modele și a structurilor interne de date.",
+    "features": [
+      "Reduce consumul de RAM în modpack-urile mari",
+      "Funcționează atât pe client, cât și pe server",
+      "Open-source sub licența MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "Server brazilian fără licență pentru BedWars, SkyWars și PvP.",
+    "description": "Server brazilian fără licență pentru BedWars, SkyWars și PvP. Conectare la flamemc.com.br (Java Edition 1.7+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: flamemc.com.br",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, PvP, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "Simplu",
+    "description": "Un launcher simplu și foarte ușor; dispune de integrare prin Microsoft Store și se poate adapta la sistemul Windows.",
+    "features": [
+      "Simplu",
+      "Verificat prin Microsoft Store",
+      "Are un stil modern ca în Windows 11"
+    ],
+    "screenshotCaptions": [
+      "Coperta launcher-ului"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "Fă-ți jocul ca în trailere! Entități animate dinamic pentru a-ți reîmprospăta experiența Minecraft.",
+    "description": "Fă-ți jocul ca în trailere! Entități animate dinamic pentru a-ți reîmprospăta experiența Minecraft. Disponibil pe Modrinth pentru Minecraft, MC 1.13.2–26.4.",
+    "features": [
+      "Suportat: Minecraft, MC 1.13.2–26.4",
+      "Etichete: Entități, Ajustări, Vanilla-like, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "Face Minecraft cât mai animat și proaspăt posibil, rămânând complet pe client (similar pachetului Actions & Stuff).",
+    "description": "Face Minecraft cât mai animat și proaspăt posibil, rămânând complet pe client (similar pachetului Actions & Stuff)",
+    "features": [
+      "Modloader: Fabric, Neoforge",
+      "Aventură",
+      "Ușor",
+      "Optimizare"
+    ],
+    "screenshotCaptions": [
+      "Fresh & Smooth",
+      "Fresh & Smooth",
+      "Ornamente strălucitoare"
+    ]
+  },
+  "gamster": {
+    "tagline": "Rețea europeană fără licență care oferă BedWars, SkyPvP, Survival și SkyBlock",
+    "description": "Gamster este o rețea europeană longevivă de Minecraft ce suportă conturi offline, oferind BedWars, SkyPvP, Survival și SkyBlock.",
+    "features": [
+      "Nu necesită licență",
+      "BedWars, SkyPvP, Survival și SkyBlock",
+      "Comunitate europeană stabilă"
+    ],
+    "screenshotCaptions": []
+  },
+  "geysermc": {
+    "tagline": "Punte open-source care permite jucătorilor de Minecraft Bedrock Edition să se conecteze pe servere Java",
+    "description": "GeyserMC este un translator de protocol open-source care le permite jucătorilor de Minecraft: Bedrock Edition de pe mobil, console și Windows să intre și să joace pe servere Minecraft: Java Edition.",
+    "features": [
+      "Crossplay fluid între Bedrock și Java Edition",
+      "Rulează ca plugin Paper/Purpur/Velocity sau proxy standalone",
+      "Open-source sub licența MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Launcher Minecraft ucrainean open-source rapid și modern (MIT) cu suport Modrinth și CurseForge.",
+    "description": "GileaLauncher de la TensaCraft este un launcher Minecraft open-source (MIT) rapid și modern pentru Windows, Linux și macOS, cu suport pentru modpack-uri și moduri Modrinth și CurseForge, Forge, NeoForge, Fabric și Quilt, plus conturi Microsoft și offline.",
+    "features": [
+      "Interfață modernă și rapidă pentru Windows, Linux și macOS",
+      "Modpack-uri și moduri Modrinth și CurseForge",
+      "Suport pentru Forge, NeoForge, Fabric și Quilt",
+      "Conturi Microsoft și offline (licență MIT)"
+    ],
+    "screenshotCaptions": [
+      "Interfața principală GileaLauncher"
+    ]
+  },
+  "gladmc": {
+    "tagline": "Server brazilian popular fără licență cu Factions, RankUP și Survival.",
+    "description": "Server brazilian popular fără licență cu Factions, RankUP și Survival. Conectare la jogar.gladmc.com (Java Edition 1.8+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: jogar.gladmc.com",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Factions, RankUP, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "gommehd": {
+    "tagline": "Cea mai mare rețea Minecraft de limbă germană cu BedWars competitiv",
+    "description": "GommeHD.net este rețeaua competitivă de top din Europa pentru Minecraft, celebră pentru stabilirea meta-ului european de BedWars, alături de TTT, CityBuild și moduri PvP captivante.",
+    "features": [
+      "BedWars competitiv european",
+      "Modurile TTT și EnderGames",
+      "Economie CityBuild activă",
+      "Latență scăzută în toată Europa"
+    ],
+    "screenshotCaptions": [
+      "Hub-ul principal GommeHD",
+      "Meci de BedWars"
+    ]
+  },
+  "griefergames": {
+    "tagline": "Cea mai mare rețea CityBuild din Germania, cu economie masivă a jucătorilor și parcele.",
+    "description": "Cea mai mare rețea CityBuild din Germania, cu economie masivă a jucătorilor și parcele. Conectare la griefergames.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: griefergames.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: CityBuild, Economie, German, Comerț"
+    ],
+    "screenshotCaptions": []
+  },
+  "grubielauncher": {
+    "tagline": "Launcher Minecraft ucrainean open-source cu Modrinth, CurseForge, analiză crash-uri și joc împreună cu prietenii.",
+    "description": "GrubieLauncher este un launcher Minecraft modern open-source (GPL-3.0) pentru Windows, macOS și Linux, cu moduri/modpack-uri CurseForge și Modrinth, Forge, NeoForge, Fabric, Quilt, analiză de crash-uri, prieteni, chat vocal și joc împreună.",
+    "features": [
+      "Moduri și modpack-uri CurseForge și Modrinth",
+      "Forge, NeoForge, Fabric, Quilt și loadere clasice",
+      "Analiză crash-uri, prieteni, chat vocal și joc împreună",
+      "Multiplatformă: Windows, macOS, Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "Rețea asiatică populară fără licență cu BedWars, Skyblock și Survival.",
+    "description": "Rețea asiatică populară fără licență cu BedWars, Skyblock și Survival. Conectare la heromc.net (Java Edition 1.8+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: heromc.net",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, Skyblock, Survival, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "Launcher legendar JavaFX, ușor și multiplatformă, cu peste 10 ani de istorie și repository-uri open-source pe GitHub, CNB și Gitee",
+    "description": "Hello Minecraft! Launcher (HMCL) este unul dintre cele mai consacrate și fiabile launchere Minecraft open-source (licențiat sub GPLv3), creat de dezvoltatorul chinez huanghongxun și comunitatea HMCL-dev. În dezvoltare activă din 2013, cu repository-uri oficiale găzduite pe GitHub, CNB (cnb.cool) și Gitee, HMCL rulează pe aproape orice sistem de operare desktop și arhitectură CPU (Windows, Linux, macOS, inclusiv x86_64, ARM64, RISC-V și LoongArch).\n\nConstruit pe JavaFX în locul unui browser web integrat greu, HMCL este livrat ca un executabil compact, independent, care pornește rapid și consumă foarte puțină memorie. Oferă instalare automată pentru Vanilla, Forge, NeoForge, Fabric, Quilt, LiteLoader și OptiFine și importă/exportă nativ modpack-uri CurseForge, Modrinth, MultiMC și MCBBS.",
+    "features": [
+      "Repository-uri open-source găzduite simultan pe GitHub, CNB și Gitee",
+      "Executabil JavaFX ultra-ușor cu amprentă minimă de RAM",
+      "Suport extins de platforme: Windows, Linux, macOS (x86_64, ARM64, RISC-V, LoongArch)",
+      "Import și export nativ pentru modpack-uri CurseForge, Modrinth, MultiMC și MCBBS"
+    ],
+    "screenshotCaptions": [
+      "Ecranul principal Hello Minecraft! Launcher (HMCL)",
+      "Instalator automat pentru versiuni de joc, Forge, Fabric, Quilt și OptiFine",
+      "Setări de personalizare, scheme de culori și aspectul launcher-ului"
+    ]
+  },
+  "homestead": {
+    "tagline": "Bun venit în Homestead, o lume lucrată manual, plină de quest-uri, peisaje vibrante și posibilități nelimitate de construcție.",
+    "description": "Bun venit în Homestead, o lume lucrată manual, plină de quest-uri de explorat, peisaje vibrante și posibilități nelimitate de construcție. Așază-te, explorează și creează viața liniștită la care ai visat mereu!",
+    "features": [
+      "Modloader: Fabric",
+      "Aventură",
+      "Multiplayer",
+      "Quest-uri"
+    ],
+    "screenshotCaptions": [
+      "Ecranul meniului principal",
+      "Meniu principal (Mod de noapte)",
+      "Ecran fără FTB"
+    ]
+  },
+  "hoplite": {
+    "tagline": "Server plin de acțiune cu licență pentru Battle Royale și Civilizations cu arme legendare",
+    "description": "Hoplite este un server PvP modern cu licență, care găzduiește meciuri Battle Royale cu 100 de jucători, arme legendare personalizate, crafting mitic și evenimente Civilizations.",
+    "features": [
+      "Battle Royale cu 100 de jucători și echipament personalizat",
+      "Mecanici moderne de luptă 1.20+",
+      "Evenimente frecvente Civilizations"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "Listă personalizată de moduri populare pentru a-ți îmbunătăți experiența pe Hoplite prin Lunar Client, inclusiv chat vocal de proximitate în joc.",
+    "description": "Listă personalizată de moduri populare pentru a-ți îmbunătăți experiența pe Hoplite prin Lunar Client, inclusiv chat vocal de proximitate în joc.",
+    "features": [
+      "Modloader: Fabric",
+      "Luptă",
+      "Multiplayer",
+      "Optimizare"
+    ],
+    "screenshotCaptions": [
+      "Serverul Hoplite",
+      "Chat vocal în joc",
+      "Arme legendare personalizate"
+    ]
+  },
+  "hycraft": {
+    "tagline": "Server spaniol fără licență cu BedWars, Skyblock, Practice și Survival.",
+    "description": "Server spaniol fără licență cu BedWars, Skyblock, Practice și Survival. Conectare la play.hycraft.us (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.hycraft.us",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, Skyblock, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "Server latino-american fără licență cu BedWars, Duels și SkyWars.",
+    "description": "Server latino-american fără licență cu BedWars, Duels și SkyWars. Conectare la hylex.net (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: hylex.net",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, SkyWars, Duels"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "Rețea internațională fără licență pentru BedWars, SkyWars și antrenament PvP.",
+    "description": "Rețea internațională fără licență pentru BedWars, SkyWars și antrenament PvP. Conectare la play.hylexmc.net (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.hylexmc.net",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, Antrenament, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "Server francez popular cu Skyblock, OneBlock și Survival personalizate.",
+    "description": "Server francez popular cu Skyblock, OneBlock și Survival personalizate. Conectare la play.hyping.fr (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.hyping.fr",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Survival, Francez, Personalizat"
+    ],
+    "screenshotCaptions": []
+  },
+  "hypixel": {
+    "tagline": "Cea mai mare rețea de servere Minecraft de minigame-uri și SkyBlock din lume",
+    "description": "Hypixel Network este rețeaua record de servere Minecraft, cu moduri iconice precum BedWars, SkyWars, Hypixel SkyBlock, Murder Mystery și zeci de minigame-uri personalizate cu o comunitate globală uriașă.",
+    "features": [
+      "Peste 30 de minigame-uri unice personalizate",
+      "Mecanici RPG complexe în Hypixel SkyBlock",
+      "Sezoane de turnee globale",
+      "Sistem activ de anti-cheat și bresle"
+    ],
+    "screenshotCaptions": [
+      "Lobby-ul principal Hypixel",
+      "Arena de BedWars"
+    ]
+  },
+  "icons-rp": {
+    "tagline": "Introduce pictograme în diferite aspecte ale jocului",
+    "description": "Introduce pictograme în diferite aspecte ale jocului. Disponibil pe Modrinth pentru Minecraft, MC 1.17.1–26.3.",
+    "features": [
+      "Suportat: Minecraft, MC 1.17.1–26.3",
+      "Etichete: GUI, Utilitare, Vanilla-like, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Accelerează randarea în mod imediat în Minecraft",
+    "description": "Accelerează randarea în mod imediat în Minecraft. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Etichete: Optimizare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Rețea Minecraft longevivă cu Factions, Skyblock, Survival și Prison.",
+    "description": "Rețea Minecraft longevivă cu Factions, Skyblock, Survival și Prison. Conectare la play.insanitycraft.net (Java Edition 1.7+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.insanitycraft.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Factions, Skyblock, Survival, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "Rețea renumită cu KitPvP, Skyblock, Survival și evenimente comunitare.",
+    "description": "Rețea renumită cu KitPvP, Skyblock, Survival și evenimente comunitare. Conectare la invadedlands.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: invadedlands.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: KitPvP, Survival, Skyblock, Evenimente"
+    ],
+    "screenshotCaptions": []
+  },
+  "iris": {
+    "tagline": "Loader modern de shader pack-uri pentru Minecraft, compatibil cu Sodium și pachetele OptiFine",
+    "description": "Iris Shaders este un loader open-source de shader pack-uri pentru Minecraft: Java Edition, conceput pentru performanță ridicată și compatibilitate cu shader pack-urile OptiFine existente alături de Sodium.",
+    "features": [
+      "Performanță ridicată și compatibilitate cu Sodium",
+      "Suportă shader pack-urile OptiFine existente",
+      "Open-source sub licența LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "Afișează informații despre ceea ce privești. (Fork Hwyla/Waila pentru Minecraft 1.16+)",
+    "description": "Afișează informații despre ceea ce privești. (Fork Hwyla/Waila pentru Minecraft 1.16+) Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Etichete: Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "Rețea europeană majoră fără licență cu BedWars, SkyWars, Prison și SkyBlock",
+    "description": "JartexNetwork este una dintre cele mai mari rețele Minecraft prietenoase cu conturile fără licență, oferind BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival și Factions sezonier.",
+    "features": [
+      "Nu necesită licență oficială (compatibil offline)",
+      "BedWars, SkyWars, Practice PvP și OP Prison",
+      "Resetări sezoniere și evenimente frecvente"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "Vizualizează obiecte și rețete",
+    "description": "Vizualizează obiecte și rețete. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Etichete: Bibliotecă, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "Hartă în timp real pentru cartografiere în joc sau în browser pe măsură ce explorezi.",
+    "description": "Hartă în timp real pentru cartografiere în joc sau în browser pe măsură ce explorezi. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
+      "Etichete: Aventură, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "Un shaderpack realist de înaltă calitate, dar și ușor stilizat.",
+    "description": "Un shaderpack realist de înaltă calitate, dar și ușor stilizat. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.16–1.21.4.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.16–1.21.4",
+      "Etichete: Atmosferă, Iluminare colorată, PBR, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "Server polonez popular fără licență cu BoxPvP, Survival și Anarchy.",
+    "description": "Server polonez popular fără licență cu BoxPvP, Survival și Anarchy. Conectare la kokscraft.pl (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: kokscraft.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, BoxPvP, Anarhie, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "Client Minecraft popular pentru PvP și utilitate cu addon-uri integrate și creșteri de performanță",
+    "description": "LabyMod este un client german renumit pentru Minecraft Java Edition care combină optimizarea FPS, widget-uri HUD pentru PvP, un magazin de addon-uri în joc, chat vocal, sistem de prieteni și personalizare profundă a interfeței.",
+    "features": [
+      "Manager integrat de addon-uri și widget-uri HUD personalizabile",
+      "Optimizări de performanță și îmbunătățiri FPS",
+      "Chat vocal integrat, listă de prieteni și funcții pentru servere",
+      "Suportă versiuni moderne și clasice de Minecraft Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "Adaugă lumini dinamice în Minecraft ca cel mai complet și optimizat mod de iluminare dinamică.",
+    "description": "Adaugă lumini dinamice în Minecraft ca cel mai complet și optimizat mod de iluminare dinamică. Disponibil pe Modrinth pentru Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Etichete: Aventură, Decorațiuni, Utilitare, Fabric, Neoforge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "Pășește în aventură cu modpack-ul nostru! Explorează Terralith, admiră structurile YUNG's, MES și MVS; descoperă emblematicul mod Create...",
+    "description": "Pășește în aventură cu modpack-ul nostru! Explorează Terralith, admiră structurile YUNG's, MES și MVS; descoperă emblematicul mod Create și addon-urile sale, moduri impecabile de performanță, pornește într-o linie captivantă de quest-uri și multe altele!",
+    "features": [
+      "Modloader: Fabric",
+      "Aventură",
+      "Optimizare",
+      "Quest-uri"
+    ],
+    "screenshotCaptions": [
+      "Orașul Începuturilor",
+      "Templul Antic",
+      "Platoul Redstone"
+    ]
+  },
+  "legacy-launcher": {
+    "tagline": "Launcher Minecraft proprietar (fostul TL Legacy, Rusia) — marcat ca NESIGUR",
+    "description": "Legacy Launcher (cunoscut anterior ca TL Legacy) este un launcher Minecraft proprietar cu sursă închisă, de origine rusă. Deși suportă versiuni vanilla și modate (Forge, Fabric, NeoForge, OptiFine) și administrarea conturilor, NU este software liber/open-source și este marcat ca NESIGUR din cauza riscurilor de securitate documentate.",
+    "features": [
+      "Suportă Minecraft vanilla, Forge, Fabric, NeoForge și OptiFine",
+      "Administrare conturi pentru Microsoft, Ely.by și profiluri offline",
+      "Software proprietar cu sursă închisă (origine: Rusia)",
+      "Marcat ca NESIGUR — vezi dovezile video în cardul proiectului"
+    ],
+    "screenshotCaptions": []
+  },
+  "lemoncloud": {
+    "tagline": "Rețea clasică multi-mod cu Skyblock, OP Prison, Survival și Creative.",
+    "description": "Rețea clasică multi-mod cu Skyblock, OP Prison, Survival și Creative. Conectare la play.lemoncloud.org (Java Edition 1.20–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.lemoncloud.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Prison, Survival, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "Rețea spaniolă mare fără licență cu BedWars, SkyWars și Survival.",
+    "description": "Rețea spaniolă mare fără licență cu BedWars, SkyWars și Survival. Conectare la librecraft.com (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: librecraft.com",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, SkyWars, Survival, Spaniol"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "Un mod de schematice pe client cu funcții suplimentare pentru modul creativ",
+    "description": "Un mod de schematice pe client cu funcții suplimentare pentru modul creativ. Disponibil pe Modrinth pentru Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
+      "Etichete: Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "Mod de optimizare a logicii de joc fără compromisuri, util atât pentru single-player, cât și pentru servere multiplayer.",
+    "description": "Mod de optimizare a logicii de joc fără compromisuri, util atât pentru single-player, cât și pentru servere multiplayer. Disponibil pe Modrinth pentru Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Etichete: Optimizare, Fabric, Neoforge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "Cucerire unică de teritorii, orașe, arene PvP și o lume bazată pe lore.",
+    "description": "Cucerire unică de teritorii, orașe, arene PvP și o lume bazată pe lore. Conectare la play.lokamc.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.lokamc.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: PvP, Orașe, Cucerire, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Server comunitar popular cu Mega Survival, Skyblock și evenimente.",
+    "description": "Server comunitar popular cu Mega Survival, Skyblock și evenimente. Conectare la play.loverfella.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.loverfella.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, Skyblock, MegaSurvival, Economie"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "Foc mai jos pe ecran! Prietenos cu Vanilla",
+    "description": "Foc mai jos pe ecran! Prietenos cu Vanilla. Disponibil pe Modrinth pentru Minecraft, MC 1.10–26.3-snapshot-9.",
+    "features": [
+      "Suportat: Minecraft, MC 1.10–26.3-snapshot-9",
+      "Etichete: 16x, Ajustări, Utilitare, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "Server asiatic mare fără licență pentru Survival, Skyblock și minigame-uri.",
+    "description": "Server asiatic mare fără licență pentru Survival, Skyblock și minigame-uri. Conectare la luckyvn.com (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: luckyvn.com",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Skyblock, Survival, BedWars, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "Client Minecraft all-in-one popular pentru PvP și survival cu peste 65 de moduri integrate și FPS crescut",
+    "description": "Lunar Client este un client Minecraft all-in-one proprietar, utilizat pe scară largă, dezvoltat de Moonsworth, LLC (SUA). Cu instalare printr-un singur clic pe Windows, macOS și Linux, suportă toate versiunile majore de Minecraft, de la lansările clasice PvP (1.7, 1.8.9) până la cele mai noi actualizări.\n\nInclude peste 65 de moduri integrate personalizabile (printre care Keystrokes, Armor Status, ReplayMod, Waypoints, Crosshair și editoare HUD) accesibile dintr-un meniu unificat în joc, alături de suport nativ pentru încărcarea modurilor Fabric și optimizări de framerate.",
+    "features": [
+      "Peste 65 de moduri integrate configurabile direct dintr-un editor HUD unificat în joc",
+      "Suportă toate versiunile majore Minecraft (1.7, 1.8.9, 1.16–1.21+) într-o singură instalare",
+      "Posibilitatea de a încărca moduri Fabric personalizate pe versiunile moderne ale jocului",
+      "Launcher independent multiplatformă pentru Windows, macOS și Linux"
+    ],
+    "screenshotCaptions": [
+      "Fereastra principală și selectorul de versiuni al launcher-ului Lunar Client",
+      "Meniul de moduri în joc și personalizarea HUD în Lunar Client",
+      "Prezentare de personalizare vizuală și cosmetice în Lunar Client"
+    ]
+  },
+  "makeup-ultra-fast": {
+    "tagline": "MakeUp își propune să ofere cel mai bun raport calitate/performanță, construind un shader adaptabil resurselor oricui.",
+    "description": "MakeUp își propune să ofere cel mai bun raport calitate/performanță, construind un shader adaptabil resurselor oricui. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.12.2–26.3.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.12.2–26.3",
+      "Etichete: Potato, Semi-realist, Umbre, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Rețea de top cu licență celebră pentru Parkour, Earth SMP, SkyBlock și Prison",
+    "description": "ManaCube este o rețea Minecraft emblematică cu licență, renumită pentru tărâmul său masiv de Parkour creat de comunitate, alături de modurile rafinate Earth, SkyBlock, Prison și Survival.",
+    "features": [
+      "Tărâm masiv de Parkour cu mii de hărți",
+      "Earth SMP, SkyBlock, Prison și Survival",
+      "Evenimente active ale comunității"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Rețea Minecraft veterană cu Prison, Skyblock, Survival Games și Factions.",
+    "description": "Rețea Minecraft veterană cu Prison, Skyblock, Survival Games și Factions. Conectare la mccentral.org (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mccentral.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Minigames, Skyblock, Prison, Factions"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "Hărți pentru chunk-uri cu slime pentru Minecraft Java și Bedrock",
+    "description": "MC Seed Kit oferă unelte gratuite în browser pentru lumile Minecraft. Instrumentul său Slime Chunk Finder cartografiază chunk-urile cu slime din apropierea poziției jucătorului pentru Java și Bedrock Edition, listează cele mai apropiate chunk-uri cu limitele lor de blocuri și distanțele și permite distribuirea unui link către hartă. Java Edition folosește seed-ul lumii; Bedrock Edition are nevoie doar de coordonatele X și Z. Calculele rulează local în browser, fără instalare sau cont. Jucătorii pot verifica și dacă o bază se află într-un chunk cu slime și pot salva o lume local pe dispozitiv. MC Seed Kit este un proiect independent al fanilor și nu este afiliat cu Mojang sau Microsoft.",
+    "features": [
+      "Hărți de chunk-uri cu slime pentru Minecraft Java și Bedrock",
+      "Cele mai apropiate chunk-uri cu slime cu limite de blocuri și distanțe",
+      "Linkuri de hartă distribuibile cu seed și coordonate",
+      "Calcule pe client; fără instalare sau cont necesar",
+      "Salvează o lume local în browser"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "Serverul public oficial creat de Noxcrew, inspirat de MC Championship",
+    "description": "MCC Island este adaptarea oficială pe server a celebrului turneu MC Championship realizat de Noxcrew. Joacă jocuri emblematice precum TGTTOS, Battle Box, Hole in the Wall și Parkour Warrior.",
+    "features": [
+      "Mini-jocuri oficiale MC Championship",
+      "Modele personalizate și pachete integrate fără întreruperi",
+      "Modurile Parkour Warrior și TGTTOS",
+      "Clasamente sezoniere și cosmetice"
+    ],
+    "screenshotCaptions": [
+      "Piața Centrală MCC Island",
+      "Arena Hole in the Wall"
+    ]
+  },
+  "mchub": {
+    "tagline": "Rețea crossplay populară cu Skyblock, Prison și Survival.",
+    "description": "Rețea crossplay populară cu Skyblock, Prison și Survival. Conectare la play.mchub.com (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.mchub.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Prison, Survival, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "Server OP Prison plin de acțiune cu târnăcoape personalizate, bande și evenimente.",
+    "description": "Server OP Prison plin de acțiune cu târnăcoape personalizate, bande și evenimente. Conectare la mcprison.com (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mcprison.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Prison, OP Prison, PvP, Economie"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Hub popular de antrenament PvP 1.21 pentru kituri Crystal, Sword, Mace și SMP.",
+    "description": "Hub popular de antrenament PvP 1.21 pentru kituri Crystal, Sword, Mace și SMP. Conectare la mcpvp.club (Java Edition 1.21–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mcpvp.club",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: PvP, Crystal PvP, SMP, Antrenament"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "Convertește o imagine de personaj sau o fotografie încărcată într-un skin standard Minecraft 64x64.",
+    "description": "MCSkinTools Image to Minecraft Skin este un instrument în browser pentru jucătorii Minecraft care pornesc un skin personalizat de la o fotografie sau o referință de personaj. Convertește imaginea într-un skin standard 64x64 și oferă controale de decupare și previzualizare 3D. Conturile noi primesc 3 credite de bun venit, cu 1 credit consumat per conversie. Creditele de bun venit permit generarea și previzualizarea; descărcarea PNG-ului complet necesită o deblocare de $1.90 sau un pachet de credite cumpărat. Imaginile sunt trimise către serviciul de generare. Modelele complexe pot necesita editare manuală, iar exportul de skin-uri 128x128 nu este suportat.",
+    "features": [
+      "Convertește o imagine de personaj sau o fotografie încărcată într-un skin standard Minecraft 64x64.",
+      "Oferă decupare și o previzualizare 3D rotativă înainte de export.",
+      "Conturile noi primesc 3 credite de bun venit; fiecare conversie consumă 1 credit.",
+      "Creditele de bun venit acoperă generarea și previzualizarea. Descărcarea PNG-ului complet necesită o deblocare de $1.90 per skin sau credite cumpărate; pachetele pornesc în prezent de la $2.99 pentru 10 credite.",
+      "Imaginile de referință sunt trimise către un serviciu de generare AI; evită imagini sensibile sau private.",
+      "Nu exportă skin-uri 128x128."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "Server cu populație ridicată fără licență, cu BedWars, Survival, Anarchy și SkyBlock",
+    "description": "MineBerry găzduiește mii de jucători fără a necesita un cont plătit, în modurile BedWars, Survival, Anarchy, SkyBlock și Duels.",
+    "features": [
+      "Număr mare de jucători zilnici (3.000+)",
+      "Nu necesită licență oficială",
+      "BedWars, Anarhie, Survival și SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Rețea plină de acțiune cu Lifesteal, Skyblock, Factions și Prison.",
+    "description": "Rețea plină de acțiune cu Lifesteal, Skyblock, Factions și Prison. Conectare la play.minecadia.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.minecadia.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Factions, Skyblock, Lifesteal, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "Probabilități exacte la masa de descântece pentru toate cele trei sloturi",
+    "description": "Trimis în numele creatorului: Minecraft Enchantment Calculator este un instrument gratuit în browser pentru jucătorii de Minecraft Java Edition 26.3 Survival vanilla. Compară probabilitățile exacte ale mesei de descântece înainte de a cheltui experiență și lapis, apoi planifică ordinea de combinare pe nicovală cu cost mai mic pentru echipament nou sau deja lucrat. Site-ul își documentează regulile de calcul și domeniul suportat. Nu este necesar niciun cont sau încărcare de fișiere. Independent și neoficial; nu este afiliat cu Mojang sau Microsoft.",
+    "features": [
+      "Probabilități exacte la masa de descântece pentru toate cele trei sloturi",
+      "Planificarea ordinii la nicovală pentru echipament nou sau deja lucrat",
+      "Calculele rulează în browser fără cont"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "Triangulează stronghold-urile folosind Eye of Ender, F3+C (începând cu 1.13) și acest instrument web ușor de folosit.\n\nDeschide https://ens-gijs.github.io/minecraft-stronghold-locator/ pentru a începe. Toate datele introduse sunt memorate de browserul tău pentru când revii. Datele tale nu sunt niciodată trimise sau stocate de vreun server.\n\nDespre autor: IGN-ul meu este _Ross__, joc în principal pe servere vanilla, salută-mă dacă mă vezi.",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "Lifesteal SMP competitiv cu clanuri, licitații și evenimente regulate.",
+    "description": "Lifesteal SMP competitiv cu clanuri, licitații și evenimente regulate. Conectare la play.mineheart.net (Java Edition 1.20–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.mineheart.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Lifesteal, SMP, PvP, Economie"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "Server ceh fără licență cu Survival, Skyblock și Prison.",
+    "description": "Server ceh fără licență cu Survival, Skyblock și Prison. Conectare la mc.minehub.cz (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: mc.minehub.cz",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, Prison, Ceh"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehut": {
+    "tagline": "Rețea masivă de servere și platformă pentru crearea instantanee și gratuită a serverelor Minecraft",
+    "description": "Minehut este o platformă inovatoare care conectează mii de servere Minecraft găzduite de comunitate cu un hub central, permițând jucătorilor să lanseze și să joace pe propriile servere în câteva minute.",
+    "features": [
+      "Creare instantanee gratuită de servere",
+      "Mii de lumi ale comunității de explorat",
+      "Suport fluid pentru Java și Bedrock",
+      "Teleportare directă din hub către server"
+    ],
+    "screenshotCaptions": [
+      "Lobby-ul central Minehut",
+      "Browser de servere ale comunității"
+    ]
+  },
+  "mineland": {
+    "tagline": "Rețea creativă fără licență celebră pentru Creative+ cu programare de jocuri personalizate și minigame-uri",
+    "description": "Mineland se remarcă prin modul Creative+, unde jucătorii programează și publică propriile minigame-uri folosind blocuri vizuale, alături de BedWars și Survival fără a necesita licență.",
+    "features": [
+      "Modul vizual de creare a jocurilor Creative+",
+      "Compatibil offline / fără licență",
+      "BedWars, SkyWars și Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "Rețea latino-americană mare fără licență: Survival, Skyblock, Prison, BedWars.",
+    "description": "Rețea latino-americană mare fără licență: Survival, Skyblock, Prison, BedWars. Conectare la play.minelatino.com (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.minelatino.com",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "Server internațional fără licență cu BedWars, SkyWars și Survival.",
+    "description": "Server internațional fără licență cu BedWars, SkyWars și Survival. Conectare la play.minelegacy.net (Java Edition 1.8+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.minelegacy.net",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, SkyWars, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "Rețea internațională fără licență cu BedWars, Skyblock, Prison și Survival.",
+    "description": "Rețea internațională fără licență cu BedWars, Skyblock, Prison și Survival. Conectare la play.minemalia.com (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.minemalia.com",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Skyblock, Prison, Survival, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "Rețea competitivă de antrenament PvP și dueluri Minecraft cu populație ridicată",
+    "description": "Minemen Club este o rețea PvP Minecraft de top cu licență, care găzduiește dueluri ranked, Boxing, NoDebuff, BedFight și turnee cu anticheat personalizat și proxy-uri multi-regiune.",
+    "features": [
+      "Număr mare de jucători zilnici și cozi instantanee",
+      "Moduri Practice, Boxing, BedFight și turnee",
+      "Proxy-uri multi-regiune pentru latență scăzută"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "Server european cu minigame-uri, survival și evenimente comunitare.",
+    "description": "Server european cu minigame-uri, survival și evenimente comunitare. Conectare la play.mineplay.nl (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.mineplay.nl",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Minigames, Survival, Olandez, Evenimente"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "Server SMP atmosferic cu temnițe, boși, clase și economie.",
+    "description": "Server SMP atmosferic cu temnițe, boși, clase și economie. Conectare la play.mineraze.net (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.mineraze.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, SMP, RPG, Temnițe"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "Server polonez clasic fără licență cu Survival, Skyblock și Creative.",
+    "description": "Server polonez clasic fără licență cu Survival, Skyblock și Creative. Conectare la mineserwer.pl (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: mineserwer.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, Creative, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Rețea multi-mod care oferă Skyblock, Survival, Prison și Creative.",
+    "description": "Rețea multi-mod care oferă Skyblock, Survival, Prison și Creative. Conectare la hub.minesuperior.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: hub.minesuperior.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Survival, Prison, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "Una dintre cele mai longevive rețele de anarhie și survival din 2011.",
+    "description": "Una dintre cele mai longevive rețele de anarhie și survival din 2011. Conectare la play.minetexas.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.minetexas.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Anarhie, Survival, Economie, Clasic"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "Server unic de semi-anarhie cu artefacte personalizate și gameplay nerestricționat.",
+    "description": "Server unic de semi-anarhie cu artefacte personalizate și gameplay nerestricționat. Conectare la server.minewind.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: server.minewind.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Anarhie, Semi-Anarhie, RPG, Obiecte personalizate"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "Extrem de ușor, cu umbre și reflexii",
+    "description": "Extrem de ușor, cu umbre și reflexii. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.10–26.4",
+      "Etichete: Potato, Reflexii, Umbre, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "Cel mai vechi server de parkour, puzzle și labirinturi din Minecraft, activ din 2010.",
+    "description": "Cel mai vechi server de parkour, puzzle și labirinturi din Minecraft, activ din 2010. Conectare la zero.minr.org (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: zero.minr.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Parkour, Puzzle, Labirint, Clasic"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "Mod all-in-one care îmbunătățește performanța, reduce consumul de memorie și repară multe bug-uri. Compatibil cu toate modurile tale de performanță preferate!",
+    "description": "Mod all-in-one care îmbunătățește performanța, reduce consumul de memorie și repară multe bug-uri. Compatibil cu toate modurile tale de performanță preferate! Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, MC 1.16.4–26.1.2.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Etichete: Optimizare, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "modmenu": {
+    "tagline": "Adaugă o listă curată de moduri și un ecran de acces la configurări pentru Fabric și Quilt",
+    "description": "Mod Menu adaugă un ecran dedicat Mods în Minecraft pe Fabric și Quilt, permițându-ți să răsfoiești modurile instalate, să cauți după nume și să deschizi ecranul de configurare al fiecărui mod.",
+    "features": [
+      "Listă cu căutare a tuturor modurilor Fabric/Quilt instalate",
+      "Acces direct la ecranele de configurare ale modurilor",
+      "Open-source sub licența MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Platformă rapidă și open-source pentru moduri, plugin-uri, shadere și modpack-uri Minecraft",
+    "description": "Modrinth este o platformă modernă, open-source, pentru publicarea și descoperirea modurilor, plugin-urilor, shaderelor, pachetelor de resurse, data pack-urilor și modpack-urilor Minecraft, cu monetizare prietenoasă pentru creatori.",
+    "features": [
+      "Interfață web rapidă cu filtrare după versiune și loader",
+      "Suportă Fabric, Forge, NeoForge, Quilt, Paper, Purpur și altele",
+      "Cod sursă open-source și API public prietenos cu dezvoltatorii",
+      "Aplicație oficială Modrinth și suport larg în launchere terțe"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Director ucrainean și monitor în timp real pentru servere Minecraft, Discord și gaming",
+    "description": "Monicore este un catalog ucrainean și monitor live de servere pentru comunități active de Discord, Minecraft, Hytale, Rust și GTA. Oferă statistici live ale jucătorilor online, recenzii ale comunității, clasamente, tendințe și adăugare gratuită a serverelor.",
+    "features": [
+      "Monitorizare live online pentru serverele ucrainene de Minecraft și Discord",
+      "Recenzii ale comunității, evaluări și liste în tendințe",
+      "Adăugare gratuită de servere pentru administratorii comunităților"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "Îmbunătățește gestionarea inventarului adăugând diverse funcții butoanelor mouse-ului.",
+    "description": "Îmbunătățește gestionarea inventarului adăugând diverse funcții butoanelor mouse-ului. Disponibil pe Modrinth pentru Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3.",
+    "features": [
+      "Suportat: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
+      "Etichete: Stocare, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "Launcher Minecraft personalizat clasic, open-source, pentru gestionarea mai multor instanțe izolate.",
+    "description": "MultiMC este un launcher open-source personalizat pentru Minecraft, axat pe predictibilitate, stabilitate pe termen lung și simplitate. Gestionează ușor mai multe instanțe izolate de joc, moduri, pachete de resurse și setări Java.",
+    "features": [
+      "Instanțe izolate pentru versiuni și modpack-uri separate",
+      "Gestionare integrată a modurilor, lumilor și pachetelor de resurse",
+      "Gestionare integrată a versiunilor Java și a jurnalelor de erori",
+      "Multiplatformă: Windows, macOS și Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "Server comunitar cu modurile emblematice KitPvP, Prison, WoolWars și Survival.",
+    "description": "Server comunitar cu modurile emblematice KitPvP, Prison, WoolWars și Survival. Conectare la munchymc.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: munchymc.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: KitPvP, Prison, Survival, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "Server spaniol fără licență cu Survival, Skyblock și Prison.",
+    "description": "Server spaniol fără licență cu Survival, Skyblock și Prison. Conectare la play.nauticmc.net (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.nauticmc.net",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, Prison, Spaniol"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "Unul dintre cele mai vechi servere comunitare PvE survival non-profit, activ din 2010.",
+    "description": "Unul dintre cele mai vechi servere comunitare PvE survival non-profit, activ din 2010. Conectare la p.nerd.nu (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: p.nerd.nu",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: PvE, Survival, Comunitate, Clasic"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "Server hardcore de anarhie vanilla cu o hartă veche și istorie bogată.",
+    "description": "Server hardcore de anarhie vanilla cu o hartă veche și istorie bogată. Conectare la oldfag.org (Java Edition 1.21.4+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: oldfag.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Anarhie, Vanilla, Hardcore"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "Rețea vibrantă cu licență ce oferă OP Prison, SkyBlock, Survival SMP și Pixelmon",
+    "description": "OPBlocks se remarcă printr-o estetică tematică cu dulciuri în modurile OP Prison, SkyBlock, Survival SMP și Pixelmon, cu boși și quest-uri personalizate.",
+    "features": [
+      "OP Prison, SkyBlock, SMP și Pixelmon",
+      "Obiecte, boși și quest-uri personalizate",
+      "Comunitate prietenoasă și moderată"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "Rețea germană CityBuild și Skyblock cu obiecte personalizate și economie.",
+    "description": "Rețea germană CityBuild și Skyblock cu obiecte personalizate și economie. Conectare la opsucht.net (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: opsucht.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: CityBuild, Skyblock, German, Economie"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "Server Minecraft Vanilla îmbunătățit cu biomuri, mob-i și tărâmuri personalizate fără moduri",
+    "description": "Origin Realms este un server Java Edition cu licență care extinde Minecraft vanilla cu biomuri personalizate, mob-i, mobilier, anotimpuri și tărâmuri personale folosind un pachet de resurse al serverului — fără moduri pe client.",
+    "features": [
+      "Mob-i, obiecte și biomuri personalizate fără moduri pe client",
+      "Tărâmuri personale pentru jucători și evenimente sezoniere",
+      "Suport modern Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "Cel mai utilizat software de server Minecraft open-source de înaltă performanță",
+    "description": "Paper este un fork de înaltă performanță al Spigot, conceput pentru a îmbunătăți performanța serverului, a remedia erori de gameplay și securitate și a oferi un API bogat de plugin-uri pentru serverele Minecraft Java Edition.",
+    "features": [
+      "Optimizări majore de TPS și încărcare a chunk-urilor față de Vanilla/Spigot",
+      "Compatibilitate largă cu plugin-urile Bukkit, Spigot și Paper",
+      "Patch-uri rapide de securitate și dezvoltare open-source"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "Ești aruncat într-o lume post-nucleară invadată de creaturi parazite hotărâte să consume ce a mai rămas din omenire.",
+    "description": "Ești aruncat într-o lume post-nucleară invadată de creaturi parazite hotărâte să consume ce a mai rămas din omenire. Lumea te va împinge la limită în timp ce lupți pentru supraviețuire împotriva asaltului neîncetat al acestor paraziți înfricoșători.",
+    "features": [
+      "Modloader: Forge",
+      "Aventură",
+      "Dificil",
+      "Luptă"
+    ],
+    "screenshotCaptions": [
+      "Orașe cucerite",
+      "Biomuri parazitare",
+      "Om sălbatic"
+    ]
+  },
+  "performium": {
+    "tagline": "Rețea populară multi-mod cu Survival, Skyblock și minigame-uri.",
+    "description": "Rețea populară multi-mod cu Survival, Skyblock și minigame-uri. Conectare la mc.performium.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mc.performium.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, Skyblock, SMP, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "Un shader pack axat pe gameplay, cu un stil semi-realist",
+    "description": "Un shader pack axat pe gameplay, cu un stil semi-realist. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.16.5–26.3.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.16.5–26.3",
+      "Etichete: Atmosferă, Iluminare colorată, Semi-realist, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "Una dintre cele mai mari rețele internaționale cracked/offline-mode cu BedWars, OP SkyBlock și Lifesteal SMP.",
+    "description": "PikaNetwork este o rețea majoră de servere multiplayer accesibilă jucătorilor cu sau fără un cont Minecraft premium. Oferă BedWars activ, Practice PvP, OP Factions, OP SkyBlock și Lifesteal SMP cu mii de jucători simultan zilnic.",
+    "features": [
+      "Nu necesită licență premium (compatibil cracked)",
+      "BedWars competitiv, Practice și Lifesteal SMP",
+      "Economie personalizată echilibrată și recompense sezoniere"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "Server unic de survival cu pirați, nave funcționale, tunuri și bătălii navale.",
+    "description": "Server unic de survival cu pirați, nave funcționale, tunuri și bătălii navale. Conectare la mc.piratemc.com (Java Edition 1.18.2+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mc.piratemc.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Pirați, Survival, Nave, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "Procesare a imaginilor pe dispozitiv și paletă de blocuri ajustabilă",
+    "description": "Transformă o imagine în map art plat pentru Minecraft folosind beton, lână și teracotă. Exclude blocurile pe care nu le poți aduna, ajustează decuparea și dithering-ul, apoi verifică lista de materiale. Împarte o pictură murală într-o grilă de până la 4 × 4 hărți și descarcă plăcile de 128 × 128 ca fișiere PNG și schematice Sponge v3 într-o singură arhivă ZIP. Acest instrument gratuit de browser face parte din colecția noastră BlockForge Games.",
+    "features": [
+      "Procesare a imaginilor pe dispozitiv și paletă de blocuri ajustabilă",
+      "Hărți individuale și picturi murale împărțite până la 512 × 512 blocuri",
+      "Previzualizări de plăci, schematice și liste de materiale CSV"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "Rețea multi-mod cu Survival, Skyblock, Prison și crossplay.",
+    "description": "Rețea multi-mod cu Survival, Skyblock, Prison și crossplay. Conectare la play.pixelblockmc.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.pixelblockmc.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, Skyblock, Prison, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "Comunitate creativă Minecraft pentru hărți, skin-uri, pachete de texturi, data pack-uri și bloguri",
+    "description": "Planet Minecraft este una dintre cele mai vechi și mai mari comunități creative Minecraft, găzduind hărți personalizate, skin-uri, pachete de texturi, data pack-uri, schematice, moduri și liste de servere.",
+    "features": [
+      "Mii de hărți personalizate, construcții și aventuri",
+      "Bibliotecă uriașă de skin-uri cu unelte integrate",
+      "Data pack-uri, pachete de resurse, moduri și bloguri ale creatorilor",
+      "Concursuri comunitare, prezentări și liste de servere"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "MMORPG Minecraft gratuit inspirat de CTM, cu temnițe, boși și quest-uri lucrate manual.",
+    "description": "MMORPG Minecraft gratuit inspirat de CTM, cu temnițe, boși și quest-uri lucrate manual. Conectare la server.playmonumenta.com (Java Edition 1.20.4+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: server.playmonumenta.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: MMORPG, RPG, CTM, Temnițe"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "Server în stil Pokémon vanilla jucabil fără moduri, printr-un pachet de resurse personalizat.",
+    "description": "Server în stil Pokémon vanilla jucabil fără moduri, printr-un pachet de resurse personalizat. Conectare la play.pokefind.co (Java Edition 1.21.5–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.pokefind.co",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Pokemon, Vanilla, RPG, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "Rețea mare Pixelmon și Cobblemon cu săli de antrenament, turnee și economie.",
+    "description": "Rețea mare Pixelmon și Cobblemon cu săli de antrenament, turnee și economie. Conectare la play.pokehub.org (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.pokehub.org",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Pixelmon, Cobblemon, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "Modpack creat inițial pentru serverul Pokemon Elysium, un pachet axat pe Cobblemon cu accente steampunk low-tech.",
+    "description": "Modpack creat inițial pentru serverul Pokemon Elysium, un pachet axat pe Cobblemon cu accente steampunk low-tech.",
+    "features": [
+      "Modloader: Fabric",
+      "Aventură",
+      "Luptă",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "Conversie de coordonate între Overworld și Nether",
+    "description": "Planifică o rută prin Nether între bazele tale din Minecraft. Convertește coordonatele Overworld și Nether în ambele direcții, setează separat înălțimea fiecărui portal și compară rutele directe cu cele în unghi drept. O estimare de conectare pentru Java Edition folosește portalurile înregistrate pentru a semnala posibile conflicte înainte să construiești. Acest instrument gratuit de browser face parte din colecția noastră BlockForge Games.",
+    "features": [
+      "Conversie de coordonate între Overworld și Nether",
+      "Perechi de portaluri denumite și hartă a rutei",
+      "Hartă PNG, coordonate CSV și atlas JSON editabil"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "Server RPG cu vrăjitori, vrăji, quest-uri, cursuri și roleplay.",
+    "description": "Server RPG cu vrăjitori, vrăji, quest-uri, cursuri și roleplay. Conectare la play.potterworldmc.com (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.potterworldmc.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: RPG, Magie, Roleplay, Quest-uri"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "Launcher Minecraft open-source ușor, cu instanțe izolate și suport Modrinth și CurseForge",
+    "description": "Prism Launcher este un launcher Minecraft popular, gratuit și open-source (GPL-3.0), axat pe gestionarea curată a instanțelor, instalarea directă a modpack-urilor și modurilor de pe Modrinth și CurseForge și configurarea flexibilă Java pe Windows, macOS și Linux.",
+    "features": [
+      "100% open-source (GPL-3.0) pe GitHub",
+      "Manager integrat pentru moduri, shadere și pachete de resurse Modrinth și CurseForge",
+      "Instanțe de joc izolate și gestionare automată a runtime-ului Java"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "Distribuție Linux comunitară bazată pe Arch (KDE, GNOME, Cinnamon, niri) excelentă pentru Minecraft",
+    "description": "PrismLinux este o distribuție Linux open-source, condusă de comunitate, bazată pe Arch Linux și managerul de pachete pacman. Caracteristica sa cheie este un singur instalator ISO universal care îți permite să alegi mediul desktop sau compositorul în timpul instalării: KDE Plasma, GNOME, Cinnamon sau compositorul Wayland cu derulare niri. Cu kerneluri și drivere actualizate și setări implicite practice, este foarte potrivită pentru gaming și rularea fluidă a Minecraft pe Linux.",
+    "features": [
+      "Bazată pe Arch Linux cu managerul de pachete pacman și drivere recente",
+      "Un singur ISO universal care oferă KDE Plasma, GNOME, Cinnamon sau niri la instalare",
+      "Setări implicite practice pentru gaming, Minecraft și activitățile zilnice",
+      "Dezvoltare comunitară deschisă pe GitLab (GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "Anarhie vanilla pură fără hack-uri și cu zero pay-to-win.",
+    "description": "Anarhie vanilla pură fără hack-uri și cu zero pay-to-win. Conectare la purityvanilla.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: purityvanilla.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Anarhie, Vanilla, Fără hack-uri"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "Rețea clasică de OP Prison cu licență, economie profundă, descântece personalizate și PvP între bande",
+    "description": "Activ de peste un deceniu, Purple Prison oferă o experiență OP Prison rafinată cu descântece personalizate pentru târnăcoape, mine ale jucătorilor, bande și PvP competitiv.",
+    "features": [
+      "Server emblematic longeviv de OP Prison",
+      "Descântece personalizate, mine și războaie între bande",
+      "Suportă Minecraft de la 1.8 până la 1.21+"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "Fork Paper open-source compatibil direct, axat pe personalizare profundă a serverului și performanță",
+    "description": "Purpur este un server Minecraft open-source construit pe Paper și Pufferfish, oferind sute de opțiuni de configurare pentru gameplay, mob-i și performanță, păstrând compatibilitatea completă cu plugin-urile Paper.",
+    "features": [
+      "Include patch-urile de performanță Paper și Pufferfish",
+      "Sute de opțiuni pentru personalizarea gameplay-ului și a mob-ilor",
+      "Licență MIT cu suport complet pentru plugin-urile Paper/Spigot"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "Server de top cu licență pentru antrenament de luptă modernă 1.9+ și dueluri personalizate",
+    "description": "PvP Legacy este serverul principal de antrenament pe Java Edition pentru lupta modernă din Minecraft (1.9–1.21+), oferind editoare de kituri personalizate, Crystal PvP, dueluri Axe/Shield și matchmaking ranked.",
+    "features": [
+      "Editor de kituri personalizate și dueluri 1v1/pe echipe",
+      "Kituri Crystal PvP, Axe, Sword, UHC și SMP",
+      "Axat pe lupta modernă Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "Server PvP modern 1.21+ pentru dueluri, Crystal PvP și antrenament de luptă.",
+    "description": "Server PvP modern 1.21+ pentru dueluri, Crystal PvP și antrenament de luptă. Conectare la pvphub.me (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: pvphub.me",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: PvP, Duels, Crystal PvP, Antrenament"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "Rețea de antrenament PvP cu boți PvP personalizabili și dueluri clasice.",
+    "description": "Rețea de antrenament PvP cu boți PvP personalizabili și dueluri clasice. Conectare la pvp.land (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: pvp.land",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: PvP, Antrenament, Dueluri cu boți, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Rețea competitivă populară pentru Skyblock, Prison și Factions clasic.",
+    "description": "Rețea competitivă populară pentru Skyblock, Prison și Factions clasic. Conectare la play.pvpwars.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.pvpwars.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Prison, Factions, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "Rețea poloneză fără licență cu EarthSMP, BoxPvP și survival clasic.",
+    "description": "Rețea poloneză fără licență cu EarthSMP, BoxPvP și survival clasic. Conectare la pykmc.pl (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: pykmc.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, BoxPvP, Earth, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "Server polonez fără licență cu BoxPvP, OneBlock, Survival și evenimente.",
+    "description": "Server polonez fără licență cu BoxPvP, OneBlock, Survival și evenimente. Conectare la rapy.pl (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: rapy.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, BoxPvP, OneBlock, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "Duce realismul în Minecraft la nivelul următor.",
+    "description": "Duce realismul în Minecraft la nivelul următor.",
+    "features": [
+      "Modloader: Fabric",
+      "Aventură",
+      "Dificil"
+    ],
+    "screenshotCaptions": [
+      "Ambianță înfricoșătoare",
+      "Tendințe de sete",
+      "Progresie realistă"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | Un modpack de performanță care îți salvează PC-ul să nu devină un cartof fiert, cu o colecție remarcabil optimizată de moduri!",
+    "description": "1.16.5-26.3 | Un modpack de performanță care îți salvează PC-ul să nu devină un cartof fiert, cu o colecție remarcabil optimizată de moduri!",
+    "features": [
+      "Modloader: Fabric",
+      "Ușor",
+      "Multiplayer",
+      "Optimizare"
+    ],
+    "screenshotCaptions": [
+      "Logo Remarkably Optimized",
+      "Banner Remarkably Optimized",
+      "Răsărit printre cireși înfloriți"
+    ]
+  },
+  "replaymod": {
+    "tagline": "Un mod Minecraft pentru a înregistra, retrăi și distribui experiența ta.",
+    "description": "Un mod Minecraft pentru a înregistra, retrăi și distribui experiența ta. Disponibil pe Modrinth pentru Fabric, Forge, MC 1.10.2–26.3.",
+    "features": [
+      "Suportat: Fabric, Forge, MC 1.10.2–26.3",
+      "Etichete: Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[WIP] Un shaderpack de gameplay bazat pe Complementary Reimagined, cu lumină colorată a blocurilor și umbre clare",
+    "description": "[WIP] Un shaderpack de gameplay bazat pe Complementary Reimagined, cu lumină colorată a blocurilor și umbre clare. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.19.2–1.21.9.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.19.2–1.21.9",
+      "Etichete: Iluminare colorată, Umbre, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "Rețea franceză mare de minigame-uri fără licență cu BedWars, Practice și Skyblock.",
+    "description": "Rețea franceză mare de minigame-uri fără licență cu BedWars, Practice și Skyblock. Conectare la play.rinaorc.com (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.rinaorc.com",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Minigames, BedWars, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "Un modpack indispensabil pentru jucătorii de Redstone — ușor, rapid și compact sunt caracteristicile sale!",
+    "description": "Un modpack indispensabil pentru jucătorii de Redstone — ușor, rapid și compact sunt caracteristicile sale!",
+    "features": [
+      "Modloader: Fabric",
+      "Ușor",
+      "Multiplayer",
+      "Optimizare"
+    ],
+    "screenshotCaptions": [
+      "Prezentare efecte",
+      "Prezentare efecte",
+      "Prezentare efecte"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "Client PvP ușor cu FPS ridicat, moduri HUD integrate și suport pentru conturi Microsoft și offline.",
+    "description": "Client PvP ușor cu FPS ridicat, moduri HUD integrate și suport pentru conturi Microsoft și offline. Platforme: Windows, macOS, Linux.",
+    "features": [
+      "Platforme: Windows, macOS, Linux",
+      "Puncte forte: PvP, Creștere FPS, Offline, 1.8–1.21",
+      "Site oficial: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Rețea legendară care găzduiește Annihilation și modul de supraviețuire cu zombi MineZ.",
+    "description": "Rețea legendară care găzduiește Annihilation și modul de supraviețuire cu zombi MineZ. Conectare la play.shotbow.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.shotbow.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Annihilation, MineZ, Minigames, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "Shaderpack foarte optimizat pentru MC: Java Edition, activ din 2012!\nRulează pe orice hardware și suportă fiecare versiune MC începând cu 1.7.10.",
+    "description": "Shaderpack foarte optimizat pentru MC: Java Edition, activ din 2012!\nRulează pe orice hardware și suportă fiecare versiune MC începând cu 1.7.10. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.10–26.4",
+      "Etichete: Atmosferă, Fantasy, Semi-realist, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Un chat vocal funcțional în Minecraft!",
+    "description": "Un chat vocal funcțional în Minecraft! Disponibil pe Modrinth pentru Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a.",
+    "features": [
+      "Suportat: Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a",
+      "Etichete: Aventură, Social, Utilitare, Bukkit, Bungeecord",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "Previzualizare 3D live cu ciclu de mers",
+    "description": "Skin Studio este un editor gratuit în browser pentru skin-uri clasice Minecraft 64×64. Pentru a desena o glugă, desfășoară capul, pictează pe fețele sale etichetate și rotește previzualizarea 3D pentru a verifica îmbinările. Comută la stratul exterior pentru a adăuga căști sau o pălărie fără a acoperi desenul original. O pensulă în oglindă păstrează fața simetrică, iar instrumentul de umplere se oprește la marginea fiecărei fețe. Editorul salvează o ciornă în browser și exportă un PNG fără filigran și fără autentificare. Folosește aspectul clasic al brațului de patru pixeli.",
+    "features": [
+      "Previzualizare 3D live cu ciclu de mers",
+      "Strat de bază și strat exterior separate",
+      "Pictare în oglindă și umplere limitată la față",
+      "Export PNG 64×64 fără autentificare"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "Launcher Minecraft proprietar semnalat ca PERICULOS (avertisment virus/malware)",
+    "description": "SKlauncher este un launcher Minecraft cu sursă închisă despre care există dovezi raportate de comportament periculos/malițios. Utilizarea este puternic descurajată din motive de securitate.",
+    "features": [
+      "Software proprietar cu sursă închisă",
+      "Raport activ de avertizare de securitate (apasă insigna PERICULOS pentru dovezi)"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "Serverul original oficial de Skyblock, activ din 2012.",
+    "description": "Serverul original oficial de Skyblock, activ din 2012. Conectare la skyblock.net (Java Edition 1.8+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: skyblock.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Economie, Clasic"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Un modpack pentru Hypixel Skyblock cu utilitare comune pe client, alături de modul Skyblocker.",
+    "description": "Un modpack pentru Hypixel Skyblock cu utilitare comune pe client, alături de modul Skyblocker.",
+    "features": [
+      "Modloader: Fabric",
+      "Ușor",
+      "Multiplayer"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "Server Pixelmon și Cobblemon condus de comunitate, cu evenimente regulate.",
+    "description": "Server Pixelmon și Cobblemon condus de comunitate, cu evenimente regulate. Conectare la play.smashmc.co (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.smashmc.co",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Cobblemon, Pixelmon, Survival, Evenimente"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Client PvP modern open-source cu o interfață curată inspirată de Material și FPS ridicat.",
+    "description": "Client PvP modern open-source cu o interfață curată inspirată de Material și FPS ridicat. Platforme: Windows, macOS, Linux.",
+    "features": [
+      "Platforme: Windows, macOS, Linux",
+      "Puncte forte: Open Source, PvP, Creștere FPS, Interfață modernă",
+      "Site oficial: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Modul emblematic de optimizare de pe Modrinth care modernizează motorul de randare al Minecraft pentru câștiguri masive de FPS",
+    "description": "Sodium este un mod puternic de optimizare a randării pentru Minecraft (cu suport pentru Fabric, NeoForge și Quilt), dezvoltat de CaffeineMC și găzduit ca modul #1 cel mai descărcat de pe Modrinth. Înlocuind complet vechiul pipeline de randare a chunk-urilor din Minecraft cu tehnici OpenGL moderne multi-threaded, Sodium oferă framerate-uri de 2x–4x mai mari, eliminând în același timp scăderile bruște de cadre și blocajele.\n\nSodium păstrează paritatea vizuală completă cu Minecraft vanilla, introduce un ecran Video Settings curat și reproiectat și funcționează impecabil alături de ecosistemul extins, inclusiv Iris Shaders și Lithium.",
+    "features": [
+      "Creștere de 200%–400% a FPS-ului datorită unui pipeline modern de randare a chunk-urilor",
+      "Reducere drastică a vârfurilor de frame-time și a sacadărilor la încărcarea chunk-urilor",
+      "Interfață Video Settings reproiectată cu calitate vizuală fidelă versiunii vanilla",
+      "Disponibil pe Modrinth pentru Fabric, NeoForge și Quilt, cu codul sursă pe GitHub"
+    ],
+    "screenshotCaptions": [
+      "Performanță ridicată de randare a chunk-urilor cu FPS mare și Sodium activat",
+      "Interfața Video Settings reproiectată în joc de Sodium",
+      "Randare fluidă la distanțe mari de vizualizare în Minecraft"
+    ]
+  },
+  "solas-shader": {
+    "tagline": "Un shaderpack modern stilizat fantasy cu iluminare colorată și grafică uimitoare",
+    "description": "Un shaderpack modern stilizat fantasy cu iluminare colorată și grafică uimitoare. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.12–26.3.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.12–26.3",
+      "Etichete: Iluminare colorată, Fantasy, PBR, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "spark este un profiler de performanță pentru clienți, servere și proxy-uri Minecraft.",
+    "description": "spark este un profiler de performanță pentru clienți, servere și proxy-uri Minecraft. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Etichete: Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "Un shader pack creat pentru a reda stilul anulatului Super Duper Graphics Pack și al altor titluri Minecraft populare.",
+    "description": "Un shader pack creat pentru a reda stilul anulatului Super Duper Graphics Pack și al altor titluri Minecraft populare. Disponibil pe Modrinth pentru Iris, Optifine, MC 1.13–26.4.",
+    "features": [
+      "Suportat: Iris, Optifine, MC 1.13–26.4",
+      "Etichete: Scăzut, PBR, Vanilla-like, Iris, Optifine",
+      "Pagina oficială Modrinth: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "Server spaniol fără licență cu Survival, Skyblock și Prison.",
+    "description": "Server spaniol fără licență cu Survival, Skyblock și Prison. Conectare la mc.supercraft.es (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: mc.supercraft.es",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "Rețea ceho-slovacă fără licență cu BedWars, minigame-uri și Survival.",
+    "description": "Rețea ceho-slovacă fără licență cu BedWars, minigame-uri și Survival. Conectare la play.survival-games.cz (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.survival-games.cz",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Minigames, Survival, BedWars, Ceh"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Un modpack ușor pentru a intra direct într-o lume cu prietenii, folosind Simple Voice Chat, pe Lunar Client.",
+    "description": "Un modpack ușor pentru a intra direct într-o lume cu prietenii, folosind Simple Voice Chat, pe Lunar Client.",
+    "features": [
+      "Modloader: Fabric",
+      "Ușor",
+      "Multiplayer",
+      "Optimizare"
+    ],
+    "screenshotCaptions": [
+      "SVC pentru Lunar Client",
+      "Chat vocal în joc"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "Server polonez popular fără licență care oferă Survival, BoxPvP și Skyblock.",
+    "description": "Server polonez popular fără licență care oferă Survival, BoxPvP și Skyblock. Conectare la tabmc.pl (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: tabmc.pl",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, BoxPvP, Skyblock, Polonez"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "un modpack horror înfricoșător",
+    "description": "un modpack horror înfricoșător",
+    "features": [
+      "Modloader: Forge",
+      "Aventură",
+      "Dificil",
+      "Optimizare"
+    ],
+    "screenshotCaptions": [
+      "omul cavernelor",
+      "herobrine",
+      "fratele autist al lui The Man from the Fog"
+    ]
+  },
+  "theseed": {
+    "tagline": "Server mare de Survival SMP și Towny cu crossplay și o comunitate prietenoasă.",
+    "description": "Server mare de Survival SMP și Towny cu crossplay și o comunitate prietenoasă. Conectare la play.theseedmc.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.theseedmc.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, SMP, Towny, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "tlauncher": {
+    "tagline": "Launcher Minecraft neoficial popular (RU) semnalat ca PERICULOS",
+    "description": "TLauncher este un launcher Minecraft proprietar de origine rusă. Suportă lansarea diverselor versiuni Minecraft, instalarea Forge, Fabric, OptiFine, modpack-uri și skin-uri personalizate, dar are sursă închisă și este semnalat ca PERICULOS din cauza problemelor de securitate documentate și a comportamentului suspect.",
+    "features": [
+      "Lansare rapidă pentru versiuni Minecraft cu configurare integrată Forge, Fabric și OptiFine",
+      "Catalog integrat de moduri, skin-uri și pachete de resurse",
+      "Software proprietar cu sursă închisă (origine: Rusia)",
+      "Semnalat ca PERICULOS — vezi dovezile video în raportul de pericol"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "Răsfoiește moduri și pachete de texturi Minecraft după versiune",
+    "description": "topmclist este un site independent pentru descoperirea modurilor și pachetelor de texturi Minecraft. Jucătorii pot naviga după tipul proiectului și versiunea Minecraft, pot verifica creditele creatorilor și informațiile de compatibilitate și pot urma linkurile de descărcare de pe paginile proiectelor. PackTok adaugă un flux glisabil de scurte previzualizări în joc, inclusiv comparații înainte și după pentru multe pachete de texturi.",
+    "features": [
+      "Răsfoiește moduri și pachete de texturi Minecraft după versiune",
+      "Previzualizări în joc și comparații înainte și după",
+      "Pagini de proiect cu creditele creatorilor, compatibilitate și linkuri de descărcare"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "Rețea de minigame-uri personalizate cu pachete de resurse dedicate și moduri competitive.",
+    "description": "Rețea de minigame-uri personalizate cu pachete de resurse dedicate și moduri competitive. Conectare la tubnet.gg (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: tubnet.gg",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Minigames, Crystal Rush, PvP, Evenimente"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "Server relaxant de Survival SMP cu licență, protecția terenurilor, economie a jucătorilor și zero griefing",
+    "description": "Tulip Survival oferă o experiență Survival SMP relaxată, fără griefing, cu revendicarea terenurilor, magazine ale jucătorilor, pescuit personalizat și o comunitate primitoare.",
+    "features": [
+      "Survival SMP relaxant fără griefing",
+      "Protecția terenurilor și economie condusă de jucători",
+      "Pescuit personalizat și evenimente comunitare"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "Rețea germană de minigame-uri și BedWars care suportă jucători fără licență.",
+    "description": "Rețea germană de minigame-uri și BedWars care suportă jucători fără licență. Conectare la twerion.net (Java Edition 1.7.2–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: twerion.net",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: BedWars, Minigames, PvP, German"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "Rețea masivă de minigame-uri fără licență cu BedWars, SkyWars, EggWars și ArenaPvP",
+    "description": "UniversoCraft este una dintre cele mai mari rețele Minecraft prietenoase cu conturile fără licență din lume, având mii de jucători simultan în BedWars, SkyWars, Survival și ArenaPvP.",
+    "features": [
+      "Mii de jucători online zilnic",
+      "Compatibil offline / fără licență",
+      "Catalog uriaș de minigame-uri și PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "Plugin open-source care permite versiunilor mai noi de client Minecraft să se conecteze la serverul tău",
+    "description": "ViaVersion este plugin-ul standard open-source de protocol multi-versiune pentru Paper, Purpur, Spigot, Velocity și Fabric, permițând clienților Minecraft mai noi să se conecteze fără a actualiza imediat serverul.",
+    "features": [
+      "Suport din prima zi pentru versiunile mai noi de Minecraft",
+      "Funcționează pe Paper, Purpur, Velocity, BungeeCord și Fabric",
+      "Open-source sub licența GPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "Minecraft Java Edition pe Android",
+    "description": "VMcraft este un launcher Minecraft: Java Edition pentru Android. Descarcă versiuni ale jocului, instalează moduri și modpack-uri, conectează-te cu Microsoft sau joacă offline și personalizează controalele tactile. Disponibil pe RuStore și la vmcraft.mineholde.pro. Proiect independent, neafiliat cu Mojang sau Microsoft.",
+    "features": [
+      "Minecraft Java Edition pe Android",
+      "Moduri și modpack-uri",
+      "Conturi Microsoft și offline",
+      "Controale tactile personalizate",
+      "Distribuție pe RuStore"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "Rețea cu tematică spațială cu Skyblock, Prison, OneBlock și Pixelmon.",
+    "description": "Rețea cu tematică spațială cu Skyblock, Prison, OneBlock și Pixelmon. Conectare la mc.vortexnetwork.net (Java Edition 1.8–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: mc.vortexnetwork.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Skyblock, Prison, Pixelmon, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "Șase structuri ajustabile cu o secțiune 3D",
+    "description": "Planifică o construcție Minecraft strat cu strat. Începe cu un turn, pod sau dom, ajustează dimensiunile, apoi comută din vizualizarea 3D într-o secțiune orizontală pentru a plasa sau șterge blocuri individuale. Verifică necesarul de materiale înainte să construiești manual sau exportă o schematică Sponge v3 pentru Java Edition. Acest instrument gratuit de browser face parte din colecția noastră BlockForge Games.",
+    "features": [
+      "Șase structuri ajustabile cu o secțiune 3D",
+      "Straturi de blocuri editabile și număr de materiale",
+      "Schematice Sponge v3, CSV și fișiere de proiect editabile"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "Rețea relaxantă PvE Survival cu obiecte personalizate, joburi și mai multe tărâmuri.",
+    "description": "Rețea relaxantă PvE Survival cu obiecte personalizate, joburi și mai multe tărâmuri. Conectare la play.vulengate.com (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.vulengate.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, SMP, Obiecte personalizate, PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "Teleportează-te de la o piatră de drum (waystone) la alta sau fabrică pergamente magice pentru teleportare.",
+    "description": "Teleportează-te de la o piatră de drum (waystone) la alta sau fabrică pergamente magice pentru teleportare. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, MC 1.16.5–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Etichete: Aventură, Magie, Transport, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "Server clasic de OP Prison cu mine personalizate, bande și ranguri de prestigiu.",
+    "description": "Server clasic de OP Prison cu mine personalizate, bande și ranguri de prestigiu. Conectare la play.wildprison.net (Java Edition 1.7.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.wildprison.net",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Prison, OP Prison, Economie"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "Server relaxant SMP vanilla-plus cu economie, clanuri și protecția terenurilor.",
+    "description": "Server relaxant SMP vanilla-plus cu economie, clanuri și protecția terenurilor. Conectare la play.wildwoodsmp.com (Java Edition 1.12.2–1.21+). Necesită un cont oficial Minecraft cu licență.",
+    "features": [
+      "IP de conectare la server: play.wildwoodsmp.com",
+      "Necesită cont oficial Minecraft (Microsoft) cu licență",
+      "Moduri principale și puncte forte: Survival, SMP, Economie, Protecții"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "Cel mai mare MMORPG din Minecraft vanilla fără niciun mod pe client",
+    "description": "Wynncraft este o experiență MMORPG completă construită integral în Minecraft. Explorează provincii vaste, stăpânește clase unice cu arbori de abilități personalizați, cucerește temnițe provocatoare și alătură-te războaielor epice între bresle.",
+    "features": [
+      "Lume RPG persistentă masivă",
+      "Sute de quest-uri narative cu voce",
+      "Arbori de abilități și vrăji personalizate pe clase",
+      "Războaie între bresle și boși de raid"
+    ],
+    "screenshotCaptions": [
+      "Provincia Wynn",
+      "Lupta cu boss-ul din temniță"
+    ]
+  },
+  "xaeros-minimap": {
+    "tagline": "Afișează o hartă a terenului din apropiere, a jucătorilor, mob-ilor și entităților în colțul ecranului. Îți permite să creezi puncte de reper care te ajută să găsești locațiile marcate.",
+    "description": "Afișează o hartă a terenului din apropiere, a jucătorilor, mob-ilor și entităților în colțul ecranului. Îți permite să creezi puncte de reper care te ajută să găsești locațiile marcate. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Etichete: Aventură, Transport, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "Adaugă o hartă a lumii pe tot ecranul care îți arată ce ai explorat în lume. Funcționează excelent împreună cu Xaero's Minimap.",
+    "description": "Adaugă o hartă a lumii pe tot ecranul care îți arată ce ai explorat în lume. Funcționează excelent împreună cu Xaero's Minimap. Disponibil pe Modrinth pentru Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Suportat: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Etichete: Aventură, Transport, Utilitare, Fabric, Forge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "Pachetul de texturi pentru oamenii care urăsc pachetele de texturi.",
+    "description": "Pachetul de texturi pentru oamenii care urăsc pachetul de texturi. Disponibil pe Modrinth pentru Minecraft, MC 1.13–1.21.",
+    "features": [
+      "Suportat: Minecraft, MC 1.13–1.21",
+      "Etichete: 16x, Mediu, Vanilla-like, Minecraft",
+      "Pagina oficială Modrinth: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "xmcl": {
+    "tagline": "Launcher Minecraft modern open-source cu suport Steam Deck, Gamepad, Flathub și gestionare inteligentă a legăturilor pe disc",
+    "description": "X Minecraft Launcher (XMCL) este un launcher Minecraft modern, multiplatformă și open-source, dezvoltat de echipa chineză Voxelum. Caracteristica sa de inginerie remarcabilă este arhitectura de stocare: XMCL păstrează toate modurile, pachetele de resurse, shaderele și resursele jocului într-un depozit central unificat și le atașează instanțelor individuale folosind hard link-uri sau symbolic link-uri. Astfel se elimină fișierele duplicate între mai multe modpack-uri și se economisesc gigabytes de spațiu pe disc.\n\nXMCL este disponibil oficial pe Flathub pentru Linux, dispune de suport dedicat pentru Steam Deck și include navigare nativă cu Gamepad. Oferă instalare printr-un clic pentru Vanilla, Forge, NeoForge, Fabric, Quilt și OptiFine alături de configurarea automată a runtime-ului Java, descărcări directe de pe CurseForge și Modrinth, multiplayer peer-to-peer (XMCL Together prin WebRTC), analiză a jurnalelor de erori și suport complet pentru conturi Microsoft, Ely.by și LittleSkin.",
+    "features": [
+      "Suport complet pentru Steam Deck, controale Gamepad și pachet oficial Flathub",
+      "Optimizare a spațiului pe disc prin Hardlinks / Symlinks între instanțe",
+      "Descărcări directe de moduri și modpack-uri de pe Modrinth și CurseForge",
+      "Multiplayer P2P integrat (XMCL Together) și configurare automată Java / modloader"
+    ],
+    "screenshotCaptions": [
+      "Panoul principal XMCL cu prezentare detaliată a instanțelor",
+      "Crearea instanțelor și selectarea modloader-ului (Fabric, Forge, NeoForge, Quilt)",
+      "Magazin integrat de modpack-uri alimentat de Modrinth și CurseForge",
+      "Manager local de moduri cu grupare și actualizări printr-un clic"
+    ]
+  },
+  "yt-acookiegod": {
+    "tagline": "Canal YouTube aCookieGod (@aCookieGod)",
+    "description": "tipul ciudat cu voce groasă\nmagazin oficial de merch: https://acookiegod.com/\n\nemail de afaceri: cookie@night.co\nemail: acookiegod@gmail.com\n\ntrimite-mi fan mail:\nPO BOX 446\nEdmonton STN MAIN, AB\nCanada\nT5J 2K1",
+    "features": [
+      "Canal oficial YouTube @aCookieGod",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-bakiua": {
+    "tagline": "Canal YouTube @bakiUA",
+    "description": "Salut! Sunt Baki și dacă ești aici înseamnă că îți place să urmărești videoclipuri despre Minecraft! Abonează-te și dă like",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "Canal YouTube @Baneronetwo",
+    "description": "miau-miau",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "Canal YouTube Cryptozoology (@Cryptozoology)",
+    "description": "joc jocul cu cuburi",
+    "features": [
+      "Canal oficial YouTube @Cryptozoology",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "Canal YouTube @dauross",
+    "description": "Îmi place să mănânc Salut prietene) Mă bucur să te văd pe canalul meu Aici vei găsi videoclipuri tari cu Minecraft, chiar în LIMBA UCRAINEANĂ ⚡️Colaborări/publicitate➔ daurossforcoop@gmail.com ✨Canal Telegram➔ https://t.me/daurossua 💸Susține-mă➔ https://donatello.to/dauross 📱Instagram-ul meu (cosplay, craft)➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️TikTok-ul meu➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "Canal YouTube ICEWAS (@icewas)",
+    "description": "Salut tuturor! Sunt icewas. Fac animații Minecraft și filmez playthrough-uri de jocuri.",
+    "features": [
+      "Canal oficial YouTube @icewas",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "Canal YouTube Imi Kin (@ImiKin-n2x)",
+    "description": "ABONEAZĂ-TE ȘI FII PARTE DIN FAMILIA MEA ❤️\n\nPentru afaceri : paal7592@gmail.com",
+    "features": [
+      "Canal oficial YouTube @ImiKin-n2x",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "Canal YouTube @LikaD",
+    "description": "Trebuie scris ceva aici?",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "Canal YouTube LockDownLife (@LockDownLife)",
+    "description": "Cub alb-negru fără expresie care joacă Minecraft Hardcore!\n\nDacă ești interesat să sponsorizezi un videoclip LockDownLife, te rog să scrii la adresa de email de mai jos!\n\n SponsorLockDownLife@gmail.com",
+    "features": [
+      "Canal oficial YouTube @LockDownLife",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "Canal YouTube MrBeast Gaming (@MrBeastGaming)",
+    "description": "Videoclip nou MrBeast sau MrBeast Gaming în fiecare sâmbătă la prânz, ora estică!\n\nMrBeast Gaming - ABONEAZĂ-TE SAU ALTCEVA",
+    "features": [
+      "Canal oficial YouTube @MrBeastGaming",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "Canal YouTube Knoxy (@PlayzKnoxy)",
+    "description": "👇 Joacă NOUL JOC al lui Knoxy👇\n\n👊 Salut! Numele meu este Knoxy!\n🤝 Sunt pasionat de Minecraft și de lumea sa cu posibilități nesfârșite de distracție și divertisment. Mi-am dorit mereu propriul meu canal, unde să pot împărtăși experiențele cu prietenii mei sub formă de conținut.\n🚀 Voi posta videoclipuri zilnic și sper să aducă bucurie întregii comunități Knoxy, pe care sper să o creez împreună cu toți cei care se bucură și interacționează cu videoclipurile mele.\n❤️ Sper să vă placă conținutul meu și nu ezitați să faceți parte din #knoxygang. Aveți grijă de voi!",
+    "features": [
+      "Canal oficial YouTube @PlayzKnoxy",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "Canal YouTube @PotomKich_",
+    "description": "Abonează-te la cubism ucrainean de calitate!",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "Canal YouTube ProBoiz 95 (@ProBoiz95)",
+    "description": "SALUT PROGANG!🔥\n\nOBIECTIVE ATINSE~\n🎉Canal creat - 18 aprilie 2020\n👍🏻100 abonați - Completat - 16 iulie 2020\n👑10.000 abonați - Completat - 21 sept 2020\n💎100.000 abonați - Completat - 4 ian 2021\n🏆500.000 abonați - Completat - 10 iulie 2021\n🎯1M abonați - Completat - 15 nov 2021\n🔱4M abonați - Completat - 4 nov 2023\n🚀5M abonați - Completat - 18 iunie 2024\n☁️6M abonați - Completat - 1 ian 2025\n🌍7M abonați - Completat - 21 iunie 2025\n🌑8M abonați - Completat - 1 feb 2026\n☀️9M abonați - Completat - 17 aug 2026\n🌌10M abonați - ???\n\n9 Milioane ProGang!!! 🎂 Mulțumim pentru DRAGOSTEA voastră 💗\nSuntem la 90%...\nPregătiți-vă...\n\nColaborări de afaceri - proboizofficial@gmail.com",
+    "features": [
+      "Canal oficial YouTube @ProBoiz95",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "Canal YouTube PurpleByte Studio (@PurpleByteCreations)",
+    "description": "Suntem o echipă specializată în crearea de produse pentru Minecraft Bedrock Edition.",
+    "features": [
+      "Canal oficial YouTube @PurpleByteCreations",
+      "Conținut Minecraft și gaming"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "Canal YouTube @ReTkon18",
+    "description": "Ghicește despre ce subiect va fi următorul meu videoclip Dacă ghicești = o bomboană oriunde în lume ✅ Pentru publicitate sau colaborări email: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "Canal YouTube @Sanyaua",
+    "description": "Salut! Sunt Sanya Magazinul meu - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "Canal YouTube @weezzykk",
+    "description": "pur și simplu iubesc Minecraft",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "Canal YouTube @winord-ua",
+    "description": "Salutare oameni buni! Sunt Winord. Pe acest canal veți găsi videoclipuri despre jocul Minecraft, de tip supraviețuire în hardcore precum și supraviețuire 100 de zile. Încerc să dezvolt YouTube-ul de limbă ucraineană, așa că sper să vă abonați la canalul meu! Email de contact - winord.contact@gmail.com 🎯 Obiectiv abonați: ✅ 1.000 - 01.03.2024 ✅ 5.000 - 30.05.2024 ✅ 10.000 - 12.08.2024 ✅ 20.000 - 27.11.2024 ✅ 50.000 - 07.07.2025 ✅ 80.000 - 30.10.2026 ⏳ 100.000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "Canal YouTube @yazefa",
+    "description": "sunt un gamer pe PC întrebări? Pentru colaborări/publicitate: email: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "Server spaniol fără licență cu Survival, Skyblock și minigame-uri.",
+    "description": "Server spaniol fără licență cu Survival, Skyblock și minigame-uri. Conectare la play.zonecraft.es (Java Edition 1.8–1.21+). Suportă conturi Minecraft fără licență / offline-mode.",
+    "features": [
+      "IP de conectare la server: play.zonecraft.es",
+      "Suportă clienți Minecraft fără licență / offline-mode",
+      "Moduri principale și puncte forte: Survival, Skyblock, BedWars, Spaniol"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "Un mod de zoom cu personalizare infinită.",
+    "description": "Un mod de zoom cu personalizare infinită. Disponibil pe Modrinth pentru Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1.",
+    "features": [
+      "Suportat: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
+      "Etichete: Utilitare, Fabric, Neoforge",
+      "Pagina oficială Modrinth: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "Inteligent",
+    "description": "Sunt un streamer și YouTuber ucrainean pe Minecraft care face tot felul de lucruri tari pe stream-uri, iar majoritatea stream-urilor sunt prostii totale. Așa că cred că unii spectatori îi duc lipsa și sunteți obligați să îmi adăugați canalul în catalog :)",
+    "features": [
+      "Inteligent",
+      "Vulpe",
+      "tare",
+      "Elimină minecraft"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "gdlauncher": {
+    "tagline": "Director integrat de moduri și pachete CurseForge și Modrinth",
+    "description": "GDLauncher este un launcher terț specializat pentru Minecraft: Java Edition, conceput pentru a face instalarea, configurarea și lansarea modurilor și pachetelor cât mai ușoară posibil. Scopul principal al programului este să simplifice gestionarea Minecraft-ului modat pentru jucătorii obișnuiți și constructori. Launcher-ul preia complet rutina tehnică: găsirea bibliotecilor necesare, instalarea loaderelor de moduri, selectarea unei versiuni Java compatibile și izolarea fișierelor diferitelor profiluri de joc. Proiectul funcționează exclusiv cu conturi Microsoft cu licență.",
+    "features": [
+      "Director integrat de moduri și pachete CurseForge și Modrinth",
+      "Suport pentru loaderele Forge, Fabric, NeoForge și Quilt",
+      "Descărcare și configurare automată a versiunii Java necesare",
+      "Profiluri izolate (instanțe) pentru fiecare pachet fără conflicte de fișiere",
+      "Mod Potato PC pentru optimizarea funcționării pe PC-uri slabe",
+      "Manager integrat de servere cu consolă în timp real",
+      "Partajare rapidă a pachetelor cu prietenii folosind coduri speciale",
+      "Setare flexibilă a memoriei RAM dedicate și a argumentelor JVM"
+    ],
+    "screenshotCaptions": [
+      "Fereastra principală a launcher-ului",
+      "Meniul de selecție a modpack-urilor",
+      "Meniul de selecție a modurilor"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "Catalog integrat de moduri, pachete de resurse, lumi, colecții de moduri și shadere",
+    "description": "Un launcher ușor și optimizat cu un catalog integrat de moduri, pachete de resurse, lumi, colecții și shadere (CurseForge și Modrinth). Funcționează cu Fabric, Quilt, Forge și NeoForge. Colecțiile, importul de fișiere, galeria de capturi de ecran pe versiuni și consola pe categorii sunt deja integrate în launcher.",
+    "features": [
+      "Catalog integrat de moduri, pachete de resurse, lumi, colecții de moduri și shadere",
+      "Suport CurseForge/Modrinth",
+      "Capturi de ecran integrate în launcher cu sortare după versiuni",
+      "Suport Quilt, Fabric, Forge, NeoForge",
+      "Colecții",
+      "Import de moduri, colecții, pachete de resurse, shadere",
+      "Consolă integrată care poate fi sortată pe categorii"
+    ],
+    "screenshotCaptions": [
+      "Meniul principal al launcher-ului",
+      "Catalogul de modificări (Colecții, moduri etc.)",
+      "Catalogul de cufere",
+      "Colecții",
+      "Consolă"
+    ]
+  }
+}

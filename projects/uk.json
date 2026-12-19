@@ -1,0 +1,2868 @@
+{
+  "2b2t": {
+    "tagline": "Найстаріший і найвідоміший анархічний сервер Minecraft без правил",
+    "description": "2b2t (2builders2tools) — легендарний анархічний сервер, що безперервно працює з грудня 2010 року без жодного вайпу карти. Розмір світу перевищує 50 терабайт. Тут немає жодних правил, модераторів чи обмежень — повна свобода виживання, руйнувань та будівництва.",
+    "features": [
+      "Карта без вайпів з 2010 року",
+      "Повна відсутність правил і модерації",
+      "Понад 50 терабайт згенерованої карти",
+      "Культове історичне комʼюніті"
+    ],
+    "screenshotCaptions": [
+      "Зруйнований спавн 2b2t",
+      "Магістраль у Незері"
+    ]
+  },
+  "3d-default": {
+    "tagline": "Додає об’ємні 3D-моделі до стандартних блоків і предметів Minecraft.",
+    "description": "Додає об’ємні 3D-моделі до стандартних блоків і предметів Minecraft. Доступно на Modrinth для Minecraft, MC 1.14–26.4.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.14–26.4",
+      "Категорії: Blocks, Models, Vanilla-like, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "Перетворює другий шар скіна гравця на об’ємну 3D-геометрію без втрати FPS.",
+    "description": "Перетворює другий шар скіна гравця на об’ємну 3D-геометрію без втрати FPS. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Категорії: Adventure, Decoration, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "Класичний ванільний анархічний сервер без черг і без вайпів.",
+    "description": "Класичний ванільний анархічний сервер без черг і без вайпів. Підключення доступне за адресою 5b5t.org (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: 5b5t.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Anarchy, Vanilla, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "Великий анархічний сервер без правил із підтримкою піратки та кросплею.",
+    "description": "Великий анархічний сервер без правил із підтримкою піратки та кросплею. Підключення доступне за адресою 6b6t.org (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: 6b6t.org",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Anarchy, Crossplay, No Rules"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "Один із найстаріших ліцензійних серверів анархії без правил і без черг на вхід",
+    "description": "9b9t — популярна альтернатива 2b2t, що працює з 2016 року без вайпів світу, без правил і без платної черги на вхід.",
+    "features": [
+      "Повна анархія без правил із 2016 року",
+      "Вхід без багатогодинних черг",
+      "Величезна історія баз і кланів"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "Велика не-P2W мережа з понад 15 режимами: Survival, Creative, Minigames, Skyblock.",
+    "description": "Велика не-P2W мережа з понад 15 режимами: Survival, Creative, Minigames, Skyblock. Підключення доступне за адресою mc.advancius.net (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mc.advancius.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, Skyblock, Creative, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "Applied Energistics 2 — цифрова ME-мережа зберігання предметів та автокрафту.",
+    "description": "Applied Energistics 2 — цифрова ME-мережа зберігання предметів та автокрафту. Доступно на Modrinth для Fabric, Forge, Neoforge, MC 1.18–26.3.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Категорії: Storage, Technology, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "Реалістичне середньовічне виживання",
+    "description": "Реалістичний середньовічний модпак із продуманою системою прогресії, виживанням та оновленими боями для Fabric.",
+    "features": [
+      "Реалістичне середньовічне виживання",
+      "Глибока система прогресії",
+      "Оновлена бойова система та пригоди"
+    ],
+    "screenshotCaptions": [
+      "Main Menu Background",
+      "Beautiful Landscape",
+      "Starter Kit"
+    ]
+  },
+  "akumamc": {
+    "tagline": "Динамічний OP Prison, Skyblock та OneBlock сервер із кастомними енчантами.",
+    "description": "Динамічний OP Prison, Skyblock та OneBlock сервер із кастомними енчантами. Підключення доступне за адресою play.akumamc.net (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.akumamc.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Prison, Skyblock, OneBlock, OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "Атмосферний середньовічний RPG-ресурспак 32×32 із 3D-деталями.",
+    "description": "Атмосферний середньовічний RPG-ресурспак 32×32 із 3D-деталями. Доступно на Modrinth для Minecraft, MC 1.15–26.3.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.15–26.3",
+      "Категорії: 32x, Environment, Models, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Сучасний відкритий 3D-редактор світів Minecraft Java та Bedrock (наступник MCEdit)",
+    "description": "Amulet Map Editor — потужний відкритий 3D-редактор карт Minecraft для Java та Bedrock Edition. Дозволяє редагувати великі ділянки світу, переносити будівлі між версіями, конвертувати світи Java ↔ Bedrock і чистити чанки.",
+    "features": [
+      "Підтримка сучасних версій Minecraft Java та Bedrock Edition",
+      "Конвертація світів між Java і Bedrock, імпорт/експорт схем",
+      "Кросплатформний відкритий редактор із 3D-переглядом"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Один із найбільших польських серверів без ліцензії: Анархія, BoxPvP, SMP.",
+    "description": "Один із найбільших польських серверів без ліцензії: Анархія, BoxPvP, SMP. Підключення доступне за адресою anarchia.gg (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: anarchia.gg",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Anarchy, BoxPvP, Survival, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Сучасний ліцензійний сервер Lifesteal, SkyBlock, BoxPvP та економічного виживання",
+    "description": "AppleMC поєднує найпопулярніші сучасні режими — Lifesteal SMP, SkyBlock, BoxPvP і Prison — із плавною продуктивністю та активною спільнотою.",
+    "features": [
+      "Популярний режим Lifesteal SMP",
+      "SkyBlock, BoxPvP та сезонні івенти",
+      "Активний онлайн і стабільна робота"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "Показує приховане насичення, виснаження та відновлювану ситість їжі в HUD.",
+    "description": "Показує приховане насичення, виснаження та відновлювану ситість їжі в HUD. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Категорії: Food, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "Відтворення світу Володаря Перснів",
+    "description": "Офіційний модпак для сервера ArdaCraft — грандіозного проєкту відтворення Середзем’я Дж. Р. Р. Толкіна у Minecraft.",
+    "features": [
+      "Відтворення світу Володаря Перснів",
+      "Унікальні блоки та текстури Середзем’я",
+      "Офіційна збірка сервера ArdaCraft"
+    ],
+    "screenshotCaptions": [
+      "Edoras",
+      "The Argonath",
+      "Caves in Moria"
+    ]
+  },
+  "atm9": {
+    "tagline": "Масштабний флагманський модпак із CurseForge: понад 400 модів, сотні квестів та легендарний фінал із крафтом ATM Star",
+    "description": "All the Mods 9 (ATM9) — один із найпопулярніших глобальних модпаків на платформі CurseForge (понад 13 мільйонів завантажень) для Minecraft 1.20.1 від команди ATMTeam. Збірка поєднує понад 400 ретельно збалансованих модів на технології, магію, дослідження вимірів, автоматизацію та будівництво, зберігаючи при цьому високу стабільність і продуктивність.\n\nГоловна родзинка ATM9 — опрацьована книга квестів та унікальний фінальний етап гри (Endgame): гравцям потрібно об’єднати ресурси з десятків індустріальних і магічних модів, щоб створити легендарну «Зірку ATM» (ATM Star), а для найвідданіших інженерів передбачено надскладне випробування Gregstar.",
+    "features": [
+      "Понад 400 модів із кастомними рецептами та оптимізацією під Minecraft 1.20.1",
+      "Величезна покрокова книга квестів для новачків та досвідчених гравців",
+      "Унікальний фінал гри (Endgame): крафт ATM Star та інженерний виклик Gregstar",
+      "Відкритий репозиторій конфігурацій та баг-трекер на GitHub"
+    ],
+    "screenshotCaptions": [
+      "Офіційний постер та ігровий світ модпаку All the Mods 9 (ATM9)",
+      "Серверна та спільнотна інфраструктура All the Mods 9"
+    ]
+  },
+  "autcraft": {
+    "tagline": "Дружній інклюзивний сервер спільноти з виживанням, креативом та івентами.",
+    "description": "Дружній інклюзивний сервер спільноти з виживанням, креативом та івентами. Підключення доступне за адресою mc.autcraft.com (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mc.autcraft.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Family Friendly, Survival, Creative, Community"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "Потужний 3D-редактор світу в реальному часі для професійних білдерів Minecraft.",
+    "description": "Потужний 3D-редактор світу в реальному часі для професійних білдерів Minecraft. Доступно на Modrinth для Fabric, MC 1.20–26.4.",
+    "features": [
+      "Підтримка: Fabric, MC 1.20–26.4",
+      "Категорії: Management, Utility, Fabric",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Атмосфера Backrooms та Found Footage",
+    "description": "Атмосферний хорор-модпак у стилі Backrooms із ефектом знайденої відеокасети, дослідженням рівнів та кооперативним мультиплеєром.",
+    "features": [
+      "Атмосфера Backrooms та Found Footage",
+      "Підтримка кооперативу з друзями",
+      "Моторошні рівні та дослідження"
+    ],
+    "screenshotCaptions": [
+      "Level 0",
+      "Level 1",
+      "Level 2"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "Один із найвідоміших PvP-клієнтів із понад 100 вбудованими модами, оптимізацією FPS та профілями під Hypixel.",
+    "description": "Один із найвідоміших PvP-клієнтів із понад 100 вбудованими модами, оптимізацією FPS та профілями під Hypixel. Платформи: Windows, macOS, Linux.",
+    "features": [
+      "Платформи: Windows, macOS, Linux",
+      "Особливості: PvP, FPS Boost, Minigames, Cosmetics",
+      "Офіційний сайт: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "Мінімалістичний ресурспак у стилі офіційних трейлерів Minecraft.",
+    "description": "Мінімалістичний ресурспак у стилі офіційних трейлерів Minecraft. Доступно на Modrinth для Minecraft, MC 1.10–1.9.4.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.10–1.9.4",
+      "Категорії: 16x, Simplistic, Vanilla-like, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "Чеський сервер без ліцензії з Survival, OneBlock, Skyblock та економікою.",
+    "description": "Чеський сервер без ліцензії з Survival, OneBlock, Skyblock та економікою. Підключення доступне за адресою play.basicland.cz (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.basicland.cz",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, OneBlock, Czech"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "Клієнт для Minecraft із гнучким HUD, лічильником CPS/FPS та мінімальним навантаженням на систему.",
+    "description": "Клієнт для Minecraft із гнучким HUD, лічильником CPS/FPS та мінімальним навантаженням на систему. Платформи: Windows, macOS, Linux.",
+    "features": [
+      "Платформи: Windows, macOS, Linux",
+      "Особливості: PvP, HUD, FPS Boost, Cosmetics",
+      "Офіційний сайт: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "Популярний німецький CityBuild-сервер для будівництва й торгівлі.",
+    "description": "Популярний німецький CityBuild-сервер для будівництва й торгівлі. Підключення доступне за адресою bausucht.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: bausucht.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: CityBuild, Economy, German, Building"
+    ],
+    "screenshotCaptions": []
+  },
+  "bbsmc": {
+    "tagline": "Китайський open-source портал ресурсів Minecraft на базі форку Modrinth",
+    "description": "BBSMC (bbsmc.net) — популярний веб-ресурс і спільнота Minecraft із відкритим вихідним кодом (форк Modrinth), що містить каталог модів, модпаків, карт, шейдерів, ресурспаків, плагінів та клієнтських інструментів.",
+    "features": [
+      "Форк платформи Modrinth із відкритим вихідним кодом (GitHub)",
+      "Каталог модів, модпаків і клієнтів Minecraft",
+      "Шейдери, текстур-паки, карти та серверні плагіни",
+      "Активна спільнота гравців і розробників"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "Спеціалізований сервер для тренування BedWars, бреджингу, клатчів та MLG.",
+    "description": "Спеціалізований сервер для тренування BedWars, бреджингу, клатчів та MLG. Підключення доступне за адресою bedwarspractice.club (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: bedwarspractice.club",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: BedWars, Practice, Bridging, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "Деталізовані 3D-ліхтарі з кованими рамками та красивим світінням.",
+    "description": "Деталізовані 3D-ліхтарі з кованими рамками та красивим світінням. Доступно на Modrinth для Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.19–26.4",
+      "Категорії: 16x, Tweaks, Vanilla-like, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "Легендарний мод, що додає десятки унікальних біомів, дерев, квітів і блоків.",
+    "description": "Легендарний мод, що додає десятки унікальних біомів, дерев, квітів і блоків. Доступно на Modrinth для Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Категорії: Adventure, Decoration, Worldgen, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "Атмосферний шейдер із динамічною погодою, об’ємним туманом і підтримкою Distant Horizons.",
+    "description": "Атмосферний шейдер із динамічною погодою, об’ємним туманом і підтримкою Distant Horizons. Доступно на Modrinth для Iris, Optifine, MC 1.17–26.4.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.17–26.4",
+      "Категорії: Atmosphere, Fantasy, Medium, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocksmc": {
+    "tagline": "Популярна піратська PvP-мережа з BedWars, SkyWars, Duels та класичними мінііграми",
+    "description": "BlocksMC спеціалізується на швидких динамічних мінііграх (BedWars, SkyWars, EggWars, Gravity, Build Battle) з низьким пінгом у Європі та підтримкою гри без ліцензії.",
+    "features": [
+      "Доступний без ліцензії",
+      "Класичні PvP-мініігри: BedWars, SkyWars, Duels",
+      "Низький європейський пінг"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "Спокійний SMP-сервер із квітучою естетикою, економікою та приватами.",
+    "description": "Спокійний SMP-сервер із квітучою естетикою, економікою та приватами. Підключення доступне за адресою play.blossomcraft.org (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.blossomcraft.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, SMP, Economy, Cozy"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "Кешує чанки мультиплеєра на клієнті, дозволяючи дальність промальовки більшу за серверну.",
+    "description": "Кешує чанки мультиплеєра на клієнті, дозволяючи дальність промальовки більшу за серверну. Доступно на Modrinth для Fabric, MC 1.16.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, MC 1.16.2–26.4",
+      "Категорії: Fabric",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "Оптимізовано для PojavLauncher (Mobile)",
+    "description": "Оптимізований модпак Cobblemon, спеціально адаптований для плавного запуску на мобільних пристроях через PojavLauncher.",
+    "features": [
+      "Оптимізовано для PojavLauncher (Mobile)",
+      "Пригоди у світі Cobblemon",
+      "Легка конфігурація Fabric"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil Spawn"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "Класичний теплий шейдер із м’яким освітленням, блумом та гнучкими налаштуваннями.",
+    "description": "Класичний теплий шейдер із м’яким освітленням, блумом та гнучкими налаштуваннями. Доступно на Modrinth для Iris, Optifine, MC 1.10–26.3.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.10–26.3",
+      "Категорії: Bloom, Cartoon, Low, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "Професійний Creative-сервер для білдерів із WorldEdit, VoxelSniper та goBrush.",
+    "description": "Професійний Creative-сервер для білдерів із WorldEdit, VoxelSniper та goBrush. Підключення доступне за адресою mc.buildersrefuge.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mc.buildersrefuge.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Creative, Building, WorldEdit, Plots"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "Глобальний проєкт відтворення планети Земля у масштабі 1:1 в Minecraft.",
+    "description": "Глобальний проєкт відтворення планети Земля у масштабі 1:1 в Minecraft. Підключення доступне за адресою buildtheearth.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: buildtheearth.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Creative, Building, Earth 1:1, Community"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "Затишна мережа з Survival, Earth, Skyblock, Creative та івентами.",
+    "description": "Затишна мережа з Survival, Earth, Skyblock, Creative та івентами. Підключення доступне за адресою play.bumblecraft.net (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.bumblecraft.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, Skyblock, Creative, Earth"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "Дружній Survival SMP із роботами, кастомними предметами та кросплеєм.",
+    "description": "Дружній Survival SMP із роботами, кастомними предметами та кросплеєм. Підключення доступне за адресою play.catcraft.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.catcraft.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, SMP, Jobs, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "Геополітичний сервер із картою Землі, кораблями Movecraft та війнами націй.",
+    "description": "Геополітичний сервер із картою Землі, кораблями Movecraft та війнами націй. Підключення доступне за адресою play.ccnetmc.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.ccnetmc.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Earth, Towny, Movecraft, Nations"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "Швидка попередня генерація чанків світу для усунення лагів на сервері.",
+    "description": "Швидка попередня генерація чанків світу для усунення лагів на сервері. Доступно на Modrinth для Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4.",
+    "features": [
+      "Підтримка: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
+      "Категорії: Optimization, Utility, Worldgen, Bukkit, Fabric",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Авторизація Microsoft Account, LittleSkin та офлайн-профілі",
+    "description": "CLegendary Launcher — сучасний, швидкий і модульний кросплатформний лаунчер Minecraft на базі Avalonia UI для Windows, Linux і macOS.\n\nОсновні можливості:\n• Повна підтримка Vanilla, Fabric, Forge, NeoForge та Quilt.\n• Вбудований менеджер модпаків і модів із підтримкою CurseForge та локальних архівів.\n• Гра з друзями (P2P) через тунелі e4mc для ванілі та збірок без налаштування портів.\n• Історичні версії BetaCraft (Pre-Classic, Classic, Indev, Infdev, Alpha, Beta) з ізольованими папками й автовизначенням Java.\n• Мультиакаунти: Microsoft (OAuth), LittleSkin та офлайн-профілі.\n• Автоматичні бекапи світів, аналіз краш-логів за допомогою ШІ-асистента, живий каталог серверів і Discord Rich Presence.",
+    "features": [
+      "Авторизація Microsoft Account, LittleSkin та офлайн-профілі",
+      "Підтримуванні лоудери Forge, Fabric, Quilt, NeoForge, OptiFine та інші.",
+      "Моди та збірки інтеграція з Modrinth і CurseForge, пошук модів та створення власних збірок",
+      "P2P-мультиплеєр можливість грати з друзями",
+      "Підтримка історичних версій Minecraft",
+      "Резервне копіювання світів Minecraft",
+      "Аналіз ігрових помилок за допомогою ШІ"
+    ],
+    "screenshotCaptions": [
+      "Головне вікно лаунчера,",
+      "Завантажувальне вікно лаунчера"
+    ]
+  },
+  "cloth-config": {
+    "tagline": "Популярна бібліотека для налаштування конфігів модів прямо у грі",
+    "description": "Cloth Config API — стандартна бібліотека конфігурацій для модів Minecraft на Fabric, Forge та NeoForge, яка надає зручний графічний екран налаштувань у грі.",
+    "features": [
+      "Зручні екрани налаштувань для десятків популярних модів",
+      "Підтримка Fabric, Forge та NeoForge",
+      "Відкритий код під ліцензією LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "cm-client": {
+    "tagline": "Популярний європейський 1.8.8 PvP-клієнт для максимального FPS на слабких ПК.",
+    "description": "Популярний європейський 1.8.8 PvP-клієнт для максимального FPS на слабких ПК. Платформи: Windows, Linux, macOS.",
+    "features": [
+      "Платформи: Windows, Linux, macOS",
+      "Особливості: PvP, FPS Boost, 1.8.8, Low-End PC",
+      "Офіційний сайт: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "Сучасний Cobblemon-сервер із турнірами, кастомними босами та економікою.",
+    "description": "Сучасний Cobblemon-сервер із турнірами, кастомними босами та економікою. Підключення доступне за адресою play.cobblemon.gg (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.cobblemon.gg",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Cobblemon, Modded, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "Популярний сервер Cobblemon із островами, турнірами та кастомними регіонами.",
+    "description": "Популярний сервер Cobblemon із островами, турнірами та кастомними регіонами. Підключення доступне за адресою play.cobblemonislands.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.cobblemonislands.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Cobblemon, Modded, Survival, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "Змагальний сервер PvP-практики 1.8 із низьким пінгом і рейтингом.",
+    "description": "Змагальний сервер PvP-практики 1.8 із низьким пінгом і рейтингом. Підключення доступне за адресою coldpvp.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: coldpvp.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: PvP, Practice, Duels, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "Найпопулярніший ванільний шейдер із красивими хмарами, водою та високим FPS.",
+    "description": "Найпопулярніший ванільний шейдер із красивими хмарами, водою та високим FPS. Доступно на Modrinth для Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.10–26.4",
+      "Категорії: Colored-lighting, Vanilla-like, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "Реалістична версія Complementary із об’ємним небом, відблисками та кінематографічним світлом.",
+    "description": "Реалістична версія Complementary із об’ємним небом, відблисками та кінематографічним світлом. Доступно на Modrinth для Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.10–26.4",
+      "Категорії: Colored-lighting, Fantasy, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Мультисервер з найбільшим розділом Pixelmon, Skyblock та Factions",
+    "description": "Complex Gaming пропонує величезну екосистему для любителів Pixelmon (покемони в Minecraft з сотнями покемонів, залами та турнірами), а також розвинені ванільні сервери: Skyblock, Survival, Factions та Prison з власною економікою.",
+    "features": [
+      "Найбільший вибір серверів Pixelmon",
+      "Skyblock з кастомними островами",
+      "Factions та кланові війни",
+      "Щоденні івенти та призи"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon Арена",
+      "Skyblock Острів"
+    ]
+  },
+  "constantiam": {
+    "tagline": "Класичний ліцензійний semi-vanilla сервер анархії з 2016 року без вайпів карти",
+    "description": "Constantiam — культовий європейський сервер анархії на сучасній версії 1.21+ (Folia) без вайпів світу, без донату на перевагу та з мінімальним втручанням адміністрації.",
+    "features": [
+      "Світ без вайпів із 2016 року",
+      "Чистий геймплей без pay-to-win",
+      "Працює на сучасній версії 1.21+ (Folia)"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "Підтримка з’єднаних текстур (CTM) у стилі OptiFine для Fabric із Sodium.",
+    "description": "Підтримка з’єднаних текстур (CTM) у стилі OptiFine для Fabric із Sodium. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Категорії: Decoration, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "Найбільший італійський сервер без ліцензії: BedWars, Practice, KitPvP, Survival.",
+    "description": "Найбільший італійський сервер без ліцензії: BedWars, Practice, KitPvP, Survival. Підключення доступне за адресою play.coralmc.it (Java Edition 1.7–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.coralmc.it",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, Practice, Survival, Italian"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Спеціалізований PvP-клієнт для Factions, Skyblock та Prison із вбудованими таймерами й оптимізацією.",
+    "description": "Спеціалізований PvP-клієнт для Factions, Skyblock та Prison із вбудованими таймерами й оптимізацією. Платформи: Windows, macOS.",
+    "features": [
+      "Платформи: Windows, macOS",
+      "Особливості: PvP, Factions, Skyblock, Prison",
+      "Офіційний сайт: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "Хардкорний Prison-сервер із бандами, кастомними енчантами та PvP-шахтами.",
+    "description": "Хардкорний Prison-сервер із бандами, кастомними енчантами та PvP-шахтами. Підключення доступне за адресою cosmicprisons.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: cosmicprisons.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Prison, PvP, Gangs, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "Унікальний змагальний Skyblock із кастомними островами, босами та PvP.",
+    "description": "Унікальний змагальний Skyblock із кастомними островами, босами та PvP. Підключення доступне за адресою cosmicsky.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: cosmicsky.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, PvP, Islands, Custom"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "Сервер із кастомним Skyblock, Prison, Lifesteal та OneBlock.",
+    "description": "Сервер із кастомним Skyblock, Prison, Lifesteal та OneBlock. Підключення доступне за адресою play.cosmosmc.org (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.cosmosmc.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Prison, Lifesteal, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "Барвистий SMP-сервер із кастомними предметами, петами та економікою.",
+    "description": "Барвистий SMP-сервер із кастомними предметами, петами та економікою. Підключення доступне за адресою play.craftadia.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.craftadia.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, SMP, Custom Items, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "Відомий польський сервер без ліцензії: FreeBuild, Skyblock, Survival Extreme.",
+    "description": "Відомий польський сервер без ліцензії: FreeBuild, Skyblock, Survival Extreme. Підключення доступне за адресою crafted.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: crafted.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, FreeBuild, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "Один із найбільших польських серверів без ліцензії: Survival, BedWars, Skyblock.",
+    "description": "Один із найбільших польських серверів без ліцензії: Survival, BedWars, Skyblock. Підключення доступне за адресою craftmc.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: craftmc.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, BedWars, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "Польський сервер без ліцензії з BedWars, Survival, Skyblock та мінііграми.",
+    "description": "Польський сервер без ліцензії з BedWars, Survival, Skyblock та мінііграми. Підключення доступне за адресою craftplay.pl (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: craftplay.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, Survival, Skyblock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Сервер без ліцензії з режимами Towny, Survival та Skyblock.",
+    "description": "Сервер без ліцензії з режимами Towny, Survival та Skyblock. Підключення доступне за адресою play.craftyourtown.com (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.craftyourtown.com",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Towny, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "Культовий інженерний мод на шестерні, конвеєри, поїзди та кінетичну автоматизацію.",
+    "description": "Культовий інженерний мод на шестерні, конвеєри, поїзди та кінетичну автоматизацію. Доступно на Modrinth для Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Підтримка: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Категорії: Decoration, Technology, Utility, Forge, Neoforge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Фокус на Create та його аддони",
+    "description": "Простий, оптимізований Vanilla+ модпак із фокусом на легендарний мод Create та його аддони для автоматизації й інженерії.",
+    "features": [
+      "Фокус на Create та його аддони",
+      "Vanilla+ атмосфера та оптимізація",
+      "Підтримка мультиплеєра"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "Великий Creative-сервер із плотами, рольовими іграми та інструментами будівництва.",
+    "description": "Великий Creative-сервер із плотами, рольовими іграми та інструментами будівництва. Підключення доступне за адресою play.creativefun.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.creativefun.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Creative, Plots, Roleplay, Building"
+    ],
+    "screenshotCaptions": []
+  },
+  "cubecraft": {
+    "tagline": "Один із найвідоміших серверів міні-ігор у світі з підтримкою Java та Bedrock: EggWars, SkyWars, Lucky Islands та Parkour.",
+    "description": "CubeCraft Games — один із найбільших і найстаріших серверів міні-ігор Minecraft, офіційний партнер Minecraft Bedrock. Сервер відомий винаходом режиму EggWars (яйцеві війни), класичними SkyWars, унікальними Lucky Islands, Tower Defence та блок-паті.",
+    "features": [
+      "Оригінальний винахідник EggWars",
+      "Кросплатформеність Java та Bedrock",
+      "Величезна кількість міні-ігор та паркуру"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "Найбільший каталог модів, модпаків, шейдерів і ресурспаків для Minecraft",
+    "description": "CurseForge — одна з найпопулярніших платформ для пошуку та завантаження модів, збірок (модпаків), карт, ресурспаків і шейдерів для Minecraft (Forge, NeoForge, Fabric, Quilt).",
+    "features": [
+      "Величезна бібліотека модів і модпаків",
+      "Підтримка Forge, NeoForge, Fabric і Quilt",
+      "Карти, текстур-паки, шейдери та дата-паки",
+      "Десктопний клієнт та інтеграція зі сторонніми лаунчерами"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Відомий німецький сервер мініігор (Mario Party, BedWars) та Skyblock.",
+    "description": "Відомий німецький сервер мініігор (Mario Party, BedWars) та Skyblock. Підключення доступне за адресою cytooxien.de (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: cytooxien.de",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Minigames, Mario Party, Skyblock, German"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "Революційний LOD-мод для дальності промальовки на сотні чанків без падіння FPS.",
+    "description": "Революційний LOD-мод для дальності промальовки на сотні чанків без падіння FPS. Доступно на Modrinth для Fabric, Forge, Neoforge, MC 1.12.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Категорії: Optimization, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "Стабільна зв’язка Distant Horizons + Iris",
+    "description": "Стабільний і на 100% робочий клієнтський модпак, що ідеально поєднує величезну дальність промальовки Distant Horizons із шейдерами Iris.",
+    "features": [
+      "Стабільна зв’язка Distant Horizons + Iris",
+      "Підтримка Fabric та NeoForge",
+      "Висока продуктивність із шейдерами"
+    ],
+    "screenshotCaptions": [
+      "128 chunk render distance, complementary shaders",
+      "WWEE + DH + Iris",
+      "Tried to load 1024 chunk render distance, DIDN'T WORK"
+    ]
+  },
+  "donutsmp": {
+    "tagline": "Популярний Hardcore SMP сервер з механікою крадіжки сердець (Lifesteal)",
+    "description": "DonutSMP — один із найдинамічніших та найпопулярніших хардкорних SMP-серверів сучасності. Головна механіка — Lifesteal (крадіжка максимального здоровʼя у суперників при вбивстві). Гравці будують бази, обʼєднуються в клани, проводять рейди та змагаються за виживання.",
+    "features": [
+      "Механіка Lifesteal (крадіжка сердець)",
+      "Жорстке PvP та рейди баз",
+      "Кросплей Java та Bedrock",
+      "Постійні оновлення сезонів"
+    ],
+    "screenshotCaptions": [
+      "Битва на DonutSMP",
+      "Кастомний спавн"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Реалістичне HD-небо з хмарами, заходом сонця та зоряними ночами.",
+    "description": "Реалістичне HD-небо з хмарами, заходом сонця та зоряними ночами. Доступно на Modrinth для Minecraft, MC 1.10–26.4-snapshot-9.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.10–26.4-snapshot-9",
+      "Категорії: Environment, Realistic, Tweaks, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "Геополітичний сервер Minecraft із масштабованою картою Землі та системою Towny",
+    "description": "EarthMC — один із найбільших геополітичних серверів Minecraft на реальній карті Землі. Гравці створюють міста й нації, торгують золотом, будують альянси та розвивають економіку на Towny.",
+    "features": [
+      "Реалістична карта планети Земля в Minecraft",
+      "Система міст і націй Towny із золотою економікою",
+      "Динамічна онлайн-карта світу"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "Легендарний економічний сервер із містами, ринками та історією з 2011 року.",
+    "description": "Легендарний економічний сервер із містами, ринками та історією з 2011 року. Підключення доступне за адресою play.ecocitycraft.com (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.ecocitycraft.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Economy, Survival, Skyblock, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "Високопродуктивний форк Sodium для Forge та NeoForge із чудовою сумісністю модів.",
+    "description": "Високопродуктивний форк Sodium для Forge та NeoForge із чудовою сумісністю модів. Доступно на Modrinth для Fabric, Forge, Neoforge, MC 1.16.5–24w14potato.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, MC 1.16.5–24w14potato",
+      "Категорії: Optimization, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "Сучасний швидкий переглядач рецептів із деревом крафту та підтримкою JEI/REI.",
+    "description": "Сучасний швидкий переглядач рецептів із деревом крафту та підтримкою JEI/REI. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Категорії: Library, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "entityculling": {
+    "tagline": "Асинхронний трасувальник для приховування невидимих мобів і блок-ентіті (приріст FPS)",
+    "description": "Entity Culling використовує асинхронний path-tracing на іншому потоці процесора, щоб не рендерити блоки-сутності та мобів, які сховані за стінами й не потрапляють у поле зору гравця.",
+    "features": [
+      "Асинхронна перевірка видимості без навантаження на основний потік",
+      "Помітний приріст FPS біля баз, ферм і скринь",
+      "Працює на Fabric, Forge, NeoForge та Quilt"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "Соціальний клієнт-мод для спільної гри у світах із друзями без хостингу, чатом та редактором скріншотів.",
+    "description": "Соціальний клієнт-мод для спільної гри у світах із друзями без хостингу, чатом та редактором скріншотів. Платформи: Windows, macOS, Linux, Fabric, Forge, NeoForge.",
+    "features": [
+      "Платформи: Windows, macOS, Linux, Fabric, Forge, NeoForge",
+      "Особливості: Multiplayer, Friends, Cosmetics, Screenshots",
+      "Офіційний сайт: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Багаторежимний сервер без ліцензії: Skyblock, BedWars, Prison, Factions та Survival.",
+    "description": "Багаторежимний сервер без ліцензії: Skyblock, BedWars, Prison, Factions та Survival. Підключення доступне за адресою play.extremecraft.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.extremecraft.net",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Skyblock, Survival, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "Офіційна базова бібліотека API, необхідна для більшості модів на Fabric.",
+    "description": "Офіційна базова бібліотека API, необхідна для більшості модів на Fabric. Доступно на Modrinth для Fabric, MC 1.14–26w14a.",
+    "features": [
+      "Підтримка: Fabric, MC 1.14–26w14a",
+      "Категорії: Library, Fabric",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "Гарна графіка, висока продуктивність та знайомі функції в простому пакеті. Бета-версія Wilderness Bound!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "Оптимізація",
+      "Легкість",
+      "Простота"
+    ]
+  },
+  "fadecloud": {
+    "tagline": "Яскрава мережа з OP Prison, Skyblock, Gens та OneBlock.",
+    "description": "Яскрава мережа з OP Prison, Skyblock, Gens та OneBlock. Підключення доступне за адресою play.fadecloud.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.fadecloud.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Prison, Skyblock, OneBlock, Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "Класичний ресурспак у роздільності 32×32, що зберігає автентичний стиль Minecraft.",
+    "description": "Класичний ресурспак у роздільності 32×32, що зберігає автентичний стиль Minecraft. Доступно на Modrinth для Minecraft, MC 1.10–b1.7.3.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.10–b1.7.3",
+      "Категорії: 32x, Vanilla-like, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Популярний сервер без ліцензії з Skyblock, BedWars, SkyWars та Duels.",
+    "description": "Популярний сервер без ліцензії з Skyblock, BedWars, SkyWars та Duels. Підключення доступне за адресою mc.fakepixel.fun (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: mc.fakepixel.fun",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Skyblock, BedWars, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "Розумний",
+    "description": "Я український стрімер і ютубер по майнкрафту який робить всяке круте на стрімах і більшість стрімів це повна дурка. Тож я думаю деяким глядачам цього не вистачає і ви забов'язані додати мій канал до каталогу :)",
+    "features": [
+      "Розумний",
+      "Лис",
+      "Крутий",
+      "Знімає майнкрафт"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "farmers-delight": {
+    "tagline": "Затишне розширення фермерства та кулінарії з плитою, каструлею та новими стравами.",
+    "description": "Затишне розширення фермерства та кулінарії з плитою, каструлею та новими стравами. Доступно на Modrinth для Forge, Neoforge, MC 1.18.2–1.21.1.",
+    "features": [
+      "Підтримка: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Категорії: Decoration, Equipment, Food, Forge, Neoforge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "Повністю зелені боки блоків трави та снігу без падіння продуктивності.",
+    "description": "Повністю зелені боки блоків трави та снігу без падіння продуктивності. Доступно на Modrinth для Minecraft, MC 1.19–26.4.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.19–26.4",
+      "Категорії: Decoration, Models, Tweaks, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "Італійська мережа мініігор, BedWars, SkyWars та Survival без ліцензії.",
+    "description": "Італійська мережа мініігор, BedWars, SkyWars та Survival без ліцензії. Підключення доступне за адресою mc.feargames.it (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: mc.feargames.it",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Minigames, BedWars, SkyWars, Italian"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "Популярний Minecraft-клієнт із підтримкою власних Fabric/Forge модів, FPS-бустом та безкоштовним хостингом світів.",
+    "description": "Популярний Minecraft-клієнт із підтримкою власних Fabric/Forge модів, FPS-бустом та безкоштовним хостингом світів. Платформи: Windows, macOS, Linux, Fabric, Forge.",
+    "features": [
+      "Платформи: Windows, macOS, Linux, Fabric, Forge",
+      "Особливості: PvP, FPS Boost, Mods, Voice Chat, Hosting",
+      "Офіційний сайт: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "ferritecore": {
+    "tagline": "Глибока оптимізація використання оперативної пам’яті (RAM) у Minecraft",
+    "description": "FerriteCore зменшує споживання оперативної пам’яті клієнтом і сервером Minecraft за рахунок оптимізації зберігання станів блоків, моделей та кешів.",
+    "features": [
+      "Знижує споживання RAM у збірках із великою кількістю модів",
+      "Працює як на клієнті, так і на сервері",
+      "Відкритий код під ліцензією MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "Бразильський сервер без ліцензії для BedWars, SkyWars та PvP.",
+    "description": "Бразильський сервер без ліцензії для BedWars, SkyWars та PvP. Підключення доступне за адресою flamemc.com.br (Java Edition 1.7+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: flamemc.com.br",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, PvP, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "Простий",
+    "description": "Простий і дуже легкий лаунчер, має інтеграцію через Microsoft Store і він має можливість адаптовуватися під систему Windows",
+    "features": [
+      "Простий",
+      "Перевірений через microsoft store",
+      "Має сучасний стиль як у Windows 11"
+    ],
+    "screenshotCaptions": [
+      "Обкладинка лаунчера"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "Додає плавні, живі та виразні анімації майже всім мобам у Minecraft.",
+    "description": "Додає плавні, живі та виразні анімації майже всім мобам у Minecraft. Доступно на Modrinth для Minecraft, MC 1.13.2–26.4.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.13.2–26.4",
+      "Категорії: Entities, Tweaks, Vanilla-like, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "Плавні анімації мобів і гравця",
+    "description": "Модпак, що робить Minecraft максимально анімованим, живим та плавним, залишаючись повністю клієнтським (у стилі Actions & Stuff).",
+    "features": [
+      "Плавні анімації мобів і гравця",
+      "Повністю клієнтський (працює на серверах)",
+      "Оптимізація та легковаговість"
+    ],
+    "screenshotCaptions": [
+      "Fresh & Smooth",
+      "Fresh & Smooth",
+      "Glowing Trims"
+    ]
+  },
+  "gamster": {
+    "tagline": "Європейський сервер без ліцензії з BedWars, SkyPvP, Survival і креативними режимами",
+    "description": "Gamster — перевірена часом європейська мережа Minecraft із підтримкою гри без ліцензії, де доступні BedWars, SkyPvP, Survival, SkyBlock і сезонні івенти.",
+    "features": [
+      "Працює без ліцензії",
+      "BedWars, SkyPvP, Survival та SkyBlock",
+      "Стабільний онлайн у Європі"
+    ],
+    "screenshotCaptions": []
+  },
+  "gdlauncher": {
+    "tagline": "Вбудований каталог модів та збірок CurseForge і Modrinth",
+    "description": "GDLauncher — це спеціалізований сторонній лаунчер для Minecraft: Java Edition, створений для максимально зручного встановлення, налаштування та запуску модифікацій і збірок.\nГоловна мета програми — спростити керування модифікованим Minecraft для звичайних гравців та розробників збірок. Лаунчер повністю бере на себе технічну рутину: пошук потрібних бібліотек, встановлення завантажувачів модів, підбір сумісної версії Java та ізоляцію файлів різних профілів гри. Проєкт працює виключно з ліцензійними акаунтами Microsoft.",
+    "features": [
+      "Вбудований каталог модів та збірок CurseForge і Modrinth",
+      "Підтримка завантажувачів Forge, Fabric, NeoForge та Quilt",
+      "Автоматичне завантаження та налаштування потрібної версії Java",
+      "Ізольовані профілі (інстанси) для кожної збірки без конфліктів файлів",
+      "Режим Potato PC для оптимізації роботи на слабких ПК",
+      "Вбудований менеджер серверів із консоллю в реальному часі",
+      "Швидкий обмін збірками з друзями за допомогою спеціальних кодів",
+      "Гнучке налаштування виділеної оперативної пам'яті (RAM) та аргументів JVM"
+    ],
+    "screenshotCaptions": [
+      "Головне вікно лаунчера",
+      "Меню вибору модпаків",
+      "Меню вибору модів"
+    ]
+  },
+  "geysermc": {
+    "tagline": "Open-source міст, що дозволяє гравцям Minecraft Bedrock заходити на Java-сервери",
+    "description": "GeyserMC — відкритий перекладач протоколів (плагін або окремий проксі), який дозволяє гравцям із Minecraft Bedrock Edition (телефони, консолі, Windows) підключатися та грати на серверах Java Edition.",
+    "features": [
+      "Повноцінний кросплей між Java та Bedrock Edition",
+      "Працює як плагін Paper/Purpur/Velocity або окремий проксі",
+      "Відкритий код під ліцензією MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Швидкий український open-source лаунчер Minecraft (MIT) із підтримкою Modrinth, CurseForge та всіх модлоадерів.",
+    "description": "GileaLauncher від української команди TensaCraft — швидкий, сучасний лаунчер Minecraft із відкритим кодом (MIT) для Windows, Linux і macOS. Підтримує модпаки та моди з Modrinth і CurseForge, завантажувачі Forge, NeoForge, Fabric і Quilt, а також Microsoft- та офлайн-акаунти.",
+    "features": [
+      "Швидкий сучасний інтерфейс під Windows, Linux та macOS",
+      "Інтеграція Modrinth і CurseForge",
+      "Підтримка Forge, NeoForge, Fabric та Quilt",
+      "Microsoft- та офлайн-акаунти, ліцензія MIT"
+    ],
+    "screenshotCaptions": [
+      "Головний інтерфейс GileaLauncher"
+    ]
+  },
+  "gladmc": {
+    "tagline": "Популярний бразильський сервер без ліцензії з Factions, RankUP та Survival.",
+    "description": "Популярний бразильський сервер без ліцензії з Factions, RankUP та Survival. Підключення доступне за адресою jogar.gladmc.com (Java Edition 1.8+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: jogar.gladmc.com",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Factions, RankUP, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "gommehd": {
+    "tagline": "Найбільша німецька мережа серверів з культовим BedWars та CityBuild",
+    "description": "GommeHD.net — найпопулярніша європейська мережа Minecraft-серверів у Німеччині. Відома оригінальними правилами змагального BedWars, режимами EnderGames, TTT (Trouble in Terrorist Town), CityBuild та високим онлайном європейської аудиторії.",
+    "features": [
+      "Класичний німецький змагальний BedWars",
+      "Режими TTT та EnderGames",
+      "CityBuild з вільною економікою",
+      "Низький пінг для гравців з Європи"
+    ],
+    "screenshotCaptions": [
+      "Головне лобі GommeHD",
+      "Арена BedWars"
+    ]
+  },
+  "griefergames": {
+    "tagline": "Найбільший німецький CityBuild-сервер із масштабною економікою та плотами.",
+    "description": "Найбільший німецький CityBuild-сервер із масштабною економікою та плотами. Підключення доступне за адресою griefergames.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: griefergames.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: CityBuild, Economy, German, Trading"
+    ],
+    "screenshotCaptions": []
+  },
+  "grubielauncher": {
+    "tagline": "Український open-source лаунчер Minecraft із Modrinth, CurseForge, голосовим чатом і спільною грою.",
+    "description": "GrubieLauncher — сучасний український лаунчер із відкритим кодом (GPL-3.0) для Windows, macOS і Linux. Підтримує моди та модпаки з CurseForge й Modrinth, завантажувачі Forge, NeoForge, Fabric, Quilt і старі версії, аналіз крашів, систему друзів, голосовий чат і спільну гру.",
+    "features": [
+      "Підтримка Modrinth та CurseForge в один клік",
+      "Forge, NeoForge, Fabric, Quilt та legacy-завантажувачі",
+      "Аналіз крашів, друзі, голосовий чат і спільна гра",
+      "Кросплатформність: Windows, macOS і Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "Популярний азійський сервер без ліцензії з BedWars, Skyblock та Survival.",
+    "description": "Популярний азійський сервер без ліцензії з BedWars, Skyblock та Survival. Підключення доступне за адресою heromc.net (Java Edition 1.8+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: heromc.net",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, Skyblock, Survival, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "Легендарний легкий кросплатформний лаунчер на JavaFX із понад 10-річною історією та відкритим кодом на GitHub, CNB і Gitee",
+    "description": "Hello Minecraft! Launcher (HMCL) — один із найвідоміших та найстабільніших лаунчерів Minecraft із відкритим кодом (ліцензія GPLv3), створений китайським розробником huanghongxun та спільнотою HMCL-dev. Проєкт розвивається з 2013 року, має офіційні репозиторії коду одночасно на GitHub, CNB (cnb.cool) та Gitee, і підтримує запуск практично на будь-якій операційній системі та процесорній архітектурі (Windows, Linux, macOS, включно з ARM64, RISC-V та LoongArch).\n\nНа відміну від важких браузерних оболонок, HMCL написаний на Java (JavaFX), тому постачається як один компактний виконуваний файл, миттєво запускається та споживає мінімум оперативної пам’яті. Лаунчер вміє автоматично завантажувати клієнти гри, встановлювати Forge, NeoForge, Fabric, Quilt, LiteLoader і OptiFine, а також імпортувати та експортувати модпаки форматів CurseForge, Modrinth, MultiMC та MCBBS.",
+    "features": [
+      "Відкритий вихідний код одразу на трьох платформах: GitHub, CNB та Gitee",
+      "Надзвичайно легкий виконуваний файл на JavaFX без зайвого споживання RAM",
+      "Широка кросплатформність: Windows, Linux, macOS (x86_64, ARM64, RISC-V, LoongArch)",
+      "Імпорт та експорт модпаків CurseForge, Modrinth, MultiMC та MCBBS"
+    ],
+    "screenshotCaptions": [
+      "Головне вікно Hello Minecraft! Launcher (HMCL)",
+      "Автоматичне встановлення версій гри, Forge, Fabric, Quilt та OptiFine",
+      "Налаштування персоналізації, кольорових схем та оформлення лаунчера"
+    ]
+  },
+  "homestead": {
+    "tagline": "Затишна атмосфера та безліч квестів",
+    "description": "Затишний світ ручної роботи, сповнений квестів, мальовничих ландшафтів та безмежних можливостей для будівництва й дослідження.",
+    "features": [
+      "Затишна атмосфера та безліч квестів",
+      "Мальовничі біоми та будівництво",
+      "Чудово підходить для гри з друзями"
+    ],
+    "screenshotCaptions": [
+      "Main Menu Screen",
+      "Main Menu (Night Mode)",
+      "No FTB Screen"
+    ]
+  },
+  "hoplite": {
+    "tagline": "Динамічний ліцензійний сервер Battle Royale та Civilizations із легендарними предметами",
+    "description": "Hoplite — популярний ліцензійний PvP-сервер нового покоління з режимами Battle Royale (100 гравців, кастомні легендарні артефакти) та івентами Civilizations.",
+    "features": [
+      "Battle Royale на 100 гравців із легендарним лутом",
+      "Кастомні крафти й унікальна боївка 1.20+",
+      "Регулярні івенти Civilizations"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "Оптимізовано під Hoplite та Lunar Client",
+    "description": "Спеціально підібрана збірка популярних модів для гри на сервері Hoplite через Lunar Client, включно з голосовим чатом поблизу.",
+    "features": [
+      "Оптимізовано під Hoplite та Lunar Client",
+      "Вбудований proximity voice chat",
+      "PvP та бойові покращення"
+    ],
+    "screenshotCaptions": [
+      "Hoplite Server",
+      "In-game Voice Chat",
+      "Custom Legendary Weapons"
+    ]
+  },
+  "hycraft": {
+    "tagline": "Іспаномовний сервер без ліцензії з BedWars, Skyblock, Practice та Survival.",
+    "description": "Іспаномовний сервер без ліцензії з BedWars, Skyblock, Practice та Survival. Підключення доступне за адресою play.hycraft.us (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.hycraft.us",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, Skyblock, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "Латиноамериканський сервер без ліцензії з BedWars, Duels та SkyWars.",
+    "description": "Латиноамериканський сервер без ліцензії з BedWars, Duels та SkyWars. Підключення доступне за адресою hylex.net (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: hylex.net",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, SkyWars, Duels"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "Міжнародний сервер без ліцензії для BedWars, SkyWars та PvP-практики.",
+    "description": "Міжнародний сервер без ліцензії для BedWars, SkyWars та PvP-практики. Підключення доступне за адресою play.hylexmc.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.hylexmc.net",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, Practice, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "Популярний французький сервер із кастомним Skyblock, OneBlock та Survival.",
+    "description": "Популярний французький сервер із кастомним Skyblock, OneBlock та Survival. Підключення доступне за адресою play.hyping.fr (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.hyping.fr",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Survival, French, Custom"
+    ],
+    "screenshotCaptions": []
+  },
+  "hypixel": {
+    "tagline": "Найбільший у світі сервер Minecraft з мінііграми та SkyBlock",
+    "description": "Hypixel Network — легендарна мережа серверів Minecraft, занесена до Книги рекордів Гіннеса. Включає унікальні режими BedWars, SkyWars, колосальний режим Hypixel SkyBlock, Murder Mystery, Build Battle та десятки інших авторських мініігор з власною системою гільдій та турнірів.",
+    "features": [
+      "Понад 30 авторських режимів",
+      "Глобальний режим Hypixel SkyBlock",
+      "Офіційні турніри та сезони рейтингу",
+      "Величезне світове комʼюніті"
+    ],
+    "screenshotCaptions": [
+      "Головне лобі Hypixel",
+      "Режим BedWars"
+    ]
+  },
+  "icons-rp": {
+    "tagline": "Охайні тематичні іконки для меню, кнопок та інтерфейсу Minecraft.",
+    "description": "Охайні тематичні іконки для меню, кнопок та інтерфейсу Minecraft. Доступно на Modrinth для Minecraft, MC 1.17.1–26.3.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.17.1–26.3",
+      "Категорії: Gui, Utility, Vanilla-like, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Пришвидшує рендеринг сутностей, інтерфейсів, тексту й карт для помітного приросту FPS.",
+    "description": "Пришвидшує рендеринг сутностей, інтерфейсів, тексту й карт для помітного приросту FPS. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Категорії: Optimization, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Довгоживуча мережа з Factions, Skyblock, Survival та Prison.",
+    "description": "Довгоживуча мережа з Factions, Skyblock, Survival та Prison. Підключення доступне за адресою play.insanitycraft.net (Java Edition 1.7+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.insanitycraft.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Factions, Skyblock, Survival, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "Відомий сервер із KitPvP, Skyblock, Survival та івентами спільноти.",
+    "description": "Відомий сервер із KitPvP, Skyblock, Survival та івентами спільноти. Підключення доступне за адресою invadedlands.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: invadedlands.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: KitPvP, Survival, Skyblock, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "iris": {
+    "tagline": "Сучасний завантажувач шейдерів для Minecraft, сумісний із Sodium та OptiFine-паками",
+    "description": "Iris Shaders — це відкритий сучасний завантажувач шейдерів для Minecraft: Java Edition, створений для високої продуктивності та сумісності з існуючими шейдер-паками OptiFine і модом Sodium.",
+    "features": [
+      "Повна сумісність із Sodium та високий FPS",
+      "Підтримка більшості шейдер-паків OptiFine",
+      "Відкритий код під ліцензією LGPL-3.0"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "Показує детальну підказку про блок, моба чи інвентар, на який ви дивитеся.",
+    "description": "Показує детальну підказку про блок, моба чи інвентар, на який ви дивитеся. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Категорії: Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "Велика європейська мережа без ліцензії: BedWars, SkyWars, Prison, SkyBlock та Factions",
+    "description": "JartexNetwork — один із найбільших серверів Minecraft без вимоги ліцензії. Пропонує десятки режимів: BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival і Factions із регулярними сезонами.",
+    "features": [
+      "Без вимоги ліцензії (доступний з офлайн-акаунту)",
+      "BedWars, SkyWars, Practice PvP та OP Prison",
+      "Регулярні сезони та турніри спільноти"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "Just Enough Items — незамінний переглядач рецептів крафту та предметів.",
+    "description": "Just Enough Items — незамінний переглядач рецептів крафту та предметів. Доступно на Modrinth для Fabric, Forge, Neoforge, MC 1.10–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Категорії: Library, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "Інтерактивна мінікарта та повноцінна веб-карта світу в реальному часі.",
+    "description": "Інтерактивна мінікарта та повноцінна веб-карта світу в реальному часі. Доступно на Modrinth для Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
+      "Категорії: Adventure, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "Реалістичний шейдер із природним освітленням, об’ємними хмарами й точними відбиттями.",
+    "description": "Реалістичний шейдер із природним освітленням, об’ємними хмарами й точними відбиттями. Доступно на Modrinth для Iris, Optifine, MC 1.16–1.21.4.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.16–1.21.4",
+      "Категорії: Atmosphere, Colored-lighting, Pbr, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "Популярний польський сервер без ліцензії з BoxPvP, Survival та Anarchia.",
+    "description": "Популярний польський сервер без ліцензії з BoxPvP, Survival та Anarchia. Підключення доступне за адресою kokscraft.pl (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: kokscraft.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, BoxPvP, Anarchy, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "Популярний PvP- та utility-клієнт для Minecraft із вбудованими аддонами й оптимізацією",
+    "description": "LabyMod — відомий німецький клієнт для Minecraft Java Edition, який поєднує оптимізацію продуктивності (FPS-буст), велику кількість PvP-віджетів, вбудований магазин аддонів, голосовий чат, кастомізацію HUD та систему друзів.",
+    "features": [
+      "Вбудований менеджер аддонів та гнучке налаштування інтерфейсу (HUD)",
+      "Оптимізація продуктивності та підвищення FPS",
+      "Голосовий чат, чат друзів та інтеграція зі спільнотами",
+      "Підтримка сучасних та класичних версій Minecraft Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "Динамічне освітлення від факелів, ліхтарів і палаючих мобів у руках на Fabric.",
+    "description": "Динамічне освітлення від факелів, ліхтарів і палаючих мобів у руках на Fabric. Доступно на Modrinth для Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Категорії: Adventure, Decoration, Utility, Fabric, Neoforge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "Генерація Terralith та структури YUNG’s",
+    "description": "Пригодницький модпак із неймовірною генерацією світу Terralith, данжами YUNG’s, квестами та інженерним модом Create.",
+    "features": [
+      "Генерація Terralith та структури YUNG’s",
+      "Мод Create та аддони",
+      "Система квестів та оптимізація"
+    ],
+    "screenshotCaptions": [
+      "The Town of Beginnings",
+      "The Ancient Temple",
+      "The Redstone Plateau"
+    ]
+  },
+  "legacy-launcher": {
+    "tagline": "Пропрієтарний лаунчер Minecraft (раніше TL Legacy, РФ) із позначкою НЕБЕЗПЕЧНИЙ",
+    "description": "Legacy Launcher (раніше відомий як TL Legacy) — пропрієтарний лаунчер Minecraft російського походження із закритим кодом. Підтримує запуск ванільних і модифікованих версій (Forge, Fabric, NeoForge, OptiFine) та керування акаунтами, проте НЕ є вільним чи відкритим ПЗ і позначений як НЕБЕЗПЕЧНИЙ через зафіксовані ризики безпеки.",
+    "features": [
+      "Підтримка ванільних версій, Forge, Fabric, NeoForge та OptiFine",
+      "Робота з акаунтами Microsoft, Ely.by та локальними профілями",
+      "Пропрієтарне ПЗ із закритим кодом (походження: РФ)",
+      "Позначено як НЕБЕЗПЕЧНИЙ — див. відео-доказ у картці проєкту"
+    ],
+    "screenshotCaptions": []
+  },
+  "lemoncloud": {
+    "tagline": "Великий класичний сервер із Skyblock, OP Prison, Survival та Creative.",
+    "description": "Великий класичний сервер із Skyblock, OP Prison, Survival та Creative. Підключення доступне за адресою play.lemoncloud.org (Java Edition 1.20–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.lemoncloud.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Prison, Survival, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "Великий іспаномовний сервер без ліцензії з BedWars, SkyWars та Survival.",
+    "description": "Великий іспаномовний сервер без ліцензії з BedWars, SkyWars та Survival. Підключення доступне за адресою librecraft.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: librecraft.com",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, SkyWars, Survival, Spanish"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "Сучасний голографічний мод для схем (schematics) та точного будівництва.",
+    "description": "Сучасний голографічний мод для схем (schematics) та точного будівництва. Доступно на Modrinth для Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
+      "Категорії: Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "Оптимізація фізики, AI мобів та тиків сервера/клієнта без зміни ванільних механік.",
+    "description": "Оптимізація фізики, AI мобів та тиків сервера/клієнта без зміни ванільних механік. Доступно на Modrinth для Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Категорії: Optimization, Fabric, Neoforge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "Унікальний сервер територіальних воєн, міст, PvP-арен та власного лору.",
+    "description": "Унікальний сервер територіальних воєн, міст, PvP-арен та власного лору. Підключення доступне за адресою play.lokamc.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.lokamc.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: PvP, Towns, Conquest, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Популярний сервер спільноти з Mega Survival, Skyblock та івентами.",
+    "description": "Популярний сервер спільноти з Mega Survival, Skyblock та івентами. Підключення доступне за адресою play.loverfella.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.loverfella.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, Skyblock, MegaSurvival, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "Зменшує висоту полум’я на екрані при горінні — must-have для PvP та Незеру.",
+    "description": "Зменшує висоту полум’я на екрані при горінні — must-have для PvP та Незеру. Доступно на Modrinth для Minecraft, MC 1.10–26.3-snapshot-9.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.10–26.3-snapshot-9",
+      "Категорії: 16x, Tweaks, Utility, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "Великий азійський сервер без ліцензії для Survival, Skyblock та мініігор.",
+    "description": "Великий азійський сервер без ліцензії для Survival, Skyblock та мініігор. Підключення доступне за адресою luckyvn.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: luckyvn.com",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Skyblock, Survival, BedWars, Asia"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "Популярний все-в-одному клієнт Minecraft для PvP та виживання із понад 65 вбудованими модами та оптимізацією FPS",
+    "description": "Lunar Client — це відомий пропрієтарний клієнт та модпак «усе-в-одному» для Minecraft, розроблений американською компанією Moonsworth, LLC. Клієнт встановлюється в один клік на Windows, macOS і Linux та підтримує всі актуальні й класичні версії Minecraft (від 1.7 та 1.8.9 до найновіших релізів 1.20 / 1.21).\n\nLunar Client містить понад 65 готових вбудованих модифікацій (Keystrokes, CPS, Armor Status, Freelook, ReplayMod, Crosshair, Minimap, Waypoints), які налаштовуються через єдине зручне ігрове меню без ручного завантаження файлів. Крім того, сучасні версії клієнта підтримують запуск сторонніх модів на базі Fabric і вбудовану оптимізацію продуктивності.",
+    "features": [
+      "Понад 65 вбудованих ігрових модів із миттєвим налаштуванням у грі",
+      "Підтримка всіх популярних версій Minecraft (1.7, 1.8.9, 1.16–1.21+) в одному клієнті",
+      "Можливість завантажувати додаткові моди Fabric на сучасних версіях",
+      "Кросплатформний інсталятор для Windows, macOS та Linux"
+    ],
+    "screenshotCaptions": [
+      "Головне вікно лаунчера Lunar Client із вибором версії гри",
+      "Ігровий інтерфейс та меню налаштування вбудованих модів Lunar Client",
+      "Кастомізація та візуальні теми оформлення у Lunar Client"
+    ]
+  },
+  "makeup-ultra-fast": {
+    "tagline": "Надшвидкий шейдер для слабких ПК і ноутбуків із максимальним налаштуванням ефектів.",
+    "description": "Надшвидкий шейдер для слабких ПК і ноутбуків із максимальним налаштуванням ефектів. Доступно на Modrinth для Iris, Optifine, MC 1.12.2–26.3.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.12.2–26.3",
+      "Категорії: Potato, Semi-realistic, Shadows, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Топовий ліцензійний сервер із легендарним Parkour, Earth SMP, SkyBlock, Prison та Olympus",
+    "description": "ManaCube — велика ліцензійна мережа, найвідоміша своїм величезним режимом Parkour (тисячі карт гравців), а також продуманими Earth, SkyBlock, Prison і Survival.",
+    "features": [
+      "Найкращий Parkour-режим із тисячами карт",
+      "Earth SMP, SkyBlock, Prison та Survival",
+      "Висока якість та активні івенти"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Ветеран серед Minecraft-мереж із Prison, Skyblock, Survival Games та Factions.",
+    "description": "Ветеран серед Minecraft-мереж із Prison, Skyblock, Survival Games та Factions. Підключення доступне за адресою mccentral.org (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mccentral.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Minigames, Skyblock, Prison, Factions"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcc-island": {
+    "tagline": "Офіційний сервер від Noxcrew за мотивами турніру MC Championship",
+    "description": "MCC Island — офіційний публічний сервер легендарного шоу-турніру MC Championship від команди Noxcrew. Дозволяє кожному відчути себе учасником турніру в популярних іграх: TGTTOS, Battle Box, Sky Battle, Hole in the Wall та Parkour Warrior.",
+    "features": [
+      "Офіційні мініігри турніру MCC",
+      "Неперевершена якість анімацій та ресурспаків",
+      "Режими Parkour Warrior, TGTTOS, Sky Battle",
+      "Змагальний рейтинг та косметика"
+    ],
+    "screenshotCaptions": [
+      "Острівний спавн MCC Island",
+      "Мінігра Hole in the Wall"
+    ]
+  },
+  "mchub": {
+    "tagline": "Популярний кросплей-сервер із Skyblock, Prison та Survival.",
+    "description": "Популярний кросплей-сервер із Skyblock, Prison та Survival. Підключення доступне за адресою play.mchub.com (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.mchub.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Prison, Survival, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "Динамічний OP Prison сервер із кастомними кирками, бандами та івентами.",
+    "description": "Динамічний OP Prison сервер із кастомними кирками, бандами та івентами. Підключення доступне за адресою mcprison.com (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mcprison.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Prison, OP Prison, PvP, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Популярний сервер тренувань 1.21 PvP: Crystal, Sword, Mace та SMP.",
+    "description": "Популярний сервер тренувань 1.21 PvP: Crystal, Sword, Mace та SMP. Підключення доступне за адресою mcpvp.club (Java Edition 1.21–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mcpvp.club",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: PvP, Crystal PvP, SMP, Practice"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineberry": {
+    "tagline": "Потужна піратська мережа з тисячами гравців: BedWars, Survival, Anarchy та SkyBlock",
+    "description": "MineBerry пропонує високий онлайн без вимоги ліцензії, режими BedWars, Survival, Anarchy, SkyBlock, Duels і регулярні оновлення контенту.",
+    "features": [
+      "Високий стабільний онлайн (3000+ гравців)",
+      "Доступний без ліцензії",
+      "BedWars, Anarchy, Survival та SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Динамічна мережа з Lifesteal, Skyblock, Factions та Prison.",
+    "description": "Динамічна мережа з Lifesteal, Skyblock, Factions та Prison. Підключення доступне за адресою play.minecadia.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.minecadia.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Factions, Skyblock, Lifesteal, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "Тріангулюйте розташування фортець за допомогою Ока Ендера, комбінації клавіш `F3+C` (починаючи з версії 1.13) та цього простого у використанні вебінструмента.\n\nЩоб розпочати, перейдіть за посиланням: https://ens-gijs.github.io/minecraft-stronghold-locator/.\n\nУсі введені дані зберігаються у вашому браузері, тож ви зможете повернутися до них пізніше. Ваші дані ніколи не надсилаються на жоден сервер і не зберігаються на ньому.\n\nПро автора: Мій ігровий нік — _Ross__. Переважно граю на ванільних серверах, тож не соромтеся вітатися, якщо зустрінете мене в грі!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "Змагальний Lifesteal SMP із кланами, аукціонами та івентами.",
+    "description": "Змагальний Lifesteal SMP із кланами, аукціонами та івентами. Підключення доступне за адресою play.mineheart.net (Java Edition 1.20–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.mineheart.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Lifesteal, SMP, PvP, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "Чеський сервер без ліцензії з Survival, Skyblock та Prison.",
+    "description": "Чеський сервер без ліцензії з Survival, Skyblock та Prison. Підключення доступне за адресою mc.minehub.cz (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: mc.minehub.cz",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, Prison, Czech"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehut": {
+    "tagline": "Гігантська серверна мережа з можливістю створення власних серверів",
+    "description": "Minehut — інноваційна платформа, яка поєднує великий лобі-сервер та безкоштовний хостинг серверів Minecraft. Будь-який гравець може за кілька хвилин запустити власний сервер, налаштувати плагіни та запросити друзів.",
+    "features": [
+      "Безкоштовне створення серверів за хвилину",
+      "Тисячі серверів від спільноти",
+      "Кросплей Java та Bedrock",
+      "Миттєвий перехід між серверами"
+    ],
+    "screenshotCaptions": [
+      "Головне лобі Minehut",
+      "Каталог серверів спільноти"
+    ]
+  },
+  "mineland": {
+    "tagline": "Креативна мережа без ліцензії з унікальним режимом Creative+ (створення власних мініігор)",
+    "description": "Mineland відомий режимом Creative+, де гравці створюють власні мініігри за допомогою візуального кодингу блоками, а також має BedWars, SkyWars і Survival без вимоги ліцензії.",
+    "features": [
+      "Унікальний режим Creative+ для створення ігор",
+      "Працює без ліцензії",
+      "BedWars, SkyWars та Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "Велика латиноамериканська мережа без ліцензії: Survival, Skyblock, Prison, BedWars.",
+    "description": "Велика латиноамериканська мережа без ліцензії: Survival, Skyblock, Prison, BedWars. Підключення доступне за адресою play.minelatino.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.minelatino.com",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "Міжнародний сервер без ліцензії з BedWars, SkyWars та Survival.",
+    "description": "Міжнародний сервер без ліцензії з BedWars, SkyWars та Survival. Підключення доступне за адресою play.minelegacy.net (Java Edition 1.8+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.minelegacy.net",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, SkyWars, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "Міжнародний сервер без ліцензії з BedWars, Skyblock, Prison та Survival.",
+    "description": "Міжнародний сервер без ліцензії з BedWars, Skyblock, Prison та Survival. Підключення доступне за адресою play.minemalia.com (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.minemalia.com",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Skyblock, Prison, Survival, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "Один із найбільших змагальних PvP-серверів Minecraft із тисячами гравців онлайн",
+    "description": "Minemen Club — культовий ліцензійний PvP-сервер для дуелей, тренувань і турнірів (NoDebuff, Boxing, BedFight, SkyWars, UHC) із власною античит-системою та глобальними регіонами.",
+    "features": [
+      "Тисячі гравців онлайн та швидкий підбір матчів",
+      "Режими Practice, Boxing, BedFight, SkyWars та турніри",
+      "Регіональні проксі для мінімального пінгу"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "Європейський сервер мініігор, виживання та івентів спільноти.",
+    "description": "Європейський сервер мініігор, виживання та івентів спільноти. Підключення доступне за адресою play.mineplay.nl (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.mineplay.nl",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Minigames, Survival, Dutch, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "Атмосферний SMP-сервер із підземеллями, босами, класами та економікою.",
+    "description": "Атмосферний SMP-сервер із підземеллями, босами, класами та економікою. Підключення доступне за адресою play.mineraze.net (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.mineraze.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, SMP, RPG, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "Класичний польський сервер без ліцензії з Survival, Skyblock та Creative.",
+    "description": "Класичний польський сервер без ліцензії з Survival, Skyblock та Creative. Підключення доступне за адресою mineserwer.pl (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: mineserwer.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, Creative, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Багаторежимний сервер із Skyblock, Survival, Prison та Creative.",
+    "description": "Багаторежимний сервер із Skyblock, Survival, Prison та Creative. Підключення доступне за адресою hub.minesuperior.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: hub.minesuperior.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Survival, Prison, Creative"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "Один із найстаріших серверів анархії та виживання (працює з 2011 року).",
+    "description": "Один із найстаріших серверів анархії та виживання (працює з 2011 року). Підключення доступне за адресою play.minetexas.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.minetexas.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Anarchy, Survival, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "Унікальний semi-anarchy сервер із кастомними артефактами та свободою гри.",
+    "description": "Унікальний semi-anarchy сервер із кастомними артефактами та свободою гри. Підключення доступне за адресою server.minewind.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: server.minewind.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Anarchy, Semi-Anarchy, RPG, Custom Items"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "Легкий мінімалістичний шейдер у ванільному стилі для високої частоти кадрів.",
+    "description": "Легкий мінімалістичний шейдер у ванільному стилі для високої частоти кадрів. Доступно на Modrinth для Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.10–26.4",
+      "Категорії: Potato, Reflections, Shadows, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "Найстаріший сервер паркуру, головоломок і лабіринтів (працює з 2010 року).",
+    "description": "Найстаріший сервер паркуру, головоломок і лабіринтів (працює з 2010 року). Підключення доступне за адресою zero.minr.org (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: zero.minr.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Parkour, Puzzle, Maze, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "Універсальний мод оптимізації пам’яті, часу запуску та виправлення багів модпаків.",
+    "description": "Універсальний мод оптимізації пам’яті, часу запуску та виправлення багів модпаків. Доступно на Modrinth для Fabric, Forge, Neoforge, MC 1.16.4–26.1.2.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Категорії: Optimization, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "modmenu": {
+    "tagline": "Зручне меню перегляду та налаштування встановлених модів на Fabric і Quilt",
+    "description": "Mod Menu додає до головного меню та меню паузи Minecraft окремий екран зі списком усіх встановлених модів, пошуком, фільтрацією та швидким доступом до їхніх налаштувань.",
+    "features": [
+      "Повний список встановлених модів із пошуком і сортуванням",
+      "Швидкий перехід до конфігів кожного мода",
+      "Відкритий код під ліцензією MIT"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Швидка open-source платформа для модів, плагінів, шейдерів і модпаків Minecraft",
+    "description": "Modrinth — сучасний каталог з відкритим вихідним кодом для публікації та завантаження модів, плагінів, шейдерів, ресурспаків, дата-паків і модпаків Minecraft із прозорою монетизацією для авторів.",
+    "features": [
+      "Швидкий веб-інтерфейс і фільтрація за версіями та завантажувачами",
+      "Підтримка Fabric, Forge, NeoForge, Quilt, Paper, Purpur та інших",
+      "Відкритий вихідний код і зручний публічний API",
+      "Власний Modrinth App та інтеграція з провідними лаунчерами"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Український каталог і моніторинг серверів Minecraft, Discord та ігор",
+    "description": "Монікор (Monicore) — український каталог і моніторинг активних Discord, Minecraft, Hytale, Rust та GTA серверів серед сотень перевірених українських спільнот. Живий онлайн, відгуки, рейтинг, тренди та безкоштовне додавання власного сервера.",
+    "features": [
+      "Живий моніторинг онлайну українських Minecraft і Discord серверів",
+      "Система відгуків, рейтингів та трендів спільнот",
+      "Безкоштовне додавання власного сервера до каталогу"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "Зручне перетягування предметів і прокрутка колесом миші в інвентарі та скринях.",
+    "description": "Зручне перетягування предметів і прокрутка колесом миші в інвентарі та скринях. Доступно на Modrinth для Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3.",
+    "features": [
+      "Підтримка: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
+      "Категорії: Storage, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "Легендарний open-source лаунчер Minecraft із ізольованими інстансами та стабільною архітектурою.",
+    "description": "MultiMC — це класичний кастомний лаунчер із відкритим вихідним кодом для Minecraft, який дозволяє легко керувати багатьма ізольованими збірками гри одночасно. Проєкт фокусується на передбачуваності, стабільності, чистоті інтерфейсу та підтримці Forge, Fabric і Java-аргументів.",
+    "features": [
+      "Ізольовані інстанси для різних версій і модпаків",
+      "Зручний менеджер модів, світів і ресурспаків",
+      "Вбудоване керування версіями Java та логами запуску",
+      "Підтримка Windows, macOS і Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "Сервер із фірмовим KitPvP, Prison, WoolWars та Survival.",
+    "description": "Сервер із фірмовим KitPvP, Prison, WoolWars та Survival. Підключення доступне за адресою munchymc.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: munchymc.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: KitPvP, Prison, Survival, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "Іспаномовний сервер без ліцензії з Survival, Skyblock та Prison.",
+    "description": "Іспаномовний сервер без ліцензії з Survival, Skyblock та Prison. Підключення доступне за адресою play.nauticmc.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.nauticmc.net",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, Prison, Spanish"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "Один із найстаріших некомерційних PvE-серверів спільноти Reddit (з 2010 року).",
+    "description": "Один із найстаріших некомерційних PvE-серверів спільноти Reddit (з 2010 року). Підключення доступне за адресою p.nerd.nu (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: p.nerd.nu",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: PvE, Survival, Community, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "Суворий ванільний сервер анархії з багаторічною картою та історією.",
+    "description": "Суворий ванільний сервер анархії з багаторічною картою та історією. Підключення доступне за адресою oldfag.org (Java Edition 1.21.4+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: oldfag.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Anarchy, Vanilla, Hardcore"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "Яскрава ліцензійна мережа з OP Prison, SkyBlock, Survival SMP та Pixelmon",
+    "description": "OPBlocks вирізняється фірмовим солодким стилем, продуманими режимами Prison, SkyBlock, Survival SMP і Pixelmon із кастомними предметами, босами та квестами.",
+    "features": [
+      "Prison, SkyBlock, Survival SMP та Pixelmon",
+      "Кастомні боси, предмети та квести",
+      "Дружня модерована спільнота"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "Німецький CityBuild та Skyblock сервер із кастомними предметами.",
+    "description": "Німецький CityBuild та Skyblock сервер із кастомними предметами. Підключення доступне за адресою opsucht.net (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: opsucht.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: CityBuild, Skyblock, German, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "Преміальний ліцензійний сервер Minecraft у стилі Enhanced Vanilla без модів",
+    "description": "Origin Realms — популярний ліцензійний сервер Minecraft, що розширює ванільний геймплей кастомними біомами, мобами, меблями, сезонами та механіками через серверний ресурспак без потреби встановлювати моди.",
+    "features": [
+      "Кастомні моби, предмети й біоми без модів",
+      "Власне королівство (Realm) для кожного гравця",
+      "Підтримка сучасних версій Java Edition"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "Найпопулярніше високопродуктивне open-source ядро для серверів Minecraft",
+    "description": "Paper — високопродуктивне ядро для серверів Minecraft на базі Spigot/Bukkit із величезною кількістю оптимізацій, виправлень критичних багів, розширеним API для плагінів та активною спільнотою розробників.",
+    "features": [
+      "Значно вищий TPS та оптимізація чанків порівняно з Vanilla/Spigot",
+      "Повна сумісність із плагінами Spigot/Bukkit/Paper",
+      "Швидкі патчі безпеки та відкритий вихідний код"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "Пост’ядерний світ і паразити",
+    "description": "Постапокаліптичний хардкорний модпак у пост’ядерному світі, захопленому паразитами, де кожен день — боротьба за виживання.",
+    "features": [
+      "Пост’ядерний світ і паразити",
+      "Хардкорні бої та виживання",
+      "У стилі 100 днів від Forge Labs"
+    ],
+    "screenshotCaptions": [
+      "Overtaken Towns",
+      "Parasitic Biome's",
+      "Feral Human"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "Вбудований каталог модів, ресурс паків, світів, модових збірок, шейдерів",
+    "description": "Легкий і оптимізований лаунчер із вбудованим каталогом модів, ресурспаків, світів, збірок і шейдерів (CurseForge та Modrinth). Працює з Fabric, Quilt, Forge і NeoForge. Збірки, імпорт файлів, галерея скріншотів за версіями та консоль із категоріями вже вбудовані в лаунчер.",
+    "features": [
+      "Вбудований каталог модів, ресурс паків, світів, модових збірок, шейдерів",
+      "Підтримка Curseforge/Modrinth",
+      "Вбудовані скріни в лаунчера з сортуванням по версіям",
+      "Підтримка Quilit,Fabric,Forge,Neoforge",
+      "Збірки",
+      "Імпорт модів, збірок, ресурс паків, шейдерів",
+      "Вбудована консоль, яку можна сортувати по категоріям"
+    ],
+    "screenshotCaptions": [
+      "Головне меню лаунчера",
+      "Каталоге модифікацій(Збірки, моди тощо)",
+      "Каталог скринів",
+      "Збірки",
+      "Консоль"
+    ]
+  },
+  "performium": {
+    "tagline": "Популярний мультирежимний сервер із Survival, Skyblock та мінііграми.",
+    "description": "Популярний мультирежимний сервер із Survival, Skyblock та мінііграми. Підключення доступне за адресою mc.performium.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mc.performium.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, Skyblock, SMP, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "Сучасний високоякісний шейдер із фізично точним небом, хмарами та тінями.",
+    "description": "Сучасний високоякісний шейдер із фізично точним небом, хмарами та тінями. Доступно на Modrinth для Iris, Optifine, MC 1.16.5–26.3.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.16.5–26.3",
+      "Категорії: Atmosphere, Colored-lighting, Semi-realistic, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "Один із найпопулярніших міжнародних серверів без обов'язкової ліцензії (піратський/ліцензійний) з BedWars, SkyBlock та Lifesteal.",
+    "description": "PikaNetwork — гігантський сервер міні-ігор та виживання, доступний без ліцензії Minecraft. Пропонує активні BedWars, Practice PvP, OP Factions, OpSkyBlock, Lifesteal SMP та якісну кастомну економіку з високим щоденним онлайном тисяч гравців.",
+    "features": [
+      "Вхід без обов'язкової ліцензії",
+      "BedWars, Practice PvP та Lifesteal SMP",
+      "Стабільний пінг та регулярні сезонні оновлення"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "Унікальний піратський сервер із рухомими кораблями, гарматами та морськими битвами.",
+    "description": "Унікальний піратський сервер із рухомими кораблями, гарматами та морськими битвами. Підключення доступне за адресою mc.piratemc.com (Java Edition 1.18.2+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mc.piratemc.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Pirates, Survival, Ships, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixelblock": {
+    "tagline": "Багаторежимна мережа з Survival, Skyblock, Prison та кросплеєм.",
+    "description": "Багаторежимна мережа з Survival, Skyblock, Prison та кросплеєм. Підключення доступне за адресою play.pixelblockmc.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.pixelblockmc.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, Skyblock, Prison, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "Творча спільнота Minecraft: карти, скіни, текстури, дата-паки та блоги",
+    "description": "Planet Minecraft — один із найстаріших і найбільших творчих порталів спільноти Minecraft, де публікують авторські карти, скіни, текстур-паки, дата-паки, схеми та сервери.",
+    "features": [
+      "Тисячі авторських карт, будівель і пригод",
+      "Величезна колекція скінів та редактор скінів",
+      "Дата-паки, ресурспаки, моди та блоги творців",
+      "Конкурси спільноти, рейтинги та списки серверів"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "Безкоштовна Minecraft MMORPG у стилі CTM із підземеллями, босами й квестами.",
+    "description": "Безкоштовна Minecraft MMORPG у стилі CTM із підземеллями, босами й квестами. Підключення доступне за адресою server.playmonumenta.com (Java Edition 1.20.4+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: server.playmonumenta.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: MMORPG, RPG, CTM, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "Ванільний сервер у стилі Pokémon без обов’язкових модів (через ресурспак).",
+    "description": "Ванільний сервер у стилі Pokémon без обов’язкових модів (через ресурспак). Підключення доступне за адресою play.pokefind.co (Java Edition 1.21.5–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.pokefind.co",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Pokemon, Vanilla, RPG, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "Велика мережа Pixelmon та Cobblemon із гімами, турнірами й економікою.",
+    "description": "Велика мережа Pixelmon та Cobblemon із гімами, турнірами й економікою. Підключення доступне за адресою play.pokehub.org (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.pokehub.org",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Pixelmon, Cobblemon, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "Фокус на Cobblemon",
+    "description": "Модпак, створений для сервера Pokemon Elysium — пригоди у світі Cobblemon із нотками стімпанку та багатокористувацькою грою.",
+    "features": [
+      "Фокус на Cobblemon",
+      "Елементи low-tech стімпанку",
+      "Готовий до гри на сервері"
+    ],
+    "screenshotCaptions": []
+  },
+  "potterworldmc": {
+    "tagline": "Магічний RPG-сервер із закляттями, квестами, замком і рольовою грою.",
+    "description": "Магічний RPG-сервер із закляттями, квестами, замком і рольовою грою. Підключення доступне за адресою play.potterworldmc.com (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.potterworldmc.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: RPG, Magic, Roleplay, Quests"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "Легкий open-source лаунчер Minecraft із підтримкою інстансів, Modrinth і CurseForge",
+    "description": "Prism Launcher — популярний безкоштовний лаунчер Minecraft з відкритим вихідним кодом під ліцензією GPL-3.0 (форк PolyMC/MultiMC). Дозволяє ізолювати збірки в окремих інстансах, встановлювати моди та модпаки напряму з Modrinth і CurseForge, а також гнучко керувати версіями Java.",
+    "features": [
+      "Повністю відкритий вихідний код (GPL-3.0) на GitHub",
+      "Вбудований менеджер модів, шейдерів і ресурспаків (Modrinth / CurseForge)",
+      "Ізольовані інстанси та просте перемикання версій Java"
+    ],
+    "screenshotCaptions": [
+      "Головне вікно Prism Launcher зі списком інстансів",
+      "Встановлення модпаків із Modrinth, CurseForge, FTB, Technic та ATLauncher",
+      "Оновлення встановлених модпаків в один клік"
+    ]
+  },
+  "prismlinux": {
+    "tagline": "Arch-дистрибутив Linux від спільноти (KDE, GNOME, Cinnamon, niri) — чудово підходить для Minecraft",
+    "description": "PrismLinux — це відкритий Linux-дистрибутив від спільноти на базі Arch Linux із пакетним менеджером pacman. Його головна особливість — один універсальний ISO-образ, у якому під час встановлення можна обрати робоче середовище або композитор: KDE Plasma, GNOME, Cinnamon чи тайлінговий Wayland-композитор niri. Завдяки свіжим ядрам, драйверам і продуманим типовим налаштуванням система чудово підходить як для щоденної роботи, так і для комфортного запуску Minecraft на Linux.",
+    "features": [
+      "Базується на Arch Linux із пакетним менеджером pacman та актуальними драйверами",
+      "Один універсальний ISO з вибором KDE Plasma, GNOME, Cinnamon або Wayland-композитора niri",
+      "Продумані готові налаштування «з коробки» для ігор, Minecraft та щоденної роботи",
+      "Повністю відкрита розробка спільнотою на GitLab (ліцензія GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "Чиста ванільна анархія без читів і без донату, що впливає на гру.",
+    "description": "Чиста ванільна анархія без читів і без донату, що впливає на гру. Підключення доступне за адресою purityvanilla.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: purityvanilla.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Anarchy, Vanilla, No Hacks"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "Легендарний ліцензійний OP Prison сервер із величезною економікою, шахтами й PvP",
+    "description": "Purple Prison працює вже понад десятиліття та пропонує класичний і прокачаний досвід OP Prison із кастомними зачаруваннями, бандами, PvP-шахтами та економікою гравців.",
+    "features": [
+      "Один із найвідоміших OP Prison серверів",
+      "Кастомні зачарування, шахти й банди",
+      "Підтримка версій від 1.8 до 1.21+"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "Open-source форк Paper/Pufferfish із сотнями гнучких налаштувань геймплею",
+    "description": "Purpur — відкрите ядро для серверів Minecraft на базі Paper і Pufferfish, орієнтоване на максимальну кастомізацію: сотні опцій у конфігурації для мобів, механік, продуктивності та зручності адміністрування.",
+    "features": [
+      "Включає всі оптимізації Paper та Pufferfish",
+      "Сотні опцій налаштування поведінки мобів і механік",
+      "Ліцензія MIT та підтримка всіх плагінів Paper/Spigot"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "Головний ліцензійний сервер для тренування сучасної 1.9+ PvP-боївки Minecraft",
+    "description": "PvP Legacy — провідний ліцензійний сервер для дуелей і тренувань у сучасній бойовій системі Minecraft (1.9–1.21+): кастомні кіти, кристальне PvP, щити, сокири, арбалети та рейтингові матчі.",
+    "features": [
+      "Кастомний конструктор PvP-кітів і дуелі",
+      "Режими Crystal PvP, Axe, Sword, UHC та SMP",
+      "Низька затримка та підтримка актуальних версій"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "Сучасний PvP-сервер для 1.21+ дуелей, Crystal PvP та тренувань.",
+    "description": "Сучасний PvP-сервер для 1.21+ дуелей, Crystal PvP та тренувань. Підключення доступне за адресою pvphub.me (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: pvphub.me",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: PvP, Duels, Crystal PvP, Practice"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "PvP-практика з тренувальними ботами різних рівнів складності та дуелями.",
+    "description": "PvP-практика з тренувальними ботами різних рівнів складності та дуелями. Підключення доступне за адресою pvp.land (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: pvp.land",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: PvP, Practice, Bot Duels, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Популярний сервер для фанатів Skyblock, Prison та класичних Factions.",
+    "description": "Популярний сервер для фанатів Skyblock, Prison та класичних Factions. Підключення доступне за адресою play.pvpwars.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.pvpwars.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Prison, Factions, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "Польський сервер без ліцензії з EarthSMP, BoxPvP та класичним виживанням.",
+    "description": "Польський сервер без ліцензії з EarthSMP, BoxPvP та класичним виживанням. Підключення доступне за адресою pykmc.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: pykmc.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, BoxPvP, Earth, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "Польський сервер без ліцензії з BoxPvP, OneBlock, Survival та івентами.",
+    "description": "Польський сервер без ліцензії з BoxPvP, OneBlock, Survival та івентами. Підключення доступне за адресою rapy.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: rapy.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, BoxPvP, OneBlock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "Максимальний реалізм і атмосфера",
+    "description": "Модпак, що виводить реалізм Minecraft на абсолютно новий рівень: фізика, атмосфера, виживання та деталізований світ.",
+    "features": [
+      "Максимальний реалізм і атмосфера",
+      "Складні пригоди та виживання",
+      "Сучасна база Fabric"
+    ],
+    "screenshotCaptions": [
+      "Frightening Ambience",
+      "Thirsty Tendencies",
+      "Realistic Progression"
+    ]
+  },
+  "remarkably": {
+    "tagline": "Максимальний приріст FPS",
+    "description": "Модпак максимальної оптимізації, який значно підвищує FPS та рятує слабкі ПК завдяки ретельно підібраній колекції модів продуктивності.",
+    "features": [
+      "Максимальний приріст FPS",
+      "Підтримка багатьох версій Minecraft",
+      "Легкий і готовий до мультиплеєра"
+    ],
+    "screenshotCaptions": [
+      "Remarkably Optimized Logo",
+      "Remarkably Optimized Banner",
+      "Cherry Blossom Sunrise"
+    ]
+  },
+  "replaymod": {
+    "tagline": "Запис ігрового процесу та рендер кінематографічних відео з вільною камерою.",
+    "description": "Запис ігрового процесу та рендер кінематографічних відео з вільною камерою. Доступно на Modrinth для Fabric, Forge, MC 1.10.2–26.3.",
+    "features": [
+      "Підтримка: Fabric, Forge, MC 1.10.2–26.3",
+      "Категорії: Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "Воксельний шейдер із реалістичним кольоровим освітленням і чіткими блоковими тінями.",
+    "description": "Воксельний шейдер із реалістичним кольоровим освітленням і чіткими блоковими тінями. Доступно на Modrinth для Iris, Optifine, MC 1.19.2–1.21.9.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.19.2–1.21.9",
+      "Категорії: Colored-lighting, Shadows, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "Великий франкомовний сервер мініігор, BedWars, Practice та Skyblock без ліцензії.",
+    "description": "Великий франкомовний сервер мініігор, BedWars, Practice та Skyblock без ліцензії. Підключення доступне за адресою play.rinaorc.com (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.rinaorc.com",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Minigames, BedWars, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "Інструменти для редстоун-гравців",
+    "description": "Оптимізований клієнтський модпак, створений спеціально для редстоун-інженерів і технічних гравців: легкий, швидкий та зручний.",
+    "features": [
+      "Інструменти для редстоун-гравців",
+      "Легкий та максимально швидкий",
+      "Оптимізовано для технічного виживання"
+    ],
+    "screenshotCaptions": [
+      "效果展示",
+      "效果展示",
+      "效果展示"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "Легкий PvP-клієнт із високим FPS, вбудованими HUD-модами та підтримкою Microsoft і офлайн-акаунтів.",
+    "description": "Легкий PvP-клієнт із високим FPS, вбудованими HUD-модами та підтримкою Microsoft і офлайн-акаунтів. Платформи: Windows, macOS, Linux.",
+    "features": [
+      "Платформи: Windows, macOS, Linux",
+      "Особливості: PvP, FPS Boost, Offline, 1.8–1.21",
+      "Офіційний сайт: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Легендарний сервер культових режимів Annihilation та зомбі-виживання MineZ.",
+    "description": "Легендарний сервер культових режимів Annihilation та зомбі-виживання MineZ. Підключення доступне за адресою play.shotbow.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.shotbow.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Annihilation, MineZ, Minigames, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "Легендарна лінійка насичених шейдерів (від Lite до Extreme) для будь-яких ПК.",
+    "description": "Легендарна лінійка насичених шейдерів (від Lite до Extreme) для будь-яких ПК. Доступно на Modrinth для Iris, Optifine, MC 1.10–26.4.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.10–26.4",
+      "Категорії: Atmosphere, Fantasy, Semi-realistic, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Голосовий чат із просторовим звуком для серверів і виживання з друзями.",
+    "description": "Голосовий чат із просторовим звуком для серверів і виживання з друзями. Доступно на Modrinth для Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a.",
+    "features": [
+      "Підтримка: Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a",
+      "Категорії: Adventure, Social, Utility, Bukkit, Bungeecord",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "sklauncher": {
+    "tagline": "Пропрієтарний лаунчер Minecraft із позначкою НЕБЕЗПЕЧНИЙ (ризик вірусу)",
+    "description": "SKlauncher — лаунчер Minecraft із закритим вихідним кодом, щодо якого є відео-докази небезпечної/вірусної поведінки. Використання не рекомендоване з міркувань безпеки.",
+    "features": [
+      "Закритий вихідний код (Proprietary)",
+      "Наявна підтверджена скарга безпеки (див. бейдж НЕБЕЗПЕЧНИЙ)"
+    ],
+    "screenshotCaptions": [
+      "Вибір завантажувачів модів (Forge, Fabric, NeoForge, Quilt)",
+      "Менеджер модпаків із Modrinth та CurseForge",
+      "Дельта-оновлення та оптимізація завантажень"
+    ]
+  },
+  "skyblock-net": {
+    "tagline": "Офіційний оригінальний сервер Skyblock, що працює з 2012 року.",
+    "description": "Офіційний оригінальний сервер Skyblock, що працює з 2012 року. Підключення доступне за адресою skyblock.net (Java Edition 1.8+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: skyblock.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Вбудований мод Skyblocker",
+    "description": "Зручний клієнтський модпак для Hypixel Skyblock із модом Skyblocker та популярними утилітами для комфортної гри.",
+    "features": [
+      "Вбудований мод Skyblocker",
+      "Корисні клієнтські утиліти для Hypixel",
+      "Легка та оптимізована збірка Fabric"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "Сервер із Pixelmon/Cobblemon, івентами та активною спільнотою.",
+    "description": "Сервер із Pixelmon/Cobblemon, івентами та активною спільнотою. Підключення доступне за адресою play.smashmc.co (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.smashmc.co",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Cobblemon, Pixelmon, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Відкритий (Open Source) сучасний PvP-клієнт із мінімалістичним дизайном і високим FPS.",
+    "description": "Відкритий (Open Source) сучасний PvP-клієнт із мінімалістичним дизайном і високим FPS. Платформи: Windows, macOS, Linux.",
+    "features": [
+      "Платформи: Windows, macOS, Linux",
+      "Особливості: Open Source, PvP, FPS Boost, Modern UI",
+      "Офіційний сайт: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Найпопулярніший мод оптимізації з Modrinth, що повністю переписує рендеринг Minecraft і підвищує FPS у рази",
+    "description": "Sodium — це безкоштовний мод оптимізації для Minecraft (Fabric, NeoForge, Quilt) від команди CaffeineMC, який є найзавантажуванішим проєктом на платформі Modrinth. Sodium повністю замінює застарілий конвеєр рендерингу чанків Minecraft на сучасні графічні алгоритми OpenGL, що дозволяє збільшити частоту кадрів (FPS) у 2–4 рази та повністю прибрати мікрофрізи під час генерації та провантаження світу.\n\nНа відміну від старих модифікацій, Sodium зберігає 100% візуальну сумісність із ванільною графікою Minecraft, має зручне оновлене меню налаштувань графіки та ідеально працює у зв’язці з модами Iris Shaders, Lithium та Indium.",
+    "features": [
+      "Зростання FPS у 200–400% завдяки сучасному конвеєру рендерингу чанків",
+      "Усунення мікрофрізів (lag spikes) під час руху та завантаження чанків",
+      "Оновлене та зрозуміле меню налаштувань графіки без спотворення ванільного стилю",
+      "Доступний на Modrinth для Fabric, NeoForge та Quilt із відкритим кодом на GitHub"
+    ],
+    "screenshotCaptions": [
+      "Порівняння продуктивності та високий FPS із модом Sodium",
+      "Оновлена панель налаштувань графіки Sodium у грі",
+      "Стабільна робота рендерингу на великій дальності прорисовки"
+    ]
+  },
+  "solas-shader": {
+    "tagline": "Фантастичний шейдер із полярним сяйвом, туманностями Енду та кольоровим світлом.",
+    "description": "Фантастичний шейдер із полярним сяйвом, туманностями Енду та кольоровим світлом. Доступно на Modrinth для Iris, Optifine, MC 1.12–26.3.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.12–26.3",
+      "Категорії: Colored-lighting, Fantasy, Pbr, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "Професійний профайлер продуктивності CPU, пам’яті та TPS для клієнта й сервера.",
+    "description": "Професійний профайлер продуктивності CPU, пам’яті та TPS для клієнта й сервера. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Категорії: Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "Шейдер, натхненний скасованим офіційним Super Duper Graphics Pack від Mojang.",
+    "description": "Шейдер, натхненний скасованим офіційним Super Duper Graphics Pack від Mojang. Доступно на Modrinth для Iris, Optifine, MC 1.13–26.4.",
+    "features": [
+      "Підтримка: Iris, Optifine, MC 1.13–26.4",
+      "Категорії: Low, Pbr, Vanilla-like, Iris, Optifine",
+      "Офіційна сторінка Modrinth: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "Іспанський сервер без ліцензії з Survival, Skyblock та Prison.",
+    "description": "Іспанський сервер без ліцензії з Survival, Skyblock та Prison. Підключення доступне за адресою mc.supercraft.es (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: mc.supercraft.es",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "Чесько-словацький сервер мініігор, BedWars та Survival без ліцензії.",
+    "description": "Чесько-словацький сервер мініігор, BedWars та Survival без ліцензії. Підключення доступне за адресою play.survival-games.cz (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.survival-games.cz",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Minigames, Survival, BedWars, Czech"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Готовий Simple Voice Chat (SVC)",
+    "description": "Легкий і швидкий клієнтський модпак, щоб миттєво зайти у світ із друзями та спілкуватися через Simple Voice Chat на Lunar Client.",
+    "features": [
+      "Готовий Simple Voice Chat (SVC)",
+      "Створено для Lunar Client",
+      "Максимальна легкість і FPS"
+    ],
+    "screenshotCaptions": [
+      "SVC for Lunar Client",
+      "In-game Voice Chat"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "Популярний польський сервер без ліцензії з Survival, BoxPvP та Skyblock.",
+    "description": "Популярний польський сервер без ліцензії з Survival, BoxPvP та Skyblock. Підключення доступне за адресою tabmc.pl (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: tabmc.pl",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, BoxPvP, Skyblock, Polish"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "Густий туман і хорор-атмосфера",
+    "description": "Моторошний хорор-модпак із густим туманом, страшними істотами та напруженим виживанням для сміливих гравців.",
+    "features": [
+      "Густий туман і хорор-атмосфера",
+      "Небезпечні монстри та складне виживання",
+      "Підтримка кооперативу"
+    ],
+    "screenshotCaptions": [
+      "cave man",
+      "herobrine",
+      "the man from the fogs autistic brother"
+    ]
+  },
+  "theseed": {
+    "tagline": "Великий Survival SMP та Towny сервер із кросплеєм і дружнім ком’юніті.",
+    "description": "Великий Survival SMP та Towny сервер із кросплеєм і дружнім ком’юніті. Підключення доступне за адресою play.theseedmc.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.theseedmc.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, SMP, Towny, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "tlauncher": {
+    "tagline": "Популярний неофіційний лаунчер Minecraft (РФ) із позначкою НЕБЕЗПЕЧНИЙ",
+    "description": "TLauncher — пропрієтарний лаунчер Minecraft російського походження. Дозволяє запускати різні версії гри, встановлювати Forge, Fabric, OptiFine, модпаки та скіни через власну систему, але має закритий вихідний код і позначений як НЕБЕЗПЕЧНИЙ через зафіксовані ризики безпеки та підозрілу активність.",
+    "features": [
+      "Швидкий запуск версій Minecraft із вбудованим встановленням Forge, Fabric та OptiFine",
+      "Власний каталог модів, скінів і текстур",
+      "Закритий вихідний код (Proprietary, походження: РФ)",
+      "Позначено як НЕБЕЗПЕЧНИЙ — див. відео-доказ у картці проєкту"
+    ],
+    "screenshotCaptions": []
+  },
+  "tubnet": {
+    "tagline": "Авторська мережа мініігор із кастомними ресурспаками та змагальними режимами.",
+    "description": "Авторська мережа мініігор із кастомними ресурспаками та змагальними режимами. Підключення доступне за адресою tubnet.gg (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: tubnet.gg",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Minigames, Crystal Rush, PvP, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "Затишний ліцензійний Survival SMP сервер із приватами, економікою та без гріферства",
+    "description": "Tulip Survival створений для спокійного виживання з друзями: захист територій, магазини гравців, кастомні риболовля й фермерство, нуль гріферства та тепла атмосфера.",
+    "features": [
+      "Затишний Survival SMP без гріферства",
+      "Привати територій і магазини гравців",
+      "Кастомна риболовля, квести й івенти"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "Німецький сервер мініігор і BedWars із підтримкою входу без ліцензії.",
+    "description": "Німецький сервер мініігор і BedWars із підтримкою входу без ліцензії. Підключення доступне за адресою twerion.net (Java Edition 1.7.2–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: twerion.net",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: BedWars, Minigames, PvP, German"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "Величезна мережа мініігор без ліцензії: BedWars, SkyWars, EggWars, Survival та ArenaPvP",
+    "description": "UniversoCraft — одна з найбільших неліцензійних мереж Minecraft у світі з тисячами гравців онлайн, величезним вибором мініігор, Survival, SkyBlock та ArenaPvP.",
+    "features": [
+      "Тисячі гравців онлайн щодня",
+      "Без вимоги ліцензії",
+      "Величезний вибір мініігор і PvP-арен"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "Open-source плагін для підключення новіших версій клієнта Minecraft до сервера",
+    "description": "ViaVersion — найпопулярніший відкритий плагін для Paper, Purpur, Spigot, Velocity та Fabric, що дозволяє гравцям із новіших версій Minecraft заходити на сервер без негайного оновлення ядра (а в парі з ViaBackwards — і зі старіших).",
+    "features": [
+      "Підтримка входу з новіших версій Minecraft у день релізу",
+      "Сумісний із Paper, Purpur, Velocity, BungeeCord і Fabric",
+      "Відкритий вихідний код (GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "vortexnetwork": {
+    "tagline": "Космічний сервер із Skyblock, Prison, OneBlock та Pixelmon.",
+    "description": "Космічний сервер із Skyblock, Prison, OneBlock та Pixelmon. Підключення доступне за адресою mc.vortexnetwork.net (Java Edition 1.8–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: mc.vortexnetwork.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Skyblock, Prison, Pixelmon, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "vulengate": {
+    "tagline": "Затишний PvE Survival із кастомними предметами, роботами та реалмами.",
+    "description": "Затишний PvE Survival із кастомними предметами, роботами та реалмами. Підключення доступне за адресою play.vulengate.com (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.vulengate.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, SMP, Custom Items, PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "Додає магічні обеліски для швидкого переміщення між базами та вимірами.",
+    "description": "Додає магічні обеліски для швидкого переміщення між базами та вимірами. Доступно на Modrinth для Fabric, Forge, Neoforge, MC 1.16.5–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Категорії: Adventure, Magic, Transportation, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "Класичний OP Prison сервер із кастомними шахтами, бандами та престижами.",
+    "description": "Класичний OP Prison сервер із кастомними шахтами, бандами та престижами. Підключення доступне за адресою play.wildprison.net (Java Edition 1.7.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.wildprison.net",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Prison, OP Prison, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "Затишний ванільний SMP-сервер із економікою, кланами та приватами.",
+    "description": "Затишний ванільний SMP-сервер із економікою, кланами та приватами. Підключення доступне за адресою play.wildwoodsmp.com (Java Edition 1.12.2–1.21+). Для гри потрібен офіційний ліцензійний акаунт Minecraft.",
+    "features": [
+      "Ігрова адреса підключення: play.wildwoodsmp.com",
+      "Доступ лише для ліцензійних акаунтів Minecraft (Microsoft)",
+      "Основні режими та теги: Survival, SMP, Economy, Claims"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "Повномасштабна MMORPG всередині чистого клієнта Minecraft без модів",
+    "description": "Wynncraft — найбільша та найдетальніша безкоштовна MMORPG на базі Minecraft. Величезна карта розміром понад 4000x4000 блоків, тисячі квестів з озвучкою, унікальні класи героїв, підземелля, боси, гільдійські війни та магія, яка працює без встановлення жодних сторонніх модів.",
+    "features": [
+      "Величезний авторський світ без модів",
+      "Сотні озвучених сюжетних квестів",
+      "Класи з унікальними деревами навичок",
+      "Рейди, підземелля та битви гільдій"
+    ],
+    "screenshotCaptions": [
+      "Провінція Wynn",
+      "Бій у підземеллі"
+    ]
+  },
+  "xaeros-minimap": {
+    "tagline": "Легка й точна ванільна мінікарта з точками телепортації та радаром мобів.",
+    "description": "Легка й точна ванільна мінікарта з точками телепортації та радаром мобів. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Категорії: Adventure, Transportation, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "Повноекранна карта дослідженого світу, яка ідеально поєднується з Xaero’s Minimap.",
+    "description": "Повноекранна карта дослідженого світу, яка ідеально поєднується з Xaero’s Minimap. Доступно на Modrinth для Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
+    "features": [
+      "Підтримка: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Категорії: Adventure, Transportation, Utility, Fabric, Forge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "Деталізоване ванільне оновлення текстур, руд, книжкових полиць та природи.",
+    "description": "Деталізоване ванільне оновлення текстур, руд, книжкових полиць та природи. Доступно на Modrinth для Minecraft, MC 1.13–1.21.",
+    "features": [
+      "Підтримка: Minecraft, MC 1.13–1.21",
+      "Категорії: 16x, Environment, Vanilla-like, Minecraft",
+      "Офіційна сторінка Modrinth: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "xmcl": {
+    "tagline": "Сучасний open-source лаунчер Minecraft із підтримкою Steam Deck, геймпадів, Flathub та розумним керуванням пам’яттю диска",
+    "description": "X Minecraft Launcher (XMCL) — це сучасний кросплатформний лаунчер з відкритим вихідним кодом, розроблений китайською командою Voxelum. Головна перевага XMCL полягає в інноваційній архітектурі зберігання даних: лаунчер зберігає всі моди, ресурспаки, шейдери та бібліотеки в єдиному централізованому сховищі та підключає їх до окремих збірок (інстансів) через жорсткі або символічні посилання (hardlinks / symlinks). Завдяки цьому десятки великих модпаків не дублюють однакові файли та заощаджують гігабайти місця на SSD.\n\nXMCL офіційно доступний у каталозі Flathub (Flatpak для Linux), чудово оптимізований для портативної консолі Steam Deck та підтримує керування з геймпада (Gamepad). Лаунчер забезпечує автоматичне встановлення клієнтів Vanilla, Forge, NeoForge, Fabric, Quilt, OptiFine та потрібної версії Java, пряме завантаження модів і модпаків з Modrinth та CurseForge в один клік, функцію XMCL Together для гри по локальній мережі через P2P (WebRTC) та підтримку Microsoft, Ely.by і LittleSkin.",
+    "features": [
+      "Повна підтримка Steam Deck, керування з геймпада (Gamepad) та пакет у Flathub",
+      "Економія диска завдяки Hardlinks / Symlinks між збірками",
+      "Пряме завантаження модів і модпаків з Modrinth та CurseForge",
+      "Вбудований P2P мультиплеєр (XMCL Together) та автоматичне встановлення Java / модлоадерів"
+    ],
+    "screenshotCaptions": [
+      "Головний екран XMCL з детальною панеллю керування інстансом",
+      "Створення інстансу та вибір модлоадера (Fabric, Forge, NeoForge, Quilt)",
+      "Вбудований каталог модпаків з Modrinth та CurseForge",
+      "Локальний менеджер модів зі швидким групуванням та оновленням"
+    ]
+  },
+  "yt-acookiegod": {
+    "tagline": "YouTube-канал aCookieGod (@aCookieGod)",
+    "description": "the weird dude with a deep voice\nofficial merch store: https://acookiegod.com/\n\nbusiness email: cookie@night.co\nemail: acookiegod@gmail.com\n\nsend me your fan mail:\nPO BOX 446\nEdmonton STN MAIN, AB\nCanada\nT5J 2K1",
+    "features": [
+      "Офіційний канал @aCookieGod на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube-канал @bakiUA",
+    "description": "Вітаю! Я - Бакі і якщо ти тут означає тобі подобається дивитися відео про майнкрафт! Підписуйся і став лайк",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube-канал @Baneronetwo",
+    "description": "мяу-мяу",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube-канал Cryptozoology (@Cryptozoology)",
+    "description": "i play the block game",
+    "features": [
+      "Офіційний канал @Cryptozoology на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube-канал @dauross",
+    "description": "Я люблю поїсти Привіт друже) Радий бачити тебе на своєму каналі Саме тут ти знайдеш крутезні відео Майнкрафт, саме УКРАЇНСЬКОЮ МОВОЮ ⚡️Співпраця/реклама➔ daurossforcoop@gmail.com ✨Телеграмм канал➔ https://t.me/daurossua 💸Підтримати мене➔ https://donatello.to/dauross 📱Мій Інстаграм (косплей, крафт)➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️Мій Тік-Ток➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube-канал ICEWAS (@icewas)",
+    "description": "Всім привіт! я icewas. Роблю майнкрафт анімації та знімаю проходжння ігор.",
+    "features": [
+      "Офіційний канал @icewas на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "YouTube-канал Imi Kin (@ImiKin-n2x)",
+    "description": "SUBSCRIBE AND BE A PART OF MY FAMILY ❤️\n\nFor business : paal7592@gmail.com",
+    "features": [
+      "Офіційний канал @ImiKin-n2x на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube-канал @LikaD",
+    "description": "Тут треба щось писати?",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "YouTube-канал LockDownLife (@LockDownLife)",
+    "description": "Black & White cube with no expression that plays Hardcore Minecraft!\n\nIf you're interested in sponsoring a LockDownLife video, please reach out to the email below!\n\n SponsorLockDownLife@gmail.com",
+    "features": [
+      "Офіційний канал @LockDownLife на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "YouTube-канал MrBeast Gaming (@MrBeastGaming)",
+    "description": "New MrBeast or MrBeast Gaming video every single Saturday at noon eastern time!\n\nMrBeast Gaming - SUBSCRIBE OR ELSE",
+    "features": [
+      "Офіційний канал @MrBeastGaming на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "YouTube-канал Knoxy (@PlayzKnoxy)",
+    "description": "👇 Play Knoxy's NEW GAME👇\n\n👊 Hey there! My name is Knoxy!\n🤝 I’m passionate about Minecraft and its world of endless possibilities for fun and entertainment. I’ve always wanted to have my own channel, where I could share my experiences with my friends in the form of content.\n🚀 I'll be posting daily videos, and I hope they bring joy to the entire Knoxy community, which I hope to create with everyone who enjoys and engages with my videos.\n❤️ I hope you enjoy my content, and feel free to become a part of the #knoxygang. Be safe!",
+    "features": [
+      "Офіційний канал @PlayzKnoxy на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube-канал @PotomKich_",
+    "description": "Підпишись на якісний український кубізм!",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "YouTube-канал ProBoiz 95 (@ProBoiz95)",
+    "description": "HELLO PROGANG!🔥\n\nGOALS ACHIEVED~\n🎉Channel Created - 18 April 2020\n👍🏻100 Subs - Completed - 16 July 2020\n👑10,000 Subs - Completed - 21 Sept 2020\n💎100,000 Subs - Completed - 4 Jan 2021\n🏆500,000 Subs - Completed - 10 July 2021\n🎯1M Subs - Completed - 15 Nov 2021\n🔱4M Subs - Completed - 4 Nov 2023\n🚀5M Subs - Completed - 18 June 2024\n☁️6M Subs - Completed - 1 Jan 2025\n🌍7M Subs - Completed - 21 June 2025\n🌑8M Subs - Completed - 1 Feb 2026\n☀️9M Subs - Completed - 17 Aug 2026\n🌌10M Subs - ???\n\n9 Million ProGang!!! 🎂 Thank You For your LOVE 💗\nWe are 90% there...\nGet ready...\n\nBusiness Inquiries - proboizofficial@gmail.com",
+    "features": [
+      "Офіційний канал @ProBoiz95 на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "YouTube-канал PurpleByte Studio (@PurpleByteCreations)",
+    "description": "We are a team specialized in creating products for Minecraft Bedrock Edition.",
+    "features": [
+      "Офіційний канал @PurpleByteCreations на YouTube",
+      "Ігровий та Minecraft-контент"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube-канал @ReTkon18",
+    "description": "Вгадай на яку тему я вкину наступне відео Якщо вгадаєш = одна барбаріска в любу точку світу ✅ По питаннях реклами чи співпраці email: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube-канал @Sanyaua",
+    "description": "Привіт! Я Саня Мій магазин - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube-канал @weezzykk",
+    "description": "просто люблю майнкрафт",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube-канал @winord-ua",
+    "description": "Вітаю народ! Я Вінорд. На цьому каналі ви знайдете відео по грі Майнкрафт, по типу виживання в хардкорі а також виживання 100 днів. Стараюся розвивати україномовний ютуб, а тому сподіваюся, що Ви підпишетеся на мій канал! Contact Email - winord.contact@gmail.com 🎯 Ціль підписників: ✅ 1,000 - 01.03.2024 ✅ 5,000 - 30.05.2024 ✅ 10,000 - 12.08.2024 ✅ 20,000 - 27.11.2024 ✅ 50,000 - 07.07.2025 ✅ 80,000 - 30.10.2026 ⏳ 100,000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube-канал @yazefa",
+    "description": "я ігрун кампутарний питання? Для співпраці/реклами: email: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "Іспанський сервер без ліцензії з Survival, Skyblock та мінііграми.",
+    "description": "Іспанський сервер без ліцензії з Survival, Skyblock та мінііграми. Підключення доступне за адресою play.zonecraft.es (Java Edition 1.8–1.21+). Сервер підтримує вхід без ліцензії (офлайн-акаунти).",
+    "features": [
+      "Ігрова адреса підключення: play.zonecraft.es",
+      "Підтримка входу без ліцензії (офлайн / піратські клієнти)",
+      "Основні режими та теги: Survival, Skyblock, BedWars, Spanish"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "Плавний і гнучко налаштовуваний зум камери з пресетами та кінематографічним режимом.",
+    "description": "Плавний і гнучко налаштовуваний зум камери з пресетами та кінематографічним режимом. Доступно на Modrinth для Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1.",
+    "features": [
+      "Підтримка: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
+      "Категорії: Utility, Fabric, Neoforge",
+      "Офіційна сторінка Modrinth: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "Позначте моди, які ви хочете зберегти.",
+    "description": "До якої версії Minecraft Java можна перейти, не втрачаючи улюблених модів? Вставте свій список проектів Modrinth, виберіть завантажувач і позначте моди, які ви хочете зберегти. Порівняйте до шести версій гри, щоб побачити, які модифікації не випускаються для кожної з них. Наприклад, ви можете перевірити Iris і Sodium разом перед оновленням екземпляра Fabric. Інструмент перевіряє опубліковані випуски та оголошені прямі залежності. Він не може гарантувати, що модпак буде запущено.",
+    "features": [
+      "Позначте моди, які ви хочете зберегти.",
+      "Порівняйте випуски Modrinth до шести версій гри на одному завантажувачі.",
+      "Огляд декларованих прямих залежностей."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mc-seed-kit": {
+    "tagline": "Карти шматків слизу для Minecraft Java і Bedrock",
+    "description": "MC Seed Kit надає безкоштовні браузерні інструменти для світів Minecraft. Його Slime Chunk Finder наносить на карту шматки слизу поблизу позиції гравця для Java і Bedrock Edition, перераховує найближчі фрагменти з межами блоків і відстанями, а також дозволяє гравцям ділитися посиланням на карту. Java Edition використовує світове початкове число; Bedrock Edition потребує лише координат X і Z. Обчислення виконуються локально у веб-переглядачі, без встановлення чи облікового запису. Гравці також можуть перевірити, чи база лежить у шматку слизу, і врятувати світ локально на своєму пристрої. MC Seed Kit є незалежним фанатським проектом і не пов’язаний з Mojang або Microsoft.",
+    "features": [
+      "Карти шматків слизу для Minecraft Java і Bedrock",
+      "Найближчі шматки слизу з межами блоків і відстанями",
+      "Посилання на карту з початковим кодом і координатами",
+      "Розрахунки на стороні клієнта; не вимагає установки або облікового запису",
+      "Збережіть світ локально у своєму браузері"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "Перетворює завантажене зображення або фотографію персонажа на стандартний скін Minecraft 64x64.",
+    "description": "MCSkinTools Image to Minecraft Skin — це браузерний інструмент для гравців Minecraft, які створюють спеціальний скін із фотографії чи посилання на персонажа. Він перетворює зображення на стандартну оболонку 64x64 і забезпечує елементи керування обрізанням і 3D-перегляд. Нові облікові записи отримують 3 вітальних кредити, з яких 1 кредит використовується за конверсію. Вітальні кредити дозволяють генерувати та переглядати; для завантаження повного PNG потрібно розблокувати 1,90 доларів США або придбати кредитний пакет. Зображення надсилаються до служби генерації. Складні шаблони можуть потребувати редагування вручну, а експорт скінів 128x128 не підтримується.",
+    "features": [
+      "Перетворює завантажене зображення або фотографію персонажа на стандартний скін Minecraft 64x64.",
+      "Перед експортом передбачено кадрування та 3D-перегляд із можливістю обертання.",
+      "Нові облікові записи отримують 3 вітальних кредити; кожна конверсія використовує 1 кредит.",
+      "Вітальні кредити охоплюють створення та попередній перегляд. Повне завантаження PNG вимагає 1,90 доларів США за розблокування шкіри або придбаних кредитів; пакети наразі починаються від 2,99 доларів США за 10 кредитів.",
+      "Еталонні зображення надсилаються до служби генерації ШІ; уникайте чутливих або приватних зображень.",
+      "Не експортує скіни 128x128."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "Точні коефіцієнти чарівної таблиці для всіх трьох слотів",
+    "description": "Надіслано від імені виробника: Minecraft Enchantment Calculator — це безкоштовний інструмент браузера для гравців у Minecraft Java Edition 26.3 Survival. Порівняйте точні ймовірності таблиці зачаровувань, перш ніж витрачати досвід і ляпіс, а потім сплануйте дешевше ковадло, комбінуючи замовлення на свіже або раніше оброблене спорядження. Сайт документує свої правила обчислення та підтримуваний обсяг. Обліковий запис або завантаження не потрібні. Незалежні та неофіційні; не пов’язаний з Mojang або Microsoft.",
+    "features": [
+      "Точні коефіцієнти чарівної таблиці для всіх трьох слотів",
+      "Планування замовлення на ковадлі для свіжого або попередньо обробленого спорядження",
+      "Розрахунки виконуються в браузері без облікового запису"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixel-loom": {
+    "tagline": "Обробка зображень на пристрої та регульована палітра блоків",
+    "description": "Перетворіть зображення на плоску карту Minecraft за допомогою бетону, вовни та теракоти. Виключіть блоки, які ви не можете зібрати, налаштуйте кадрування та згладжування, а потім перевірте список матеріалів. Розділіть фреску на сітку розміром до 4 × 4 і завантажте плитки розміром 128 × 128 у форматі PNG і схеми Sponge v3 в одному архіві ZIP. Цей безкоштовний інструмент браузера є частиною нашої колекції BlockForge Games.",
+    "features": [
+      "Обробка зображень на пристрої та регульована палітра блоків",
+      "Окремі карти та фрески розміром до 512 × 512 блоків",
+      "Попередній перегляд плиток, схеми та кількість матеріалів CSV"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "portal-atlas": {
+    "tagline": "Перетворення координат Надземного світу та Пустоти",
+    "description": "Сплануйте маршрут Nether між базами Minecraft. Перетворіть координати Overworld і Nether в будь-якому напрямку, установіть висоту кожного порталу окремо та порівняйте прямі та прямокутні маршрути. Оцінка посилань у версії Java використовує записані портали для позначення можливих конфліктів перед створенням. Цей безкоштовний інструмент браузера є частиною нашої колекції BlockForge Games.",
+    "features": [
+      "Перетворення координат Надземного світу та Пустоти",
+      "Іменовані пари порталів і карта маршруту",
+      "Карта у форматі PNG, координати у форматі CSV та доступний для редагування атлас JSON"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "skin-studio": {
+    "tagline": "Живий 3D-попередній перегляд із циклом прогулянок",
+    "description": "Skin Studio — це безкоштовний браузерний редактор для класичних скінів Minecraft 64×64. Щоб намалювати капюшон, розгорніть голову, розфарбуйте її позначені грані та поверніть 3D-перегляд, щоб перевірити шви. Перейдіть на зовнішній шар, щоб додати навушники або капелюх, не закриваючи оригінальний твір мистецтва. Дзеркальна кисть зберігає обличчя симетричним, а інструмент заповнення зупиняється на краю кожної грані. Редактор зберігає чернетку у вашому браузері та експортує PNG без водяного знака чи входу. У ньому використовується класичне чотирипіксельне розташування рук.",
+    "features": [
+      "Живий 3D-попередній перегляд із циклом прогулянок",
+      "Розділіть базовий і зовнішній шари",
+      "Дзеркальний малюнок і заливка граней",
+      "Експорт PNG 64×64 без входу"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "topmclist": {
+    "tagline": "Перегляньте моди та пакети текстур Minecraft за версіями",
+    "description": "topmclist — незалежний веб-сайт для пошуку модів і пакетів текстур Minecraft. Гравці можуть переглядати за типом проекту та версією Minecraft, перевіряти кредити творців та інформацію про сумісність, а також переходити за посиланнями для завантаження зі сторінок проекту. PackTok додає стрічку коротких попередніх переглядів у грі, яку можна гортати, включаючи порівняння до та після багатьох пакетів текстур.",
+    "features": [
+      "Перегляньте моди та пакети текстур Minecraft за версіями",
+      "Попередній перегляд у грі та порівняння до і після",
+      "Сторінки проекту з кредитами авторів, сумісністю та посиланнями для завантаження"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vmcraft": {
+    "tagline": "Minecraft Java Edition на Android",
+    "description": "VMcraft — це програма запуску Minecraft: Java Edition для Android. Завантажуйте версії ігор, встановлюйте модифікації та модпакети, входьте в обліковий запис Microsoft або грайте офлайн і налаштовуйте сенсорне керування. Доступно в RuStore і на vmcraft.mineholde.pro. Незалежний проект, не пов’язаний з Mojang або Microsoft.",
+    "features": [
+      "Minecraft Java Edition на Android",
+      "Моди та пакети модів",
+      "Облікові записи Microsoft і офлайн",
+      "Настроювані сенсорні елементи керування",
+      "Дистрибуція RuStore"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "voxel-blueprint": {
+    "tagline": "Шість регульованих структур з 3D вирізом",
+    "description": "Плануйте створення Minecraft по одному шару за раз. Почніть з вежі, мосту або купола, відкоригуйте його розміри, а потім переключіться з тривимірного вигляду на горизонтальний фрагмент, щоб розмістити або стерти окремі блоки. Перевірте кількість матеріалів перед створенням вручну або експортуйте схему Sponge v3 для Java Edition. Цей безкоштовний інструмент браузера є частиною нашої колекції BlockForge Games.",
+    "features": [
+      "Шість регульованих структур з 3D вирізом",
+      "Редаговані шари блоків і кількість матеріалів",
+      "Схеми Sponge v3, CSV і файли проекту, які можна редагувати"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  }
+}

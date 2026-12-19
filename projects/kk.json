@@ -1,0 +1,2867 @@
+{
+  "2b2t": {
+    "tagline": "The oldest anarchy server in Minecraft history with zero rules",
+    "description": "2b2t is the legendary anarchy server running continuously since December 2010 with no map resets. Spanning over 50 terabytes of terrain, players experience raw survival with total freedom and no gameplay rules.",
+    "features": [
+      "Persistent unreset world since 2010",
+      "No rules and zero moderation",
+      "Over 50 TB world file size",
+      "Legendary emergent community history"
+    ],
+    "screenshotCaptions": [
+      "Ruins of 2b2t Spawn",
+      "Nether Highway System"
+    ]
+  },
+  "atm9": {
+    "tagline": "CurseForge платформасындағы 400-ден астам моды, квесттері және ATM Star финалдық крафты бар ауқымды модпак",
+    "description": "All the Mods 9 (ATM9) — ATMTeam әзірлеген Minecraft 1.20.1 үшін CurseForge платформасындағы ең танымал модпактардың бірі (13 миллионнан астам жүктеу). Құрамында технология, сиқыр және зерттеуге арналған 400-ден астам мод, үлкен квесттер кітабы және ATM Star жасау финалы бар.",
+    "features": [
+      "Minecraft 1.20.1 үшін теңшелген рецептері бар 400-ден астам мод",
+      "Жаңадан бастаушылар мен тәжірибелі ойыншыларға арналған квесттер кітабы",
+      "Бірегей финал (Endgame): ATM Star және Gregstar сынағы",
+      "GitHub-тағы ашық конфигурациялар репозиторийі"
+    ],
+    "screenshotCaptions": [
+      "All the Mods 9 (ATM9) модпагының ресми постері мен әлемі",
+      "All the Mods 9 қауымдастық және серверлік инфрақұрылымы"
+    ]
+  },
+  "bbsmc": {
+    "tagline": "Modrinth форкы негізіндегі қытайлық ашық бастапқы кодты Minecraft порталы",
+    "description": "BBSMC (bbsmc.net) — Minecraft модтары, модпактары, карталары, шейдерлері, ресурспактары және сервер плагиндері бар танымал ашық кодты ресурс порталы (Modrinth форкы).",
+    "features": [
+      "Ашық кодты Modrinth форкы (GitHub)",
+      "Minecraft модтары, модпактары және клиенттерінің каталогы",
+      "Шейдерлер, текстура пакеттері, карталар және плагиндер",
+      "Белсенді ойыншылар мен әзірлеушілер қауымдастығы"
+    ],
+    "screenshotCaptions": []
+  },
+  "cloth-config": {
+    "tagline": "Жүздеген Minecraft модтарына арналған конфигурация кітапханасы",
+    "description": "Cloth Config API — Fabric, Forge және NeoForge модтарына ойын ішінде ыңғайлы баптау мәзірін беретін танымал конфигурация кітапханасы.",
+    "features": [
+      "Ойын ішіндегі ыңғайлы баптау экраны",
+      "Fabric, Forge және NeoForge қолдауы",
+      "LGPL-3.0 ашық бастапқы коды"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Ultimate Minecraft network featuring Pixelmon, Skyblock, and Survival",
+    "description": "Complex Gaming features an extensive network spanning massive Pixelmon servers with gyms, custom Skyblock, Prison, Factions, and enhanced Survival worlds.",
+    "features": [
+      "Premier Pixelmon server network",
+      "Custom Skyblock & Prison progression",
+      "Factions with active raiding",
+      "Daily rewards and community events"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon Battle Arena",
+      "Custom Skyblock Island"
+    ]
+  },
+  "cubecraft": {
+    "tagline": "One of the most popular minigame networks worldwide for Java & Bedrock, home of EggWars, SkyWars, and Lucky Islands.",
+    "description": "CubeCraft Games is one of the world's largest Minecraft server networks and an official Minecraft Bedrock partner. Famous for inventing EggWars, CubeCraft offers high-quality SkyWars, Lucky Islands, Tower Defence, and parkour challenges with low latency.",
+    "features": [
+      "Original creators of EggWars",
+      "Java and Bedrock crossplay",
+      "Diverse selection of minigames and custom maps"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "Minecraft модтары, модпактары, шейдерлері және ресурспактарының ең ірі каталогы",
+    "description": "CurseForge — Forge, NeoForge, Fabric және Quilt үшін Minecraft модтарын, модпактарын, карталарын, ресурспактарын және шейдерлерін табуға және жүктеуге арналған ең танымал платформалардың бірі.",
+    "features": [
+      "Модтар мен модпактардың үлкен кітапханасы",
+      "Forge, NeoForge, Fabric және Quilt қолдауы",
+      "Карталар, текстура пакеттері, шейдерлер және деректер пакеттері",
+      "Десктоп қосымшасы және лаунчерлермен интеграция"
+    ],
+    "screenshotCaptions": []
+  },
+  "donutsmp": {
+    "tagline": "Leading Hardcore Lifesteal SMP server with intense PvP and raiding",
+    "description": "DonutSMP is the world's most popular Hardcore SMP server featuring Lifesteal mechanics where you steal max hearts on kills. Build bases, wage clan wars, and survive high-stakes PvP.",
+    "features": [
+      "Lifesteal heart-stealing mechanics",
+      "Base raiding and clan wars",
+      "Seamless Java & Bedrock crossplay",
+      "Active content creator community"
+    ],
+    "screenshotCaptions": [
+      "DonutSMP PvP Arena",
+      "Custom Spawn Area"
+    ]
+  },
+  "entityculling": {
+    "tagline": "Көрінбейтін мобтар мен блок-нысандарды жасыру арқылы FPS-ті арттыратын мод",
+    "description": "Entity Culling қабырғалардың артында жасырылған мобтар мен блок-нысандарды рендерлемеу үшін асинхронды path-tracing қолданады.",
+    "features": [
+      "Негізгі ағынды жүктемейтін асинхронды тексеру",
+      "Базалар мен фермалар жанында FPS-ті айтарлықтай өсіреді",
+      "Fabric, Forge, NeoForge және Quilt қолдауы"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "Beautiful graphics, speedy performance and familiar features in a simple package. Wilderness Bound beta!",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "Оптимізація",
+      "Легкість",
+      "Простота"
+    ]
+  },
+  "ferritecore": {
+    "tagline": "Minecraft клиенті мен серверінде жедел жадты (RAM) оңтайландыру",
+    "description": "FerriteCore блок күйлері мен модельдерді сақтауды оңтайландыру арқылы Minecraft клиенті мен серверінің RAM тұтынуын азайтады.",
+    "features": [
+      "Үлкен модпактарда RAM тұтынуын азайтады",
+      "Клиентте де, серверде де жұмыс істейді",
+      "MIT ашық бастапқы коды"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Modrinth және CurseForge қолдауы бар жылдам украиналық ашық Minecraft лаунчері (MIT).",
+    "description": "TensaCraft ұсынған GileaLauncher — Windows, Linux және macOS жүйелеріне арналған жылдам, заманауи ашық (MIT) Minecraft лаунчері.",
+    "features": [
+      "Windows, Linux және macOS",
+      "Modrinth және CurseForge",
+      "Forge, NeoForge, Fabric, Quilt"
+    ],
+    "screenshotCaptions": [
+      "GileaLauncher интерфейсі"
+    ]
+  },
+  "gommehd": {
+    "tagline": "The biggest German-speaking Minecraft network with competitive BedWars",
+    "description": "GommeHD.net is Europe's premier competitive Minecraft server network, famous for establishing European BedWars metas, TTT, CityBuild, and exciting PvP game modes.",
+    "features": [
+      "Competitive European BedWars",
+      "TTT and EnderGames modes",
+      "Vibrant CityBuild economy",
+      "Low latency across Europe"
+    ],
+    "screenshotCaptions": [
+      "GommeHD Main Hub",
+      "BedWars Match"
+    ]
+  },
+  "grubielauncher": {
+    "tagline": "Modrinth, CurseForge және дауыстық чаты бар украиналық ашық Minecraft лаунчері.",
+    "description": "GrubieLauncher — Windows, macOS және Linux жүйелеріне арналған заманауи ашық (GPL-3.0) Minecraft лаунчері.",
+    "features": [
+      "Modrinth және CurseForge қолдауы",
+      "Қателерді талдау және бірге ойнау",
+      "Windows, macOS, Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "GitHub, CNB және Gitee платформаларында ашық коды бар, JavaFX негізіндегі жеңіл әрі аңызға айналған лаунчер",
+    "description": "Hello Minecraft! Launcher (HMCL) — қытайлық әзірлеуші huanghongxun және HMCL-dev қауымдастығы жасаған, ашық бастапқы коды GitHub, CNB және Gitee платформаларында орналасқан (GPLv3 лицензиясы) ең танымал әрі тұрақты Minecraft лаунчерлерінің бірі. Жоба кез келген операциялық жүйеде (Windows, Linux, macOS, ARM64 қоса алғанда) жұмыс істейді.\n\nJavaFX негізінде жазылғандықтан, HMCL бір ықшам файл ретінде таратылады, өте жылдам іске қосылады және жедел жадты өте аз тұтынады.",
+    "features": [
+      "Бастапқы код бір мезгілде GitHub, CNB және Gitee платформаларында қолжетімді",
+      "Жедел жадты аз тұтынатын JavaFX негізіндегі өте жеңіл бағдарлама",
+      "Кең кроссплатформалық қолдау: Windows, Linux, macOS (x86_64, ARM64, RISC-V)",
+      "CurseForge, Modrinth, MultiMC және MCBBS модпактарын импорттау/экспорттау"
+    ],
+    "screenshotCaptions": [
+      "Hello Minecraft! Launcher (HMCL) басты терезесі",
+      "Ойын нұсқаларын, Forge, Fabric, Quilt және OptiFine автоматты орнату беті",
+      "Жекелендіру баптаулары, түс схемалары және лаунчердің сыртқы түрі"
+    ]
+  },
+  "hypixel": {
+    "tagline": "The world's largest Minecraft minigame & SkyBlock server network",
+    "description": "Hypixel Network is the record-breaking Minecraft server network featuring iconic game modes like BedWars, SkyWars, Hypixel SkyBlock, Murder Mystery, and dozens of custom minigames with a massive global community.",
+    "features": [
+      "Over 30 unique custom minigames",
+      "Deep Hypixel SkyBlock RPG mechanics",
+      "Global tournament seasons",
+      "Active anti-cheat and guild system"
+    ],
+    "screenshotCaptions": [
+      "Hypixel Main Lobby",
+      "BedWars Arena"
+    ]
+  },
+  "iris": {
+    "tagline": "Sodium және OptiFine пакеттерімен үйлесімді заманауи Minecraft шейдер жүктегіші",
+    "description": "Iris Shaders — Minecraft: Java Edition үшін жоғары өнімділікке және OptiFine шейдер пакеттерімен үйлесімділікке арналған ашық бастапқы коды бар шейдер жүктегіші.",
+    "features": [
+      "Sodium-мен толық үйлесімділік және жоғары FPS",
+      "OptiFine шейдер пакеттерін қолдау",
+      "LGPL-3.0 ашық бастапқы коды"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "Кіріктірілген аддондары мен FPS оңтайландыруы бар танымал Minecraft PvP-клиенті",
+    "description": "LabyMod — Minecraft Java Edition-ға арналған танымал неміс клиенті, ол өнімділікті оңтайландыруды, PvP-виджеттерді, аддондар дүкенін, дауыстық чатты және HUD баптауларын біріктіреді.",
+    "features": [
+      "Кіріктірілген аддондар менеджері және икемді HUD баптауы",
+      "Өнімділікті оңтайландыру және FPS арттыру",
+      "Дауыстық чат және достар жүйесі",
+      "Minecraft Java Edition жаңа және ескі нұсқаларын қолдау"
+    ],
+    "screenshotCaptions": []
+  },
+  "legacy-launcher": {
+    "tagline": "Проприетарлы Minecraft лаунчері (бұрынғы TL Legacy, Ресей) — ҚАУІПТІ белгісімен",
+    "description": "Legacy Launcher (бұрын TL Legacy деп аталған) — жабық бастапқы коды бар ресейлік проприетарлы Minecraft лаунчері. Бұл еркін немесе ашық БҚ ЕМЕС және тіркелген қауіпсіздік тәуекелдеріне байланысты ҚАУІПТІ деп белгіленген.",
+    "features": [
+      "Ваниль, Forge, Fabric, NeoForge және OptiFine нұсқаларын қолдау",
+      "Microsoft, Ely.by және офлайн профильдерді басқару",
+      "Жабық кодты проприетарлы БҚ (Ресей)",
+      "ҚАУІПТІ деп белгіленген — жоба картасындағы бейне-дәлелді қараңыз"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "65-тен астам кіріктірілген моды және FPS оңтайландыруы бар танымал бәрі-бірінде Minecraft клиенті",
+    "description": "Lunar Client — американдық Moonsworth, LLC компаниясы әзірлеген танымал проприетарлық Minecraft клиенті (Windows, macOS, Linux). Ол 1.7/1.8.9 нұсқаларынан бастап ең жаңа нұсқаларға дейін қолдайды, құрамында 65-тен астам дайын мод, FPS оңтайландыруы және Fabric модтарын қосу мүмкіндігі бар.",
+    "features": [
+      "Ойын ішінде бапталатын 65-тен астам кіріктірілген мод",
+      "Барлық негізгі Minecraft нұсқаларын (1.7, 1.8.9, 1.16–1.21+) қолдау",
+      "Заманауи нұсқаларда қосымша Fabric модтарын қосу мүмкіндігі",
+      "Windows, macOS және Linux жүйелеріне арналған кроссплатформалы клиент"
+    ],
+    "screenshotCaptions": [
+      "Ойын нұсқасын таңдауы бар Lunar Client басты терезесі",
+      "Lunar Client ойын ішіндегі модтар мәзірі және HUD баптауы",
+      "Lunar Client ішіндегі визуалды баптаулар мен тақырыптар"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "The official public server by Noxcrew inspired by MC Championship",
+    "description": "MCC Island is the official server adaptation of the world-famous MC Championship tournament by Noxcrew. Play signature games like TGTTOS, Battle Box, Hole in the Wall, and Parkour Warrior.",
+    "features": [
+      "Official MC Championship mini-games",
+      "Custom models and seamless client packs",
+      "Parkour Warrior & TGTTOS modes",
+      "Seasonal ranking and cosmetics"
+    ],
+    "screenshotCaptions": [
+      "MCC Island Central Plaza",
+      "Hole in the Wall Arena"
+    ]
+  },
+  "minehut": {
+    "tagline": "Massive server network and instant free Minecraft server creation platform",
+    "description": "Minehut is an innovative platform connecting thousands of community-hosted Minecraft servers with a central hub, allowing players to launch and play their own servers within minutes.",
+    "features": [
+      "Instant free server creation",
+      "Thousands of community worlds to explore",
+      "Seamless Java & Bedrock support",
+      "Direct hub-to-server teleportation"
+    ],
+    "screenshotCaptions": [
+      "Minehut Central Lobby",
+      "Community Server Browser"
+    ]
+  },
+  "modmenu": {
+    "tagline": "Fabric және Quilt үшін орнатылған модтар тізімі мен баптау мәзірі",
+    "description": "Mod Menu Fabric және Quilt-те орнатылған барлық модтарды қарауға, іздеуге және баптауларына өтуге арналған арнайы экран қосады.",
+    "features": [
+      "Орнатылған модтардың іздеуі бар тізімі",
+      "Әр модтың баптауына жылдам өту",
+      "MIT ашық бастапқы коды"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Minecraft модтары, плагиндері, шейдерлері және модпактарына арналған ашық платформа",
+    "description": "Modrinth — Minecraft модтарын, плагиндерін, шейдерлерін, ресурспактарын, деректер пакеттерін және модпактарын жариялауға және жүктеуге арналған заманауи open-source платформа.",
+    "features": [
+      "Нұсқалар мен жүктеушілер бойынша жылдам сүзгілеу",
+      "Fabric, Forge, NeoForge, Quilt, Paper, Purpur және т.б. қолдау",
+      "Ашық бастапқы код және ыңғайлы жалпы API",
+      "Ресми Modrinth App және лаунчерлермен интеграция"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "Оқшауланған инстанстары бар классикалық ашық бастапқы Minecraft лаунчері.",
+    "description": "MultiMC — тұрақтылық пен қарапайымдылыққа бағытталған Minecraft лаунчері.",
+    "features": [
+      "Бөлек инстанстар",
+      "Модтар мен Java басқаруы",
+      "Windows, macOS, Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "One of the largest international cracked/offline mode servers with BedWars, OP SkyBlock, and Lifesteal SMP.",
+    "description": "PikaNetwork is a major multiplayer server network accessible to players with or without a premium Minecraft account. Features active BedWars, Practice PvP, OP Factions, OP SkyBlock, and Lifesteal SMP with thousands of concurrent players daily.",
+    "features": [
+      "No premium license required (cracked friendly)",
+      "Competitive BedWars, Practice, and Lifesteal SMP",
+      "Balanced custom economy and seasonal rewards"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "Minecraft шығармашылық қауымдастығы: карталар, скиндер, текстуралар және деректер пакеттері",
+    "description": "Planet Minecraft — авторлық карталар, скиндер, текстура пакеттері, деректер пакеттері, схемалар және серверлер тізімдері жарияланатын ең ірі Minecraft қауымдастықтарының бірі.",
+    "features": [
+      "Мыңдаған авторлық карталар мен құрылыстар",
+      "Скиндердің үлкен жинағы және скин редакторы",
+      "Деректер пакеттері, ресурспактар, модтар және блогтар",
+      "Қауымдастық байқаулары мен серверлер тізімі"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "Minecraft және күнделікті жұмысқа арналған Arch негізіндегі Linux дистрибутиві",
+    "description": "PrismLinux — Arch Linux және pacman пакет менеджері негізіндегі қауымдастық жасаған ашық Linux дистрибутиві. Бір әмбебап ISO орнату кезінде KDE Plasma, GNOME, Cinnamon немесе niri Wayland композиторын таңдауға мүмкіндік береді.",
+    "features": [
+      "Arch Linux негізінде (pacman және жаңа драйверлер)",
+      "Бір әмбебап ISO: KDE Plasma, GNOME, Cinnamon немесе niri таңдауы",
+      "Ойындар мен Minecraft үшін дайын оңтайлы баптаулар",
+      "GitLab-тағы ашық қауымдастық жобасы (GPL-3.0)"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Minecraft рендеринг қозғалтқышын жаңартып, FPS-ті бірнеше есе арттыратын Modrinth-тегі үздік оңтайландыру моды",
+    "description": "Sodium — CaffeineMC командасы әзірлеген және Modrinth платформасында ең көп жүктелген Minecraft оңтайландыру моды (Fabric, NeoForge, Quilt). Ол ойынның стандартты чанк рендеринг жүйесін заманауи OpenGL технологияларына ауыстырып, FPS көрсеткішін бірнеше есе арттырады және қатып қалуларды жояды.",
+    "features": [
+      "Заманауи чанк рендерингі арқылы FPS-ті 200–400%-ға арттыру",
+      "Әлемді жүктеу кезіндегі микрофриздерді толық жою",
+      "Ванильді графика стилін сақтайтын жаңартылған баптаулар мәзірі",
+      "Modrinth-те Fabric, NeoForge және Quilt үшін қолжетімді"
+    ],
+    "screenshotCaptions": [
+      "Sodium модымен жоғары FPS және чанк рендерингі",
+      "Ойын ішіндегі жаңартылған Sodium графикалық баптаулары",
+      "Үлкен көріну қашықтығындағы бірқалыпты рендеринг"
+    ]
+  },
+  "tlauncher": {
+    "tagline": "ҚАУІПТІ деп белгіленген бейресми Minecraft лаунчері (РФ)",
+    "description": "TLauncher — ресейлік проприетарлы Minecraft лаунчері. Ойын нұсқаларын, Forge, Fabric, OptiFine және скиндерді орнатуға мүмкіндік береді, бірақ бастапқы коды жабық және қауіпсіздік тәуекелдеріне байланысты ҚАУІПТІ деп белгіленген.",
+    "features": [
+      "Forge, Fabric және OptiFine орнатумен Minecraft нұсқаларын іске қосу",
+      "Модтар мен скиндердің кіріктірілген каталогы",
+      "Жабық бастапқы код (Proprietary, Ресей)",
+      "ҚАУІПТІ деп белгіленген — бейне дәлелді қараңыз"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "The largest MMORPG in vanilla Minecraft without any client mods",
+    "description": "Wynncraft is a complete MMORPG experience built entirely in Minecraft. Explore vast provinces, master unique classes with custom skill trees, conquer challenging dungeons, and join epic guild wars.",
+    "features": [
+      "Massive persistent RPG world",
+      "Hundreds of voiced narrative quests",
+      "Custom class skill trees and spells",
+      "Guild wars and raid bosses"
+    ],
+    "screenshotCaptions": [
+      "Province of Wynn",
+      "Dungeon Boss Battle"
+    ]
+  },
+  "xmcl": {
+    "tagline": "Steam Deck, геймпадтар, Flathub қолдауы және диск жадын ақылды басқаруы бар заманауи open-source Minecraft лаунчері",
+    "description": "X Minecraft Launcher (XMCL) — қытайлық Voxelum командасы әзірлеген заманауи, кроссплатформалы ашық бастапқы коды бар Minecraft лаунчері. Барлық модтар, ресурспактар, шейдерлер мен кітапханалар орталық қоймада сақталып, жеке инстанстарға қатты немесе символдық сілтемелер (hardlinks / symlinks) арқылы қосылады.\n\nXMCL ресми түрде Flathub каталогында қолжетімді, Steam Deck портативті консолін және геймпадпен (Gamepad) басқаруды толық қолдайды. Лаунчер Vanilla, Forge, NeoForge, Fabric, Quilt, OptiFine және Java орнатуды, Modrinth пен CurseForge каталогтарын және P2P желілік ойынын ұсынады.",
+    "features": [
+      "Steam Deck, геймпадпен (Gamepad) басқару және Flathub пакетін толық қолдау",
+      "Инстанстар арасында Hardlinks / Symlinks арқылы диск орнын үнемдеу",
+      "Modrinth және CurseForge-тан модтар мен модпактарды тікелей жүктеу",
+      "Кіріктірілген P2P мультиплеер (XMCL Together) және Java автоорнату"
+    ],
+    "screenshotCaptions": [
+      "Инстансты басқару тақтасы бар XMCL басты экраны",
+      "Инстанс құру және модлоадер таңдау (Fabric, Forge, NeoForge, Quilt)",
+      "Modrinth және CurseForge негізіндегі кіріктірілген модпактар каталогы",
+      "Топтастыру және жылдам жаңартуы бар жергілікті модтар менеджері"
+    ]
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube арнасы @bakiUA",
+    "description": "Вітаю! Я - Бакі і якщо ти тут означає тобі подобається дивитися відео про майнкрафт! Підписуйся і став лайк",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube арнасы @Baneronetwo",
+    "description": "мяу-мяу",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube арнасы @dauross",
+    "description": "Я люблю поїсти Привіт друже) Радий бачити тебе на своєму каналі Саме тут ти знайдеш крутезні відео Майнкрафт, саме УКРАЇНСЬКОЮ МОВОЮ ⚡️Співпраця/реклама➔ daurossforcoop@gmail.com ✨Телеграмм канал➔ https://t.me/daurossua 💸Підтримати мене➔ https://donatello.to/dauross 📱Мій Інстаграм (косплей, крафт)➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️Мій Тік-Ток➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube арнасы @LikaD",
+    "description": "Тут треба щось писати?",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube арнасы @PotomKich_",
+    "description": "Підпишись на якісний український кубізм!",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube арнасы @ReTkon18",
+    "description": "Вгадай на яку тему я вкину наступне відео Якщо вгадаєш = одна барбаріска в любу точку світу ✅ По питаннях реклами чи співпраці email: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube арнасы @Sanyaua",
+    "description": "Привіт! Я Саня Мій магазин - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube арнасы @weezzykk",
+    "description": "просто люблю майнкрафт",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube арнасы @winord-ua",
+    "description": "Вітаю народ! Я Вінорд. На цьому каналі ви знайдете відео по грі Майнкрафт, по типу виживання в хардкорі а також виживання 100 днів. Стараюся розвивати україномовний ютуб, а тому сподіваюся, що Ви підпишетеся на мій канал! Contact Email - winord.contact@gmail.com 🎯 Ціль підписників: ✅ 1,000 - 01.03.2024 ✅ 5,000 - 30.05.2024 ✅ 10,000 - 12.08.2024 ✅ 20,000 - 27.11.2024 ✅ 50,000 - 07.07.2025 ✅ 80,000 - 30.10.2026 ⏳ 100,000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube арнасы @yazefa",
+    "description": "я ігрун кампутарний питання? Для співпраці/реклами: email: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "3d-default": {
+    "tagline": "Жеңіл ресурс жинағы негізінен ванильді 3D үлгілерін қамтамасыз етеді",
+    "description": "Жеңіл ресурс жинағы негізінен Minecraft, MC 1.14–26.4 үшін Modrinth-те қол жетімді ванильді 3D үлгілерін қамтамасыз етеді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.14–26.4",
+      "Тегтер: блоктар, модельдер, ваниль тәрізді, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "Ойнатқыштың тері қабатын 3D түрінде көрсетіңіз!",
+    "description": "Ойнатқыштың тері қабатын 3D түрінде көрсетіңіз! Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Тегтер: шытырман оқиға, безендіру, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "Кезегі жоқ және картаны қалпына келтірмейтін классикалық ванильді анархиялық сервер.",
+    "description": "Кезегі жоқ және картаны қалпына келтірмейтін классикалық ванильді анархиялық сервер. 5b5t.org сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: 5b5t.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Анархия, Ваниль, Ережелер жоқ"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "Лицензияланбаған ойыншыларды да, кроссплейді де қолдайтын, ережесіз үлкен анархиялық сервер.",
+    "description": "Лицензияланбаған ойыншыларды да, кроссплейді де қолдайтын, ережесіз үлкен анархиялық сервер. 6b6t.org сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: 6b6t.org",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: Анархия, Кроссплей, Ережелер жоқ"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "Ережесіз және кіру кезегі жоқ ұзақ жұмыс істейтін лицензияланған ванильді анархиялық сервер",
+    "description": "2016 жылдан бері жұмыс істеп тұрған 9b9t - тұрақты әлемі және лезде кезексіз кіруі бар 2b2t-ге ережелерсіз анархиялық балама.",
+    "features": [
+      "2016 жылдан бері таза ережесіз анархия",
+      "Ұзақ кіру кезегі жоқ",
+      "Негіздер мен топтардың бай тарихы"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "Survival, Creative және Minigames сияқты 15+ режимі бар P2W емес қауымдастық желісі.",
+    "description": "Survival, Creative және Minigames сияқты 15+ режимі бар P2W емес қауымдастық желісі. mc.advancius.net сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: mc.advancius.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Skyblock, шығармашылық, шағын ойындар"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2: Танымал автоматтандыру және сақтау режимі",
+    "description": "AE2: Fabric, Forge, Neoforge, MC 1.18–26.3 үшін Modrinth жүйесінде қол жетімді танымал автоматтандыру және сақтау режимі.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Тегтер: Сақтау, Технология, Утилита, Fabric, Forge",
+      "Ресми Modrinth беті: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "Fabric 1.21.1 үшін шынайы / ортағасырлық / прогрессияға негізделген модпакет",
+    "description": "Fabric 1.21.1 үшін шынайы / ортағасырлық / прогрессияға негізделген модпакет",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Шытырман оқиға",
+      "Қиындық",
+      "Жауынгерлік"
+    ],
+    "screenshotCaptions": [
+      "Негізгі мәзір Фоны",
+      "Әдемі пейзаж",
+      "Бастапқы жинақ"
+    ]
+  },
+  "akumamc": {
+    "tagline": "Теңшелетін сиқырлары бар жылдам қарқынды OP Prison, Skyblock және OneBlock сервері.",
+    "description": "Теңшелетін сиқырлары бар жылдам қарқынды OP Prison, Skyblock және OneBlock сервері. play.akumamc.net сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.akumamc.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Түрме, Skyblock, OneBlock, OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "Мәліметтерге ерекше назар аударатын 32x ресурс жинағы",
+    "description": "Мәліметтерге ерекше назар аударатын 32x ресурс жинағы Modrinth for Minecraft, MC 1.15–26.3 нұсқаларында қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.15–26.3",
+      "Тегтер: 32x, Қоршаған орта, Модельдер, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Java және Bedrock Edition үшін ашық бастапқы коды бар заманауи 3D Minecraft әлемдік редакторы",
+    "description": "Amulet Map Editor - бұл Minecraft Java және Bedrock заманауи әлемдерін қолдайтын, 3D өңдеуге, бөліктерді кесуге, схемалық тасымалдауға және Java ↔ Bedrock түрлендіруге мүмкіндік беретін MCEdit бағдарламасының ашық бастапқы рухани мұрагері.",
+    "features": [
+      "Қазіргі заманғы Java және Bedrock Edition әлемдерін қолдайды",
+      "Әлемдік түрлендіру, кесінділерді кесу және схемалық импорт/экспорт",
+      "Кросс-платформалық ашық бастапқы 3D редакторы"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Анархия, BoxPvP және SMP бар Польшадағы ең ірі лицензияланбаған серверлердің бірі.",
+    "description": "Анархия, BoxPvP және SMP бар Польшадағы ең ірі лицензияланбаған серверлердің бірі. anarchia.gg сайтында қосылыңыз (Java басылымы 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: anarchia.gg",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: анархия, BoxPvP, аман қалу, поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Lifesteal SMP, SkyBlock және BoxPvP мүмкіндіктері бар заманауи лицензияланған желі",
+    "description": "AppleMC біркелкі өнімділігі мен белсенді оқиғалары бар Lifesteal SMP, SkyBlock және BoxPvP сияқты танымал заманауи Minecraft режимдерін біріктіреді.",
+    "features": [
+      "Active Lifesteal SMP",
+      "SkyBlock және BoxPvP ареналары",
+      "Жиі маусымдық жаңартулар"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "Азық-түлік/аштыққа байланысты HUD жақсартулары",
+    "description": "Азық-түлікке/аштыққа қатысты HUD жақсартулары Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетін: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Тегтер: Азық-түлік, Утилита, Мата, Соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "ArdaCraft серверіне арналған модпакет, J.R.R. қайта жасайтын Сақиналар әміршісі жобасы. Майнкрафттағы Толкиеннің Орта Жері",
+    "description": "ArdaCraft серверіне арналған модпакет, J.R.R. қайта жасайтын Сақиналар әміршісі жобасы. Майнкрафттағы Толкиеннің Орта Жері.",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Көп ойыншы"
+    ],
+    "screenshotCaptions": [
+      "Эдорас",
+      "Аргонат",
+      "Мориядағы үңгірлер"
+    ]
+  },
+  "autcraft": {
+    "tagline": "Өмір сүру, шығармашылық және оқиғалары бар инклюзивті, отбасылық қауымдастық сервері.",
+    "description": "Өмір сүру, шығармашылық және оқиғалары бар инклюзивті, отбасылық қауымдастық сервері. mc.autcraft.com сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mc.autcraft.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Отбасылық, Аман қалу, Шығармашылық, Қауымдастық"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "Minecraft әлемдерін өңдеуге арналған барлығы бір құрал.",
+    "description": "Minecraft әлемдерін өңдеуге арналған барлығы бір құрал. Modrinth for Fabric, MC 1.20–26.4 нұсқаларында қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетіні: Fabric, MC 1.20–26.4",
+      "Тегтер: Басқару, Утилита, Мата",
+      "Ресми Modrinth беті: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Minecraft үшін ең жақсы артқы бөлмелер тәжірибесі",
+    "description": "Minecraft үшін ең жақсы артқы бөлмелер тәжірибесі",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Шытырман оқиға",
+      "Көп ойыншы"
+    ],
+    "screenshotCaptions": [
+      "0-деңгей",
+      "1-деңгей",
+      "2-деңгей"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "100+ кірістірілген модтері, FPS оңтайландыруы және Hypixel-ге дайын профильдері бар ең танымал PvP клиенттерінің бірі.",
+    "description": "100+ кірістірілген модтері, FPS оңтайландыруы және Hypixel-ге дайын профильдері бар ең танымал PvP клиенттерінің бірі. Платформалар: Windows, macOS, Linux.",
+    "features": [
+      "Платформалар: Windows, macOS, Linux",
+      "Көрнекіліктер: PvP, FPS Boost, шағын ойындар, косметика",
+      "Ресми веб-сайт: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "Трейлерлердің стилі бар Minecraft",
+    "description": "Трейлерлердің стилі бар Minecraft Minecraft, MC 1.10–1.9.4 үшін Modrinth-те қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.10–1.9.4",
+      "Тегтер: 16x, Қарапайым, Ваниль тәрізді, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "Survival, OneBlock, Skyblock және үнемділігі бар чехиялық лицензиясыз сервер.",
+    "description": "Survival, OneBlock, Skyblock және үнемділігі бар чехиялық лицензиясыз сервер. play.basicland.cz сайтында қосылыңыз (Java басылымы 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: play.basicland.cz",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Skyblock, OneBlock, чех"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "Теңшелетін HUD модульдері, CPS/FPS есептегіштері және біркелкі өнімділігі бар жеңіл салмақты Minecraft клиенті.",
+    "description": "Теңшелетін HUD модульдері, CPS/FPS есептегіштері және біркелкі өнімділігі бар жеңіл салмақты Minecraft клиенті. Платформалар: Windows, macOS, Linux.",
+    "features": [
+      "Платформалар: Windows, macOS, Linux",
+      "Көрнекіліктер: PvP, HUD, FPS Boost, косметика",
+      "Ресми веб-сайт: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "Танымал неміс CityBuild сервері құрылыс пен саудаға бағытталған.",
+    "description": "Танымал неміс CityBuild сервері құрылыс пен саудаға бағытталған. bausucht.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Серверге қосылу IP: bausucht.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: CityBuild, Экономика, неміс тілі, құрылыс"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "Көпір салу, ілінісу және MLG жаттығуларына арналған арнайы BedWars тәжірибелік сервері.",
+    "description": "Көпір салу, ілінісу және MLG жаттығуларына арналған арнайы BedWars тәжірибелік сервері. bedwarspractice.club сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: bedwarspractice.club",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, Практика, Көпір, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "Толығырақ әсер ету үшін жақсартылған 3D көрінісімен шамдар мен тізбек үлгілерін жақсартады.",
+    "description": "Толығырақ әсер ету үшін жақсартылған 3D көрінісімен шамдар мен тізбек үлгілерін жақсартады. Minecraft, MC 1.19–26.4 үшін Modrinth-те қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.19–26.4",
+      "Тегтер: 16x, Tweaks, Ваниль тәрізді, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "Жаңа ағаштар, гүлдер және т.б. арқылы әлеміңізді жақсарту үшін 50+ бірегей биомаларды қосады!",
+    "description": "Жаңа ағаштар, гүлдер және т.б. арқылы әлеміңізді жақсарту үшін 50+ бірегей биомаларды қосады! Fabric, Forge, Neoforge, MC 1.10–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетін: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Тегтер: Шытырман оқиға, Декорация, Worldgen, Fabric, Forge",
+      "Модринттің ресми беті: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "Сахналардың өзгеруіне және теңшеуге баса назар аударатын, жақсы орындалатын фантастикалық стильдегі шейдер пакеті.",
+    "description": "Сахналардың өзгеруіне және теңшеуге баса назар аударатын, жақсы орындалатын фантастикалық стильдегі шейдер пакеті. Iris, Optifine, MC 1.17–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.17–26.4",
+      "Тегтер: Атмосфера, Фэнтези, Орташа, Ирис, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "Өзіңіз сақтағыңыз келетін модтарды белгілеңіз.",
+    "description": "Таңдаулы модтарыңызды түсірмей қай Minecraft Java нұсқасына көшуге болады? Modrinth жобаларының тізімін қойыңыз, жүктегішті таңдаңыз және сақтағыңыз келетін режимдерді белгілеңіз. Әрқайсысының шығарылымы жоқ модтердің қайсысын көру үшін алты ойын нұсқасын салыстырыңыз. Мысалы, Fabric данасын жаңарту алдында Iris және Sodium бірге тексеруге болады. Құрал жарияланған шығарылымдарды және жарияланған тікелей тәуелділіктерді тексереді. Модпакет іске қосылатынына кепілдік бере алмайды.",
+    "features": [
+      "Өзіңіз сақтағыңыз келетін модтарды белгілеңіз.",
+      "Modrinth шығарылымдарын бір жүктегіште алты ойын нұсқасына дейін салыстырыңыз.",
+      "Мәлімделген тікелей тәуелділіктерді қарап шығыңыз."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "BedWars, SkyWars және Duels бар танымал лицензиясы жоқ PvP мини ойын желісі",
+    "description": "BlocksMC еуропалық пингі төмен және лицензия талап етпейтін BedWars, SkyWars, EggWars, Gravity және Duels сияқты жылдам PvP мини ойындарына назар аударады.",
+    "features": [
+      "Бұзылған / офлайн тіркелгі үйлесімді",
+      "BedWars, SkyWars, EggWars және дуэльдер",
+      "Төмен еуропалық пинг"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "Экономикалық және жер шағымдары бар гүлдену тақырыбына арналған тыныштықты сақтау SMP.",
+    "description": "Экономикалық және жер шағымдары бар гүлдену тақырыбына арналған тыныштықты сақтау SMP. play.blossomcraft.org сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: play.blossomcraft.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, SMP, үнемділік, жайлылық"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "Сервердің көру қашықтығынан үлкенірек көрсету қашықтығына мүмкіндік береді",
+    "description": "Сервердің көру қашықтығынан үлкенірек көрсету қашықтығына мүмкіндік береді Modrinth for Fabric, MC 1.16.2–26.4 қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетіні: Fabric, MC 1.16.2–26.4",
+      "Тегтер: мата",
+      "Ресми Modrinth беті: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "Мод оңтайландырылған және PT-BR тіліне аударылған, Cobblemon қолданбасын Pojav көмегімен мобильді құрылғыда іске қосу үшін жасалған.",
+    "description": "Мод оңтайландырылған және PT-BR тіліне аударылған, Cobblemon қолданбасын Pojav көмегімен мобильді құрылғыда іске қосу үшін жасалған.",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Шытырман оқиға"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil Spawn"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "Minecraft үшін Shaderpack: Java шығарылымы. Ол жарқын, түрлі-түсті және айқын.",
+    "description": "Minecraft үшін Shaderpack: Java шығарылымы. Ол жарқын, түрлі-түсті және айқын. Iris, Optifine, MC 1.10–26.3 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.10–26.3",
+      "Тегтер: Блум, Мультфильм, Төмен, Айрис, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "WorldEdit, VoxelSniper және goBrush көмегімен құрылысшыларға арналған кәсіби шығармашылық сервер.",
+    "description": "WorldEdit, VoxelSniper және goBrush көмегімен құрылысшыларға арналған кәсіби шығармашылық сервер. mc.buildersrefuge.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mc.buildersrefuge.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Шығармашылық, Құрылыс, WorldEdit, Сюжеттер"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "Minecraft-та 1:1 Жер планетасын қайта жасайтын жаһандық бірлескен жоба.",
+    "description": "Minecraft-та 1:1 Жер планетасын қайта жасайтын жаһандық бірлескен жоба. buildtheearth.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: buildtheearth.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Шығармашылық, Құрылыс, Жер 1:1, Қауымдастық"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "Survival, Earth, Skyblock, Creative және оқиғаларды ұсынатын жайлы желі.",
+    "description": "Survival, Earth, Skyblock, Creative және оқиғаларды ұсынатын жайлы желі. play.bumblecraft.net сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.bumblecraft.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, аспан блок, шығармашылық, жер"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "Тапсырмалар, реттелетін элементтер және кроссплей бар Friendly Survival SMP.",
+    "description": "Тапсырмалар, реттелетін элементтер және кроссплей бар Friendly Survival SMP. play.catcraft.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.catcraft.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, SMP, жұмыс орындары, кроссплей"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "Жер картасы, Movecraft кемелері және соғысы бар геосаяси ұлттар сервері.",
+    "description": "Жер картасы, Movecraft кемелері және соғысы бар геосаяси ұлттар сервері. play.ccnetmc.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.ccnetmc.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Earth, Towny, Movecraft, Nations"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "Бөлшектерді тез және тиімді түрде алдын ала жасайды",
+    "description": "Бөлшектерді алдын ала жасайды, тез және тиімді Modrinth жүйесінде Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4 үшін қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
+      "Тегтер: Оңтайландыру, Утилита, Worldgen, Bukkit, Fabric",
+      "Ресми Modrinth беті: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Microsoft тіркелгісін авторизациялау, LittleSkin және офлайн-профиль",
+    "description": "CLegendary Launcher – Windows, Linux және macOS жүйесіне арналған Avalonia UI көмегімен жасалған заманауи, жылдам және модульдік кросс-платформалық Minecraft іске қосу құралы.  Негізгі мүмкіндіктер: • Vanilla, Fabric, Forge, NeoForge және Quilt тиегіштеріне толық қолдау. • CurseForge және жергілікті мұрағат қолдауы бар кірістірілген мод және модпакет менеджері. • Достармен (P2P) e4mc туннельдері арқылы портты бағыттаусыз ванильді және модпакеттер үшін ойнаңыз. • Оқшауланған каталогтары және автоматты Java анықтауы бар тарихи BetaCraft нұсқалары (Pre-Classic, Classic, Indev, Infdev, Alpha, Beta). • Көп тіркелгі жүйесі: Microsoft OAuth, LittleSkin және желіден тыс профильдер. • Автоматтандырылған әлемнің сақтық көшірмелері, AI-мен жұмыс істейтін апат журналының диагностикасы, тірі сервер каталогы және Discord Rich Presence.",
+    "features": [
+      "Microsoft тіркелгісін авторизациялау, LittleSkin және офлайн-профиль",
+      "Forge, Fabric, Quilt, NeoForge, OptiFine және 3.",
+      "Modrinth және CurseForge үшін модульдерді біріктіру, оны орнату және сақтау",
+      "P2P-мультиплеер ойнауға болады",
+      "Minecraft-тың тарихи нұсқасы",
+      "Minecraft нұсқасын көшіріп алыңыз",
+      "Анализ игрових помилок за допомогою ШІ"
+    ],
+    "screenshotCaptions": [
+      "Головне викно лаунчера,",
+      "Завантажувальне викно лаунчера"
+    ]
+  },
+  "cm-client": {
+    "tagline": "Танымал еуропалық 1.8.8 PvP клиенті төмен деңгейлі компьютерлерде максималды FPS үшін реттеледі.",
+    "description": "Танымал еуропалық 1.8.8 PvP клиенті төмен деңгейлі компьютерлерде максималды FPS үшін реттеледі. Платформалар: Windows, Linux, macOS.",
+    "features": [
+      "Платформалар: Windows, Linux, macOS",
+      "Көрнекіліктер: PvP, FPS Boost, 1.8.8, төмен деңгейлі компьютер",
+      "Ресми веб-сайт: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "Турнирлер, реттелетін бастықтар және үнемділігі бар заманауи Cobblemon сервері.",
+    "description": "Турнирлер, реттелетін бастықтар және үнемділігі бар заманауи Cobblemon сервері. play.cobblemon.gg сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.cobblemon.gg",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Cobblemon, Modded, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "Аралдар, турнирлер және пайдаланушы аймақтары бар танымал Cobblemon сервері.",
+    "description": "Аралдар, турнирлер және пайдаланушы аймақтары бар танымал Cobblemon сервері. play.cobblemonislands.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: play.cobblemonislands.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Cobblemon, Modded, Survival, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "Бәсекеге қабілетті 1.8 PvP тәжірибелік сервері төмен кідіріспен және рейтингті кезекпен.",
+    "description": "Бәсекеге қабілетті 1.8 PvP тәжірибелік сервері төмен кідіріспен және рейтингті кезекпен. coldpvp.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: coldpvp.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: PvP, Практика, Дуэль, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "Minecraft элементтерін ерекше сапамен, егжей-тегжейлі және өнімділікпен сақтау.",
+    "description": "Minecraft элементтерін ерекше сапамен, егжей-тегжейлі және өнімділікпен сақтау. Iris, Optifine, MC 1.10–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.10–26.4",
+      "Тегтер: Түсті жарықтандыру, Ваниль тәрізді, Ирис, Optifine",
+      "Модринттің ресми беті: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "Minecraft көрнекіліктерін ерекше сапамен, егжей-тегжейлі және өнімділікпен түрлендіру.",
+    "description": "Minecraft көрнекіліктерін ерекше сапамен, егжей-тегжейлі және өнімділікпен түрлендіру. Iris, Optifine, MC 1.10–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.10–26.4",
+      "Тегтер: Түсті жарықтандыру, Қиял, Айрис, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "constantiam": {
+    "tagline": "Классикалық лицензияланған жартылай ванильді анархиялық сервер 2016 жылдан бастап картаны нөлдік қалпына келтірумен жұмыс істейді",
+    "description": "Constantiam – тұрақты әлемі, нөлдік төлем ақысы және минималды кедергісі бар заманауи 1.21+ (Folia) жүйесіндегі беделді еуропалық анархиялық сервер.",
+    "features": [
+      "2016 жылдан бері тұрақты әлем",
+      "Жеңіске нөлдік төлем",
+      "Заманауи 1.21+ Folia өнімділігі"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "Тиімді қосылған текстураларға мүмкіндік беретін Minecraft режимі",
+    "description": "Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3 үшін Modrinth жүйесінде қол жетімді тиімді қосылған текстураларға мүмкіндік беретін Minecraft режимі.",
+    "features": [
+      "Қолдау көрсетілетіні: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Тегтер: безендіру, утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "BedWars, Practice және Survival функциялары бар Италияның ең үлкен лицензиясы жоқ сервері.",
+    "description": "BedWars, Practice және Survival функциялары бар Италияның ең үлкен лицензиясы жоқ сервері. play.coralmc.it сайтында қосылыңыз (Java Edition 1.7–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.coralmc.it",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, Практика, Аман қалу, Итальяндық"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Фракциялар, Skyblock және түрме үшін арнайы HUD виджеттері және FPS күшейту арқылы жасалған арнайы PvP клиенті.",
+    "description": "Фракциялар, Skyblock және түрме үшін арнайы HUD виджеттері және FPS күшейту арқылы жасалған арнайы PvP клиенті. Платформалар: Windows, macOS.",
+    "features": [
+      "Платформалар: Windows, macOS",
+      "Көрнекіліктер: PvP, фракциялар, Skyblock, түрме",
+      "Ресми веб-сайт: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "Бандалар, арнайы сиқыршылар және PvP шахталары бар Хардкор түрме сервері.",
+    "description": "Бандалар, арнайы сиқыршылар және PvP шахталары бар Хардкор түрме сервері. cosmicprisons.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: cosmicprisons.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер және маңызды сәттер: түрме, PvP, бандалар, экономика"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "Аралдар, бастықтар және PvP бар бәсекеге қабілетті Skyblock сервері.",
+    "description": "Аралдар, бастықтар және PvP бар бәсекеге қабілетті Skyblock сервері. cosmicsky.com сайтында қосылыңыз (Java басылымы 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: cosmicsky.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, PvP, Islands, Custom"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "Теңшелетін Skyblock, Prison, Lifesteal және OneBlock серверлік желісі.",
+    "description": "Теңшелетін Skyblock, Prison, Lifesteal және OneBlock серверлік желісі. play.cosmosmc.org сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: play.cosmosmc.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Prison, Lifesteal, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "Таңдамалы заттар, үй жануарлары және ойыншы экономикасы бар түрлі-түсті Survival SMP.",
+    "description": "Таңдамалы заттар, үй жануарлары және ойыншы экономикасы бар түрлі-түсті Survival SMP. play.craftadia.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.craftadia.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, SMP, теңшелетін элементтер, үнемділік"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "Белгілі поляк лицензиясы жоқ желі: FreeBuild, Skyblock, Survival Extreme.",
+    "description": "Белгілі поляк лицензиясы жоқ желі: FreeBuild, Skyblock, Survival Extreme. crafted.pl сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: crafted.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Skyblock, FreeBuild, поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "Survival, BedWars және Skyblock бар поляк лицензиясы жоқ ең ірі серверлерінің бірі.",
+    "description": "Survival, BedWars және Skyblock бар поляк лицензиясы жоқ ең ірі серверлерінің бірі. craftmc.pl сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: craftmc.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Skyblock, BedWars, поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "BedWars, Survival, Skyblock және шағын ойындары бар поляк лицензиясы жоқ желі.",
+    "description": "BedWars, Survival, Skyblock және шағын ойындары бар поляк лицензиясы жоқ желі. craftplay.pl сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: craftplay.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, Survival, Skyblock, Поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Лицензияланбаған сервер Towny, Survival және Skyblock-қа бағытталған.",
+    "description": "Лицензияланбаған сервер Towny, Survival және Skyblock-қа бағытталған. play.craftyourtown.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.craftyourtown.com",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Таун, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "Ойыншыға күш беретін эстетикалық технология",
+    "description": "Forge, Neoforge, MC 1.18.2–1.21.1 үшін Modrinth жүйесінде қол жетімді ойыншыға мүмкіндік беретін эстетикалық технология.",
+    "features": [
+      "Қолдау көрсетіледі: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Тегтер: Декорация, Технология, Утилита, Forge, Neoforge",
+      "Ресми Modrinth беті: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Қарапайым, оңтайландырылған, Vanilla+ бумасы, арнайы Жасау (және оның қосымшалары) қоспағанда. Енді Create: Aeronautics!",
+    "description": "Қарапайым, оңтайландырылған, Vanilla+ бумасы, арнайы Жасау (және оның қосымшалары) қоспағанда. Енді Create: Aeronautics!",
+    "features": [
+      "Мод жүктеуші: Forge, Neoforge",
+      "Жеңіл",
+      "Көп ойыншы",
+      "Технология"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "Үлкен сюжеттер, құрылыс құралдары және рөлдік ойыны бар үлкен шығармашылық сервер.",
+    "description": "Үлкен сюжеттер, құрылыс құралдары және рөлдік ойыны бар үлкен шығармашылық сервер. play.creativefun.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.creativefun.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Шығармашылық, Сюжеттер, Рөлдік ойын, Құрылыс"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Mario Party, BedWars және Skyblock бар әйгілі неміс шағын ойындары желісі.",
+    "description": "Mario Party, BedWars және Skyblock бар әйгілі неміс шағын ойындары желісі. cytooxien.de сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: cytooxien.de",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен маңызды сәттер: шағын ойындар, Марио кеші, Skyblock, неміс"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "Өнімділікке зиян келтірместен көрсету қашықтығын айтарлықтай арттырыңыз.",
+    "description": "Өнімділікке зиян келтірместен көрсету қашықтығын айтарлықтай арттырыңыз. Fabric, Forge, Neoforge, MC 1.12.2–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетіні: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Тегтер: Оңтайландыру, Утилита, Fabric, Forge",
+      "Модринттің ресми беті: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "Distant Horizons және Iris Shaders үйлесімділігіне арналған ТҰРАҚТЫ, 100 ПАЙЫЗ ЖҰМЫС модулі.",
+    "description": "Distant Horizons және Iris Shaders үйлесімділігіне арналған ТҰРАҚТЫ, 100 ПАЙЫЗ ЖҰМЫС модулі.",
+    "features": [
+      "Мод жүктеуші: Fabric, Neoforge",
+      "Оңтайландыру",
+      "Технология"
+    ],
+    "screenshotCaptions": [
+      "128 бөлікті көрсету қашықтығы, қосымша шейдерлер",
+      "WWEE + DH + Ирис",
+      "1024 бөлікті көрсету қашықтығын жүктеуге тырыстым, ЖҰМЫС ЕМЕС"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Dramatic Skys - бұл сіздің ойыныңыздағы аспанды шынайы бұлттармен және жарықпен HD етіп көрсететін қосымша пакет. Бұл бума кез келген басқа ресурс бумасымен жұмыс істейді, жай ғана оны таңдау экранындағы кез келген басқа буманың үстіне қосыңыз!",
+    "description": "Dramatic Skys - бұл сіздің ойыныңыздағы аспанды шынайы бұлттармен және жарықпен HD етіп көрсететін қосымша пакет. Бұл бума кез келген басқа ресурс бумасымен жұмыс істейді, жай ғана оны таңдау экранындағы кез келген басқа буманың үстіне қосыңыз! Minecraft, MC 1.10–26.4-сурет-9 үшін Modrinth-те қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.10–26.4-сурет-9",
+      "Тегтер: Қоршаған орта, Реалистік, Tweaks, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "Жердің масштабты картасындағы геосаяси Towny Minecraft сервері",
+    "description": "EarthMC - ойыншылар қалалар мен халықтарды тауып, алтын экономикасымен сауда жасайтын және жаһандық дипломатияны қалыптастыратын Жердің нақты картасында орнатылған ең үлкен геосаяси Minecraft серверлерінің бірі.",
+    "features": [
+      "Minecraft Java шығарылымындағы масштабталған Жер картасы",
+      "Қалалық халықтар, дипломатия және алтын экономикасы",
+      "Тікелей интерактивті әлем картасы"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "2011 жылдан бері қалалар мен ойыншы нарықтары бар аңызға айналған экономиканы сақтау сервері.",
+    "description": "2011 жылдан бері қалалар мен ойыншы нарықтары бар экономиканы сақтаудың аңызға айналған сервері. play.ecocitycraft.com сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.ecocitycraft.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Экономика, аман қалу, Skyblock, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "NeoForge үшін қуатты, ыңғайлы, FOSS клиент өнімділігі режимі",
+    "description": "Fabric, Forge, Neoforge, MC 1.16.5–24w14potato үшін Modrinth жүйесінде қол жетімді NeoForge үшін қуатты, ыңғайлы, FOSS клиент өнімділігі режимі.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, MC 1.16.5–24w14patoto",
+      "Тегтер: оңтайландыру, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "Таңдаулы және қол жетімді элемент және рецепт қарау құралы",
+    "description": "Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1 үшін Modrinth жүйесінде қолжетімді және қолжетімді элемент пен рецепт қарау құралы.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Тегтер: кітапхана, қызметтік бағдарлама, мата, ұстағыш",
+      "Ресми Modrinth беті: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "Достармен әлемдерді тегін, ойын ішіндегі хабар алмасу және скриншот құралдарын орналастыруға арналған әлеуметтік клиент режимі.",
+    "description": "Достармен әлемдерді тегін, ойын ішіндегі хабар алмасу және скриншот құралдарын орналастыруға арналған әлеуметтік клиент режимі. Платформалар: Windows, macOS, Linux, Fabric, Forge, NeoForge.",
+    "features": [
+      "Платформалар: Windows, macOS, Linux, Fabric, Forge, NeoForge",
+      "Көрнекіліктер: Көп ойыншы, Достар, Косметика, Скриншоттар",
+      "Ресми веб-сайт: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Skyblock, BedWars, Prison және Survival бар көп режимді лицензияланбаған желі.",
+    "description": "Skyblock, BedWars, Prison және Survival бар көп режимді лицензияланбаған желі. play.extremecraft.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.extremecraft.net",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Survival, Prison, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "Fabric құралдар тізбегін қолданатын модульдер пайдаланатын жалпы ілгектер мен өзара үйлесімділік шараларын қамтамасыз ететін жеңіл және модульдік API.",
+    "description": "Fabric құралдар тізбегін қолданатын модульдер пайдаланатын жалпы ілгектер мен өзара үйлесімділік шараларын қамтамасыз ететін жеңіл және модульдік API. Modrinth for Fabric, MC 1.14–26w14a нұсқасында қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетін: Fabric, MC 1.14–26w14a",
+      "Тегтер: кітапхана, мата",
+      "Ресми Modrinth беті: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fadecloud": {
+    "tagline": "OP Prison, Skyblock, Gens және OneBlock бар белсенді желі.",
+    "description": "OP Prison, Skyblock, Gens және OneBlock бар белсенді желі. play.fadecloud.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.fadecloud.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Түрме, Skyblock, OneBlock, Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "Түпнұсқа Minecraft текстурасы екі есе ажыратымдылықпен және екі есе қызықпен сезіледі!",
+    "description": "Түпнұсқа Minecraft текстурасы екі есе ажыратымдылықпен және екі есе қызықпен сезіледі! Minecraft, MC 1.10–b1.7.3 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.10–b1.7.3",
+      "Тегтер: 32x, Ваниль тәрізді, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Skyblock, BedWars, SkyWars және Duels бар танымал лицензиясыз сервер.",
+    "description": "Skyblock, BedWars, SkyWars және Duels бар танымал лицензиясыз сервер. mc.fakepixel.fun сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: mc.fakepixel.fun",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, BedWars, шағын ойындар"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "Ақылды",
+    "description": "Мен украиндық стримерлермін және майнкрафттағы ютубермін, ол ағындарда әр түрлі керемет әрекеттерді жасайды және ағындардың көпшілігі - бұл бос сөз. Сондықтан кейбір көрермендер оны сағынып жатыр деп ойлаймын және сіз менің арнамды каталогқа қосуға міндеттісіз :)",
+    "features": [
+      "Ақылды",
+      "Түлкі",
+      "салқын",
+      "Майнкрафтты жояды"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "farmers-delight": {
+    "tagline": "Ауыл шаруашылығы мен тамақ дайындауға ыңғайлы кеңейту!",
+    "description": "Ауыл шаруашылығы мен тамақ дайындауға ыңғайлы кеңейту! Forge, Neoforge, MC 1.18.2–1.21.1 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Forge, Neoforge, MC 1.18.2–1.21.1",
+      "Тегтер: Декорация, Жабдық, Азық-түлік, Forge, Neoforge",
+      "Ресми Modrinth беті: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "Шөпті және оған қатысты блоктарды бүйірлердегі жоғарғы құрылымды пайдаланады. Басқа ресурс бумаларымен жұмыс істейді!",
+    "description": "Шөпті және оған қатысты блоктарды бүйірлердегі жоғарғы құрылымды пайдаланады. Басқа ресурс бумаларымен жұмыс істейді! Minecraft, MC 1.19–26.4 үшін Modrinth-те қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.19–26.4",
+      "Тегтер: Декорация, Модельдер, Tweaks, Minecraft",
+      "Модринттің ресми беті: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "BedWars, SkyWars және Survival бар итальяндық лицензиясыз мини ойындар желісі.",
+    "description": "BedWars, SkyWars және Survival бар итальяндық лицензиясыз мини ойындар желісі. mc.feargames.it сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mc.feargames.it",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: шағын ойындар, BedWars, SkyWars, итальяндық"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "Кірістірілген PvP/FPS модульдерін, Fabric/Forge режимін пайдаланушы қолдауын және тегін әлемдік хостингті біріктіретін танымал Minecraft клиенті.",
+    "description": "Кірістірілген PvP/FPS модульдерін, Fabric/Forge режимін пайдаланушы қолдауын және тегін әлемдік хостингті біріктіретін танымал Minecraft клиенті. Платформалар: Windows, macOS, Linux, Fabric, Forge.",
+    "features": [
+      "Платформалар: Windows, macOS, Linux, Fabric, Forge",
+      "Көрнекіліктер: PvP, FPS Boost, модтар, дауыстық чат, хостинг",
+      "Ресми веб-сайт: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "BedWars, SkyWars және PvP үшін бразилиялық лицензияланбаған сервер.",
+    "description": "BedWars, SkyWars және PvP үшін бразилиялық лицензияланбаған сервер. flamemc.com.br сайтында қосылыңыз (Java Edition 1.7+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: flamemc.com.br",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, PvP, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "Простий",
+    "description": "Қарапайым және өте жеңіл қосқыш; ол Microsoft дүкені арқылы интеграцияны қамтамасыз етеді және Windows жүйесіне бейімделуге қабілетті.",
+    "features": [
+      "Простий",
+      "Перевірений через microsoft store",
+      "Windows 11 жүйесіне арналған сәнді стиль"
+    ],
+    "screenshotCaptions": [
+      "Обкладинка лаунчера"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "Ойыныңызды трейлер сияқты жасаңыз! Minecraft тәжірибесін жаңарту үшін динамикалық анимацияланған нысандар.",
+    "description": "Ойыныңызды трейлер сияқты жасаңыз! Minecraft тәжірибесін жаңарту үшін динамикалық анимацияланған нысандар. Minecraft, MC 1.13.2–26.4 үшін Modrinth-те қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.13.2–26.4",
+      "Тегтер: нысандар, Tweaks, Ваниль тәрізді, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "Толығымен клиентке негізделген (Actions & Stuff қолданбасына ұқсас) Minecraft-ты анимациялық және мүмкіндігінше жаңа етіп жасау",
+    "description": "Толығымен клиентке негізделген Minecraft-ты анимациялық және мүмкіндігінше жаңа етіп жасау (Action & Stuff пакетіне ұқсас)",
+    "features": [
+      "Мод жүктеуші: Fabric, Neoforge",
+      "Шытырман оқиға",
+      "Жеңіл",
+      "Оңтайландыру"
+    ],
+    "screenshotCaptions": [
+      "Балғын және тегіс",
+      "Балғын және тегіс",
+      "Жарқыраған әрлеу"
+    ]
+  },
+  "gamster": {
+    "tagline": "BedWars, SkyPvP, Survival және SkyBlock ұсынатын еуропалық лицензиясыз желі",
+    "description": "Gamster - BedWars, SkyPvP, Survival және SkyBlock көмегімен офлайн тіркелгілерді қолдайтын ұзақ жұмыс істейтін еуропалық Minecraft желісі.",
+    "features": [
+      "Лицензия қажет емес",
+      "BedWars, SkyPvP, Survival және SkyBlock",
+      "Тұрақты еуропалық қоғамдастық"
+    ],
+    "screenshotCaptions": []
+  },
+  "gdlauncher": {
+    "tagline": "CurseForge және Modrinth модульдері мен құрастыруларының кірістірілген каталогы",
+    "description": "GDLauncher — Minecraft: Java Edition үшін арнайы үшінші тарап іске қосу құралы, ол орнату, конфигурациялау және режимдер мен құрастыруларды мүмкіндігінше жеңілдетуге арналған. Бағдарламаның негізгі мақсаты - қарапайым ойыншылар мен құрылысшылар үшін модификацияланған Minecraft-ты басқаруды жеңілдету. Іске қосу құрылғысы техникалық жұмысты толығымен алады: қажетті кітапханаларды табу, мод жүктеушілерін орнату, үйлесімді Java нұсқасын таңдау және әртүрлі ойын профильдерінің файлдарын оқшаулау. Жоба тек лицензияланған Microsoft тіркелгілерімен жұмыс істейді.",
+    "features": [
+      "CurseForge және Modrinth модульдері мен құрастыруларының кірістірілген каталогы",
+      "Forge, Fabric, NeoForge және Quilt тиегіштерін қолдау",
+      "Қажетті Java нұсқасын автоматты түрде жүктеп алу және конфигурациялау",
+      "Файл қайшылықтары жоқ әрбір құрастыру үшін оқшауланған профильдер (даналар).",
+      "Әлсіз компьютерлерде жұмысты оңтайландыру үшін картоп компьютер режимі",
+      "Нақты уақыттағы консолі бар кірістірілген сервер менеджері",
+      "Арнайы кодтар арқылы құрастыруларды достарыңызбен жылдам бөлісіңіз",
+      "Арнайы RAM және JVM аргументтерінің икемді параметрі"
+    ],
+    "screenshotCaptions": [
+      "Іске қосу құралының негізгі терезесі",
+      "Modpack таңдау мәзірі",
+      "Режимді таңдау мәзірі"
+    ]
+  },
+  "geysermc": {
+    "tagline": "Minecraft Bedrock Edition ойыншыларына Java серверлеріне қосылуға мүмкіндік беретін ашық бастапқы көпір",
+    "description": "GeyserMC — ұялы телефондағы, консольдегі және Windows құрылғыларындағы Minecraft: Bedrock Edition ойыншыларына Minecraft: Java Edition серверлеріне қосылуға және ойнауға мүмкіндік беретін ашық бастапқы протокол аудармашысы.",
+    "features": [
+      "Bedrock және Java Edition арасындағы үздіксіз ойын",
+      "Paper/Purpur/Velocity плагині немесе дербес прокси ретінде жұмыс істейді",
+      "MIT лицензиясы бойынша ашық көз"
+    ],
+    "screenshotCaptions": []
+  },
+  "gladmc": {
+    "tagline": "Factions, RankUP және Survival мүмкіндіктері бар танымал Бразилиялық лицензиясыз сервер.",
+    "description": "Factions, RankUP және Survival мүмкіндіктері бар танымал Бразилиялық лицензиясыз сервер. jogar.gladmc.com сайтында қосылыңыз (Java Edition 1.8+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: jogar.gladmc.com",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: фракциялар, RankUP, аман қалу"
+    ],
+    "screenshotCaptions": []
+  },
+  "griefergames": {
+    "tagline": "Жаппай ойыншы экономикасы мен сюжеттерімен Германиядағы ең үлкен CityBuild желісі.",
+    "description": "Жаппай ойыншы экономикасы мен сюжеттерімен Германиядағы ең үлкен CityBuild желісі. griefergames.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: griefergames.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: CityBuild, Экономика, неміс, сауда"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "BedWars, Skyblock және Survival бар танымал азиялық лицензиясыз желі.",
+    "description": "BedWars, Skyblock және Survival бар танымал азиялық лицензиясыз желі. heromc.net сайтында қосылыңыз (Java Edition 1.8+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: heromc.net",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, Skyblock, Survival, Азия"
+    ],
+    "screenshotCaptions": []
+  },
+  "homestead": {
+    "tagline": "Хоумстедке қош келдіңіз, қолмен жасалған әлем, кірісуге арналған тапсырмаларға, жанды пейзаждарға және шексіз құрылыстарға толы.",
+    "description": "Бастауға арналған тапсырмаларға, жанды пейзаждарға және шексіз құрылыс мүмкіндіктеріне толы қолмен жасалған әлемге қош келдіңіз. Өзіңіз армандаған жайлы өмірге орналасыңыз, зерттеңіз және жасаңыз!",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Шытырман оқиға",
+      "Көп ойыншы",
+      "Квесттер"
+    ],
+    "screenshotCaptions": [
+      "Негізгі мәзір экраны",
+      "Негізгі мәзір (түнгі режим)",
+      "FTB экраны жоқ"
+    ]
+  },
+  "hoplite": {
+    "tagline": "Аты аңызға айналған қарулары бар экшнге толы лицензияланған Battle Royale және Civilizations сервері",
+    "description": "Hoplite — аты аңызға айналған қару-жарақ, мифтік өнер және өркениеттер оқиғалары бар 100 ойыншы Battle Royale матчтары бар заманауи лицензияланған PvP сервері.",
+    "features": [
+      "Арнайы жабдықтары бар 100 ойыншыға арналған Battle Royale",
+      "Қазіргі заманғы 1.20+ жауынгерлік механика",
+      "Жиі өркениет оқиғалары"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "Lunar Client арқылы Hoplite-те ойын тәжірибесін жақсарту үшін танымал модтардың арнайы тізімі, соның ішінде ойын ішінде",
+    "description": "Lunar Client арқылы Hoplite ойыны тәжірибеңізді жақсартуға арналған танымал модтардың арнайы тізімі, соның ішінде ойын ішіндегі жақындықтағы дауыстық чат.",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Жауынгерлік",
+      "Көп ойыншы",
+      "Оңтайландыру"
+    ],
+    "screenshotCaptions": [
+      "Hoplite сервері",
+      "Ойын ішіндегі дауыстық чат",
+      "Арнайы аты аңызға айналған қарулар"
+    ]
+  },
+  "hycraft": {
+    "tagline": "BedWars, Skyblock, Practice және Survival бар испандық лицензиясыз сервер.",
+    "description": "BedWars, Skyblock, Practice және Survival бар испандық лицензиясыз сервер. play.hycraft.us сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.hycraft.us",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, Skyblock, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "BedWars, Duels және SkyWars бар Латын Америкасы лицензиясы жоқ сервер.",
+    "description": "BedWars, Duels және SkyWars бар Латын Америкасы лицензиясы жоқ сервер. hylex.net сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: hylex.net",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, SkyWars, Duels"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "BedWars, SkyWars және PvP тәжірибесіне арналған халықаралық лицензияланбаған желі.",
+    "description": "BedWars, SkyWars және PvP тәжірибесіне арналған халықаралық лицензияланбаған желі. play.hylexmc.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: play.hylexmc.net",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, Practice, SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "Skyblock, OneBlock және Survival мүмкіндіктері бар танымал француз сервері.",
+    "description": "Skyblock, OneBlock және Survival мүмкіндіктері бар танымал француз сервері. play.hyping.fr сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.hyping.fr",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Survival, French, Customer"
+    ],
+    "screenshotCaptions": []
+  },
+  "icons-rp": {
+    "tagline": "Ойынның әртүрлі аспектілері бойынша белгішелермен таныстырады",
+    "description": "Minecraft, MC 1.17.1–26.3 үшін Modrinth нұсқасында қол жетімді ойынның әртүрлі аспектілері бойынша белгішелерді ұсынады.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.17.1–26.3",
+      "Тегтер: Gui, утилита, ваниль тәрізді, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Minecraft-та жедел режимді көрсетуді тездетіңіз",
+    "description": "Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4 үшін Modrinth-те қол жетімді Minecraft-та жедел режимді көрсетуді жылдамдату.",
+    "features": [
+      "Қолдау көрсетілетіні: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Тегтер: оңтайландыру, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Фракциялары, Skyblock, Survival және Түрмелері бар ұзақ жұмыс істейтін Minecraft желісі.",
+    "description": "Фракциялары, Skyblock, Survival және Түрмелері бар ұзақ жұмыс істейтін Minecraft желісі. play.insanitycraft.net сайтында қосылыңыз (Java Edition 1.7+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.insanitycraft.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен маңызды сәттер: Фракциялар, Skyblock, аман қалу, түрме"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "KitPvP, Skyblock, Survival және қауымдастық оқиғалары бар танымал желі.",
+    "description": "KitPvP, Skyblock, Survival және қауымдастық оқиғалары бар танымал желі. invadedlands.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: invadedlands.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: KitPvP, Survival, Skyblock, Оқиғалар"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "Сіз қарап отырған нәрсе туралы ақпаратты көрсетеді. (Minecraft 1.16+ үшін Hwyla/Waila шанышқысы)",
+    "description": "Сіз қарап отырған нәрсе туралы ақпаратты көрсетеді. (Minecraft 1.16+ үшін Hwyla/Waila шанышқысы) Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетін: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Тегтер: утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "BedWars, SkyWars, Prison және SkyBlock бар лицензиясы жоқ ірі еуропалық желі",
+    "description": "JartexNetwork - BedWars, SkyWars, Practice PvP, OP Prison, SkyBlock, Survival және маусымдық фракцияларды ұсынатын ең үлкен крекингке төзімді Minecraft желілерінің бірі.",
+    "features": [
+      "Ресми лицензия қажет емес (офлайн режимінде)",
+      "BedWars, SkyWars, PvP және OP түрмелерін үйреніңіз",
+      "Жиі маусымдық қалпына келтірулер мен оқиғалар"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "Элементтер мен рецепттерді көру",
+    "description": "Fabric, Forge, Neoforge, MC 1.10–26.4 үшін Modrinth жүйесінде қолжетімді элементтер мен рецепттерді көру.",
+    "features": [
+      "Қолдау көрсетілетін: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Тегтер: кітапхана, қызметтік бағдарлама, мата, ұстағыш",
+      "Ресми Modrinth беті: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "Нақты уақыттағы карта ойында немесе шолғышты зерттеу кезінде картаға түсіру үшін пайдаланылады.",
+    "description": "Нақты уақыттағы карта ойында немесе шолғышты зерттеу кезінде картаға түсіру үшін пайдаланылады. Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
+      "Тегтер: шытырман оқиға, утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "Жоғары сапалы шынайы, сонымен қатар біршама стильдендірілген шейдер пакеті.",
+    "description": "Жоғары сапалы шынайы, сонымен қатар біршама стильдендірілген шейдер пакеті. Iris, Optifine, MC 1.16–1.21.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.16–1.21.4",
+      "Тегтер: Атмосфера, Түсті жарықтандыру, Pbr, Iris, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "BoxPvP, Survival және Anarchy функциялары бар танымал поляк лицензиясы жоқ сервер.",
+    "description": "BoxPvP, Survival және Anarchy функциялары бар танымал поляк лицензиясы жоқ сервер. kokscraft.pl сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: kokscraft.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, BoxPvP, анархия, поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "Minecraft-қа динамикалық шамдарды ең толық және оңтайландырылған динамикалық жарықтандыру режимі ретінде қосады.",
+    "description": "Minecraft-қа динамикалық шамдарды ең толық және оңтайландырылған динамикалық жарықтандыру режимі ретінде қосады. Fabric, Neoforge, Quilt, MC 1.16.2–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Тегтер: шытырман оқиға, безендіру, утилита, мата, Neoforge",
+      "Ресми Modrinth беті: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "Біздің мод жинағымызбен шытырман оқиғаға сүңгіңіз! Терралитті зерттеңіз, YUNG, MES және MVS құрылымдарына таң қалдырыңыз; символды қабыл алыңыз",
+    "description": "Біздің мод жинағымызбен шытырман оқиғаға сүңгіңіз! Терралитті зерттеңіз, YUNG, MES және MVS құрылымдарына таң қалдырыңыз; Белгілі Create mod және қондырмаларын, таза өнімділік режимдерін қабылдаңыз, қызықты квест жолына кірісіңіз және т.б.!",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Шытырман оқиға",
+      "Оңтайландыру",
+      "Квесттер"
+    ],
+    "screenshotCaptions": [
+      "Бастаулар қаласы",
+      "Ежелгі храм",
+      "Redstone үстірті"
+    ]
+  },
+  "lemoncloud": {
+    "tagline": "Skyblock, OP Prison, Survival және Creative бар классикалық көп режимді желі.",
+    "description": "Skyblock, OP Prison, Survival және Creative бар классикалық көп режимді желі. play.lemoncloud.org сайтында қосылыңыз (Java Edition 1.20–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.lemoncloud.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, түрме, аман қалу, шығармашылық"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "BedWars, SkyWars және Survival бар үлкен испандық лицензияланбаған желі.",
+    "description": "BedWars, SkyWars және Survival бар үлкен испандық лицензияланбаған желі. librecraft.com сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: librecraft.com",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, SkyWars, Survival, испан"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "Шығармашылық режимде жұмыс істеуге арналған қосымша мүмкіндіктері бар клиенттік схемалық режим",
+    "description": "Шығармашылық режимде жұмыс істеуге арналған қосымша мүмкіндіктері бар клиенттік схемалық режим Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
+      "Тегтер: утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "Бір ойыншы ойындары үшін де, көп ойыншы серверлері үшін де пайдалы ойын логикасын оңтайландыру режимі ымырасыз.",
+    "description": "Бір ойыншы ойындары үшін де, көп ойыншы серверлері үшін де пайдалы ойын логикасын оңтайландыру режимі ымырасыз. Fabric, Neoforge, Quilt, MC 1.16.2–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Тегтер: оңтайландыру, мата, Neoforge",
+      "Ресми Modrinth беті: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "Бірегей аумақты жаулап алу, қалалар, PvP ареналары және ілімге негізделген әлем.",
+    "description": "Бірегей аумақты жаулап алу, қалалар, PvP ареналары және ілімге негізделген әлем. play.lokamc.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.lokamc.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: PvP, қалалар, жаулап алу, RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Mega Survival, Skyblock және оқиғалары бар танымал қауымдастық сервері.",
+    "description": "Mega Survival, Skyblock және оқиғалары бар танымал қауымдастық сервері. play.loverfella.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.loverfella.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Skyblock, MegaSurvival, Экономика"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "Экраныңызда аз өрт! Ванильге қолайлы",
+    "description": "Экраныңызда аз өрт! Vanilla Friendly Minecraft, MC 1.10–26.3-сурет-9 үшін Modrinth-те қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.10–26.3-сурет-9",
+      "Тегтер: 16x, Tweaks, Utility, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "Survival, Skyblock және шағын ойындарға арналған ірі азиялық лицензиясы жоқ сервер.",
+    "description": "Survival, Skyblock және шағын ойындарға арналған ірі азиялық лицензиясы жоқ сервер. luckyvn.com сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: luckyvn.com",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Survival, BedWars, Азия"
+    ],
+    "screenshotCaptions": []
+  },
+  "makeup-ultra-fast": {
+    "tagline": "MakeUp ең жақсы сапа/өнімділік арақатынасын қамтамасыз етуге, кез келген адамның ресурстарына бейімделетін шейдер құруға бағытталған.",
+    "description": "MakeUp ең жақсы сапа/өнімділік арақатынасын қамтамасыз етуге, кез келген адамның ресурстарына бейімделетін шейдер құруға бағытталған. Iris, Optifine, MC 1.12.2–26.3 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.12.2–26.3",
+      "Тегтер: Картоп, Жартылай шынайы, Көлеңкелер, Ирис, Optifine",
+      "Модринттің ресми беті: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Parkour, Earth SMP, SkyBlock және Prison сияқты танымал лицензияланған бірінші желі",
+    "description": "ManaCube - жылтыратылған Earth, SkyBlock, түрме және тірі қалу режимдерімен қатар үлкен Parkour аймағымен танымал Minecraft лицензиясы бар флагмандық желісі.",
+    "features": [
+      "Мыңдаған карталары бар үлкен паркур аймағы",
+      "Earth SMP, SkyBlock, Prison & Survival",
+      "Белсенді қоғамдық іс-шаралар"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Түрме, Skyblock, аман қалу ойындары және фракциялары бар ардагер Minecraft желісі.",
+    "description": "Түрме, Skyblock, аман қалу ойындары және фракциялары бар ардагер Minecraft желісі. mccentral.org сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mccentral.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Мини ойындар, Skyblock, Түрме, Фракциялар"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "Minecraft Java және Bedrock үшін Slime кесек карталары",
+    "description": "MC Seed Kit Minecraft әлемдері үшін тегін браузер негізіндегі құралдарды ұсынады. Оның Slime Chunk Finder Java және Bedrock Edition үшін ойыншының позициясына жақын шлам бөліктерін картаға түсіреді, олардың блок шекаралары мен қашықтығымен ең жақын бөліктерді тізімдейді және ойыншыларға карта сілтемесін ортақ пайдалануға мүмкіндік береді. Java Edition әлемдік тұқымды пайдаланады; Bedrock Edition тек X және Z координаттарын қажет етеді. Есептеулер браузерде жергілікті түрде орындалады, орнату немесе тіркелгі қажет емес. Ойыншылар сонымен қатар базаның шламда жатқанын тексеріп, өз құрылғысында жергілікті әлемді сақтай алады. MC Seed Kit тәуелсіз желдеткіш жобасы және Mojang немесе Microsoft корпорациясымен байланысты емес.",
+    "features": [
+      "Minecraft Java және Bedrock үшін Slime кесек карталары",
+      "Блок шекаралары мен қашықтығы бар ең жақын шлам бөліктері",
+      "Тұқым және координаталар бар ортақ карта сілтемелері",
+      "Клиенттік есептеулер; орнату немесе тіркелгі қажет емес",
+      "Браузеріңізде әлемді жергілікті түрде сақтаңыз"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mchub": {
+    "tagline": "Skyblock, Prison және Survival бар танымал кроссплей желісі.",
+    "description": "Skyblock, Prison және Survival бар танымал кроссплей желісі. play.mchub.com сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.mchub.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, түрме, аман қалу, кроссплей"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "Пайдаланушы таңдаулары, бандалары және оқиғалары бар әрекетке толы ОП түрме сервері.",
+    "description": "Пайдаланушы таңдаулары, бандалары және оқиғалары бар әрекетке толы ОП түрме сервері. mcprison.com сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mcprison.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер және маңызды сәттер: түрме, ОП түрме, PvP, экономика"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Crystal, Sword, Mace және SMP жинақтарына арналған танымал 1.21 PvP тәжірибе орталығы.",
+    "description": "Crystal, Sword, Mace және SMP жинақтарына арналған танымал 1.21 PvP тәжірибе орталығы. mcpvp.club сайтында қосылыңыз (Java Edition 1.21–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mcpvp.club",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: PvP, Crystal PvP, SMP, Практика"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "Жүктеп салынған кейіпкер кескінін немесе фотосуретті стандартты 64x64 Minecraft мұқабасына түрлендіреді.",
+    "description": "MCSkinTools Image to Minecraft Skin - бұл Minecraft ойыншыларына арналған шолғыш құралы, фотосуреттен немесе кейіпкер анықтамасынан реттелетін мұқабаны бастайды. Ол кескінді стандартты 64x64 мұқабаға түрлендіреді және қиюды басқару элементтерін және 3D алдын ала қарауды қамтамасыз етеді. Жаңа есептік жазбалар 3 сәлемдесу несиесін алады, әр конверсияға 1 кредит пайдаланылады. Сәлемдесу несиелері құруға және алдын ала қарауға мүмкіндік береді; толық PNG жүктеп алу үшін $1,90 құлпын ашу немесе сатып алынған несие пакеті қажет. Суреттер генерациялау қызметіне жіберіледі. Күрделі үлгілерге қолмен өңдеу қажет болуы мүмкін және 128x128 мұқабаны экспорттауға қолдау көрсетілмейді.",
+    "features": [
+      "Жүктеп салынған кейіпкер кескінін немесе фотосуретті стандартты 64x64 Minecraft мұқабасына түрлендіреді.",
+      "Экспорттау алдында қиюды және айналмалы 3D алдын ала қарауды ұсынады.",
+      "Жаңа шоттар 3 сәлемдесу несиесін алады; әрбір конверсия 1 кредитті пайдаланады.",
+      "Сәлемдесу несиелері құру және алдын ала қарауды қамтиды. Толық PNG жүктеп алу үшін әр терінің құлпын ашу немесе сатып алынған несиелер үшін $1,90 қажет; пакеттер қазіргі уақытта 10 несие үшін $2,99 басталады.",
+      "Анықтамалық кескіндер AI генерациялау қызметіне жіберіледі; сезімтал немесе жеке суреттерден аулақ болыңыз.",
+      "128x128 мұқабаларды экспорттамайды."
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "BedWars, Survival, Anarchy және SkyBlock мүмкіндіктері бар лицензиясы жоқ сервері көп халық саны",
+    "description": "MineBerry мыңдаған ойыншыларды BedWars, Survival, Anarchy, SkyBlock және Duels бойынша ақылы тіркелгіні қажет етпестен қабылдайды.",
+    "features": [
+      "Күнделікті ойыншылардың жоғары саны (3000+)",
+      "Ресми лицензия қажет емес",
+      "BedWars, анархия, аман қалу және SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Lifesteal, Skyblock, Фракциялар және Түрме бар экшнге толы желі.",
+    "description": "Lifesteal, Skyblock, Фракциялар және Түрме бар экшнге толы желі. play.minecadia.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.minecadia.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Фракциялар, Skyblock, Lifesteal, Түрме"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "Барлық үш слот үшін дәл сиқырлы кесте коэффициенттері",
+    "description": "Жасаушы атынан жіберілген: Minecraft Enchantment Calculator - бұл Minecraft Java Edition 26.3 Survival ойыншыларына арналған ванильді шолғыш құралы. Тәжірибе мен лаписті жұмсамас бұрын дәл сиқырлы кесте ықтималдығын салыстырыңыз, содан кейін жаңа немесе бұрын өңделген жабдыққа тапсырыстарды біріктіретін арзан бағаны жоспарлаңыз. Сайт оның есептеу ережелерін және қолдау көрсетілетін ауқымын құжаттайды. Есептік жазба немесе жүктеп салу қажет емес. Тәуелсіз және бейресми; Mojang немесе Microsoft корпорациясымен байланысты емес.",
+    "features": [
+      "Барлық үш слот үшін дәл сиқырлы кесте коэффициенттері",
+      "Жаңа немесе бұрын жұмыс істейтін жабдыққа анвилге тапсырыс беруді жоспарлау",
+      "Есептер браузерде тіркелгісіз орындалады"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "Eye of Ender, F3+C (1.13 бойынша) және веб-негізделген пайдалану оңай құралды пайдаланып бекіністеріңізді үшбұрыштаңыз.  Бастау үшін https://ens-gijs.github.io/minecraft-stronghold-locator/ ашыңыз. Енгізілген барлық деректер сіз қайтып келген кезде шолғышыңыздың есінде қалады. Жазбаларыңыз ешқашан серверге жіберілмейді немесе сақталмайды.  Автор туралы: Менің IGN - _Ross__ Мен көбінесе ванильді серверлерде ойнаймын, мені көрсеңіз, сәлемдесуіңізге болады.",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "Кландар, аукциондар және тұрақты оқиғалары бар бәсекеге қабілетті Lifesteal SMP.",
+    "description": "Кландар, аукциондар және тұрақты оқиғалары бар бәсекеге қабілетті Lifesteal SMP. play.mineheart.net сайтында қосылыңыз (Java Edition 1.20–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.mineheart.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Lifesteal, SMP, PvP, Economy"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "Survival, Skyblock және Prison функциялары бар чехиялық лицензиясыз сервер.",
+    "description": "Survival, Skyblock және Prison функциялары бар чехиялық лицензиясыз сервер. mc.minehub.cz сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mc.minehub.cz",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен маңызды сәттер: аман қалу, аспан блогы, түрме, чех"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineland": {
+    "tagline": "Creative+ қолданбалы ойын кодтауымен және шағын ойындарымен танымал лицензиясы жоқ шығармашылық желі",
+    "description": "Mineland Creative+ бағдарламасымен ерекшеленеді, мұнда ойыншылар визуалды блоктар арқылы өздерінің шағын ойындарын кодтайды және жариялайды, сонымен қатар BedWars және Survival лицензиясы қажет емес.",
+    "features": [
+      "Шығармашылық+ визуалды ойын жасау режимі",
+      "Офлайн/лицензиясыз үйлесімді",
+      "BedWars, SkyWars және аман қалу"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "Латын Америкасының лицензияланбаған ірі желісі: Survival, Skyblock, Prison, BedWars.",
+    "description": "Латын Америкасының лицензияланбаған ірі желісі: Survival, Skyblock, Prison, BedWars. play.minelatino.com сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.minelatino.com",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, аспан блок, түрме, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "BedWars, SkyWars және Survival бар халықаралық лицензиясы жоқ сервер.",
+    "description": "BedWars, SkyWars және Survival бар халықаралық лицензиясы жоқ сервер. play.minelegacy.net сайтында қосылыңыз (Java Edition 1.8+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.minelegacy.net",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, SkyWars, аман қалу"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "BedWars, Skyblock, Prison және Survival халықаралық лицензиясы жоқ желі.",
+    "description": "BedWars, Skyblock, Prison және Survival халықаралық лицензиясы жоқ желі. play.minemalia.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.minemalia.com",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Түрме, Аман қалу, BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "Халық саны көп, бәсекеге қабілетті Minecraft PvP тәжірибесі мен дуэль желісі",
+    "description": "Minemen Club - бұл рейтингті дуэльдер, бокс, NoDebuff, BedFight және реттелген антишет және көп аймақтық проксилері бар турнирлерді өткізетін Minecraft PvP лицензиясы бар флагмандық желісі.",
+    "features": [
+      "Күнделікті ойыншылардың жоғары саны және жедел кезек",
+      "Жаттығу, бокс, BedFight және турнир режимдері",
+      "Төмен кідіріс үшін көп аймақтық прокси"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "Еуропалық шағын ойындар, өмір сүру және қауымдастық оқиғалары сервері.",
+    "description": "Еуропалық шағын ойындар, өмір сүру және қауымдастық оқиғалары сервері. play.mineplay.nl сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.mineplay.nl",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен маңызды сәттер: шағын ойындар, тірі қалу, голландтық, оқиғалар"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "Зындандалар, бастықтар, сыныптар және үнемділігі бар атмосфералық SMP сервері.",
+    "description": "Зындандалар, бастықтар, сыныптар және үнемділігі бар атмосфералық SMP сервері. play.mineraze.net сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.mineraze.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, SMP, RPG, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "Survival, Skyblock және Creative бар классикалық поляк лицензиясы жоқ сервер.",
+    "description": "Survival, Skyblock және Creative бар классикалық поляк лицензиясы жоқ сервер. mineserwer.pl сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mineserwer.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, аспан блок, шығармашылық, поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Skyblock, Survival, Prison және Creative ұсынатын көп режимді желі.",
+    "description": "Skyblock, Survival, Prison және Creative ұсынатын көп режимді желі. hub.minesuperior.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: hub.minesuperior.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Survival, Түрме, Шығармашылық"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "2011 жылдан бері ең ұзаққа созылған анархия және өмір сүру желілерінің бірі.",
+    "description": "2011 жылдан бері ең ұзақ жұмыс істейтін анархия және өмір сүру желілерінің бірі. play.minetexas.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.minetexas.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: анархия, аман қалу, экономика, классикалық"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "Теңшелетін артефактілері мен шектеусіз ойыны бар бірегей жартылай анархиялық сервер.",
+    "description": "Теңшелетін артефактілері мен шектеусіз ойыны бар бірегей жартылай анархиялық сервер. server.minewind.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: server.minewind.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: анархия, жартылай анархия, RPG, теңшелетін элементтер"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "Көлеңкелер мен шағылыстары бар өте жеңіл",
+    "description": "Көлеңкелері мен шағылыстары бар өте жеңіл. Iris, Optifine, MC 1.10–26.4 үшін Modrinth нұсқасында қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.10–26.4",
+      "Тегтер: Картоп, Рефлексиялар, Көлеңкелер, Ирис, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "Minecraft-тағы ең көне паркур, басқатырғыштар және лабиринт сервері, 2010 жылдан бері жұмыс істейді.",
+    "description": "Minecraft-тағы ең көне паркур, басқатырғыштар және лабиринт сервері, 2010 жылдан бері жұмыс істейді. zero.minr.org сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: zero.minr.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: паркур, басқатырғыш, лабиринт, классикалық"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "Өнімділікті жақсартатын, жадты пайдалануды азайтатын және көптеген қателерді түзететін барлығы бір модуль. Барлық таңдаулы өнімділік режимдерімен үйлесімді!",
+    "description": "Өнімділікті жақсартатын, жадты пайдалануды азайтатын және көптеген қателерді түзететін барлығы бір модуль. Барлық таңдаулы өнімділік режимдерімен үйлесімді! Fabric, Forge, Neoforge, MC 1.16.4–26.1.2 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Тегтер: Оңтайландыру, Утилита, Fabric, Forge",
+      "Ресми Modrinth беті: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Minecraft, Discord және ойын серверлеріне арналған украиндық каталог және тірі монитор",
+    "description": "Monicore - белсенді Discord, Minecraft, Hytale, Rust және GTA қауымдастықтарына арналған украиндық каталог және тірі сервер мониторы. Мүмкіндіктер тікелей онлайн ойнатқыштар саны, қауымдастық шолулары, рейтингтер, трендтер және тегін сервер жіберулері.",
+    "features": [
+      "Украиналық Minecraft және Discord серверлері үшін тікелей онлайн бақылау",
+      "Қауымдастық шолулары, рейтингтері және тренд тізімдері",
+      "Қауымдастық иелері үшін серверді тегін жіберу"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "Тінтуір түймелеріне әртүрлі функцияларды қосу арқылы қорды басқаруды жақсартады.",
+    "description": "Тінтуір түймелеріне әртүрлі функцияларды қосу арқылы қорларды басқаруды жақсартады.  Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
+      "Тегтер: сақтау, утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "KitPvP, Prison, WoolWars және Survival қолтаңбасы бар қауымдастық сервері.",
+    "description": "KitPvP, Prison, WoolWars және Survival қолтаңбасы бар қауымдастық сервері. munchymc.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: munchymc.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: KitPvP, түрме, тірі қалу, шағын ойындар"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "Survival, Skyblock және Prison функциялары бар испандық лицензиясыз сервер.",
+    "description": "Survival, Skyblock және Prison функциялары бар испандық лицензиясыз сервер. play.nauticmc.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.nauticmc.net",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен маңызды сәттер: аман қалу, Skyblock, түрме, испан"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "2010 жылдан бері жұмыс істеп тұрған ең көне коммерциялық емес қауымдастық PvE өмір сүру серверлерінің бірі.",
+    "description": "2010 жылдан бері жұмыс істеп тұрған ең ескі коммерциялық емес қауымдастық PvE өмір сүру серверлерінің бірі. p.nerd.nu сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: p.nerd.nu",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: PvE, аман қалу, қауымдастық, классикалық"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "Ежелгі картасы және бай тарихы бар қатты ванильді анархиялық сервер.",
+    "description": "Ежелгі картасы және бай тарихы бар қатты ванильді анархиялық сервер. Oldfag.org сайтында қосылыңыз (Java Edition 1.21.4+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: oldfag.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Анархия, Ваниль, Хардкор"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "OP Prison, SkyBlock, Survival SMP және Pixelmon ұсынатын белсенді лицензияланған желі",
+    "description": "OPBlocks қолданбасында OP Prison, SkyBlock, Survival SMP және Pixelmon бойынша арнайы бастықтары мен квесттері бар кәмпиттік тақырыптық эстетика бар.",
+    "features": [
+      "OP Prison, SkyBlock, SMP & Pixelmon",
+      "Арнаулы элементтер, бастықтар және квесттер",
+      "Модератордың мейірімді қауымдастығы"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "Немістің CityBuild және Skyblock желісі реттелетін элементтер мен үнемділігі бар.",
+    "description": "Немістің CityBuild және Skyblock желісі реттелетін элементтер мен үнемділігі бар. opsucht.net сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: opsucht.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: CityBuild, Skyblock, неміс тілі, экономика"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "Жетілдірілген Vanilla Minecraft сервері реттелетін биомалары, топтары және модтері жоқ аймақтары",
+    "description": "Origin Realms – сервер ресурсы бумасын пайдалана отырып, пайдаланушы биомалары, топтары, жиһаздары, маусымдары және жеке аймақтары бар ванильді Minecraft кеңейтетін лицензияланған Java Edition сервері — клиенттік режимдер қажет емес.",
+    "features": [
+      "Клиенттік модификациясыз пайдаланушы топтары, элементтер және биомалар",
+      "Жеке ойыншы Realms және маусымдық оқиғалар",
+      "Қазіргі заманғы Java Edition қолдауы"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "Ең көп қолданылатын жоғары өнімді ашық бастапқы Minecraft сервер бағдарламалық құралы",
+    "description": "Қағаз – сервер жұмысын жақсартуға, ойын ойнату және қауіпсіздік қателерін түзетуге және Minecraft Java Edition серверлері үшін бай плагин API қамтамасыз етуге арналған Spigot-тың жоғары өнімді шанышқысы.",
+    "features": [
+      "Vanilla/Spigot арқылы негізгі TPS және кесек жүктеуді оңтайландыру",
+      "Кең Bukkit, Spigot және Paper плагиндерінің үйлесімділігі",
+      "Жылдам қауіпсіздік патчтары және ашық бастапқы әзірлеу"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "Сіз адамзаттан қалған нәрселерді тұтынуға бағытталған паразиттік тіршілік иелері басып алған пост-ядролық әлемге лақтырылды. The",
+    "description": "Сіз адамзаттан қалған нәрселерді тұтынуға бағытталған паразиттік тіршілік иелері басып алған пост-ядролық әлемге лақтырылды. Осы жан түршігерлік паразиттердің тынымсыз шабуылына қарсы тұру үшін күрескен кезде әлем сізді өз шегіне итермелейді.",
+    "features": [
+      "Мод жүктеуші: Forge",
+      "Шытырман оқиға",
+      "Қиындық",
+      "Жауынгерлік"
+    ],
+    "screenshotCaptions": [
+      "Басып алған қалалар",
+      "Паразиттік биомалар",
+      "Жабайы адам"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "Модтардың кірістірілген каталогы, бумалар ресурсы, әлемдер, мод жинақтары, шейдерлер",
+    "description": "Модтардың, ресурс бумаларының, әлемдердің, жинақтардың және шейдерлердің кірістірілген каталогы бар жеңіл және оңтайландырылған қосқыш (CurseForge және Modrinth). Fabric, Quilt, Forge және NeoForge-мен жұмыс істейді. Құрылымдар, файлдарды импорттау, нұсқаланған скриншоттар галереясы және санат консолі іске қосу құралында әлдеқашан орнатылған.",
+    "features": [
+      "Модтардың кірістірілген каталогы, бумалар ресурсы, әлемдер, мод жинақтары, шейдерлер",
+      "Curseforge/Modrinth қолдауы",
+      "Нұсқалар бойынша сұрыптауы бар іске қосқыштағы кірістірілген экрандар",
+      "Quilit, Fabrik, Forge, Neoforge құрылғыларын қолдау",
+      "Жинақтар",
+      "Модтарды, жинақтарды, ресурс бумаларын, шейдерлерді импорттаңыз",
+      "Санат бойынша сұрыптауға болатын кірістірілген консоль"
+    ],
+    "screenshotCaptions": [
+      "Іске қосу құралының негізгі мәзірі",
+      "Өзгертулер каталогы (жинақтар, модтар және т.б.)",
+      "Сандықтардың каталогы",
+      "Жинақтар",
+      "Консоль"
+    ]
+  },
+  "performium": {
+    "tagline": "Survival, Skyblock және шағын ойындары бар танымал көп режимді желі.",
+    "description": "Survival, Skyblock және шағын ойындары бар танымал көп режимді желі. mc.performium.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: mc.performium.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Skyblock, SMP, шағын ойындар"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "Жартылай шынайы стилі бар геймплейге бағытталған шейдер жинағы",
+    "description": "Жартылай шынайы стилі бар геймплейге бағытталған шейдер жинағы Iris, Optifine, MC 1.16.5–26.3 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.16.5–26.3",
+      "Тегтер: Атмосфера, Түсті жарықтандыру, Жартылай шынайы, Ирис, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "Жұмыс істейтін кемелері, зеңбіректері және теңіз шайқастары бар қарақшылардан аман қалудың бірегей сервері.",
+    "description": "Жұмыс істейтін кемелері, зеңбіректері және теңіз шайқастары бар қарақшылардан аман қалудың бірегей сервері. mc.piratemc.com сайтында қосылыңыз (Java Edition 1.18.2+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mc.piratemc.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: қарақшылар, аман қалу, кемелер, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "Құрылғыдағы кескінді өңдеу және реттелетін блок палитрасы",
+    "description": "Бетон, жүн және терракотаны пайдаланып кескінді тегіс Minecraft картасы өнеріне айналдырыңыз. Сіз жинай алмайтын блоктарды алып тастаңыз, егінді және дитерацияны реттеңіз, содан кейін материалдар тізімін тексеріңіз. Қабырға суретін 4 × 4 картаға дейінгі торға бөліп, 128 × 128 плиткаларды PNG және Sponge v3 схемалары ретінде бір ZIP файлында жүктеп алыңыз. Бұл тегін шолғыш құралы біздің BlockForge Games топтамасының бөлігі болып табылады.",
+    "features": [
+      "Құрылғыдағы кескінді өңдеу және реттелетін блок палитрасы",
+      "512 × 512 блокқа дейін жалғыз карталар және тақтайшалар",
+      "Плиткаларды алдын ала қарау, схемалар және CSV материалдарының саны"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "Survival, Skyblock, Prison және кроссплейді қамтитын көп режимді желі.",
+    "description": "Survival, Skyblock, Prison және кроссплейді қамтитын көп режимді желі. play.pixelblockmc.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.pixelblockmc.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, аспан блок, түрме, кроссплей"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "Тегін CTM шабыттандырылған Minecraft MMORPG зындандар, бастықтар және қолдан жасалған квесттер.",
+    "description": "Тегін CTM шабыттандырылған Minecraft MMORPG зындандар, бастықтар және қолдан жасалған квесттер. server.playmonumenta.com сайтында қосылыңыз (Java Edition 1.20.4+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: server.playmonumenta.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: MMORPG, RPG, CTM, Dungeons"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "Vanilla Pokémon стиліндегі серверді реттелетін ресурс бумасы арқылы модификациясыз ойнауға болады.",
+    "description": "Vanilla Pokémon стиліндегі серверді реттелетін ресурс бумасы арқылы модификациясыз ойнауға болады. play.pokefind.co сайтында қосылыңыз (Java Edition 1.21.5–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP: play.pokefind.co",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Pokemon, Vanilla, RPG, Minigames"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "Спорт залдары, турнирлері және үнемділігі бар үлкен Pixelmon және Cobblemon желісі.",
+    "description": "Спорт залдары, турнирлері және үнемділігі бар үлкен Pixelmon және Cobblemon желісі. play.pokehub.org сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.pokehub.org",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Pixelmon, Cobblemon, Survival"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "Modpack бастапқыда Pokemon Elysium сервері үшін жасалған, Cobblemon бағдарланған пакеті төмен технологиялық стемпанк туралы кеңестер.",
+    "description": "Modpack бастапқыда Pokemon Elysium сервері үшін жасалған, Cobblemon бағдарланған пакеті төмен технологиялық стемпанк туралы кеңестер.",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Шытырман оқиға",
+      "Жауынгерлік",
+      "Көп ойыншы"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "Overworld және Nether координаттарын түрлендіру",
+    "description": "Minecraft базалары арасындағы Nether бағытын жоспарлаңыз. Overworld және Nether координаттарын кез келген бағытта түрлендіріңіз, әрбір порталдың биіктігін бөлек орнатыңыз және тікелей және тік бұрышты бағыттарды салыстырыңыз. Java шығарылымының сілтеме бағалауы құрастыру алдында ықтимал қайшылықтарды белгілеу үшін сіз жазған порталдарды пайдаланады. Бұл тегін шолғыш құралы біздің BlockForge Games топтамасының бөлігі болып табылады.",
+    "features": [
+      "Overworld және Nether координаттарын түрлендіру",
+      "Атаулы портал жұптары және маршрут картасы",
+      "PNG картасы, CSV координаттары және өңделетін JSON атласы"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "Сиқырлы RPG сервері заклинание, квест, сыныптар және рөлдік ойын.",
+    "description": "Сиқырлы RPG сервері заклинание, квест, сыныптар және рөлдік ойын. play.pottterworldmc.com сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.potterworldmc.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: RPG, Magic, Roleplay, Quests"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "Оқшауланған даналары, Modrinth және CurseForge қолдауы бар жеңіл ашық бастапқы Minecraft қосқышы",
+    "description": "Prism Launcher – таза даналарды басқаруға, Modrinth және CurseForge-дан тікелей модпакет/мод орнатуына және Windows, macOS және Linux жүйелерінде икемді Java конфигурациясына бағытталған танымал тегін, ашық бастапқы (GPL-3.0) Minecraft іске қосу құралы.",
+    "features": [
+      "GitHub сайтында 100% ашық бастапқы код (GPL-3.0).",
+      "Кірістірілген Modrinth & CurseForge мод, шейдер және ресурстар пакетінің менеджері",
+      "Оқшауланған ойын даналары және автоматты Java орындау уақытын басқару"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "Таза ванильді анархия хакерлерсіз және нөлдік төлеммен.",
+    "description": "Таза ванильді анархия хакерлерсіз және нөлдік төлеммен. purityvanilla.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: purityvanilla.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Анархия, Ваниль, Hacks жоқ"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "Терең үнемділігі, таңдамалы сиқырлары және бандалық PvP бар классикалық лицензияланған OP Prison желісі",
+    "description": "Он жылдан астам уақыт бойы жұмыс істеп келе жатқан Purple Prison арнайы пикастермен, ойыншы шахталарымен, бандалармен және бәсекеге қабілетті PvP арқылы жылтыратылған OP түрме тәжірибесін ұсынады.",
+    "features": [
+      "Ұзақ жұмыс істейтін OP Prison сервері",
+      "Арнайы сиқыршылар, миналар және бандалық соғыстар",
+      "Minecraft 1.8-ден 1.21+ дейін қолдайды"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "Терең серверді теңшеуге және өнімділікке бағытталған ашылмалы көзі ашық қағаз шанышқысы",
+    "description": "Purpur - Paper және Pufferfish негізінде жасалған ашық бастапқы Minecraft сервері, ол Paper плагинінің толық үйлесімділігін сақтай отырып, жүздеген ауыстырылатын ойын, моб және өнімділік конфигурациясының опцияларын ұсынады.",
+    "features": [
+      "Paper және Pufferfish өнімділік патчтарын қамтиды",
+      "Жүздеген геймплей мен мобты теңшеу ауысады",
+      "MIT толық Paper/Spigot плагин қолдауымен лицензияланған"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "Қазіргі заманғы 1.9+ жауынгерлік практикаға және жеке дуэльдерге арналған жетекші лицензияланған Minecraft сервері",
+    "description": "PvP Legacy — арнайы жинақ редакторлары, Crystal PvP, Axe/Shield дуэлдері және рейтингті матчтар бар заманауи Minecraft жекпе-жекке арналған (1.9–1.21+) Java Edition тәжірибелік сервері.",
+    "features": [
+      "Арнайы жинақ редакторы және 1v1/командалық дуэльдер",
+      "Crystal PvP, Axe, Sword, UHC және SMP жинақтары",
+      "Қазіргі Java Edition жауынгерлік фокусы"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "Дуэльдер, Crystal PvP және жауынгерлік жаттығуларға арналған заманауи 1.21+ PvP сервері.",
+    "description": "Дуэльдер, Crystal PvP және жауынгерлік жаттығуларға арналған заманауи 1.21+ PvP сервері. pvphub.me сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: pvphub.me",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: PvP, Дуэльдер, Crystal PvP, Практика"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "Реттелетін PvP боттары мен классикалық дуэльдерді қамтитын PvP тәжірибелік желісі.",
+    "description": "Реттелетін PvP боттары мен классикалық дуэльдерді қамтитын PvP тәжірибелік желісі. pvp.land сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: pvp.land",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: PvP, Тәжірибе, Бот-дуэль, 1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Skyblock, түрме және классикалық фракциялар үшін танымал бәсекеге қабілетті желі.",
+    "description": "Skyblock, түрме және классикалық фракциялар үшін танымал бәсекеге қабілетті желі. play.pvpwars.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP: play.pvpwars.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Түрме, Фракциялар, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "EarthSMP, BoxPvP және классикалық өмір сүру мүмкіндігі бар поляк лицензиясы жоқ желі.",
+    "description": "EarthSMP, BoxPvP және классикалық өмір сүру мүмкіндігі бар поляк лицензиясы жоқ желі. pykmc.pl сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: pykmc.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, BoxPvP, Жер, поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "BoxPvP, OneBlock, Survival және оқиғалары бар поляк лицензиясы жоқ сервер.",
+    "description": "BoxPvP, OneBlock, Survival және оқиғалары бар поляк лицензиясы жоқ сервер. rapy.pl сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: rapy.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: Survival, BoxPvP, OneBlock, Поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "Minecraft реализмін келесі деңгейге көтеру.",
+    "description": "Minecraft реализмін келесі деңгейге көтеру.",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Шытырман оқиға",
+      "Қиындық"
+    ],
+    "screenshotCaptions": [
+      "Қорқынышты орта",
+      "Шөлдеу тенденциялары",
+      "Реалистік прогресс"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | Компьютеріңізді керемет оңтайландырылған крахмалды спуд ретінде екі еселенуден сақтайтын өнімділік мод жинағы.",
+    "description": "1.16.5-26.3 | Модтардың тамаша оңтайландырылған жиынтығымен компьютеріңізді крахмалды шашыратқыш ретінде екі еселенуден сақтайтын өнімділік мод жинағы!",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Жеңіл",
+      "Көп ойыншы",
+      "Оңтайландыру"
+    ],
+    "screenshotCaptions": [
+      "Керемет оңтайландырылған логотип",
+      "Керемет оңтайландырылған баннер",
+      "Шие гүлі Күннің шығуы"
+    ]
+  },
+  "replaymod": {
+    "tagline": "Тәжірибеңізді жазуға, қайта өмір сүруге және бөлісуге арналған Minecraft мод.",
+    "description": "Тәжірибеңізді жазуға, қайта өмір сүруге және бөлісуге арналған Minecraft мод. Fabric, Forge, MC 1.10.2–26.3 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, MC 1.10.2–26.3",
+      "Тегтер: утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[WIP] Өткір көлеңкелері бар түрлі-түсті блоктық жарығы бар қосымша қайта құрылған ойынға негізделген шейдер жинағы",
+    "description": "[WIP] Өткір көлеңкелері бар түсті блоктық жарығы бар қосымша қайта құрылған ойынға негізделген геймплей шейдер жинағы Iris, Optifine, MC 1.19.2–1.21.9 үшін Modrinth жүйесінде қолжетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.19.2–1.21.9",
+      "Тегтер: Түсті-жарықтандыру, Көлеңкелер, Ирис, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "BedWars, Practice және Skyblock бар француздық лицензиясы жоқ үлкен шағын ойындар желісі.",
+    "description": "BedWars, Practice және Skyblock бар француздық лицензиясы жоқ үлкен шағын ойындар желісі. play.rinaorc.com сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.rinaorc.com",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: Мини ойындар, BedWars, Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "一个红石玩家必备的整合包，轻，快，小，是他的特点！ Redstone ойыншысы үшін міндетті интеграция пакеті, жеңіл, жылдам және кішкентай.",
+    "description": "一个红石玩家必备的整合包，轻，快，小，是他的特点！Redstone ойыншысы үшін міндетті біріктіру пакеті, оның сипаттамалары жеңіл, жылдам және кішкентай!",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Жеңіл",
+      "Көп ойыншы",
+      "Оңтайландыру"
+    ],
+    "screenshotCaptions": [
+      "效果展示",
+      "效果展示",
+      "效果展示"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "Жоғары FPS, кірістірілген HUD режимдері және Microsoft және офлайн тіркелгілерін қолдауы бар жеңіл PvP клиенті.",
+    "description": "Жоғары FPS, кірістірілген HUD режимдері және Microsoft және офлайн тіркелгілерін қолдауы бар жеңіл PvP клиенті. Платформалар: Windows, macOS, Linux.",
+    "features": [
+      "Платформалар: Windows, macOS, Linux",
+      "Көрнекіліктер: PvP, FPS Boost, Офлайн, 1,8–1,21",
+      "Ресми веб-сайт: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Annihilation және MineZ зомбилерінің аман қалуының аңызға айналған желілік үйі.",
+    "description": "Annihilation және MineZ зомбилерінің аман қалуының аңызға айналған желілік үйі. play.shotbow.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: play.shotbow.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Аннигиляция, MineZ, Мини ойындар, PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "MC үшін өте оңтайландырылған шейдер бумасы: Java басылымы, 2012 жылдан бері! Кез келген жабдықта жұмыс істейді және 1.7.10 бастап әрбір MC нұсқасын қолдайды.",
+    "description": "MC үшін өте оңтайландырылған шейдер бумасы: Java басылымы, 2012 жылдан бері! Кез келген жабдықта жұмыс істейді және 1.7.10 бастап әрбір MC нұсқасын қолдайды. Iris, Optifine, MC 1.10–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.10–26.4",
+      "Тегтер: Атмосфера, Фэнтези, Жартылай шынайы, Ирис, Optifine",
+      "Модринттің ресми беті: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Minecraft-та жұмыс істейтін дауыстық чат!",
+    "description": "Minecraft-та жұмыс істейтін дауыстық чат! Modrinth жүйесінде Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a үшін қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Bukkit, Bungeecord, Fabric, Folia, MC 1.12–26w14a",
+      "Тегтер: шытырман оқиғалы, әлеуметтік, утилита, Bukkit, Bungeecord",
+      "Ресми Modrinth беті: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "Жаяу жүру циклімен тікелей 3D алдын ала қарау",
+    "description": "Skin Studio - классикалық 64×64 Minecraft мұқабаларына арналған тегін шолғыш редакторы. Сорғышты салу үшін басын ашып, оның белгіленген беттерін бояңыз және тігістерді тексеру үшін 3D алдын ала қарауды бұраңыз. Түпнұсқа өнер туындысын жаппастан құлаққап немесе қалпақ қосу үшін сыртқы қабатқа ауысыңыз. Айна щеткасы бетті симметриялы ұстайды, ал толтыру құралы әр беттің шетінде тоқтайды. Өңдеуші шолғышта жобаны сақтайды және су таңбасынсыз немесе жүйеге кірусіз PNG файлын экспорттайды. Ол классикалық төрт пиксельді қол орналасуын пайдаланады.",
+    "features": [
+      "Жаяу жүру циклімен тікелей 3D алдын ала қарау",
+      "Негізгі және сыртқы қабаттарды бөліңіз",
+      "Айна бояуы және бетпен шектелген толтыру",
+      "Кірусіз 64×64 PNG экспорттау"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "Меншікті Minecraft қосқышы ҚАУІПТІ деп белгіленді (вирус/зиянды бағдарлама туралы ескерту)",
+    "description": "SKlauncher – қауіпті/зиянды мінез-құлық дәлелдері бар жабық көзі Minecraft іске қосу құралы. Қауіпсіздік мақсатында пайдалану қатаң түрде ұсынылмайды.",
+    "features": [
+      "Жабық бастапқы меншікті бағдарламалық қамтамасыз ету",
+      "Белсенді қауіпсіздік туралы ескерту есебі (дәлелдер үшін ҚАУІПТІ белгіні басыңыз)"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "2012 жылдан бері жұмыс істейтін бастапқы ресми Skyblock сервері.",
+    "description": "Түпнұсқа ресми Skyblock сервері 2012 жылдан бері жұмыс істейді. skyblock.net сайтында қосылыңыз (Java Edition 1.8+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: skyblock.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Economy, Classic"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Skyblocker режимімен бірге жалпы клиенттік утилиталары бар Hypixel Skyblock Modpack.",
+    "description": "Skyblocker режимімен бірге жалпы клиенттік утилиталары бар Hypixel Skyblock Modpack.",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Жеңіл",
+      "Көп ойыншы"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "Тұрақты оқиғалары бар қауымдастық басқаратын Pixelmon және Cobblemon сервері.",
+    "description": "Тұрақты оқиғалары бар қауымдастық басқаратын Pixelmon және Cobblemon сервері. play.smashmc.co сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.smashmc.co",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Cobblemon, Pixelmon, Survival, Events"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Материалдан шабыттандырылған таза интерфейсі және жоғары FPS мүмкіндігі бар ашық бастапқы коды бар заманауи PvP клиенті.",
+    "description": "Материалдан шабыттандырылған таза интерфейсі және жоғары FPS мүмкіндігі бар ашық бастапқы коды бар заманауи PvP клиенті. Платформалар: Windows, macOS, Linux.",
+    "features": [
+      "Платформалар: Windows, macOS, Linux",
+      "Көрнекіліктер: Open Source, PvP, FPS Boost, заманауи UI",
+      "Ресми веб-сайт: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "solas-shader": {
+    "tagline": "Түрлі-түсті жарықтандыруы және таңғажайып көрнекілігі бар заманауи фантастикалық стильдендірілген шейдер бумасы",
+    "description": "Түрлі-түсті жарықтандыруы және керемет көрнекілігі бар заманауи фантастикалық стильдендірілген шейдер пакеті Iris, Optifine, MC 1.12–26.3 үшін Modrinth сайтында қолжетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.12–26.3",
+      "Тегтер: Түсті-жарықтандыру, Фэнтези, Pbr, Iris, Optifine",
+      "Модринттің ресми беті: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "spark - Minecraft клиенттеріне, серверлеріне және прокси-серверлеріне арналған өнімділік профильдері.",
+    "description": "spark - Minecraft клиенттеріне, серверлеріне және прокси-серверлеріне арналған өнімділік профильдері. Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетілетін: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Тегтер: утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "Жойылған Super Duper Graphics Pack стилін және басқа танымал Minecraft атауларын жеткізу үшін жасалған шейдер бумасы.",
+    "description": "Жойылған Super Duper Graphics Pack стилін және басқа танымал Minecraft атауларын жеткізу үшін жасалған шейдер бумасы. Iris, Optifine, MC 1.13–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Iris, Optifine, MC 1.13–26.4",
+      "Тегтер: Төмен, Pbr, Ваниль тәрізді, Ирис, Optifine",
+      "Ресми Modrinth беті: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "Survival, Skyblock және Prison функциялары бар испандық лицензиясыз сервер.",
+    "description": "Survival, Skyblock және Prison функциялары бар испандық лицензиясыз сервер. mc.supercraft.es сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: mc.supercraft.es",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен маңызды сәттер: аман қалу, аспан блогы, түрме"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "BedWars, мини-ойындар және Survival бар чех-словакиялық лицензиясыз желі.",
+    "description": "BedWars, мини-ойындар және Survival бар чех-словакиялық лицензиясыз желі. play.survival-games.cz сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымы IP: play.survival-games.cz",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен маңызды сәттер: шағын ойындар, аман қалу, BedWars, чех"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Lunar Client қолданбасында Simple Voice Chat арқылы достарыңызбен әлемге тікелей секіруге арналған жеңіл модпакет.",
+    "description": "Lunar Client қолданбасында Simple Voice Chat арқылы достарыңызбен әлемге тікелей секіруге арналған жеңіл модпакет.",
+    "features": [
+      "Мод жүктегіш: мата",
+      "Жеңіл",
+      "Көп ойыншы",
+      "Оңтайландыру"
+    ],
+    "screenshotCaptions": [
+      "Lunar клиентіне арналған SVC",
+      "Ойын ішіндегі дауыстық чат"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "Survival, BoxPvP және Skyblock ұсынатын танымал поляк лицензиясы жоқ сервер.",
+    "description": "Survival, BoxPvP және Skyblock ұсынатын танымал поляк лицензиясы жоқ сервер. Tabmc.pl сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: tabmc.pl",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, BoxPvP, Skyblock, поляк"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "қорқынышты мод жинағы",
+    "description": "қорқынышты мод жинағы",
+    "features": [
+      "Мод жүктеуші: Forge",
+      "Шытырман оқиға",
+      "Қиындық",
+      "Оңтайландыру"
+    ],
+    "screenshotCaptions": [
+      "үңгір адамы",
+      "геробин",
+      "тұманнан шыққан адам аутист ағасы"
+    ]
+  },
+  "theseed": {
+    "tagline": "Үлкен Survival SMP және Кроссплей және достық қауымдастығы бар Towny сервері.",
+    "description": "Үлкен Survival SMP және Кроссплей және достық қауымдастығы бар Towny сервері. play.theseedmc.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.theseedmc.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, SMP, Towny, Crossplay"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "Minecraft модтары мен текстуралық бумаларын нұсқасы бойынша шолыңыз",
+    "description": "topmclist - Minecraft модтары мен текстуралық бумаларын табуға арналған тәуелсіз веб-сайт. Ойыншылар жоба түрі мен Minecraft нұсқасы бойынша шолып, жасаушылардың несиелері мен үйлесімділік ақпаратын тексере алады және жоба беттеріндегі жүктеп алу сілтемелерін орындай алады. PackTok көптеген текстуралық бумаларға дейінгі және кейінгі салыстыруларды қоса алғанда, ойын ішіндегі қысқа алдын ала қараулардың жылжытылатын арнасын қосады.",
+    "features": [
+      "Minecraft модтары мен текстуралық бумаларын нұсқасы бойынша шолыңыз",
+      "Ойын ішіндегі алдын ала қарау және бұрын-соңды салыстыру",
+      "Жасаушы несиелері, үйлесімділігі және жүктеп алу сілтемелері бар жоба беттері"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "Арнайы ресурс бумалары және бәсекеге қабілетті режимдері бар теңшелетін шағын ойындар желісі.",
+    "description": "Арнайы ресурс бумалары және бәсекеге қабілетті режимдері бар теңшелетін шағын ойындар желісі. tubnet.gg сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: tubnet.gg",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: шағын ойындар, Crystal Rush, PvP, оқиғалар"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "Ыңғайлы лицензияланған Survival SMP сервері жер шағымдары, ойыншы экономикасы және нөлдік қайғы",
+    "description": "Tulip Survival еркін, қайғы-қасіретсіз Survival SMP тәжірибесін, жерді талап ету, ойыншылар дүкендері, арнайы балық аулау және қонақжай қауымдастық ұсынады.",
+    "features": [
+      "Қайғысыз жайлы Survival SMP",
+      "Жерге шағымдар және ойыншыға негізделген экономика",
+      "Арнайы балық аулау және қоғамдық іс-шаралар"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "Лицензиясы жоқ ойыншыларды қолдайтын неміс мини-ойындары мен BedWars желісі.",
+    "description": "Лицензиясы жоқ ойыншыларды қолдайтын неміс мини-ойындары мен BedWars желісі. tweerion.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: tweerion.net",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: BedWars, Minigames, PvP, неміс"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "BedWars, SkyWars, EggWars және ArenaPvP бар лицензиясы жоқ ауқымды шағын ойын желісі",
+    "description": "UniversoCraft - бұл BedWars, SkyWars, Survival және ArenaPvP бойынша мыңдаған бір мезгілде ойыншыларды қамтитын дүние жүзіндегі ең үлкен крекингке төзімді Minecraft желілерінің бірі.",
+    "features": [
+      "Күнделікті мыңдаған онлайн ойыншылар",
+      "Офлайн / лицензиясыз достық",
+      "Мини ойындар мен PvP-дің үлкен каталогы"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "Minecraft клиентінің жаңа нұсқаларына серверіңізге қосылуға мүмкіндік беретін ашық бастапқы плагин",
+    "description": "ViaVersion - Paper, Purpur, Spigot, Velocity және Fabric үшін стандартты ашық бастапқы көп нұсқалы протокол плагині, жаңа Minecraft клиенттеріне серверді дереу жаңартпай қосылуға мүмкіндік береді.",
+    "features": [
+      "Жаңа Minecraft нұсқаларына бірінші күндік қолдау",
+      "Paper, Purpur, Velocity, BungeeCord және Fabric бойынша жұмыс істейді",
+      "GPL-3.0 бойынша ашық бастапқы код"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "Android жүйесіндегі Minecraft Java шығарылымы",
+    "description": "VMcraft — Android жүйесіне арналған Minecraft: Java Edition іске қосу құралы. Ойын нұсқаларын жүктеп алыңыз, модтар мен модпакеттер орнатыңыз, Microsoft жүйесіне кіріңіз немесе желіден тыс ойнаңыз және сенсорлық басқару элементтерін реттеңіз. RuStore сайтында және vmcraft.mineholde.pro сайтында қол жетімді. Mojang немесе Microsoft корпорациясымен байланысты емес тәуелсіз жоба.",
+    "features": [
+      "Android жүйесіндегі Minecraft Java шығарылымы",
+      "Модтар мен модпакеттер",
+      "Microsoft және желіден тыс тіркелгілер",
+      "Арнайы сенсорлық басқару элементтері",
+      "RuStore тарату"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "Skyblock, Prison, OneBlock және Pixelmon бар ғарыштық тақырыптық желі.",
+    "description": "Skyblock, Prison, OneBlock және Pixelmon бар ғарыштық тақырыптық желі. mc.vortexnetwork.net сайтында қосылыңыз (Java Edition 1.8–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: mc.vortexnetwork.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: Skyblock, Prison, Pixelmon, OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "3D кесіндісі бар алты реттелетін құрылым",
+    "description": "Minecraft-ты бір уақытта бір қабатты құруды жоспарлаңыз. Мұнарадан, көпірден немесе күмбезден бастаңыз, оның өлшемдерін реттеңіз, содан кейін жеке блоктарды орналастыру немесе өшіру үшін 3D көрінісінен көлденең кесіндіге ауысыңыз. Қолмен құрастырмас бұрын материал санын тексеріңіз немесе Java Edition үшін Sponge v3 схемасын экспорттаңыз. Бұл тегін шолғыш құралы біздің BlockForge Games топтамасының бөлігі болып табылады.",
+    "features": [
+      "3D кесіндісі бар алты реттелетін құрылым",
+      "Өңделетін блок қабаттары және материалды санау",
+      "Sponge v3 схемалары, CSV және өңделетін жоба файлдары"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "Пайдаланушы элементтері, тапсырмалары және көптеген аймақтары бар жайлы PvE Survival желісі.",
+    "description": "Пайдаланушы элементтері, тапсырмалары және көптеген аймақтары бар жайлы PvE Survival желісі. play.vulengate.com сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.vulengate.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, SMP, пайдаланушы элементтері, PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "Төменгі тасты тасқа телепорттау немесе деформациялау үшін сиқырлы шиыршықтарды жасау.",
+    "description": "Төменгі тасты тасқа телепорттау немесе деформациялау үшін сиқырлы шиыршықтарды жасау. Fabric, Forge, Neoforge, MC 1.16.5–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Тегтер: шытырман оқиға, сиқыр, тасымалдау, мата, ұста",
+      "Ресми Modrinth беті: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "Жеке миналар, бандалар және беделді дәрежелері бар классикалық OP түрме сервері.",
+    "description": "Жеке миналар, бандалар және беделді дәрежелері бар классикалық OP түрме сервері. play.wildprison.net сайтында қосылыңыз (Java Edition 1.7.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымы IP: play.wildprison.net",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер және маңызды сәттер: түрме, ОП түрме, экономика"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "Ыңғайлы ванильді-плюс экономикасы, кландары және жер туралы шағымдары бар SMP сервері.",
+    "description": "Ыңғайлы ванильді-плюс экономикасы, кландары және жер туралы шағымдары бар SMP сервері. play.wildwoodsmp.com сайтында қосылыңыз (Java Edition 1.12.2–1.21+). Ресми лицензияланған Minecraft тіркелгісі қажет.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.wildwoodsmp.com",
+      "Ресми Minecraft (Microsoft) лицензияланған тіркелгісі қажет",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, SMP, экономика, шағымдар"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-minimap": {
+    "tagline": "Экранның бұрышында маңайдағы дүние рельефінің, ойыншылардың, топтардың, нысандардың картасын көрсетеді. Белгіленген орындарды табуға көмектесетін жол нүктелерін жасауға мүмкіндік береді.",
+    "description": "Экранның бұрышында маңайдағы дүние рельефінің, ойыншылардың, топтардың, нысандардың картасын көрсетеді. Белгіленген орындарды табуға көмектесетін жол нүктелерін жасауға мүмкіндік береді. Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Тегтер: шытырман оқиға, көлік, утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "Сіз әлемде не зерттегеніңізді көрсететін толық экранды әлем картасын қосады. Xaero шағын картасымен бірге тамаша жұмыс істейді.",
+    "description": "Сіз әлемде не зерттегеніңізді көрсететін толық экранды әлем картасын қосады. Xaero шағын картасымен бірге тамаша жұмыс істейді. Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Тегтер: шытырман оқиға, көлік, утилита, мата, соғу",
+      "Ресми Modrinth беті: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "Текстура бумасын жек көретін адамдарға арналған.",
+    "description": "Текстура бумасын жек көретін адамдарға арналған. Minecraft, MC 1.13–1.21 үшін Modrinth-те қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Minecraft, MC 1.13–1.21",
+      "Тегтер: 16x, Қоршаған орта, Ваниль тәрізді, Minecraft",
+      "Ресми Modrinth беті: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-acookiegod": {
+    "tagline": "aCookieGod YouTube арнасы (@aCookieGod)",
+    "description": "қатты дауысы бар оғаш жігіт ресми сауда дүкені: https://acookiegod.com/ іскерлік электрондық пошта: cookie@night.co электрондық поштасы: acookiegod@gmail.com маған фанат поштаңызды жіберіңіз: PO BOX 446 Edmonton STN MAIN, AB Canada T5J 2K1",
+    "features": [
+      "Ресми @aCookieGod YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube арнасы Cryptozoology (@Cryptozoology)",
+    "description": "Мен блок ойынын ойнаймын",
+    "features": [
+      "Ресми @Cryptozoology YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube арнасы ICEWAS (@icewas)",
+    "description": "Всім привит! мен мұз болдым. Роблю майнкрафт анимації та знимаю проходжння игор.",
+    "features": [
+      "Ресми @icewas YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "Imi Kin YouTube арнасы (@ImiKin-n2x)",
+    "description": "ЖАЗЫЛЫҢЫЗ ЖӘНЕ ОТБАСЫМНЫҢ БІРІГІ БОЛЫҢЫЗ ❤️ Бизнес үшін: paal7592@gmail.com",
+    "features": [
+      "Ресми @ImiKin-n2x YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "LockDownLife YouTube арнасы (@LockDownLife)",
+    "description": "Hardcore Minecraft ойнайтын өрнексіз қара және ақ текше!  LockDownLife бейнесіне демеушілік көрсеткіңіз келсе, төмендегі электрондық поштаға хабарласыңыз!   SponsorLockDownLife@gmail.com",
+    "features": [
+      "Ресми @LockDownLife YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "MrBeast Gaming YouTube арнасы (@MrBeastGaming)",
+    "description": "Жаңа MrBeast немесе MrBeast Gaming бейнелері әр сенбі сайын шығыс уақытымен түсте!  MrBeast Gaming - ЖАЗЫЛУ НЕМЕСЕ БАСҚА",
+    "features": [
+      "Ресми @MrBeastGaming YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "Knoxy YouTube арнасы (@PlayzKnoxy)",
+    "description": "👇 Knoxy-дің ЖАҢА ОЙЫН ойнаңыз👇 👊 Сәлем! Менің атым Нокси! 🤝 Мен Minecraft-қа және оның ойын-сауық пен ойын-сауыққа арналған шексіз мүмкіндіктері бар әлеміне құмармын. Мен әрқашан достарыммен тәжірибемді мазмұн түрінде бөлісетін жеке арнам болғанын қалайтынмын. 🚀 Мен күнделікті бейнелерді жариялайтын боламын және олар бүкіл Knoxy қауымдастығына қуаныш әкеледі деп үміттенемін, мен оны бейнелерімді ұнататын және қызықтыратындардың барлығымен бірге жасаймын деп үміттенемін. ❤️ Менің контентім сізге ұнайды деп үміттенемін және #knoxygang бағдарламасының бір бөлігі болыңыз. Аман болыңыз!",
+    "features": [
+      "Ресми @PlayzKnoxy YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "YouTube арнасы ProBoiz 95 (@ProBoiz95)",
+    "description": "СӘЛЕМ PROGANG!🔥 МАҚСАТТАР ОРЫНДАЛДЫ~ 🎉Арна жасалды - 18 сәуір 2020 ж. 👍🏻100 жазылу - аяқталды - 16 шілде 2020 ж. 👑10 000 жазылу - аяқталды - 21 қыркүйек 2020 ж. 2021 🏆500 000 жазылу - аяқталды - 2021 ж. 10 шілде 🎯1 миллион жазылу - аяқталды - 15 қараша 2021 ж. 🔱4 миллион жазылу - аяқталды - 4 қараша 2023 ж. 2025 🌍7М жазылу - аяқталды - 21 маусым 2025 ж. 🌑8 миллион жазылу - аяқталды - 1 ақпан 2026 ☀️9 миллион жазылу - аяқталды - 17 тамыз 2026 🌌10 миллион жазылу - ???  9 миллион ProGang!!! 🎂 Махаббатыңыз үшін рахмет 💗 Біз 90% сонда... Дайын болыңыздар... Іскерлік сұрақтар - proboizofficial@gmail.com",
+    "features": [
+      "Ресми @ProBoiz95 YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "PurpleByte Studio YouTube арнасы (@PurpleByteCreations)",
+    "description": "Біз Minecraft Bedrock Edition өнімдерін жасауға маманданған командамыз.",
+    "features": [
+      "Ресми @PurpleByteCreations YouTube арнасы",
+      "Minecraft және ойын мазмұны"
+    ],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "Survival, Skyblock және шағын ойындары бар испандық лицензиясыз сервер.",
+    "description": "Survival, Skyblock және шағын ойындары бар испандық лицензиясыз сервер. play.zonecraft.es сайтында қосылыңыз (Java Edition 1.8–1.21+). Лицензияланбаған / офлайн режиміндегі Minecraft тіркелгілерін қолдайды.",
+    "features": [
+      "Сервер қосылымының IP мекенжайы: play.zonecraft.es",
+      "Лицензияланбаған / офлайн режиміндегі Minecraft клиенттеріне қолдау көрсетеді",
+      "Негізгі режимдер мен ерекшеліктер: аман қалу, Skyblock, BedWars, испан"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "Шексіз теңшеу мүмкіндігі бар масштабтау режимі.",
+    "description": "Шексіз теңшеу мүмкіндігі бар масштабтау режимі. Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1 үшін Modrinth жүйесінде қол жетімді.",
+    "features": [
+      "Қолдау көрсетіледі: Fabric, Neoforge, Quilt, MC 1.18–26.4-сурет-1",
+      "Тегтер: Utility, Fabric, Neoforge",
+      "Ресми Modrinth беті: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  }
+}

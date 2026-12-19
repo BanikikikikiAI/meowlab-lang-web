@@ -1,0 +1,2870 @@
+{
+  "2b2t": {
+    "tagline": "ルール一切なし、Minecraft史上最古のアナーキーサーバー",
+    "description": "2b2tは2010年12月からマップリセットなしで稼働し続けている伝説的なアナーキーサーバーです。50テラバイトを超える広大なワールドで、ルールも制限もない完全自由な純粋サバイバルを体験できます。",
+    "features": [
+      "2010年からリセットなしで続く永続ワールド",
+      "ルールも運営による規制も一切なし",
+      "50TBを超えるワールドファイル容量",
+      "プレイヤーたちによって築かれた伝説的なコミュニティの歴史"
+    ],
+    "screenshotCaptions": [
+      "2b2t スポーン地点の廃墟",
+      "ネザーハイウェイシステム"
+    ]
+  },
+  "3d-default": {
+    "tagline": "バニラ風の3Dモデルを中心に提供する軽量リソースパック",
+    "description": "バニラ風の3Dモデルを中心に提供する軽量リソースパックです。Modrinthにて Minecraft（MC 1.14–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.14–26.4",
+      "タグ: ブロック、モデル、バニラ風、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/3d-default"
+    ],
+    "screenshotCaptions": []
+  },
+  "3dskinlayers": {
+    "tagline": "プレイヤースキンのレイヤーを3Dで立体描画！",
+    "description": "プレイヤースキンのレイヤーを3Dで立体描画します！Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.12.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.12.2–26.4",
+      "タグ: アドベンチャー、装飾、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/3dskinlayers"
+    ],
+    "screenshotCaptions": []
+  },
+  "5b5t": {
+    "tagline": "待機列なし・マップリセットなしのクラシックなバニラアナーキーサーバー。",
+    "description": "待機列なし・マップリセットなしのクラシックなバニラアナーキーサーバーです。5b5t.org（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: 5b5t.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: アナーキー、バニラ、ルールなし"
+    ],
+    "screenshotCaptions": []
+  },
+  "6b6t": {
+    "tagline": "非正規プレイヤーやクロスプレイにも対応した大規模な無ルール・アナーキーサーバー。",
+    "description": "非正規プレイヤーやクロスプレイにも対応した大規模な無ルール・アナーキーサーバーです。6b6t.org（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: 6b6t.org",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: アナーキー、クロスプレイ、ルールなし"
+    ],
+    "screenshotCaptions": []
+  },
+  "9b9t": {
+    "tagline": "ルールなし・入場待機列なしで長く続く正規ライセンス向けバニラアナーキーサーバー",
+    "description": "2016年から運営されている9b9tは、永続ワールドと待機列なしの即時参加を備えた、2b2tに代わる代表的な無ルール・アナーキーサーバーです。",
+    "features": [
+      "2016年から続く純粋な無ルール・アナーキー",
+      "長い入場待機列なし",
+      "拠点やグループをめぐる豊かな歴史"
+    ],
+    "screenshotCaptions": []
+  },
+  "advancius": {
+    "tagline": "サバイバル、クリエイティブ、ミニゲームなど15以上のモードを備えた非Pay-to-Winコミュニティネットワーク。",
+    "description": "サバイバル、クリエイティブ、ミニゲームなど15以上のモードを備えた非Pay-to-Winコミュニティネットワークです。mc.advancius.net（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mc.advancius.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、Skyblock、クリエイティブ、ミニゲーム"
+    ],
+    "screenshotCaptions": []
+  },
+  "ae2": {
+    "tagline": "AE2: 人気の自動化・ストレージMOD",
+    "description": "AE2は人気の自動化・ストレージMODです。Modrinthにて Fabric、Forge、Neoforge（MC 1.18–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、MC 1.18–26.3",
+      "タグ: ストレージ、テクノロジー、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/ae2"
+    ],
+    "screenshotCaptions": []
+  },
+  "aged": {
+    "tagline": "Fabric 1.21.1向けのリアル・中世・段階的進行型MODパック",
+    "description": "Fabric 1.21.1向けのリアル・中世・段階的進行型MODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "アドベンチャー",
+      "高難易度",
+      "戦闘"
+    ],
+    "screenshotCaptions": [
+      "メインメニューの背景",
+      "美しい風景",
+      "スターターキット"
+    ]
+  },
+  "akumamc": {
+    "tagline": "カスタムエンチャントを備えたテンポの良い OP Prison、Skyblock、OneBlock サーバー。",
+    "description": "カスタムエンチャントを備えたテンポの良い OP Prison、Skyblock、OneBlock サーバーです。play.akumamc.net（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.akumamc.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Prison、Skyblock、OneBlock、OP"
+    ],
+    "screenshotCaptions": []
+  },
+  "alacrity": {
+    "tagline": "細部まで徹底的に作り込まれた32xリソースパック",
+    "description": "細部まで徹底的に作り込まれた32xリソースパックです。Modrinthにて Minecraft（MC 1.15–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.15–26.3",
+      "タグ: 32x、環境、モデル、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/alacrity"
+    ],
+    "screenshotCaptions": []
+  },
+  "amulet-map-editor": {
+    "tagline": "Java Edition と Bedrock Edition に対応したモダンなオープンソース3D Minecraftワールドエディター",
+    "description": "Amulet Map Editor は MCEdit の後継となるオープンソースツールで、現代の Minecraft Java / Bedrock ワールドに対応し、3D編集、チャンク整理、シェマティック転送、Java ↔ Bedrock 間のワールド変換が可能です。",
+    "features": [
+      "最新の Java Edition および Bedrock Edition ワールドに対応",
+      "ワールド変換、チャンク整理、シェマティックのインポート/エクスポート",
+      "クロスプラットフォーム対応のオープンソース3Dエディター"
+    ],
+    "screenshotCaptions": []
+  },
+  "anarchia-gg": {
+    "tagline": "Anarchy、BoxPvP、SMP を提供するポーランド最大級の非正規対応サーバー。",
+    "description": "Anarchy、BoxPvP、SMP を提供するポーランド最大級の非正規対応サーバーです。anarchia.gg（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: anarchia.gg",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: アナーキー、BoxPvP、サバイバル、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "applemc": {
+    "tagline": "Lifesteal SMP、SkyBlock、BoxPvP を備えたモダンな正規ライセンス向けネットワーク",
+    "description": "AppleMC は、Lifesteal SMP、SkyBlock、BoxPvP といった人気のモダン Minecraft モードを快適なパフォーマンスと活発なイベントとともに提供しています。",
+    "features": [
+      "活発な Lifesteal SMP",
+      "SkyBlock ＆ BoxPvP アリーナ",
+      "頻繁なシーズンアップデート"
+    ],
+    "screenshotCaptions": []
+  },
+  "appleskin": {
+    "tagline": "食料・満腹度に関する HUD の表示を改善するMOD",
+    "description": "食料・満腹度に関する HUD の表示を改善するMODです。Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.10.2–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.10.2–26.3",
+      "タグ: 食料、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/appleskin"
+    ],
+    "screenshotCaptions": []
+  },
+  "ardacraft": {
+    "tagline": "J.R.R. トールキンの『中つ国』を Minecraft で再現する『指輪物語』プロジェクト、ArdaCraft サーバー用MODパック",
+    "description": "J.R.R. トールキンの『中つ国』を Minecraft で再現する『指輪物語』プロジェクト、ArdaCraft サーバー用のMODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "マルチプレイヤー"
+    ],
+    "screenshotCaptions": [
+      "エドラス",
+      "アルゴナス",
+      "モリアの洞窟"
+    ]
+  },
+  "atm9": {
+    "tagline": "400以上のMOD、豊富なクエスト、そして独自の ATM Star ＆ Gregstar エンドゲームを備えた CurseForge の代表的な大型総合MODパック",
+    "description": "All the Mods 9（ATM9）は、ATMTeam が Minecraft 1.20.1 向けに制作した CurseForge 最人気クラスのフラッグシップMODパック（累計1,300万ダウンロード超）です。厳選された400以上のテクノロジー、魔術、探索、自動化、建築系MODと安定性向上のためのカスタム設定スクリプトを組み合わせています。\n\nATM9 には大規模なガイド付きクエストブックと本格的な独自エンドゲームが用意されており、数十もの奥深いテック・魔術ツリーを進めて象徴的な ATM Star をクラフトしたり、究極のエンジニアリング挑戦である Gregstar に挑んだりできます。",
+    "features": [
+      "1.20.1向けにカスタムレシピとパフォーマンス調整を施した400以上の厳選MOD",
+      "初心者からベテランまで導く充実したステップバイステップのクエストブック",
+      "本格的な独自エンドゲーム: ATM Star のクラフトと Gregstar への挑戦",
+      "GitHub 上のオープンな設定リポジトリと活発な Issue トラッカー"
+    ],
+    "screenshotCaptions": [
+      "All the Mods 9（ATM9）公式MODパックバナーとワールド",
+      "All the Mods 9 コミュニティ＆マルチプレイヤーサーバーバナー"
+    ]
+  },
+  "autcraft": {
+    "tagline": "サバイバル、クリエイティブ、各種イベントを楽しめる、インクルーシブで家族向けのコミュニティサーバー。",
+    "description": "サバイバル、クリエイティブ、各種イベントを楽しめる、インクルーシブで家族向けのコミュニティサーバーです。mc.autcraft.com（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mc.autcraft.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: ファミリー向け、サバイバル、クリエイティブ、コミュニティ"
+    ],
+    "screenshotCaptions": []
+  },
+  "axiom": {
+    "tagline": "Minecraft ワールド編集のためのオールインワンツール。",
+    "description": "Minecraft ワールド編集のためのオールインワンツールです。Modrinthにて Fabric（MC 1.20–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、MC 1.20–26.4",
+      "タグ: 管理、ユーティリティ、Fabric",
+      "Modrinth 公式ページ: https://modrinth.com/mod/axiom"
+    ],
+    "screenshotCaptions": []
+  },
+  "backroomsff": {
+    "tagline": "Minecraft 向けの最高峰 Backrooms 体験",
+    "description": "Minecraft 向けの最高峰 Backrooms 体験を提供するMODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "アドベンチャー",
+      "マルチプレイヤー"
+    ],
+    "screenshotCaptions": [
+      "Level 0",
+      "Level 1",
+      "Level 2"
+    ]
+  },
+  "badlion-client": {
+    "tagline": "100以上の内蔵MOD、FPS最適化、Hypixel向けプリセットを備えた屈指の人気 PvP クライアント。",
+    "description": "100以上の内蔵MOD、FPS最適化、Hypixel向けプリセットを備えた屈指の人気 PvP クライアントです。対応プラットフォーム: Windows、macOS、Linux。",
+    "features": [
+      "対応プラットフォーム: Windows、macOS、Linux",
+      "特徴: PvP、FPS向上、ミニゲーム、コスメティック",
+      "公式サイト: https://client.badlion.net"
+    ],
+    "screenshotCaptions": []
+  },
+  "bare-bones": {
+    "tagline": "公式トレーラー映像のようなスタイルの Minecraft リソースパック",
+    "description": "公式トレーラー映像のようなスタイルの Minecraft リソースパックです。Modrinthにて Minecraft（MC 1.10–1.9.4）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.10–1.9.4",
+      "タグ: 16x、シンプル、バニラ風、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/bare-bones"
+    ],
+    "screenshotCaptions": []
+  },
+  "basicland-cz": {
+    "tagline": "サバイバル、OneBlock、Skyblock、経済要素を備えたチェコの非正規対応サーバー。",
+    "description": "サバイバル、OneBlock、Skyblock、経済要素を備えたチェコの非正規対応サーバーです。play.basicland.cz（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.basicland.cz",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、OneBlock、チェコ語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "batmod": {
+    "tagline": "カスタマイズ可能な HUD モジュール、CPS/FPS カウンター、滑らかな動作を備えた軽量 Minecraft クライアント。",
+    "description": "カスタマイズ可能な HUD モジュール、CPS/FPS カウンター、滑らかな動作を備えた軽量 Minecraft クライアントです。対応プラットフォーム: Windows、macOS、Linux。",
+    "features": [
+      "対応プラットフォーム: Windows、macOS、Linux",
+      "特徴: PvP、HUD、FPS向上、コスメティック",
+      "公式サイト: https://batmod.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "bausucht": {
+    "tagline": "建築と取引に特化した人気のドイツ語圏 CityBuild サーバー。",
+    "description": "建築と取引に特化した人気のドイツ語圏 CityBuild サーバーです。bausucht.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: bausucht.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: CityBuild、経済、ドイツ語圏、建築"
+    ],
+    "screenshotCaptions": []
+  },
+  "bbsmc": {
+    "tagline": "Modrinth のフォークとして構築された中国のオープンソース Minecraft リソースポータル",
+    "description": "BBSMC（bbsmc.net）は、MOD、MODパック、マップ、シェーダー、リソースパック、サーバープラグイン、クライアントツールなどを扱う人気のオープンソース Minecraft リソースポータル兼コミュニティ（Modrinth のフォーク）です。",
+    "features": [
+      "Modrinth のオープンソースフォーク（GitHub 上にソースコード公開）",
+      "Minecraft のMOD、MODパック、クライアントのディレクトリ",
+      "シェーダー、テクスチャパック、マップ、サーバープラグイン",
+      "プレイヤーとクリエイターによる活発なコミュニティ"
+    ],
+    "screenshotCaptions": []
+  },
+  "bedwarspractice": {
+    "tagline": "ブリッジング、クラッチ、MLG ドリル専用の BedWars 練習サーバー。",
+    "description": "ブリッジング、クラッチ、MLG ドリル専用の BedWars 練習サーバーです。bedwarspractice.club（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: bedwarspractice.club",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: BedWars、練習、ブリッジング、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "better-lanterns": {
+    "tagline": "ランタンや鎖のモデルを洗練された3D表現に向上させ、より没入感のある見た目にするリソースパック。",
+    "description": "ランタンや鎖のモデルを洗練された3D表現に向上させ、より没入感のある見た目にするリソースパックです。Modrinthにて Minecraft（MC 1.19–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.19–26.4",
+      "タグ: 16x、調整、バニラ風、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/better-lanterns"
+    ],
+    "screenshotCaptions": []
+  },
+  "biomes-o-plenty": {
+    "tagline": "新たな木々や花などを備えた50種類以上のユニークなバイオームを追加し、世界を豊かに彩るMOD！",
+    "description": "新たな木々や花などを備えた50種類以上のユニークなバイオームを追加し、世界を豊かに彩ります！Modrinthにて Fabric、Forge、Neoforge（MC 1.10–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、MC 1.10–26.4",
+      "タグ: アドベンチャー、装飾、ワールド生成、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/biomes-o-plenty"
+    ],
+    "screenshotCaptions": []
+  },
+  "bliss-shader": {
+    "tagline": "シーンの変化とカスタマイズ性を重視した、高パフォーマンスなファンタジー風シェーダーパック。",
+    "description": "シーンの変化とカスタマイズ性を重視した、高パフォーマンスなファンタジー風シェーダーパックです。Modrinthにて Iris、Optifine（MC 1.17–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.17–26.4",
+      "タグ: 雰囲気、ファンタジー、中負荷、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/bliss-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "blocks-mods-mod-version-checker": {
+    "tagline": "残したいMODをマークして対応バージョンを確認。",
+    "description": "お気に入りのMODを手放さずに移行できる Minecraft Java のバージョンはどこまでか？Modrinth のプロジェクト一覧を貼り付け、ローダーを選んで残したいMODをマークするだけで、最大6つのゲームバージョンを比較して各バージョンでリリースが欠けているMODを確認できます。たとえば Fabric インスタンスをアップグレードする前に Iris と Sodium を同時にチェック可能です。このツールは公開済みリリースと宣言された直接依存関係を確認するものであり、MODパックの起動を保証するものではありません。",
+    "features": [
+      "残したいMODをマーク可能。",
+      "同じローダー上で最大6つのゲームバージョンの Modrinth リリースを比較。",
+      "宣言された直接依存関係を確認。"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "blocksmc": {
+    "tagline": "BedWars、SkyWars、Duels を楽しめる人気の非正規対応 PvP ミニゲームネットワーク",
+    "description": "BlocksMC は、ヨーロッパでの低遅延かつライセンス不要で楽しめる、BedWars、SkyWars、EggWars、Gravity、Duels といったハイペースな PvP ミニゲームに特化したサーバーです。",
+    "features": [
+      "非正規 / オフラインアカウントに対応",
+      "BedWars、SkyWars、EggWars ＆ Duels",
+      "ヨーロッパ地域での低遅延接続"
+    ],
+    "screenshotCaptions": []
+  },
+  "blossomcraft": {
+    "tagline": "経済システムと土地保護を備えた、穏やかな桜テーマのサバイバル SMP。",
+    "description": "経済システムと土地保護を備えた、穏やかな桜テーマのサバイバル SMP です。play.blossomcraft.org（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.blossomcraft.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、SMP、経済、まったり系"
+    ],
+    "screenshotCaptions": []
+  },
+  "bobby": {
+    "tagline": "サーバー側の描画距離制限を超えてチャンクを表示できるようにするMOD",
+    "description": "サーバー側の描画距離制限を超えてチャンクを表示できるようにするMODです。Modrinthにて Fabric（MC 1.16.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、MC 1.16.2–26.4",
+      "タグ: Fabric",
+      "Modrinth 公式ページ: https://modrinth.com/mod/bobby"
+    ],
+    "screenshotCaptions": []
+  },
+  "brasil-cobblemon-mobile": {
+    "tagline": "Pojav を用いたモバイル環境で Cobblemon を動かすために最適化・ブラジルポルトガル語翻訳されたMODパック。",
+    "description": "Pojav を用いたモバイル環境で Cobblemon を動かすために最適化・ブラジルポルトガル語翻訳されたMODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "アドベンチャー"
+    ],
+    "screenshotCaptions": [
+      "Cobblemon Brasil スポーン地点"
+    ]
+  },
+  "bsl-shaders": {
+    "tagline": "明るくカラフルで個性的な Minecraft: Java Edition 向けシェーダーパック。",
+    "description": "明るくカラフルで個性的な Minecraft: Java Edition 向けシェーダーパックです。Modrinthにて Iris、Optifine（MC 1.10–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.10–26.3",
+      "タグ: ブルーム、カートゥーン、軽量、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/bsl-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildersrefuge": {
+    "tagline": "WorldEdit、VoxelSniper、goBrush を備えたビルダー向けの本格クリエイティブサーバー。",
+    "description": "WorldEdit、VoxelSniper、goBrush を備えたビルダー向けの本格クリエイティブサーバーです。mc.buildersrefuge.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mc.buildersrefuge.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: クリエイティブ、建築、WorldEdit、プロット"
+    ],
+    "screenshotCaptions": []
+  },
+  "buildtheearth": {
+    "tagline": "地球を1:1スケールで Minecraft 内に再現するグローバル共同プロジェクト。",
+    "description": "地球を1:1スケールで Minecraft 内に再現するグローバル共同プロジェクトです。buildtheearth.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: buildtheearth.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: クリエイティブ、建築、地球 1:1、コミュニティ"
+    ],
+    "screenshotCaptions": []
+  },
+  "bumblecraft": {
+    "tagline": "サバイバル、アース、Skyblock、クリエイティブ、イベントを楽しめる居心地の良いネットワーク。",
+    "description": "サバイバル、アース、Skyblock、クリエイティブ、イベントを楽しめる居心地の良いネットワークです。play.bumblecraft.net（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.bumblecraft.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、Skyblock、クリエイティブ、アース"
+    ],
+    "screenshotCaptions": []
+  },
+  "catcraft": {
+    "tagline": "ジョブ、カスタムアイテム、クロスプレイを備えたフレンドリーなサバイバル SMP。",
+    "description": "ジョブ、カスタムアイテム、クロスプレイを備えたフレンドリーなサバイバル SMP です。play.catcraft.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.catcraft.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、SMP、ジョブ、クロスプレイ"
+    ],
+    "screenshotCaptions": []
+  },
+  "ccnet": {
+    "tagline": "地球マップ、Movecraft の艦船、戦争システムを備えた地政学国家サーバー。",
+    "description": "地球マップ、Movecraft の艦船、戦争システムを備えた地政学国家サーバーです。play.ccnetmc.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.ccnetmc.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: アース、Towny、Movecraft、国家"
+    ],
+    "screenshotCaptions": []
+  },
+  "chunky": {
+    "tagline": "チャンクを高速かつ効率的に事前生成するツール",
+    "description": "チャンクを高速かつ効率的に事前生成します。Modrinthにて Bukkit、Fabric、Folia、Forge（MC 1.13.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Bukkit、Fabric、Folia、Forge、MC 1.13.2–26.4",
+      "タグ: 最適化、ユーティリティ、ワールド生成、Bukkit、Fabric",
+      "Modrinth 公式ページ: https://modrinth.com/mod/chunky"
+    ],
+    "screenshotCaptions": []
+  },
+  "clegendary-launcher": {
+    "tagline": "Microsoft アカウント、LittleSkin、オフラインプロフィールでの認証に対応",
+    "description": "CLegendary Launcher は、Windows、Linux、macOS 向けに Avalonia UI で構築された、高速でモジュール式のモダンなクロスプラットフォーム Minecraft ランチャーです。\n\n主な機能:\n• Vanilla、Fabric、Forge、NeoForge、Quilt ローダーに完全対応。\n• CurseForge およびローカルアーカイブに対応した内蔵 MOD・MODパックマネージャー。\n• ポート開放不要で、バニラでもMODパックでも e4mc トンネル経由でフレンドと遊べる P2P マルチプレイヤー。\n• 分離ディレクトリと Java 自動検出を備えた歴史的 BetaCraft バージョン（Pre-Classic、Classic、Indev、Infdev、Alpha、Beta）対応。\n• マルチアカウントシステム: Microsoft OAuth、LittleSkin、オフラインプロフィール。\n• 自動ワールドバックアップ、AI によるクラッシュログ診断、ライブサーバーディレクトリ、Discord Rich Presence。",
+    "features": [
+      "Microsoft アカウント、LittleSkin、オフラインプロフィールでのログイン認証",
+      "Forge、Fabric、Quilt、NeoForge、OptiFine などのローダーに対応",
+      "MOD・MODパック: Modrinth および CurseForge 連携、MOD検索、独自パック作成",
+      "フレンドと遊べる P2P マルチプレイヤー機能",
+      "過去の歴史的な Minecraft バージョンへの対応",
+      "Minecraft ワールドのバックアップ機能",
+      "AI によるゲームクラッシュ・エラーログの解析"
+    ],
+    "screenshotCaptions": [
+      "ランチャーのメインウィンドウ",
+      "ランチャーのダウンロード画面"
+    ]
+  },
+  "cloth-config": {
+    "tagline": "何百もの Minecraft MOD で採用されている設定画面ライブラリ",
+    "description": "Cloth Config API は、Fabric、Forge、NeoForge 上の Minecraft MOD で広く利用されているクライアント設定ライブラリで、すっきりとしたゲーム内設定画面を提供します。",
+    "features": [
+      "何百ものMODで使われる見やすいゲーム内設定 UI",
+      "Fabric、Forge、NeoForge に対応",
+      "LGPL-3.0 ライセンスのオープンソース"
+    ],
+    "screenshotCaptions": []
+  },
+  "cm-client": {
+    "tagline": "低スペック PC でも最大 FPS を引き出すよう調整された、ヨーロッパで人気の 1.8.8 PvP クライアント。",
+    "description": "低スペック PC でも最大 FPS を引き出すよう調整された、ヨーロッパで人気の 1.8.8 PvP クライアントです。対応プラットフォーム: Windows、Linux、macOS。",
+    "features": [
+      "対応プラットフォーム: Windows、Linux、macOS",
+      "特徴: PvP、FPS向上、1.8.8、低スペックPC向け",
+      "公式サイト: https://cm-pack.pl"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-gg": {
+    "tagline": "トーナメント、カスタムボス、経済システムを備えたモダンな Cobblemon サーバー。",
+    "description": "トーナメント、カスタムボス、経済システムを備えたモダンな Cobblemon サーバーです。play.cobblemon.gg（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.cobblemon.gg",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Cobblemon、MOD導入、サバイバル、イベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "cobblemon-islands": {
+    "tagline": "島々、トーナメント、オリジナル地方を楽しめる人気の Cobblemon サーバー。",
+    "description": "島々、トーナメント、オリジナル地方を楽しめる人気の Cobblemon サーバーです。play.cobblemonislands.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.cobblemonislands.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Cobblemon、MOD導入、サバイバル、RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "coldpvp": {
+    "tagline": "低遅延とランクマッチを備えた競技向け 1.8 PvP 練習サーバー。",
+    "description": "低遅延とランクマッチを備えた競技向け 1.8 PvP 練習サーバーです。coldpvp.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: coldpvp.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: PvP、練習、Duels、1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-reimagined": {
+    "tagline": "Minecraft らしさを保ちながら、卓越した品質・ディテール・パフォーマンスを実現するシェーダー。",
+    "description": "Minecraft らしさを保ちながら、卓越した品質・ディテール・パフォーマンスを実現するシェーダーです。Modrinthにて Iris、Optifine（MC 1.10–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.10–26.4",
+      "タグ: カラーライティング、バニラ風、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/complementary-reimagined"
+    ],
+    "screenshotCaptions": []
+  },
+  "complementary-unbound": {
+    "tagline": "Minecraft のビジュアルを卓越した品質・ディテール・パフォーマンスで一新するシェーダー。",
+    "description": "Minecraft のビジュアルを卓越した品質・ディテール・パフォーマンスで一新するシェーダーです。Modrinthにて Iris、Optifine（MC 1.10–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.10–26.4",
+      "タグ: カラーライティング、ファンタジー、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/complementary-unbound"
+    ],
+    "screenshotCaptions": []
+  },
+  "complex-gaming": {
+    "tagline": "Pixelmon、Skyblock、Survival を網羅する究極の Minecraft ネットワーク",
+    "description": "Complex Gaming は、ジムを備えた大規模な Pixelmon サーバーをはじめ、カスタム Skyblock、Prison、Factions、拡張サバイバルワールドまで幅広く展開する巨大ネットワークです。",
+    "features": [
+      "業界有数の Pixelmon サーバーネットワーク",
+      "カスタム Skyblock ＆ Prison の進行要素",
+      "襲撃要素が活発な Factions",
+      "デイリー報酬とコミュニティイベント"
+    ],
+    "screenshotCaptions": [
+      "Pixelmon バトルアリーナ",
+      "カスタム Skyblock アイランド"
+    ]
+  },
+  "constantiam": {
+    "tagline": "2016年からマップリセットなしで続く、クラシックな正規ライセンス向けセミバニラ・アナーキーサーバー",
+    "description": "Constantiam は最新の 1.21+（Folia）環境で稼働するヨーロッパの老舗アナーキーサーバーで、永続ワールド、Pay-to-Win 要素ゼロ、最小限の運営介入を特徴としています。",
+    "features": [
+      "2016年から続く永続ワールド",
+      "Pay-to-Win 一切なし",
+      "最新の 1.21+ Folia による高パフォーマンス"
+    ],
+    "screenshotCaptions": []
+  },
+  "continuity": {
+    "tagline": "効率的な連結テクスチャを実現する Minecraft MOD",
+    "description": "効率的な連結テクスチャを実現する Minecraft MOD です。Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.17.1–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.17.1–26.3",
+      "タグ: 装飾、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/continuity"
+    ],
+    "screenshotCaptions": []
+  },
+  "coralmc": {
+    "tagline": "BedWars、Practice、Survival を備えたイタリア最大級の非正規対応サーバー。",
+    "description": "BedWars、Practice、Survival を備えたイタリア最大級の非正規対応サーバーです。play.coralmc.it（Java Edition 1.7–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.coralmc.it",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、Practice、サバイバル、イタリア語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmic-client": {
+    "tagline": "Factions、Skyblock、Prison 向けに特化し、カスタム HUD ウィジェットと FPS 向上機能を備えた PvP クライアント。",
+    "description": "Factions、Skyblock、Prison 向けに特化し、カスタム HUD ウィジェットと FPS 向上機能を備えた PvP クライアントです。対応プラットフォーム: Windows、macOS。",
+    "features": [
+      "対応プラットフォーム: Windows、macOS",
+      "特徴: PvP、Factions、Skyblock、Prison",
+      "公式サイト: https://cosmicclient.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicprisons": {
+    "tagline": "ギャング、カスタムエンチャント、PvP 採掘場を備えたハードコア Prison サーバー。",
+    "description": "ギャング、カスタムエンチャント、PvP 採掘場を備えたハードコア Prison サーバーです。cosmicprisons.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: cosmicprisons.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Prison、PvP、ギャング、経済"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmicsky": {
+    "tagline": "カスタムアイランド、ボス戦、PvP を備えた競技志向の Skyblock サーバー。",
+    "description": "カスタムアイランド、ボス戦、PvP を備えた競技志向の Skyblock サーバーです。cosmicsky.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: cosmicsky.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、PvP、アイランド、カスタム要素"
+    ],
+    "screenshotCaptions": []
+  },
+  "cosmosmc": {
+    "tagline": "独自の Skyblock、Prison、Lifesteal、OneBlock を備えたサーバーネットワーク。",
+    "description": "独自の Skyblock、Prison、Lifesteal、OneBlock を備えたサーバーネットワークです。play.cosmosmc.org（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.cosmosmc.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、Prison、Lifesteal、OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftadia": {
+    "tagline": "カスタムアイテム、ペット、プレイヤー経済を備えたカラフルなサバイバル SMP。",
+    "description": "カスタムアイテム、ペット、プレイヤー経済を備えたカラフルなサバイバル SMP です。play.craftadia.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.craftadia.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、SMP、カスタムアイテム、経済"
+    ],
+    "screenshotCaptions": []
+  },
+  "crafted-pl": {
+    "tagline": "FreeBuild、Skyblock、Survival Extreme で知られるポーランドの有名非正規対応ネットワーク。",
+    "description": "FreeBuild、Skyblock、Survival Extreme で知られるポーランドの有名非正規対応ネットワークです。crafted.pl（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: crafted.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、FreeBuild、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftmc-pl": {
+    "tagline": "サバイバル、BedWars、Skyblock を備えたポーランド最大級の非正規対応サーバー。",
+    "description": "サバイバル、BedWars、Skyblock を備えたポーランド最大級の非正規対応サーバーです。craftmc.pl（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: craftmc.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、BedWars、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftplay": {
+    "tagline": "BedWars、サバイバル、Skyblock、ミニゲームを備えたポーランドの非正規対応ネットワーク。",
+    "description": "BedWars、サバイバル、Skyblock、ミニゲームを備えたポーランドの非正規対応ネットワークです。craftplay.pl（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: craftplay.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、サバイバル、Skyblock、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "craftyourtown": {
+    "tagline": "Towny、サバイバル、Skyblock に特化した非正規対応サーバー。",
+    "description": "Towny、サバイバル、Skyblock に特化した非正規対応サーバーです。play.craftyourtown.com（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.craftyourtown.com",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Towny、Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "create": {
+    "tagline": "プレイヤーの創造力を引き出す美しい機械テクノロジーMOD",
+    "description": "プレイヤーの創造力を引き出す美しい機械テクノロジーMODです。Modrinthにて Forge、Neoforge（MC 1.18.2–1.21.1）向けに公開されています。",
+    "features": [
+      "対応環境: Forge、Neoforge、MC 1.18.2–1.21.1",
+      "タグ: 装飾、テクノロジー、ユーティリティ、Forge、Neoforge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/create"
+    ],
+    "screenshotCaptions": []
+  },
+  "create_plus": {
+    "tagline": "Create（およびそのアドオン）を特別に組み込んだ、シンプルで最適化された Vanilla+ パック。Create: Aeronautics も収録！",
+    "description": "Create（およびそのアドオン）を特別に組み込んだ、シンプルで最適化された Vanilla+ パックです。新たに Create: Aeronautics にも対応しています！",
+    "features": [
+      "MODローダー: Forge、Neoforge",
+      "軽量",
+      "マルチプレイヤー",
+      "テクノロジー"
+    ],
+    "screenshotCaptions": []
+  },
+  "creativefun": {
+    "tagline": "広大なプロット、建築ツール、ロールプレイを備えた大規模クリエイティブサーバー。",
+    "description": "広大なプロット、建築ツール、ロールプレイを備えた大規模クリエイティブサーバーです。play.creativefun.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.creativefun.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: クリエイティブ、プロット、ロールプレイ、建築"
+    ],
+    "screenshotCaptions": []
+  },
+  "cubecraft": {
+    "tagline": "EggWars、SkyWars、Lucky Islands の本拠地として知られる、Java ＆ Bedrock 対応の世界屈指のミニゲームネットワーク。",
+    "description": "CubeCraft Games は世界最大級の Minecraft サーバーネットワークであり、Minecraft Bedrock 公式パートナーでもあります。EggWars の生みの親として知られ、高品質な SkyWars、Lucky Islands、Tower Defence、パルクールチャレンジを低遅延で提供しています。",
+    "features": [
+      "EggWars の生みの親であるオリジナルサーバー",
+      "Java と Bedrock のクロスプレイ対応",
+      "多彩なミニゲームとカスタムマップ"
+    ],
+    "screenshotCaptions": []
+  },
+  "curseforge": {
+    "tagline": "Minecraft のMOD、MODパック、シェーダー、リソースパックの最大級リポジトリ",
+    "description": "CurseForge は、Forge、NeoForge、Fabric、Quilt に対応した Minecraft のMOD、MODパック、ワールド、リソースパック、シェーダーを探してダウンロードできる屈指のプラットフォームです。",
+    "features": [
+      "膨大なMODとMODパックのライブラリ",
+      "Forge、NeoForge、Fabric、Quilt に対応",
+      "マップ、テクスチャパック、シェーダー、データパック",
+      "デスクトップアプリおよびサードパーティランチャー連携"
+    ],
+    "screenshotCaptions": []
+  },
+  "cytooxien": {
+    "tagline": "Mario Party、BedWars、Skyblock を備えたドイツの有名ミニゲームネットワーク。",
+    "description": "Mario Party、BedWars、Skyblock を備えたドイツの有名ミニゲームネットワークです。cytooxien.de（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: cytooxien.de",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: ミニゲーム、Mario Party、Skyblock、ドイツ語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons": {
+    "tagline": "パフォーマンスを損なうことなく描画距離を大幅に拡大するMOD。",
+    "description": "パフォーマンスを損なうことなく描画距離を大幅に拡大するMODです。Modrinthにて Fabric、Forge、Neoforge（MC 1.12.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、MC 1.12.2–26.4",
+      "タグ: 最適化、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/distanthorizons"
+    ],
+    "screenshotCaptions": []
+  },
+  "distant-horizons-iris-shaders": {
+    "tagline": "Distant Horizons と Iris Shaders の互換性を実現する、安定して100%動作するMODパック。",
+    "description": "Distant Horizons と Iris Shaders の互換性を実現する、安定して100%動作するMODパックです。",
+    "features": [
+      "MODローダー: Fabric、Neoforge",
+      "最適化",
+      "テクノロジー"
+    ],
+    "screenshotCaptions": [
+      "描画距離 128 チャンク、Complementary シェーダー",
+      "WWEE + DH + Iris",
+      "描画距離 1024 チャンクの読み込みに挑戦（動作せず）"
+    ]
+  },
+  "donutsmp": {
+    "tagline": "激しい PvP と拠点襲撃が繰り広げられる代表的なハードコア Lifesteal SMP サーバー",
+    "description": "DonutSMP は、キルすることで最大ハートを奪い合う Lifesteal システムを備えた世界有数の人気ハードコア SMP サーバーです。拠点の建築やクラン戦争、緊張感あふれる PvP を生き抜きましょう。",
+    "features": [
+      "ハートを奪い合う Lifesteal システム",
+      "拠点襲撃とクラン戦争",
+      "シームレスな Java ＆ Bedrock クロスプレイ",
+      "活発な動画配信者・クリエイターコミュニティ"
+    ],
+    "screenshotCaptions": [
+      "DonutSMP PvP アリーナ",
+      "カスタムスポーンエリア"
+    ]
+  },
+  "dramatic-skys": {
+    "tagline": "Dramatic Skys は、リアルな雲とライティングでゲーム内の空を HD 化するアドオンパックです。他のリソースパックと併用でき、選択画面で他のパックの上に重ねるだけで使えます！",
+    "description": "Dramatic Skys は、リアルな雲とライティングでゲーム内の空を HD 化するアドオンパックです。他のリソースパックと併用でき、選択画面で他のパックの上に重ねるだけで使えます！Modrinthにて Minecraft（MC 1.10–26.4-snapshot-9）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.10–26.4-snapshot-9",
+      "タグ: 環境、リアル、調整、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/dramatic-skys"
+    ],
+    "screenshotCaptions": []
+  },
+  "earthmc": {
+    "tagline": "縮尺された地球マップを舞台にした地政学 Towny Minecraft サーバー",
+    "description": "EarthMC は、現実の地球マップを舞台にした最大級の地政学 Minecraft サーバーです。プレイヤーは町や国家を建国し、金（ゴールド）経済で取引しながら世界の外交を動かします。",
+    "features": [
+      "Minecraft Java Edition 上の縮尺地球マップ",
+      "Towny による国家運営、外交、ゴールド経済",
+      "リアルタイムのインタラクティブ・ワールドマップ"
+    ],
+    "screenshotCaptions": []
+  },
+  "ecocitycraft": {
+    "tagline": "2011年から続く、町とプレイヤー市場を備えた伝説的な経済サバイバルサーバー。",
+    "description": "2011年から続く、町とプレイヤー市場を備えた伝説的な経済サバイバルサーバーです。play.ecocitycraft.com（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.ecocitycraft.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: 経済、サバイバル、Skyblock、クラシック"
+    ],
+    "screenshotCaptions": []
+  },
+  "embeddium": {
+    "tagline": "NeoForge 向けの強力で MOD 互換性に優れた FOSS クライアント軽量化MOD",
+    "description": "NeoForge 向けの強力で MOD 互換性に優れたオープンソース（FOSS）のクライアント軽量化MODです。Modrinthにて Fabric、Forge、Neoforge（MC 1.16.5–24w14potato）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、MC 1.16.5–24w14potato",
+      "タグ: 最適化、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/embeddium"
+    ],
+    "screenshotCaptions": []
+  },
+  "emi": {
+    "tagline": "高機能で使いやすいアイテム・レシピビューアー",
+    "description": "高機能で使いやすいアイテム・レシピビューアーです。Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.18.2–1.21.1）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.18.2–1.21.1",
+      "タグ: ライブラリ、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/emi"
+    ],
+    "screenshotCaptions": []
+  },
+  "entityculling": {
+    "tagline": "非同期パストレーシングにより視界外の隠れたブロック/エンティティの描画を省略し FPS を向上",
+    "description": "Entity Culling は、別 CPU スレッド上の非同期パストレーシングを用いて、プレイヤーの視界から壁の裏に隠れたブロックエンティティやモブの描画をスキップします。",
+    "features": [
+      "メイン描画スレッドから切り離された非同期の可視判定",
+      "密集した拠点やトラップ周辺での大幅な FPS 向上",
+      "Fabric、Forge、NeoForge、Quilt に対応"
+    ],
+    "screenshotCaptions": []
+  },
+  "essential-mod": {
+    "tagline": "無料でフレンドとワールドをホストでき、ゲーム内チャットやスクリーンショット機能も備えたソーシャルクライアントMOD。",
+    "description": "無料でフレンドとワールドをホストでき、ゲーム内チャットやスクリーンショット機能も備えたソーシャルクライアントMODです。対応プラットフォーム: Windows、macOS、Linux、Fabric、Forge、NeoForge。",
+    "features": [
+      "対応プラットフォーム: Windows、macOS、Linux、Fabric、Forge、NeoForge",
+      "特徴: マルチプレイヤー、フレンド、コスメティック、スクリーンショット",
+      "公式サイト: https://essential.gg"
+    ],
+    "screenshotCaptions": []
+  },
+  "extremecraft": {
+    "tagline": "Skyblock、BedWars、Prison、Survival を備えたマルチモードの非正規対応ネットワーク。",
+    "description": "Skyblock、BedWars、Prison、Survival を備えたマルチモードの非正規対応ネットワークです。play.extremecraft.net（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.extremecraft.net",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: Skyblock、サバイバル、Prison、BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabric-api": {
+    "tagline": "Fabric ツールチェーンを利用するMODが共通のフックや相互互換機能を利用するための軽量・モジュール式 API。",
+    "description": "Fabric ツールチェーンを利用するMODが共通のフックや相互互換機能を利用するための軽量・モジュール式 API です。Modrinthにて Fabric（MC 1.14–26w14a）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、MC 1.14–26w14a",
+      "タグ: ライブラリ、Fabric",
+      "Modrinth 公式ページ: https://modrinth.com/mod/fabric-api"
+    ],
+    "screenshotCaptions": []
+  },
+  "fabulously-optimized": {
+    "tagline": "—",
+    "description": "美しいグラフィック、高速なパフォーマンス、おなじみの機能をシンプルなパッケージにまとめました。Wilderness Bound ベータ版対応！",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "最適化",
+      "軽量",
+      "シンプル"
+    ]
+  },
+  "fadecloud": {
+    "tagline": "OP Prison、Skyblock、Gens、OneBlock を備えた活気あるネットワーク。",
+    "description": "OP Prison、Skyblock、Gens、OneBlock を備えた活気あるネットワークです。play.fadecloud.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.fadecloud.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Prison、Skyblock、OneBlock、Gens"
+    ],
+    "screenshotCaptions": []
+  },
+  "faithful-32x": {
+    "tagline": "オリジナルの Minecraft テクスチャの雰囲気をそのままに、解像度も楽しさも2倍に！",
+    "description": "オリジナルの Minecraft テクスチャの雰囲気をそのままに、解像度も楽しさも2倍になります！Modrinthにて Minecraft（MC 1.10–b1.7.3）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.10–b1.7.3",
+      "タグ: 32x、バニラ風、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/faithful-32x"
+    ],
+    "screenshotCaptions": []
+  },
+  "fakepixel": {
+    "tagline": "Skyblock、BedWars、SkyWars、Duels を備えた人気の非正規対応サーバー。",
+    "description": "Skyblock、BedWars、SkyWars、Duels を備えた人気の非正規対応サーバーです。mc.fakepixel.fun（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: mc.fakepixel.fun",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: Skyblock、BedWars、ミニゲーム"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmers-delight": {
+    "tagline": "農業と料理の要素を心地よく拡張するMOD！",
+    "description": "農業と料理の要素を心地よく拡張します！Modrinthにて Forge、Neoforge（MC 1.18.2–1.21.1）向けに公開されています。",
+    "features": [
+      "対応環境: Forge、Neoforge、MC 1.18.2–1.21.1",
+      "タグ: 装飾、装備、食料、Forge、Neoforge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/farmers-delight"
+    ],
+    "screenshotCaptions": []
+  },
+  "fast-better-grass": {
+    "tagline": "草ブロックや関連ブロックの側面にも上面テクスチャを適用するパック。他のリソースパックとも併用可能！",
+    "description": "草ブロックや関連ブロックの側面にも上面テクスチャを適用します。他のリソースパックとも併用できます！Modrinthにて Minecraft（MC 1.19–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.19–26.4",
+      "タグ: 装飾、モデル、調整、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/fast-better-grass"
+    ],
+    "screenshotCaptions": []
+  },
+  "feargames": {
+    "tagline": "BedWars、SkyWars、サバイバルを備えたイタリアの非正規対応ミニゲームネットワーク。",
+    "description": "BedWars、SkyWars、サバイバルを備えたイタリアの非正規対応ミニゲームネットワークです。mc.feargames.it（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: mc.feargames.it",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: ミニゲーム、BedWars、SkyWars、イタリア語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "feather-client": {
+    "tagline": "内蔵 PvP/FPS MOD、カスタム Fabric/Forge MOD 対応、無料ワールドホスティングを組み合わせた人気 Minecraft クライアント。",
+    "description": "内蔵 PvP/FPS MOD、カスタム Fabric/Forge MOD 対応、無料ワールドホスティングを組み合わせた人気 Minecraft クライアントです。対応プラットフォーム: Windows、macOS、Linux、Fabric、Forge。",
+    "features": [
+      "対応プラットフォーム: Windows、macOS、Linux、Fabric、Forge",
+      "特徴: PvP、FPS向上、MOD、ボイスチャット、ホスティング",
+      "公式サイト: https://feathermc.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "ferritecore": {
+    "tagline": "Minecraft クライアントおよびサーバーのメモリ（RAM）使用量を最適化するMOD",
+    "description": "FerriteCore はブロック状態の保存形式やモデルキャッシュ、内部データ構造を最適化することで、Minecraft クライアントとサーバーのメモリ使用量を大幅に削減します。",
+    "features": [
+      "大規模 MODパックにおける RAM 使用量を削減",
+      "クライアントとサーバーの双方で動作",
+      "MIT ライセンスのオープンソース"
+    ],
+    "screenshotCaptions": []
+  },
+  "flamemc": {
+    "tagline": "BedWars、SkyWars、PvP 向けのブラジル発・非正規対応サーバー。",
+    "description": "BedWars、SkyWars、PvP 向けのブラジル発・非正規対応サーバーです。flamemc.com.br（Java Edition 1.7+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: flamemc.com.br",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、PvP、SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "fluenlauncher": {
+    "tagline": "シンプル",
+    "description": "シンプルで非常に軽量なランチャーです。Microsoft Store との連携機能を備え、Windows システムに自然になじむデザインを採用しています。",
+    "features": [
+      "シンプル",
+      "Microsoft Store で検証済み",
+      "Windows 11 風のモダンなスタイル"
+    ],
+    "screenshotCaptions": [
+      "ランチャーのカバー画像"
+    ]
+  },
+  "fresh-animations": {
+    "tagline": "トレーラー映像のような動きをゲーム内に！ダイナミックなアニメーションでエンティティを生き生きと表現するリソースパック。",
+    "description": "トレーラー映像のような動きをゲーム内に！ダイナミックなアニメーションでエンティティを生き生きと表現するリソースパックです。Modrinthにて Minecraft（MC 1.13.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.13.2–26.4",
+      "タグ: エンティティ、調整、バニラ風、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/fresh-animations"
+    ],
+    "screenshotCaptions": []
+  },
+  "fresh-smooth": {
+    "tagline": "完全クライアント側のまま、Minecraft を可能な限り滑らかで鮮やかにアニメーション化するパック（Actions & Stuff パックに似た構成）",
+    "description": "完全クライアント側のまま、Minecraft を可能な限り滑らかで鮮やかにアニメーション化するパック（Actions & Stuff パックに似た構成）です。",
+    "features": [
+      "MODローダー: Fabric、Neoforge",
+      "アドベンチャー",
+      "軽量",
+      "最適化"
+    ],
+    "screenshotCaptions": [
+      "Fresh & Smooth",
+      "Fresh & Smooth",
+      "光る防具装飾"
+    ]
+  },
+  "gamster": {
+    "tagline": "BedWars、SkyPvP、サバイバル、SkyBlock を提供するヨーロッパの非正規対応ネットワーク",
+    "description": "Gamster は、オフラインアカウントに対応し、BedWars、SkyPvP、サバイバル、SkyBlock を楽しめる歴史あるヨーロッパの Minecraft ネットワークです。",
+    "features": [
+      "正規ライセンス不要",
+      "BedWars、SkyPvP、サバイバル ＆ SkyBlock",
+      "安定したヨーロッパコミュニティ"
+    ],
+    "screenshotCaptions": []
+  },
+  "geysermc": {
+    "tagline": "Minecraft Bedrock Edition プレイヤーが Java サーバーに参加できるようにするオープンソースのブリッジツール",
+    "description": "GeyserMC は、モバイル・家庭用ゲーム機・Windows 上の Minecraft: Bedrock Edition プレイヤーが Minecraft: Java Edition サーバーへ接続して一緒に遊べるようにするオープンソースのプロトコル変換ツールです。",
+    "features": [
+      "Bedrock Edition と Java Edition 間のシームレスなクロスプレイ",
+      "Paper / Purpur / Velocity プラグインまたはスタンドアロンプロキシとして動作",
+      "MIT ライセンスのオープンソース"
+    ],
+    "screenshotCaptions": []
+  },
+  "gilealauncher": {
+    "tagline": "Modrinth と CurseForge に対応した、高速でモダンなウクライナ発オープンソース Minecraft ランチャー（MIT）。",
+    "description": "TensaCraft による GileaLauncher は、Windows、Linux、macOS 向けの高速でモダンなオープンソース（MIT）Minecraft ランチャーです。Modrinth と CurseForge のMODパックおよびMOD、Forge、NeoForge、Fabric、Quilt、さらに Microsoft アカウントとオフラインアカウントに対応しています。",
+    "features": [
+      "Windows、Linux、macOS 向けの高速でモダンな UI",
+      "Modrinth および CurseForge のMODパック＆MODに対応",
+      "Forge、NeoForge、Fabric、Quilt 対応",
+      "Microsoft アカウントおよびオフラインアカウント対応（MIT ライセンス）"
+    ],
+    "screenshotCaptions": [
+      "GileaLauncher メイン画面"
+    ]
+  },
+  "gladmc": {
+    "tagline": "Factions、RankUP、サバイバルを備えたブラジルの人気非正規対応サーバー。",
+    "description": "Factions、RankUP、サバイバルを備えたブラジルの人気非正規対応サーバーです。jogar.gladmc.com（Java Edition 1.8+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: jogar.gladmc.com",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: Factions、RankUP、サバイバル"
+    ],
+    "screenshotCaptions": []
+  },
+  "gommehd": {
+    "tagline": "競技的な BedWars で知られるドイツ語圏最大の Minecraft ネットワーク",
+    "description": "GommeHD.net はヨーロッパ屈指の競技志向 Minecraft サーバーネットワークで、ヨーロッパにおける BedWars の環境を築いたほか、TTT、CityBuild、白熱の PvP ゲームモードで知られています。",
+    "features": [
+      "競技性の高いヨーロッパの BedWars",
+      "TTT や EnderGames モード",
+      "活気ある CityBuild 経済",
+      "ヨーロッパ全域での低遅延環境"
+    ],
+    "screenshotCaptions": [
+      "GommeHD メインハブ",
+      "BedWars マッチ"
+    ]
+  },
+  "griefergames": {
+    "tagline": "大規模なプレイヤー経済とプロットを備えたドイツ最大の CityBuild ネットワーク。",
+    "description": "大規模なプレイヤー経済とプロットを備えたドイツ最大の CityBuild ネットワークです。griefergames.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: griefergames.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: CityBuild、経済、ドイツ語圏、取引"
+    ],
+    "screenshotCaptions": []
+  },
+  "grubielauncher": {
+    "tagline": "Modrinth、CurseForge、クラッシュ解析、フレンド合流機能を備えたウクライナ発のオープンソース Minecraft ランチャー。",
+    "description": "GrubieLauncher は、Windows、macOS、Linux 向けのモダンなオープンソース（GPL-3.0）Minecraft ランチャーです。CurseForge と Modrinth のMOD・MODパック、Forge、NeoForge、Fabric、Quilt、クラッシュ解析、フレンド機能、ボイスチャット、一緒に遊ぶ機能を備えています。",
+    "features": [
+      "CurseForge ＆ Modrinth のMODとMODパックに対応",
+      "Forge、NeoForge、Fabric、Quilt および旧世代ローダーに対応",
+      "クラッシュ解析、フレンド、ボイスチャット、マルチプレイ合流機能",
+      "クロスプラットフォーム: Windows、macOS、Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "heromc": {
+    "tagline": "BedWars、Skyblock、サバイバルを備えたアジアの人気非正規対応ネットワーク。",
+    "description": "BedWars、Skyblock、サバイバルを備えたアジアの人気非正規対応ネットワークです。heromc.net（Java Edition 1.8+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: heromc.net",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、Skyblock、サバイバル、アジア"
+    ],
+    "screenshotCaptions": []
+  },
+  "hmcl": {
+    "tagline": "10年以上の歴史を持ち、GitHub・CNB・Gitee でオープンソース公開されている定番の軽量クロスプラットフォーム JavaFX ランチャー",
+    "description": "Hello Minecraft! Launcher（HMCL）は、中国のデベロッパー huanghongxun 氏と HMCL-dev コミュニティによって開発された、最も実績と信頼性のあるオープンソース Minecraft ランチャー（GPLv3 ライセンス）のひとつです。2013年から活発に開発が続けられ、公式ソースリポジトリは GitHub、CNB（cnb.cool）、Gitee にホストされており、ほぼすべてのデスクトップ OS と CPU アーキテクチャ（Windows、Linux、macOS、x86_64、ARM64、RISC-V、LoongArch）で動作します。\n\n重い組み込み Web ブラウザではなく JavaFX で構築されているため、コンパクトな単体実行ファイルとして高速に起動し、システムメモリ消費を最小限に抑えます。Vanilla、Forge、NeoForge、Fabric、Quilt、LiteLoader、OptiFine の自動インストール機能を備え、CurseForge、Modrinth、MultiMC、MCBBS 形式のMODパックのインポートおよびエクスポートにネイティブ対応しています。",
+    "features": [
+      "GitHub、CNB、Gitee の3拠点で同時ホストされるオープンソースリポジトリ",
+      "RAM 消費を最小限に抑えた超軽量・単体実行可能な JavaFX 製アプリケーション",
+      "幅広いプラットフォーム対応: Windows、Linux、macOS（x86_64、ARM64、RISC-V、LoongArch）",
+      "CurseForge、Modrinth、MultiMC、MCBBS MODパックのインポート＆エクスポート対応"
+    ],
+    "screenshotCaptions": [
+      "Hello Minecraft! Launcher（HMCL）メイン画面",
+      "ゲームバージョン、Forge、Fabric、Quilt、OptiFine の自動インストーラー",
+      "パーソナライズ設定、配色テーマ、ランチャー外観設定"
+    ]
+  },
+  "homestead": {
+    "tagline": "挑みがいのあるクエスト、色鮮やかな風景、無限の建築の可能性に満ちた手作りの世界 Homestead へようこそ",
+    "description": "挑みがいのあるクエスト、色鮮やかな風景、無限の建築の可能性に満ちた手作りの世界 Homestead へようこそ。腰を据えて探索し、ずっと夢見てきた心地よい暮らしを築き上げましょう！",
+    "features": [
+      "MODローダー: Fabric",
+      "アドベンチャー",
+      "マルチプレイヤー",
+      "クエスト"
+    ],
+    "screenshotCaptions": [
+      "メインメニュー画面",
+      "メインメニュー（ナイトモード）",
+      "FTB なし画面"
+    ]
+  },
+  "hoplite": {
+    "tagline": "伝説級武器が飛び交う、アクション満載の正規ライセンス向けバトルロイヤル＆文明イベントサーバー",
+    "description": "Hoplite は、カスタム伝説級武器、神話クラフト、Civilizations（文明）イベントを伴う100人規模のバトルロイヤル戦を楽しめる、モダンな正規ライセンス向け PvP サーバーです。",
+    "features": [
+      "カスタム装備による100人バトルロイヤル",
+      "最新の 1.20+ 戦闘メカニクス",
+      "頻繁に開催される Civilizations イベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "hoplite-for-lunar-client": {
+    "tagline": "Lunar Client 経由で Hoplite でのプレイ体験を強化するために厳選された人気MODリスト（ゲーム内近接ボイスチャット対応など）",
+    "description": "Lunar Client 経由で Hoplite でのプレイ体験を強化するために厳選された人気MODリストで、ゲーム内近接ボイスチャットにも対応しています。",
+    "features": [
+      "MODローダー: Fabric",
+      "戦闘",
+      "マルチプレイヤー",
+      "最適化"
+    ],
+    "screenshotCaptions": [
+      "Hoplite サーバー",
+      "ゲーム内ボイスチャット",
+      "カスタム伝説級武器"
+    ]
+  },
+  "hycraft": {
+    "tagline": "BedWars、Skyblock、Practice、サバイバルを備えたスペイン語圏の非正規対応サーバー。",
+    "description": "BedWars、Skyblock、Practice、サバイバルを備えたスペイン語圏の非正規対応サーバーです。play.hycraft.us（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.hycraft.us",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、Skyblock、サバイバル"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylex-br": {
+    "tagline": "BedWars、Duels、SkyWars を備えたラテンアメリカの非正規対応サーバー。",
+    "description": "BedWars、Duels、SkyWars を備えたラテンアメリカの非正規対応サーバーです。hylex.net（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: hylex.net",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、SkyWars、Duels"
+    ],
+    "screenshotCaptions": []
+  },
+  "hylexmc": {
+    "tagline": "BedWars、SkyWars、PvP 練習を楽しめる国際的な非正規対応ネットワーク。",
+    "description": "BedWars、SkyWars、PvP 練習を楽しめる国際的な非正規対応ネットワークです。play.hylexmc.net（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.hylexmc.net",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、Practice、SkyWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "hyping": {
+    "tagline": "独自の Skyblock、OneBlock、サバイバルを備えたフランスの人気サーバー。",
+    "description": "独自の Skyblock、OneBlock、サバイバルを備えたフランスの人気サーバーです。play.hyping.fr（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.hyping.fr",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、サバイバル、フランス語圏、カスタム要素"
+    ],
+    "screenshotCaptions": []
+  },
+  "hypixel": {
+    "tagline": "世界最大の Minecraft ミニゲーム＆SkyBlock サーバーネットワーク",
+    "description": "Hypixel Network は、BedWars、SkyWars、Hypixel SkyBlock、Murder Mystery など数十種類の独自ミニゲームと世界最大級のプレイヤーコミュニティを誇る、記録的な Minecraft サーバーネットワークです。",
+    "features": [
+      "30種類以上のユニークなカスタムミニゲーム",
+      "奥深い Hypixel SkyBlock の RPG システム",
+      "グローバルトーナメントシーズン",
+      "強力なアンチチートとギルドシステム"
+    ],
+    "screenshotCaptions": [
+      "Hypixel メインロビー",
+      "BedWars アリーナ"
+    ]
+  },
+  "icons-rp": {
+    "tagline": "ゲームのさまざまな要素にアイコンを追加するリソースパック",
+    "description": "ゲームのさまざまな要素にアイコンを追加するリソースパックです。Modrinthにて Minecraft（MC 1.17.1–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.17.1–26.3",
+      "タグ: GUI、ユーティリティ、バニラ風、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/icons"
+    ],
+    "screenshotCaptions": []
+  },
+  "immediatelyfast": {
+    "tagline": "Minecraft のイミディエイトモード描画を高速化するMOD",
+    "description": "Minecraft のイミディエイトモード描画を高速化します。Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.18.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.18.2–26.4",
+      "タグ: 最適化、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/immediatelyfast"
+    ],
+    "screenshotCaptions": []
+  },
+  "insanitycraft": {
+    "tagline": "Factions、Skyblock、サバイバル、Prison を備えた老舗 Minecraft ネットワーク。",
+    "description": "Factions、Skyblock、サバイバル、Prison を備えた老舗 Minecraft ネットワークです。play.insanitycraft.net（Java Edition 1.7+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.insanitycraft.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Factions、Skyblock、サバイバル、Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "invadedlands": {
+    "tagline": "KitPvP、Skyblock、サバイバル、コミュニティイベントで知られる有名ネットワーク。",
+    "description": "KitPvP、Skyblock、サバイバル、コミュニティイベントで知られる有名ネットワークです。invadedlands.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: invadedlands.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: KitPvP、サバイバル、Skyblock、イベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "iris": {
+    "tagline": "Sodium や OptiFine 向けシェーダーパックと互換性のある、モダンな Minecraft シェーダーローダー",
+    "description": "Iris Shaders は、Minecraft: Java Edition 向けのオープンソースのシェーダーパックローダーであり、Sodium と併用しながら既存の OptiFine 用シェーダーパックとの高いパフォーマンスと互換性を実現するよう設計されています。",
+    "features": [
+      "高いパフォーマンスと Sodium との互換性",
+      "既存の OptiFine シェーダーパックに対応",
+      "LGPL-3.0 ライセンスのオープンソース"
+    ],
+    "screenshotCaptions": []
+  },
+  "jade": {
+    "tagline": "視線の先にあるブロックやモブの情報を表示するMOD。（Minecraft 1.16+ 向け Hwyla/Waila フォーク）",
+    "description": "視線の先にあるブロックやモブの情報を表示します。（Minecraft 1.16+ 向け Hwyla/Waila フォーク）Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.16.4–26w14a）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.16.4–26w14a",
+      "タグ: ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/jade"
+    ],
+    "screenshotCaptions": []
+  },
+  "jartex-network": {
+    "tagline": "BedWars、SkyWars、Prison、SkyBlock を備えたヨーロッパの大手非正規対応ネットワーク",
+    "description": "JartexNetwork は、BedWars、SkyWars、Practice PvP、OP Prison、SkyBlock、サバイバル、シーズン制 Factions を提供する、非正規アカウント対応として最大級の Minecraft ネットワークです。",
+    "features": [
+      "正規ライセンス不要（オフラインモード対応）",
+      "BedWars、SkyWars、Practice PvP ＆ OP Prison",
+      "頻繁なシーズンリセットとイベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "jei": {
+    "tagline": "アイテムとクラフトレシピを確認できる定番MOD",
+    "description": "アイテムとクラフトレシピを確認できる定番MODです。Modrinthにて Fabric、Forge、Neoforge（MC 1.10–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、MC 1.10–26.4",
+      "タグ: ライブラリ、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/jei"
+    ],
+    "screenshotCaptions": []
+  },
+  "journeymap": {
+    "tagline": "探索しながらゲーム内やブラウザ上でリアルタイムにマッピングできるマップMOD。",
+    "description": "探索しながらゲーム内やブラウザ上でリアルタイムにマッピングできます。Modrinthにて Fabric、Forge、Neoforge、Paper（MC 1.12.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Paper、MC 1.12.2–26.4",
+      "タグ: アドベンチャー、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/journeymap"
+    ],
+    "screenshotCaptions": []
+  },
+  "kappa-shader": {
+    "tagline": "高品質でリアル志向でありながら、ほどよくスタイライズされたシェーダーパック。",
+    "description": "高品質でリアル志向でありながら、ほどよくスタイライズされたシェーダーパックです。Modrinthにて Iris、Optifine（MC 1.16–1.21.4）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.16–1.21.4",
+      "タグ: 雰囲気、カラーライティング、PBR、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/kappa-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "kokscraft": {
+    "tagline": "BoxPvP、サバイバル、アナーキーを備えたポーランドの人気非正規対応サーバー。",
+    "description": "BoxPvP、サバイバル、アナーキーを備えたポーランドの人気非正規対応サーバーです。kokscraft.pl（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: kokscraft.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、BoxPvP、アナーキー、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "labymod": {
+    "tagline": "内蔵アドオンとパフォーマンス向上機能を備えた人気の PvP・ユーティリティ Minecraft クライアント",
+    "description": "LabyMod は、FPS 最適化、PvP HUD ウィジェット、ゲーム内アドオンストア、ボイスチャット、フレンド機能、高度な UI カスタマイズを組み合わせた、ドイツ発の有名な Minecraft Java Edition クライアントです。",
+    "features": [
+      "内蔵アドオンマネージャーとカスタマイズ可能な HUD ウィジェット",
+      "パフォーマンス最適化と FPS 向上",
+      "統合ボイスチャット、フレンドリスト、サーバー連携機能",
+      "最新および旧バージョンの Minecraft Java Edition に対応"
+    ],
+    "screenshotCaptions": []
+  },
+  "lambdynamiclights": {
+    "tagline": "最も多機能かつ最適化された動的ライティングMODとして、Minecraft にダイナミックライトを追加。",
+    "description": "最も多機能かつ最適化された動的ライティングMODとして、Minecraft にダイナミックライトを追加します。Modrinthにて Fabric、Neoforge、Quilt（MC 1.16.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Neoforge、Quilt、MC 1.16.2–26.4",
+      "タグ: アドベンチャー、装飾、ユーティリティ、Fabric、Neoforge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/lambdynamiclights"
+    ],
+    "screenshotCaptions": []
+  },
+  "landscapes-reimagined-genesis": {
+    "tagline": "冒険へ飛び込もう！Terralith を探索し、YUNG's や MES、MVS の建造物に驚き、おなじみの Create MOD や厳選軽量化MOD、魅力的なクエストを楽しめます。",
+    "description": "冒険へ飛び込めるMODパックです！Terralith の地形を探索し、YUNG's や MES、MVS Structures の建築物に圧倒されながら、定番の Create MOD と各種アドオン、洗練されたパフォーマンス系MOD、魅力的なクエストラインなどを満喫できます！",
+    "features": [
+      "MODローダー: Fabric",
+      "アドベンチャー",
+      "最適化",
+      "クエスト"
+    ],
+    "screenshotCaptions": [
+      "始まりの町",
+      "古代の神殿",
+      "レッドストーン台地"
+    ]
+  },
+  "legacy-launcher": {
+    "tagline": "プロプライエタリな Minecraft ランチャー（旧 TL Legacy、ロシア製）— 危険（UNSAFE）指定",
+    "description": "Legacy Launcher（旧称 TL Legacy）は、ロシア発のクローズドソース・プロプライエタリな Minecraft ランチャーです。バニラおよび MOD 環境（Forge、Fabric、NeoForge、OptiFine）やアカウント管理に対応していますが、フリー/オープンソースソフトウェアではなく、確認されたセキュリティリスクのため UNSAFE（危険）に指定されています。",
+    "features": [
+      "バニラ Minecraft、Forge、Fabric、NeoForge、OptiFine に対応",
+      "Microsoft、Ely.by、オフラインプロフィールのアカウント管理",
+      "クローズドソースのプロプライエタリソフトウェア（開発元: ロシア）",
+      "UNSAFE（危険）指定 — プロジェクトカード内の証拠動画を参照してください"
+    ],
+    "screenshotCaptions": []
+  },
+  "lemoncloud": {
+    "tagline": "Skyblock、OP Prison、サバイバル、クリエイティブを備えた定番マルチモードネットワーク。",
+    "description": "Skyblock、OP Prison、サバイバル、クリエイティブを備えた定番マルチモードネットワークです。play.lemoncloud.org（Java Edition 1.20–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.lemoncloud.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、Prison、サバイバル、クリエイティブ"
+    ],
+    "screenshotCaptions": []
+  },
+  "librecraft": {
+    "tagline": "BedWars、SkyWars、サバイバルを備えた大規模なスペイン語圏の非正規対応ネットワーク。",
+    "description": "BedWars、SkyWars、サバイバルを備えた大規模なスペイン語圏の非正規対応ネットワークです。librecraft.com（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: librecraft.com",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、SkyWars、サバイバル、スペイン語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "litematica": {
+    "tagline": "クリエイティブ作業向けの追加機能を備えたクライアント側のシェマティックMOD",
+    "description": "クリエイティブ作業向けの追加機能を備えたクライアント側のシェマティックMODです。Modrinthにて Fabric、Forge、Liteloader、Ornithe（MC 1.12–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Liteloader、Ornithe、MC 1.12–26.4",
+      "タグ: ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/litematica"
+    ],
+    "screenshotCaptions": []
+  },
+  "lithium": {
+    "tagline": "妥協のないゲームロジック最適化MOD。シングルプレイとマルチプレイサーバーの双方に有効です。",
+    "description": "妥協のないゲームロジック最適化MODで、シングルプレイとマルチプレイサーバーの双方に効果を発揮します。Modrinthにて Fabric、Neoforge、Quilt（MC 1.16.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Neoforge、Quilt、MC 1.16.2–26.4",
+      "タグ: 最適化、Fabric、Neoforge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/lithium"
+    ],
+    "screenshotCaptions": []
+  },
+  "lokamc": {
+    "tagline": "独自の領土征服戦、町づくり、PvP アリーナ、深いストーリーを持つワールド。",
+    "description": "独自の領土征服戦、町づくり、PvP アリーナ、深いストーリーを持つワールドを備えたサーバーです。play.lokamc.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.lokamc.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: PvP、町づくり、領土征服、RPG"
+    ],
+    "screenshotCaptions": []
+  },
+  "loverfella": {
+    "tagline": "Mega Survival、Skyblock、各種イベントを備えた人気のコミュニティサーバー。",
+    "description": "Mega Survival、Skyblock、各種イベントを備えた人気のコミュニティサーバーです。play.loverfella.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.loverfella.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、Skyblock、MegaSurvival、経済"
+    ],
+    "screenshotCaptions": []
+  },
+  "low-on-fire": {
+    "tagline": "画面上の炎エフェクトを低く表示！バニラに馴染む視認性向上パック",
+    "description": "画面上の炎エフェクトを低く表示し、バニラに馴染む視認性を提供します！Modrinthにて Minecraft（MC 1.10–26.3-snapshot-9）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.10–26.3-snapshot-9",
+      "タグ: 16x、調整、ユーティリティ、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/low-on-fire"
+    ],
+    "screenshotCaptions": []
+  },
+  "luckyvn": {
+    "tagline": "サバイバル、Skyblock、ミニゲームを楽しめるアジアの大規模非正規対応サーバー。",
+    "description": "サバイバル、Skyblock、ミニゲームを楽しめるアジアの大規模非正規対応サーバーです。luckyvn.com（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: luckyvn.com",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: Skyblock、サバイバル、BedWars、アジア"
+    ],
+    "screenshotCaptions": []
+  },
+  "lunarclient": {
+    "tagline": "65以上の内蔵MODとフレームレート向上機能を備えた、PvP やサバイバル向けの人気オールインワン Minecraft クライアント",
+    "description": "Lunar Client は Moonsworth, LLC（米国）によって開発されている人気のプロプライエタリ製オールインワン Minecraft クライアントです。Windows、macOS、Linux でワンクリック導入が可能で、クラシックな PvP バージョン（1.7、1.8.9）から最新アップデートまで主要なすべての Minecraft バージョンに対応しています。\n\n65種類以上のカスタマイズ可能な内蔵MOD（Keystrokes、Armor Status、ReplayMod、Waypoints、Crosshair、HUD エディターなど）を統合ゲーム内メニューから利用でき、さらに Fabric MOD のネイティブ読み込みとフレームレート最適化機能も備えています。",
+    "features": [
+      "統合ゲーム内 HUD エディターから直接設定できる65以上の内蔵MOD",
+      "1つのインストールで主要な全 Minecraft バージョン（1.7、1.8.9、1.16–1.21+）に対応",
+      "最新ゲームバージョンでのカスタム Fabric MOD 読み込みに対応",
+      "Windows、macOS、Linux 向けのクロスプラットフォーム・スタンドアロンランチャー"
+    ],
+    "screenshotCaptions": [
+      "Lunar Client ランチャーのメイン画面とバージョン選択",
+      "Lunar Client のゲーム内MODメニューと HUD カスタマイズ",
+      "Lunar Client におけるビジュアルカスタマイズとコスメティック表示"
+    ]
+  },
+  "makeup-ultra-fast": {
+    "tagline": "MakeUp は最高の画質とパフォーマンス比を目指し、あらゆる PC スペックに適応できるシェーダーとして構築されています。",
+    "description": "MakeUp は最高の画質とパフォーマンス比を目指し、あらゆる PC スペックに適応できるシェーダーとして構築されています。Modrinthにて Iris、Optifine（MC 1.12.2–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.12.2–26.3",
+      "タグ: 超軽量、セミリアル、影、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/makeup-ultra-fast-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "manacube": {
+    "tagline": "Parkour、Earth SMP、SkyBlock、Prison で有名な一流の正規ライセンス向けネットワーク",
+    "description": "ManaCube は、数千ものマップを擁する巨大なコミュニティ Parkour レルムをはじめ、洗練された Earth、SkyBlock、Prison、サバイバルモードで知られる代表的な正規ライセンス向け Minecraft ネットワークです。",
+    "features": [
+      "数千のマップを備えた巨大な Parkour レルム",
+      "Earth SMP、SkyBlock、Prison ＆ サバイバル",
+      "活発なコミュニティイベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-central": {
+    "tagline": "Prison、Skyblock、Survival Games、Factions を備えた老舗 Minecraft ネットワーク。",
+    "description": "Prison、Skyblock、Survival Games、Factions を備えた老舗 Minecraft ネットワークです。mccentral.org（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mccentral.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: ミニゲーム、Skyblock、Prison、Factions"
+    ],
+    "screenshotCaptions": []
+  },
+  "mc-seed-kit": {
+    "tagline": "Minecraft Java 版・Bedrock 版対応のスライムチャンクマップ",
+    "description": "MC Seed Kit は、Minecraft ワールド向けの無料ブラウザツールを提供しています。Slime Chunk Finder は Java Edition および Bedrock Edition 向けにプレイヤー現在地周辺のスライムチャンクを地図表示し、最寄りのチャンクとそのブロック境界および距離を一覧表示して、マップリンクを共有できます。Java Edition ではワールドシード値を使用し、Bedrock Edition では X 座標と Z 座標のみを使用します。計算はブラウザ上でローカルに実行され、インストールやアカウントは不要です。拠点がスライムチャンク内にあるかの確認や、端末へのローカル保存にも対応しています。MC Seed Kit は非公式の独立ファンプロジェクトであり、Mojang や Microsoft とは提携していません。",
+    "features": [
+      "Minecraft Java 版および Bedrock 版向けのスライムチャンクマップ",
+      "最寄りのスライムチャンクをブロック境界と距離付きで表示",
+      "シード値と座標付きの共有可能なマップリンク",
+      "クライアント側で計算を実行（インストール・アカウント不要）",
+      "ブラウザ内にワールド情報をローカル保存可能"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mcc-island": {
+    "tagline": "MC Championship に着想を得た Noxcrew による公式パブリックサーバー",
+    "description": "MCC Island は、Noxcrew が手掛ける世界的トーナメント MC Championship の公式サーバー版です。TGTTOS、Battle Box、Hole in the Wall、Parkour Warrior などの人気ゲームをプレイできます。",
+    "features": [
+      "公式 MC Championship ミニゲーム",
+      "カスタムモデルとシームレスなクライアントリソースパック",
+      "Parkour Warrior ＆ TGTTOS モード",
+      "シーズンランキングとコスメティック"
+    ],
+    "screenshotCaptions": [
+      "MCC Island セントラルプラザ",
+      "Hole in the Wall アリーナ"
+    ]
+  },
+  "mchub": {
+    "tagline": "Skyblock、Prison、サバイバルを備えた人気のクロスプレイネットワーク。",
+    "description": "Skyblock、Prison、サバイバルを備えた人気のクロスプレイネットワークです。play.mchub.com（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.mchub.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、Prison、サバイバル、クロスプレイ"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcprison": {
+    "tagline": "カスタムピッケル、ギャング、各種イベントを備えたアクション満載の OP Prison サーバー。",
+    "description": "カスタムピッケル、ギャング、各種イベントを備えたアクション満載の OP Prison サーバーです。mcprison.com（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mcprison.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Prison、OP Prison、PvP、経済"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcpvp-club": {
+    "tagline": "Crystal、Sword、Mace、SMP キットに対応した人気の 1.21 PvP 練習ハブ。",
+    "description": "Crystal、Sword、Mace、SMP キットに対応した人気の 1.21 PvP 練習ハブです。mcpvp.club（Java Edition 1.21–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mcpvp.club",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: PvP、Crystal PvP、SMP、練習"
+    ],
+    "screenshotCaptions": []
+  },
+  "mcskintools-image-to-minecraft-skin": {
+    "tagline": "アップロードしたキャラクター画像や写真を標準的な 64x64 の Minecraft スキンに変換。",
+    "description": "MCSkinTools Image to Minecraft Skin は、写真やキャラクター参考画像からオリジナルスキンを作成したい Minecraft プレイヤー向けのブラウザツールです。画像を標準の 64x64 スキンに変換し、トリミング調整や 3D プレビュー機能を提供します。新規アカウントにはウェルカムクレジットが 3 回分付与され、変換 1 回につき 1 クレジットを消費します。ウェルカムクレジットでは生成とプレビューが可能で、完全な PNG 画像のダウンロードには $1.90 のアンロックまたはクレジットパックの購入が必要です。画像は生成サービスへ送信されます。複雑な模様は手動での微調整が必要な場合があり、128x128 スキンの書き出しには対応していません。",
+    "features": [
+      "アップロードしたキャラクター画像や写真を標準的な 64x64 Minecraft スキンに変換。",
+      "書き出し前のトリミング調整と回転可能な 3D プレビューを提供。",
+      "新規アカウントには 3 回分のウェルカムクレジットを付与（変換 1 回ごとに 1 クレジット消費）。",
+      "ウェルカムクレジットで生成とプレビューが可能。完全な PNG のダウンロードにはスキン単位の $1.90 アンロックまたは購入クレジットが必要（パックは現在 10 クレジット $2.99 から）。",
+      "参考画像は AI 生成サービスに送信されるため、機密画像やプライベートな画像は避けてください。",
+      "128x128 スキンのエクスポートには非対応。"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineberry": {
+    "tagline": "BedWars、サバイバル、アナーキー、SkyBlock を備えた同時接続数の多い非正規対応サーバー",
+    "description": "MineBerry は、BedWars、サバイバル、アナーキー、SkyBlock、Duels にわたり、有料アカウント不要で数千人のプレイヤーが参加できるサーバーです。",
+    "features": [
+      "1日あたり3,000人以上の高い同時接続数",
+      "正規ライセンス不要",
+      "BedWars、アナーキー、サバイバル ＆ SkyBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecadia": {
+    "tagline": "Lifesteal、Skyblock、Factions、Prison を備えたアクション満載のネットワーク。",
+    "description": "Lifesteal、Skyblock、Factions、Prison を備えたアクション満載のネットワークです。play.minecadia.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.minecadia.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Factions、Skyblock、Lifesteal、Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "minecraft-enchantment-calculator": {
+    "tagline": "エンチャントテーブルの全3スロットの正確な付与確率を算出",
+    "description": "制作者代理による投稿: Minecraft Enchantment Calculator は、バニラ Minecraft Java Edition 26.3 サバイバルプレイヤー向けの無料ブラウザツールです。経験値とラピスラズリを消費する前にエンチャントテーブルの正確な確率を比較し、新品または既に使用済みの装備に対してコストを抑えた金床での合成手順を計画できます。計算ルールと対応範囲はサイト上で公開されており、アカウントやファイルのアップロードは不要です。Mojang や Microsoft とは無関係の独立した非公式ツールです。",
+    "features": [
+      "エンチャントテーブルの全3スロットにおける正確な出現確率",
+      "新品および既使用装備の金床合成手順の最適化プランニング",
+      "アカウント不要でブラウザ上にて計算を実行"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "minecraft-stronghold-triangulator": {
+    "tagline": "—",
+    "description": "エンダーアイと F3+C（1.13以降）を使って、この手軽な Web ツールで要塞（Stronghold）の位置を三角測量できます。\n\nhttps://ens-gijs.github.io/minecraft-stronghold-locator/ を開いて始めましょう。入力したデータは次回アクセス時のためにブラウザに記憶され、外部サーバーに送信・保存されることは一切ありません。\n\n作者より: IGN は _Ross__ です。主にバニラサーバーで遊んでいるので、見かけたら気軽に声をかけてください。",
+    "features": [
+      "—"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "mineheart": {
+    "tagline": "クラン、オークション、定期イベントを備えた競技志向の Lifesteal SMP。",
+    "description": "クラン、オークション、定期イベントを備えた競技志向の Lifesteal SMP です。play.mineheart.net（Java Edition 1.20–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.mineheart.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Lifesteal、SMP、PvP、経済"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehub-cz": {
+    "tagline": "サバイバル、Skyblock、Prison を備えたチェコの非正規対応サーバー。",
+    "description": "サバイバル、Skyblock、Prison を備えたチェコの非正規対応サーバーです。mc.minehub.cz（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: mc.minehub.cz",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、Prison、チェコ語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "minehut": {
+    "tagline": "大規模サーバーネットワーク兼、無料かつ即座に Minecraft サーバーを作成できるプラットフォーム",
+    "description": "Minehut は、コミュニティがホストする数千もの Minecraft サーバーを中央ハブでつなぎ、プレイヤーが数分で自分のサーバーを立ち上げて遊べる画期的なプラットフォームです。",
+    "features": [
+      "無料で即座にサーバーを作成可能",
+      "探索できる数千ものコミュニティワールド",
+      "シームレスな Java ＆ Bedrock 対応",
+      "ハブから各サーバーへの直接テレポート"
+    ],
+    "screenshotCaptions": [
+      "Minehut セントラルロビー",
+      "コミュニティサーバーブラウザー"
+    ]
+  },
+  "mineland": {
+    "tagline": "ビジュアルブロックで独自ゲームを組める Creative+ とミニゲームで有名な非正規対応クリエイティブネットワーク",
+    "description": "Mineland は、プレイヤーがビジュアルブロックで自作ミニゲームをコーディングして公開できる Creative+ を目玉に、BedWars やサバイバルを正規ライセンス不要で楽しめるネットワークです。",
+    "features": [
+      "ビジュアルプログラミングでゲームを作れる Creative+ モード",
+      "オフライン / 非正規クライアント対応",
+      "BedWars、SkyWars ＆ サバイバル"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelatino": {
+    "tagline": "サバイバル、Skyblock、Prison、BedWars を備えたラテンアメリカの大規模非正規対応ネットワーク。",
+    "description": "サバイバル、Skyblock、Prison、BedWars を備えたラテンアメリカの大規模非正規対応ネットワークです。play.minelatino.com（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.minelatino.com",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、Prison、BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minelegacy": {
+    "tagline": "BedWars、SkyWars、サバイバルを備えた国際的な非正規対応サーバー。",
+    "description": "BedWars、SkyWars、サバイバルを備えた国際的な非正規対応サーバーです。play.minelegacy.net（Java Edition 1.8+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.minelegacy.net",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、SkyWars、サバイバル"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemalia": {
+    "tagline": "BedWars、Skyblock、Prison、サバイバルを備えた国際的な非正規対応ネットワーク。",
+    "description": "BedWars、Skyblock、Prison、サバイバルを備えた国際的な非正規対応ネットワークです。play.minemalia.com（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.minemalia.com",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: Skyblock、Prison、サバイバル、BedWars"
+    ],
+    "screenshotCaptions": []
+  },
+  "minemen-club": {
+    "tagline": "高い人口を誇る競技向け Minecraft PvP 練習・決闘ネットワーク",
+    "description": "Minemen Club は、独自のアンチチートと複数リージョンのプロキシを備え、ランク戦デュエル、Boxing、NoDebuff、BedFight、トーナメントなどを開催する代表的な正規ライセンス向け Minecraft PvP ネットワークです。",
+    "features": [
+      "1日の接続数が多く、マッチング待ちがほぼゼロ",
+      "Practice、Boxing、BedFight、トーナメントモード",
+      "低遅延を実現するマルチリージョンプロキシ"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineplay": {
+    "tagline": "ミニゲーム、サバイバル、コミュニティイベントを楽しめるヨーロッパのサーバー。",
+    "description": "ミニゲーム、サバイバル、コミュニティイベントを楽しめるヨーロッパのサーバーです。play.mineplay.nl（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.mineplay.nl",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: ミニゲーム、サバイバル、オランダ語圏、イベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineraze": {
+    "tagline": "ダンジョン、ボス戦、クラス、経済を備えた雰囲気豊かな SMP サーバー。",
+    "description": "ダンジョン、ボス戦、クラス、経済を備えた雰囲気豊かな SMP サーバーです。play.mineraze.net（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.mineraze.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、SMP、RPG、ダンジョン"
+    ],
+    "screenshotCaptions": []
+  },
+  "mineserwer-pl": {
+    "tagline": "サバイバル、Skyblock、クリエイティブを備えたポーランドの老舗非正規対応サーバー。",
+    "description": "サバイバル、Skyblock、クリエイティブを備えたポーランドの老舗非正規対応サーバーです。mineserwer.pl（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: mineserwer.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、クリエイティブ、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "minesuperior": {
+    "tagline": "Skyblock、サバイバル、Prison、クリエイティブを提供するマルチモードネットワーク。",
+    "description": "Skyblock、サバイバル、Prison、クリエイティブを提供するマルチモードネットワークです。hub.minesuperior.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: hub.minesuperior.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、サバイバル、Prison、クリエイティブ"
+    ],
+    "screenshotCaptions": []
+  },
+  "minetexas": {
+    "tagline": "2011年から続く最長寿クラスのアナーキー＆サバイバルネットワーク。",
+    "description": "2011年から続く最長寿クラスのアナーキー＆サバイバルネットワークです。play.minetexas.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.minetexas.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: アナーキー、サバイバル、経済、クラシック"
+    ],
+    "screenshotCaptions": []
+  },
+  "minewind": {
+    "tagline": "カスタムアーティファクトと制限のない自由なゲームプレイを備えたユニークなセミアナーキーサーバー。",
+    "description": "カスタムアーティファクトと制限のない自由なゲームプレイを備えたユニークなセミアナーキーサーバーです。server.minewind.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: server.minewind.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: アナーキー、セミアナーキー、RPG、カスタムアイテム"
+    ],
+    "screenshotCaptions": []
+  },
+  "miniature-shader": {
+    "tagline": "影と反射を備えながら極めて軽量なシェーダー",
+    "description": "影と反射を備えながら極めて軽量なシェーダーです。Modrinthにて Iris、Optifine（MC 1.10–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.10–26.4",
+      "タグ: 超軽量、反射、影、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/miniature-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "minr-org": {
+    "tagline": "2010年から稼働している、Minecraft 最古のパルクール・パズル・迷路サーバー。",
+    "description": "2010年から稼働している、Minecraft 最古のパルクール・パズル・迷路サーバーです。zero.minr.org（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: zero.minr.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: パルクール、パズル、迷路、クラシック"
+    ],
+    "screenshotCaptions": []
+  },
+  "modernfix": {
+    "tagline": "パフォーマンス向上、メモリ使用量削減、多数のバグ修正を行うオールインワンMOD。お気に入りの軽量化MODすべてと互換性あり！",
+    "description": "パフォーマンス向上、メモリ使用量削減、多数のバグ修正を行うオールインワンMODです。お気に入りの軽量化MODすべてと互換性があります！Modrinthにて Fabric、Forge、Neoforge（MC 1.16.4–26.1.2）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、MC 1.16.4–26.1.2",
+      "タグ: 最適化、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/modernfix"
+    ],
+    "screenshotCaptions": []
+  },
+  "modmenu": {
+    "tagline": "Fabric と Quilt 向けにすっきりとした MOD 一覧と設定アクセス画面を追加するMOD",
+    "description": "Mod Menu は Fabric および Quilt 上の Minecraft に専用の「Mods」画面を追加し、導入済みMODの一覧閲覧、名前検索、各MODの設定画面へのアクセスを可能にします。",
+    "features": [
+      "導入済みの全 Fabric / Quilt MOD を検索可能な一覧表示",
+      "各MODの設定画面へ直接アクセス",
+      "MIT ライセンスのオープンソース"
+    ],
+    "screenshotCaptions": []
+  },
+  "modrinth": {
+    "tagline": "Minecraft のMOD、プラグイン、シェーダー、MODパックのための高速でオープンソースなプラットフォーム",
+    "description": "Modrinth は、クリエイターに配慮した収益化モデルを備え、Minecraft のMOD、プラグイン、シェーダー、リソースパック、データパック、MODパックを公開・発見できるモダンなオープンソースプラットフォームです。",
+    "features": [
+      "バージョンやローダーで絞り込める高速な Web インターフェース",
+      "Fabric、Forge、NeoForge、Quilt、Paper、Purpur などに対応",
+      "オープンソースのコードベースと開発者向けの公開 API",
+      "公式 Modrinth App および幅広いサードパーティランチャーとの連携"
+    ],
+    "screenshotCaptions": []
+  },
+  "monicore": {
+    "tagline": "Minecraft、Discord、ゲームサーバー向けのウクライナ発ディレクトリ＆ライブモニター",
+    "description": "Monicore は、活発な Discord、Minecraft、Hytale、Rust、GTA コミュニティ向けのウクライナのカタログ兼ライブサーバーモニターです。リアルタイムのオンライン人数、コミュニティレビュー、ランキング、トレンド、無料サーバー登録機能を備えています。",
+    "features": [
+      "ウクライナの Minecraft ＆ Discord サーバーのリアルタイム稼働監視",
+      "コミュニティレビュー、評価、トレンドランキング",
+      "コミュニティ運営者向けの無料サーバー登録"
+    ],
+    "screenshotCaptions": []
+  },
+  "mouse-tweaks": {
+    "tagline": "マウスボタンにさまざまな操作機能を追加し、インベントリ管理を快適にするMOD。",
+    "description": "マウスボタンにさまざまな操作機能を追加し、インベントリ管理を快適にします。Modrinthにて Fabric、Forge、Modloader、Neoforge（MC 1.16.2–b1.7.3）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Modloader、Neoforge、MC 1.16.2–b1.7.3",
+      "タグ: ストレージ、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/mouse-tweaks"
+    ],
+    "screenshotCaptions": []
+  },
+  "multimc": {
+    "tagline": "複数の独立したインスタンスを管理するための定番オープンソース・カスタム Minecraft ランチャー。",
+    "description": "MultiMC は予測可能性、長期的な安定性、シンプルさに重点を置いたオープンソースのカスタム Minecraft ランチャーです。分離された複数のゲームインスタンス、MOD、リソースパック、Java 設定を簡単に管理できます。",
+    "features": [
+      "バージョンやMODパックごとに分離されたインスタンス管理",
+      "内蔵のMOD・ワールド・リソースパック管理機能",
+      "統合された Java バージョン管理とクラッシュログ表示",
+      "クロスプラットフォーム: Windows、macOS、Linux"
+    ],
+    "screenshotCaptions": []
+  },
+  "munchymc": {
+    "tagline": "独自の KitPvP、Prison、WoolWars、サバイバルを備えたコミュニティサーバー。",
+    "description": "独自の KitPvP、Prison、WoolWars、サバイバルを備えたコミュニティサーバーです。munchymc.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: munchymc.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: KitPvP、Prison、サバイバル、ミニゲーム"
+    ],
+    "screenshotCaptions": []
+  },
+  "nauticmc": {
+    "tagline": "サバイバル、Skyblock、Prison を備えたスペイン語圏の非正規対応サーバー。",
+    "description": "サバイバル、Skyblock、Prison を備えたスペイン語圏の非正規対応サーバーです。play.nauticmc.net（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.nauticmc.net",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、Prison、スペイン語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "nerd-nu": {
+    "tagline": "2010年から運営されている最古級の非営利コミュニティ PvE サバイバルサーバー。",
+    "description": "2010年から運営されている最古級の非営利コミュニティ PvE サバイバルサーバーです。p.nerd.nu（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: p.nerd.nu",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: PvE、サバイバル、コミュニティ、クラシック"
+    ],
+    "screenshotCaptions": []
+  },
+  "oldfag": {
+    "tagline": "長く続くマップと豊かな歴史を持つハードコア・バニラアナーキーサーバー。",
+    "description": "長く続くマップと豊かな歴史を持つハードコア・バニラアナーキーサーバーです。oldfag.org（Java Edition 1.21.4+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: oldfag.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: アナーキー、バニラ、ハードコア"
+    ],
+    "screenshotCaptions": []
+  },
+  "opblocks": {
+    "tagline": "OP Prison、SkyBlock、サバイバル SMP、Pixelmon を提供するカラフルな正規ライセンス向けネットワーク",
+    "description": "OPBlocks は、お菓子をテーマにした独自の世界観のもとで、カスタムボスやクエスト付きの OP Prison、SkyBlock、サバイバル SMP、Pixelmon を提供しています。",
+    "features": [
+      "OP Prison、SkyBlock、SMP ＆ Pixelmon",
+      "カスタムアイテム、ボス ＆ クエスト",
+      "モデレーションが行き届いたフレンドリーなコミュニティ"
+    ],
+    "screenshotCaptions": []
+  },
+  "opsucht": {
+    "tagline": "カスタムアイテムと経済システムを備えたドイツの CityBuild ＆ Skyblock ネットワーク。",
+    "description": "カスタムアイテムと経済システムを備えたドイツの CityBuild ＆ Skyblock ネットワークです。opsucht.net（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: opsucht.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: CityBuild、Skyblock、ドイツ語圏、経済"
+    ],
+    "screenshotCaptions": []
+  },
+  "origin-realms": {
+    "tagline": "MOD導入なしでカスタムバイオーム、モブ、個人レルムを楽しめる拡張バニラ Minecraft サーバー",
+    "description": "Origin Realms は、サーバー側リソースパックを活用してクライアントMOD不要でカスタムバイオーム、モブ、家具、季節、個人レルムを追加し、バニラ Minecraft を拡張する正規ライセンス向け Java Edition サーバーです。",
+    "features": [
+      "クライアントMOD不要で楽しめるカスタムモブ、アイテム、バイオーム",
+      "プレイヤーごとの個人レルムと季節イベント",
+      "最新の Java Edition に対応"
+    ],
+    "screenshotCaptions": []
+  },
+  "papermc": {
+    "tagline": "最も広く利用されている高性能オープンソース Minecraft サーバーソフトウェア",
+    "description": "Paper は Spigot をベースにした高性能フォークであり、サーバーパフォーマンスの向上、ゲームプレイやセキュリティ上のバグ修正、Minecraft Java Edition サーバー向けの豊富なプラグイン API の提供を目的として設計されています。",
+    "features": [
+      "バニラ / Spigot と比べた TPS およびチャンク読み込みの大幅な最適化",
+      "Bukkit、Spigot、Paper プラグインとの幅広い互換性",
+      "迅速なセキュリティパッチとオープンソース開発"
+    ],
+    "screenshotCaptions": []
+  },
+  "parasites-reloaded": {
+    "tagline": "残された人類を喰らい尽くそうとする寄生生物に支配された核戦争後の世界へ放り込まれるハードコアなMODパック。",
+    "description": "残された人類を喰らい尽くそうとする寄生生物に支配された核戦争後の世界へと放り込まれます。容赦なく襲い来る恐ろしい寄生生物たちに抗い、生き残るための戦いがプレイヤーの限界を試します。",
+    "features": [
+      "MODローダー: Forge",
+      "アドベンチャー",
+      "高難易度",
+      "戦闘"
+    ],
+    "screenshotCaptions": [
+      "乗っ取られた町",
+      "寄生生物のバイオーム",
+      "凶暴化した人間"
+    ]
+  },
+  "performium": {
+    "tagline": "サバイバル、Skyblock、ミニゲームを備えた人気のマルチモードネットワーク。",
+    "description": "サバイバル、Skyblock、ミニゲームを備えた人気のマルチモードネットワークです。mc.performium.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mc.performium.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、Skyblock、SMP、ミニゲーム"
+    ],
+    "screenshotCaptions": []
+  },
+  "photon-shader": {
+    "tagline": "セミリアルなスタイルを備えたゲームプレイ重視のシェーダーパック",
+    "description": "セミリアルなスタイルを備えたゲームプレイ重視のシェーダーパックです。Modrinthにて Iris、Optifine（MC 1.16.5–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.16.5–26.3",
+      "タグ: 雰囲気、カラーライティング、セミリアル、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/photon-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "pika-network": {
+    "tagline": "BedWars、OP SkyBlock、Lifesteal SMP を備えた国際最大級の非正規 / オフラインモード対応サーバー。",
+    "description": "PikaNetwork は正規の Minecraft アカウントの有無を問わず参加できる大手マルチプレイヤーサーバーネットワークです。活発な BedWars、Practice PvP、OP Factions、OP SkyBlock、Lifesteal SMP を備え、毎日数千人が同時接続しています。",
+    "features": [
+      "有料ライセンス不要（非正規 / オフライン対応）",
+      "競技的な BedWars、Practice、Lifesteal SMP",
+      "バランスの取れたカスタム経済とシーズン報酬"
+    ],
+    "screenshotCaptions": []
+  },
+  "piratemc": {
+    "tagline": "実際に動く船、大砲、海戦を楽しめるユニークな海賊サバイバルサーバー。",
+    "description": "実際に動く船、大砲、海戦を楽しめるユニークな海賊サバイバルサーバーです。mc.piratemc.com（Java Edition 1.18.2+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mc.piratemc.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: 海賊、サバイバル、艦船、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pixel-loom": {
+    "tagline": "端末内での画像処理と調整可能なブロックパレット",
+    "description": "コンクリート、羊毛、テラコッタを使って画像を平面の Minecraft マップアートに変換します。入手できないブロックを除外し、トリミングやディザリングを調整して必要素材リストを確認できます。最大 4 × 4 マップの壁画として分割し、128 × 128 タイルを PNG および Sponge v3 シェマティックとして 1 つの ZIP にまとめてダウンロード可能です。この無料ブラウザツールは BlockForge Games コレクションの一部です。",
+    "features": [
+      "端末内での画像処理と調整可能なブロックパレット",
+      "単体マップおよび最大 512 × 512 ブロックのタイル分割壁画",
+      "タイルプレビュー、シェマティック出力、CSV 素材数集計"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "pixelblock": {
+    "tagline": "サバイバル、Skyblock、Prison、クロスプレイを備えたマルチモードネットワーク。",
+    "description": "サバイバル、Skyblock、Prison、クロスプレイを備えたマルチモードネットワークです。play.pixelblockmc.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.pixelblockmc.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、Skyblock、Prison、クロスプレイ"
+    ],
+    "screenshotCaptions": []
+  },
+  "planetminecraft": {
+    "tagline": "マップ、スキン、テクスチャパック、データパック、ブログが集まるクリエイティブ Minecraft コミュニティ",
+    "description": "Planet Minecraft は最古かつ最大級のクリエイティブ系 Minecraft コミュニティであり、カスタムマップ、スキン、テクスチャパック、データパック、シェマティック、MOD、サーバー一覧などをホストしています。",
+    "features": [
+      "数千ものカスタムマップ、建築作品、アドベンチャー",
+      "内蔵スキンツールを備えた巨大なスキンライブラリ",
+      "データパック、リソースパック、MOD、クリエイターブログ",
+      "コミュニティコンテスト、作品紹介、サーバーリスト"
+    ],
+    "screenshotCaptions": []
+  },
+  "playmonumenta": {
+    "tagline": "ダンジョン、ボス、手作りのクエストを備えた CTM インスパイアの無料 Minecraft MMORPG。",
+    "description": "ダンジョン、ボス、手作りのクエストを備えた CTM インスパイアの無料 Minecraft MMORPG です。server.playmonumenta.com（Java Edition 1.20.4+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: server.playmonumenta.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: MMORPG、RPG、CTM、ダンジョン"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokefind": {
+    "tagline": "カスタムリソースパックにより MOD 不要で遊べるバニラ仕様のポケモン風サーバー。",
+    "description": "カスタムリソースパックにより MOD 不要で遊べるバニラ仕様のポケモン風サーバーです。play.pokefind.co（Java Edition 1.21.5–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.pokefind.co",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Pokemon、バニラ、RPG、ミニゲーム"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokehub": {
+    "tagline": "ジム、トーナメント、経済システムを備えた大規模な Pixelmon ＆ Cobblemon ネットワーク。",
+    "description": "ジム、トーナメント、経済システムを備えた大規模な Pixelmon ＆ Cobblemon ネットワークです。play.pokehub.org（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.pokehub.org",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Pixelmon、Cobblemon、サバイバル"
+    ],
+    "screenshotCaptions": []
+  },
+  "pokemon-elysium": {
+    "tagline": "もともとは Pokemon Elysium サーバー向けに制作された、ローテクなスチームパンク要素を取り入れた Cobblemon 中心のMODパック。",
+    "description": "もともとは Pokemon Elysium サーバー向けに制作された、ローテクなスチームパンク要素を取り入れた Cobblemon 中心のMODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "アドベンチャー",
+      "戦闘",
+      "マルチプレイヤー"
+    ],
+    "screenshotCaptions": []
+  },
+  "portal-atlas": {
+    "tagline": "オーバーワールドとネザーの座標変換ツール",
+    "description": "Minecraft の拠点間のネザールートを計画できます。オーバーワールドとネザーの座標を双方向に変換し、各ポータルの高さを個別に設定して直線ルートと直角ルートを比較可能です。Java Edition 向けのリンク推定機能により、記録したポータル同士で建築前に競合の可能性を確認できます。この無料ブラウザツールは BlockForge Games コレクションの一部です。",
+    "features": [
+      "オーバーワールドとネザーの座標変換",
+      "名前付きポータルペアとルートマップ",
+      "PNG マップ、CSV 座標、編集可能な JSON アトラス出力"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "potterworldmc": {
+    "tagline": "呪文、クエスト、授業、ロールプレイを楽しめる魔法学校 RPG サーバー。",
+    "description": "呪文、クエスト、授業、ロールプレイを楽しめる魔法学校 RPG サーバーです。play.potterworldmc.com（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.potterworldmc.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: RPG、魔法、ロールプレイ、クエスト"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlauncher": {
+    "tagline": "独立したインスタンス管理、Modrinth および CurseForge 連携を備えた軽量オープンソース Minecraft ランチャー",
+    "description": "Prism Launcher は、Windows、macOS、Linux 向けの人気フリー＆オープンソース（GPL-3.0）Minecraft ランチャーで、クリーンなインスタンス管理、Modrinth と CurseForge からの直接のMOD/MODパック導入、柔軟な Java 設定を特徴としています。",
+    "features": [
+      "GitHub 上で公開されている 100% オープンソース（GPL-3.0）",
+      "内蔵の Modrinth ＆ CurseForge MOD・シェーダー・リソースパックマネージャー",
+      "分離されたゲームインスタンスと自動 Java ランタイム管理"
+    ],
+    "screenshotCaptions": []
+  },
+  "prismlinux": {
+    "tagline": "Minecraft にも最適なコミュニティ主導の Arch ベース Linux ディストリビューション（KDE、GNOME、Cinnamon、niri）",
+    "description": "PrismLinux は、Arch Linux と pacman パッケージマネージャーをベースにしたオープンソースでコミュニティ主導の Linux ディストリビューションです。最大の特長は単一のユニバーサル ISO インストーラーにあり、セットアップ時に KDE Plasma、GNOME、Cinnamon、またはスクロール型タイリング Wayland コンポジタ niri から好みのデスクトップ環境を選べます。最新のカーネル、ドライバー、実用的な初期設定を備え、Linux 上でのゲーミングや快適な Minecraft 動作に適しています。",
+    "features": [
+      "Arch Linux ベースで pacman パッケージマネージャーと最新ドライバーを搭載",
+      "単一のユニバーサル ISO から KDE Plasma、GNOME、Cinnamon、niri を選択して導入可能",
+      "ゲーミング、Minecraft、日常作業にすぐ使える実用的なデフォルト設定",
+      "GitLab 上でのオープンなコミュニティ開発（GPL-3.0）"
+    ],
+    "screenshotCaptions": []
+  },
+  "purityvanilla": {
+    "tagline": "ハック禁止・Pay-to-Win ゼロの純粋なバニラアナーキーサーバー。",
+    "description": "ハック禁止・Pay-to-Win ゼロの純粋なバニラアナーキーサーバーです。purityvanilla.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: purityvanilla.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: アナーキー、バニラ、ハック禁止"
+    ],
+    "screenshotCaptions": []
+  },
+  "purple-prison": {
+    "tagline": "奥深い経済、カスタムエンチャント、ギャング PvP を備えた老舗の正規ライセンス向け OP Prison ネットワーク",
+    "description": "10年以上にわたって運営されている Purple Prison は、カスタムピッケルエンチャント、プレイヤー鉱山、ギャング、競技的な PvP を備えた洗練された OP Prison 体験を提供します。",
+    "features": [
+      "長く続く象徴的な OP Prison サーバー",
+      "カスタムエンチャント、鉱山 ＆ ギャング抗争",
+      "Minecraft 1.8 から 1.21+ まで対応"
+    ],
+    "screenshotCaptions": []
+  },
+  "purpur": {
+    "tagline": "サーバーの徹底的なカスタマイズとパフォーマンスに特化した、置き換え可能なオープンソースの Paper フォーク",
+    "description": "Purpur は Paper と Pufferfish をベースに構築されたオープンソースの Minecraft サーバーソフトウェアで、Paper プラグインとの完全な互換性を維持しつつ、ゲームプレイ、モブ、パフォーマンスに関する数百もの設定項目を提供します。",
+    "features": [
+      "Paper および Pufferfish のパフォーマンスパッチを搭載",
+      "ゲームプレイとモブに関する数百種類のカスタマイズ切り替え項目",
+      "Paper / Spigot プラグインに完全対応した MIT ライセンス"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvp-legacy": {
+    "tagline": "最新の 1.9+ 戦闘練習とカスタムデュエルで知られる定番の正規ライセンス向け Minecraft サーバー",
+    "description": "PvP Legacy は、カスタムキットエディター、Crystal PvP、Axe/Shield デュエル、ランクマッチメイキングを備えた、モダン Minecraft 戦闘（1.9–1.21+）向けの代表的な Java Edition 練習サーバーです。",
+    "features": [
+      "カスタムキットエディターと 1v1 / チームデュエル",
+      "Crystal PvP、Axe、Sword、UHC、SMP キット",
+      "最新の Java Edition 戦闘システムに特化"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvphub": {
+    "tagline": "デュエル、Crystal PvP、戦闘練習向けのモダンな 1.21+ PvP サーバー。",
+    "description": "デュエル、Crystal PvP、戦闘練習向けのモダンな 1.21+ PvP サーバーです。pvphub.me（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: pvphub.me",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: PvP、Duels、Crystal PvP、練習"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpland": {
+    "tagline": "カスタマイズ可能な PvP ボットやクラシックなデュエルを備えた PvP 練習ネットワーク。",
+    "description": "カスタマイズ可能な PvP ボットやクラシックなデュエルを備えた PvP 練習ネットワークです。pvp.land（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: pvp.land",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: PvP、練習、ボットデュエル、1.8 PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pvpwars": {
+    "tagline": "Skyblock、Prison、クラシック Factions で人気の競技志向ネットワーク。",
+    "description": "Skyblock、Prison、クラシック Factions で人気の競技志向ネットワークです。play.pvpwars.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.pvpwars.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、Prison、Factions、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "pykmc-pl": {
+    "tagline": "EarthSMP、BoxPvP、クラシックサバイバルを備えたポーランドの非正規対応ネットワーク。",
+    "description": "EarthSMP、BoxPvP、クラシックサバイバルを備えたポーランドの非正規対応ネットワークです。pykmc.pl（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: pykmc.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、BoxPvP、アース、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "rapy-pl": {
+    "tagline": "BoxPvP、OneBlock、サバイバル、イベントを備えたポーランドの非正規対応サーバー。",
+    "description": "BoxPvP、OneBlock、サバイバル、イベントを備えたポーランドの非正規対応サーバーです。rapy.pl（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: rapy.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、BoxPvP、OneBlock、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "realisticcraft": {
+    "tagline": "Minecraft のリアルさを次のレベルへ引き上げるMODパック。",
+    "description": "Minecraft のリアルさを次のレベルへ引き上げるMODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "アドベンチャー",
+      "高難易度"
+    ],
+    "screenshotCaptions": [
+      "不気味な雰囲気",
+      "渇きのサバイバル要素",
+      "リアルな進行システム"
+    ]
+  },
+  "remarkably": {
+    "tagline": "1.16.5-26.3 | 驚くほど最適化されたMOD構成で、あなたの PC がジャガイモ化するのを防ぐ軽量化MODパック！",
+    "description": "1.16.5-26.3 | 驚くほど最適化されたMODコレクションにより、あなたの PC の負荷を抑えるパフォーマンス重視のMODパックです！",
+    "features": [
+      "MODローダー: Fabric",
+      "軽量",
+      "マルチプレイヤー",
+      "最適化"
+    ],
+    "screenshotCaptions": [
+      "Remarkably Optimized ロゴ",
+      "Remarkably Optimized バナー",
+      "桜並木の日の出"
+    ]
+  },
+  "replaymod": {
+    "tagline": "ゲーム体験を記録し、見返し、共有できる Minecraft MOD。",
+    "description": "ゲーム体験を記録し、見返し、共有できる Minecraft MOD です。Modrinthにて Fabric、Forge（MC 1.10.2–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、MC 1.10.2–26.3",
+      "タグ: ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/replaymod"
+    ],
+    "screenshotCaptions": []
+  },
+  "rethinking-voxels": {
+    "tagline": "[WIP] Complementary Reimagined をベースに、色付きブロック光源と鮮明な影を備えたゲームプレイ向けシェーダーパック",
+    "description": "[WIP] Complementary Reimagined をベースに、色付きブロック光源と鮮明な影を備えたゲームプレイ向けシェーダーパックです。Modrinthにて Iris、Optifine（MC 1.19.2–1.21.9）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.19.2–1.21.9",
+      "タグ: カラーライティング、影、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/rethinking-voxels"
+    ],
+    "screenshotCaptions": []
+  },
+  "rinaorc": {
+    "tagline": "BedWars、Practice、Skyblock を備えたフランスの大規模な非正規対応ミニゲームネットワーク。",
+    "description": "BedWars、Practice、Skyblock を備えたフランスの大規模な非正規対応ミニゲームネットワークです。play.rinaorc.com（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.rinaorc.com",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: ミニゲーム、BedWars、Skyblock"
+    ],
+    "screenshotCaptions": []
+  },
+  "rso": {
+    "tagline": "レッドストーンプレイヤー必携のMODパック。「軽い・速い・コンパクト」が特長です！",
+    "description": "レッドストーンプレイヤー必携のMODパック。「軽い・速い・コンパクト」が特長です！",
+    "features": [
+      "MODローダー: Fabric",
+      "軽量",
+      "マルチプレイヤー",
+      "最適化"
+    ],
+    "screenshotCaptions": [
+      "動作プレビュー",
+      "動作プレビュー",
+      "動作プレビュー"
+    ]
+  },
+  "salwyrr-client": {
+    "tagline": "高 FPS、内蔵 HUD MOD、Microsoft ＆ オフラインアカウント対応を備えた軽量 PvP クライアント。",
+    "description": "高 FPS、内蔵 HUD MOD、Microsoft ＆ オフラインアカウント対応を備えた軽量 PvP クライアントです。対応プラットフォーム: Windows、macOS、Linux。",
+    "features": [
+      "対応プラットフォーム: Windows、macOS、Linux",
+      "特徴: PvP、FPS向上、オフライン対応、1.8–1.21",
+      "公式サイト: https://www.salwyrr.com"
+    ],
+    "screenshotCaptions": []
+  },
+  "shotbow": {
+    "tagline": "Annihilation やゾンビサバイバル MineZ の本拠地として知られる伝説的ネットワーク。",
+    "description": "Annihilation やゾンビサバイバル MineZ の本拠地として知られる伝説的ネットワークです。play.shotbow.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.shotbow.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Annihilation、MineZ、ミニゲーム、PvP"
+    ],
+    "screenshotCaptions": []
+  },
+  "sildurs-vibrant-shaders": {
+    "tagline": "2012年から続く、非常に最適化された MC: Java Edition 向けシェーダーパック！\nあらゆるハードウェアで動作し、1.7.10以降の全 MC バージョンに対応しています。",
+    "description": "2012年から続く、非常に最適化された MC: Java Edition 向けシェーダーパックです！\nあらゆるハードウェアで動作し、1.7.10以降の全 MC バージョンに対応しています。Modrinthにて Iris、Optifine（MC 1.10–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.10–26.4",
+      "タグ: 雰囲気、ファンタジー、セミリアル、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/sildurs-vibrant-shaders"
+    ],
+    "screenshotCaptions": []
+  },
+  "simple-voice-chat": {
+    "tagline": "Minecraft 内でそのまま使えるボイスチャットMOD！",
+    "description": "Minecraft 内でそのまま使えるボイスチャットMODです！Modrinthにて Bukkit、Bungeecord、Fabric、Folia（MC 1.12–26w14a）向けに公開されています。",
+    "features": [
+      "対応環境: Bukkit、Bungeecord、Fabric、Folia、MC 1.12–26w14a",
+      "タグ: アドベンチャー、ソーシャル、ユーティリティ、Bukkit、Bungeecord",
+      "Modrinth 公式ページ: https://modrinth.com/mod/simple-voice-chat"
+    ],
+    "screenshotCaptions": []
+  },
+  "skin-studio": {
+    "tagline": "歩行モーション付きリアルタイム 3D プレビュー",
+    "description": "Skin Studio はクラシックな 64×64 Minecraft スキン向けの無料ブラウザエディターです。フードを描くには頭を展開し、ラベル付きの面に沿ってペイントして 3D プレビューを回転させながら継ぎ目を確認できます。アウターレイヤーに切り替えれば元の絵柄を覆わずにヘッドホンや帽子を追加可能です。ミラーブラシで顔を左右対称に保て、塗りつぶしツールは各面の境界で止まります。下書きはブラウザに保存され、透かしやサインインなしで PNG をエクスポートできます。クラシックな4ピクセル幅の腕レイアウトを採用しています。",
+    "features": [
+      "歩行モーション付きリアルタイム 3D プレビュー",
+      "ベースレイヤーとアウターレイヤーの分離編集",
+      "ミラーペイントと面境界で止まる塗りつぶし機能",
+      "ログイン不要の 64×64 PNG エクスポート"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "sklauncher": {
+    "tagline": "DANGEROUS（危険：ウイルス/マルウェア警告）フラグが付けられたプロプライエタリな Minecraft ランチャー",
+    "description": "SKlauncher は危険/悪意のある挙動に関する証拠が報告されているクローズドソースの Minecraft ランチャーです。セキュリティ上の理由から使用は強く非推奨とされています。",
+    "features": [
+      "クローズドソースのプロプライエタリソフトウェア",
+      "有効なセキュリティ警告レポート（証拠は DANGEROUS バッジをクリックして確認可能）"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblock-net": {
+    "tagline": "2012年から稼働している元祖公式 Skyblock サーバー。",
+    "description": "2012年から稼働している元祖公式 Skyblock サーバーです。skyblock.net（Java Edition 1.8+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: skyblock.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、経済、クラシック"
+    ],
+    "screenshotCaptions": []
+  },
+  "skyblocker-modpack": {
+    "tagline": "Skyblocker MOD と定番のクライアント側ユーティリティをまとめた Hypixel Skyblock 用MODパック。",
+    "description": "Skyblocker MOD と定番のクライアント側ユーティリティをまとめた Hypixel Skyblock 用MODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "軽量",
+      "マルチプレイヤー"
+    ],
+    "screenshotCaptions": []
+  },
+  "smashmc": {
+    "tagline": "定期イベントを開催するコミュニティ主導の Pixelmon ＆ Cobblemon サーバー。",
+    "description": "定期イベントを開催するコミュニティ主導の Pixelmon ＆ Cobblemon サーバーです。play.smashmc.co（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.smashmc.co",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Cobblemon、Pixelmon、サバイバル、イベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "soar-client": {
+    "tagline": "Material 風のクリーンな UI と高 FPS を備えたオープンソースのモダン PvP クライアント。",
+    "description": "Material 風のクリーンな UI と高 FPS を備えたオープンソースのモダン PvP クライアントです。対応プラットフォーム: Windows、macOS、Linux。",
+    "features": [
+      "対応プラットフォーム: Windows、macOS、Linux",
+      "特徴: オープンソース、PvP、FPS向上、モダン UI",
+      "公式サイト: https://github.com/EldoDebug/Soar-Client-8"
+    ],
+    "screenshotCaptions": []
+  },
+  "sodium": {
+    "tagline": "Minecraft の描画エンジンを刷新して圧倒的な FPS 向上をもたらす Modrinth 代表的軽量化MOD",
+    "description": "Sodium は CaffeineMC によって開発され、Modrinth でダウンロード数第1位を誇る強力な Minecraft 描画最適化MOD（Fabric、NeoForge、Quilt 対応）です。Minecraft の旧式なチャンク描画パイプラインを最新のマルチスレッド OpenGL 技術へ完全に置き換えることで、フレームスパイクやラグによるカクつきを解消しつつ 2倍〜4倍のフレームレートを実現します。\n\nバニラ Minecraft と完全な視覚的一貫性を保ちながら、すっきりと再設計されたビデオ設定画面を備え、Iris Shaders や Lithium をはじめとする幅広いエコシステムとシームレスに連携します。",
+    "features": [
+      "最新のチャンク描画パイプラインによる 200%〜400% の FPS 向上",
+      "フレーム時間のスパイクやチャンク読み込み時のカクつきを大幅に削減",
+      "バニラ品質に忠実なまま再設計されたビデオ設定 UI",
+      "Modrinth にて Fabric、NeoForge、Quilt 向けに公開（ソースは GitHub）"
+    ],
+    "screenshotCaptions": [
+      "Sodium 有効時の高 FPS チャンク描画パフォーマンス",
+      "Sodium の再設計されたゲーム内ビデオ設定画面",
+      "Minecraft における高描画距離での滑らかなレンダリング"
+    ]
+  },
+  "solas-shader": {
+    "tagline": "カラーライティングと息を呑むビジュアルを備えたモダンなファンタジー調シェーダーパック",
+    "description": "カラーライティングと息を呑むビジュアルを備えたモダンなファンタジー調シェーダーパックです。Modrinthにて Iris、Optifine（MC 1.12–26.3）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.12–26.3",
+      "タグ: カラーライティング、ファンタジー、PBR、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/solas-shader"
+    ],
+    "screenshotCaptions": []
+  },
+  "spark": {
+    "tagline": "spark は Minecraft クライアント、サーバー、プロキシ向けのパフォーマンスプロファイラーです。",
+    "description": "spark は Minecraft クライアント、サーバー、プロキシ向けのパフォーマンスプロファイラーです。Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.16.5–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.16.5–26.4",
+      "タグ: ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/spark"
+    ],
+    "screenshotCaptions": []
+  },
+  "super-duper-vanilla": {
+    "tagline": "中止された Super Duper Graphics Pack や他の人気 Minecraft 関連タイトルのスタイルを表現するために作られたシェーダーパック。",
+    "description": "中止された Super Duper Graphics Pack や他の人気 Minecraft 関連タイトルのスタイルを表現するために作られたシェーダーパックです。Modrinthにて Iris、Optifine（MC 1.13–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Iris、Optifine、MC 1.13–26.4",
+      "タグ: 軽量、PBR、バニラ風、Iris、Optifine",
+      "Modrinth 公式ページ: https://modrinth.com/shader/super-duper-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "supercraft-es": {
+    "tagline": "サバイバル、Skyblock、Prison を備えたスペイン語圏の非正規対応サーバー。",
+    "description": "サバイバル、Skyblock、Prison を備えたスペイン語圏の非正規対応サーバーです。mc.supercraft.es（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: mc.supercraft.es",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、Prison"
+    ],
+    "screenshotCaptions": []
+  },
+  "survival-games-cz": {
+    "tagline": "BedWars、ミニゲーム、サバイバルを備えたチェコ・スロバキアの非正規対応ネットワーク。",
+    "description": "BedWars、ミニゲーム、サバイバルを備えたチェコ・スロバキアの非正規対応ネットワークです。play.survival-games.cz（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.survival-games.cz",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: ミニゲーム、サバイバル、BedWars、チェコ語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "svc-for-lunar-client": {
+    "tagline": "Lunar Client 上で Simple Voice Chat を使って、すぐにフレンドとワールドへ参加できる軽量MODパック。",
+    "description": "Lunar Client 上で Simple Voice Chat を使って、すぐにフレンドとワールドへ参加できる軽量MODパックです。",
+    "features": [
+      "MODローダー: Fabric",
+      "軽量",
+      "マルチプレイヤー",
+      "最適化"
+    ],
+    "screenshotCaptions": [
+      "SVC for Lunar Client",
+      "ゲーム内ボイスチャット"
+    ]
+  },
+  "tabmc-pl": {
+    "tagline": "サバイバル、BoxPvP、Skyblock を提供するポーランドの人気非正規対応サーバー。",
+    "description": "サバイバル、BoxPvP、Skyblock を提供するポーランドの人気非正規対応サーバーです。tabmc.pl（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: tabmc.pl",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、BoxPvP、Skyblock、ポーランド語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "the-horrors-in-the-fog": {
+    "tagline": "不気味で怖いホラーMODパック",
+    "description": "不気味で怖いホラーMODパックです。",
+    "features": [
+      "MODローダー: Forge",
+      "アドベンチャー",
+      "高難易度",
+      "最適化"
+    ],
+    "screenshotCaptions": [
+      "洞窟の男",
+      "Herobrine",
+      "The Man From The Fog の自閉症の弟"
+    ]
+  },
+  "theseed": {
+    "tagline": "クロスプレイとフレンドリーなコミュニティを備えた大規模サバイバル SMP ＆ Towny サーバー。",
+    "description": "クロスプレイとフレンドリーなコミュニティを備えた大規模サバイバル SMP ＆ Towny サーバーです。play.theseedmc.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.theseedmc.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、SMP、Towny、クロスプレイ"
+    ],
+    "screenshotCaptions": []
+  },
+  "tlauncher": {
+    "tagline": "DANGEROUS（危険）フラグが付けられた人気の非公式 Minecraft ランチャー（ロシア製）",
+    "description": "TLauncher はロシア発のプロプライエタリな Minecraft ランチャーです。各種 Minecraft バージョンの起動、Forge・Fabric・OptiFine・MODパック・カスタムスキンの導入に対応していますが、クローズドソースであり、確認されたセキュリティ上の懸念と不審な挙動のため DANGEROUS（危険）フラグが付けられています。",
+    "features": [
+      "Forge、Fabric、OptiFine の内蔵セットアップを備えた Minecraft バージョンのクイック起動",
+      "内蔵のMOD、スキン、リソースパックカタログ",
+      "クローズドソースのプロプライエタリソフトウェア（開発元: ロシア）",
+      "DANGEROUS（危険）指定 — 危険性レポート内の証拠動画を参照してください"
+    ],
+    "screenshotCaptions": []
+  },
+  "topmclist": {
+    "tagline": "バージョン別に Minecraft のMODとテクスチャパックを閲覧",
+    "description": "topmclist は Minecraft のMODやテクスチャパックを探すための独立系ウェブサイトです。プレイヤーはプロジェクトの種類や Minecraft バージョンごとに閲覧し、制作者クレジットや互換性情報を確認し、プロジェクトページからダウンロードリンクへ進めます。PackTok では、多くのテクスチャパックの導入前後比較を含む短いゲーム内プレビューをスワイプ形式で楽しめます。",
+    "features": [
+      "バージョン別に Minecraft のMODやテクスチャパックを検索・閲覧",
+      "ゲーム内プレビューとビフォーアフター比較表示",
+      "制作者クレジット、互換性、ダウンロードリンクをまとめたプロジェクトページ"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "tubnet": {
+    "tagline": "専用リソースパックと競技モードを備えたカスタムミニゲームネットワーク。",
+    "description": "専用リソースパックと競技モードを備えたカスタムミニゲームネットワークです。tubnet.gg（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: tubnet.gg",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: ミニゲーム、Crystal Rush、PvP、イベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "tulipsurvival": {
+    "tagline": "土地保護、プレイヤー経済、荒らし行為ゼロの居心地の良い正規ライセンス向けサバイバル SMP サーバー",
+    "description": "Tulip Survival は、土地保護、プレイヤーショップ、カスタム釣り、温かいコミュニティを備えた、荒らしのない穏やかなサバイバル SMP 体験を提供します。",
+    "features": [
+      "荒らしのない居心地の良いサバイバル SMP",
+      "土地保護 ＆ プレイヤー主導の経済",
+      "カスタム釣り ＆ コミュニティイベント"
+    ],
+    "screenshotCaptions": []
+  },
+  "twerion": {
+    "tagline": "非正規プレイヤーにも対応したドイツのミニゲーム＆BedWars ネットワーク。",
+    "description": "非正規プレイヤーにも対応したドイツのミニゲーム＆BedWars ネットワークです。twerion.net（Java Edition 1.7.2–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: twerion.net",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: BedWars、ミニゲーム、PvP、ドイツ語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "universocraft": {
+    "tagline": "BedWars、SkyWars、EggWars、ArenaPvP を備えた超大規模な非正規対応ミニゲームネットワーク",
+    "description": "UniversoCraft は世界最大級の非正規対応 Minecraft ネットワークのひとつで、BedWars、SkyWars、サバイバル、ArenaPvP にわたって数千人の同時接続プレイヤーを抱えています。",
+    "features": [
+      "毎日数千人のオンラインプレイヤー",
+      "オフライン / 非正規クライアント対応",
+      "膨大なミニゲーム＆ PvP カタログ"
+    ],
+    "screenshotCaptions": []
+  },
+  "viaversion": {
+    "tagline": "新しいバージョンの Minecraft クライアントがサーバーに参加できるようにするオープンソースプラグイン",
+    "description": "ViaVersion は Paper、Purpur、Spigot、Velocity、Fabric 向けの定番オープンソース・マルチバージョンプロトコルプラグインで、サーバー本体を即座にアップグレードしなくても新しい Minecraft クライアントからの接続を可能にします。",
+    "features": [
+      "新しい Minecraft バージョンへのリリース初日からの対応",
+      "Paper、Purpur、Velocity、BungeeCord、Fabric で動作",
+      "GPL-3.0 ライセンスのオープンソース"
+    ],
+    "screenshotCaptions": []
+  },
+  "vmcraft": {
+    "tagline": "Android で動作する Minecraft Java Edition",
+    "description": "VMcraft は Android 向けの Minecraft: Java Edition ランチャーです。ゲームバージョンのダウンロード、MOD や MODパックの導入、Microsoft アカウントでのサインインやオフラインプレイ、タッチ操作のカスタマイズが可能です。RuStore および vmcraft.mineholde.pro で配信されています。Mojang や Microsoft とは提携していない独立プロジェクトです。",
+    "features": [
+      "Android 上での Minecraft Java Edition 実行",
+      "MOD と MODパックに対応",
+      "Microsoft アカウントおよびオフラインアカウント",
+      "カスタム可能なタッチ操作コントロール",
+      "RuStore での配信"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vortexnetwork": {
+    "tagline": "Skyblock、Prison、OneBlock、Pixelmon を備えた宇宙テーマのネットワーク。",
+    "description": "Skyblock、Prison、OneBlock、Pixelmon を備えた宇宙テーマのネットワークです。mc.vortexnetwork.net（Java Edition 1.8–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: mc.vortexnetwork.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Skyblock、Prison、Pixelmon、OneBlock"
+    ],
+    "screenshotCaptions": []
+  },
+  "voxel-blueprint": {
+    "tagline": "3D 断面表示付きの6種類のサイズ調整可能な建築構造",
+    "description": "Minecraft の建築を1層ずつ計画できます。塔、橋、ドームなどから始めて寸法を調整し、3D ビューから水平スライス表示へ切り替えてブロックを1つずつ配置・消去できます。手作業で建てる前に必要素材数を確認したり、Java Edition 向けの Sponge v3 シェマティックを書き出したりできます。この無料ブラウザツールは BlockForge Games コレクションの一部です。",
+    "features": [
+      "3D 断面表示付きの6種類の調整可能な構造テンプレート",
+      "編集可能なブロックレイヤーと素材数の集計",
+      "Sponge v3 シェマティック、CSV、編集可能なプロジェクトファイル出力"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "vulengate": {
+    "tagline": "カスタムアイテム、ジョブ、複数のレルムを備えた穏やかな PvE サバイバルネットワーク。",
+    "description": "カスタムアイテム、ジョブ、複数のレルムを備えた穏やかな PvE サバイバルネットワークです。play.vulengate.com（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.vulengate.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、SMP、カスタムアイテム、PvE"
+    ],
+    "screenshotCaptions": []
+  },
+  "waystones": {
+    "tagline": "ウェイストーン間をテレポートしたり、ワープ用の魔法の巻物をクラフトしたりできるMOD。",
+    "description": "ウェイストーン間をテレポートしたり、ワープ用の魔法の巻物をクラフトしたりできます。Modrinthにて Fabric、Forge、Neoforge（MC 1.16.5–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、MC 1.16.5–26.4",
+      "タグ: アドベンチャー、魔術、移動、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/waystones"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildprison": {
+    "tagline": "カスタム鉱山、ギャング、プレステージランクを備えたクラシックな OP Prison サーバー。",
+    "description": "カスタム鉱山、ギャング、プレステージランクを備えたクラシックな OP Prison サーバーです。play.wildprison.net（Java Edition 1.7.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.wildprison.net",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: Prison、OP Prison、経済"
+    ],
+    "screenshotCaptions": []
+  },
+  "wildwoodsmp": {
+    "tagline": "経済、クラン、土地保護を備えた居心地の良いバニラプラス SMP サーバー。",
+    "description": "経済、クラン、土地保護を備えた居心地の良いバニラプラス SMP サーバーです。play.wildwoodsmp.com（Java Edition 1.12.2–1.21+）から接続できます。正規ライセンスの Minecraft アカウントが必要です。",
+    "features": [
+      "サーバー接続 IP: play.wildwoodsmp.com",
+      "正規 Minecraft（Microsoft）ライセンスアカウントが必要",
+      "主なモード・特徴: サバイバル、SMP、経済、土地保護"
+    ],
+    "screenshotCaptions": []
+  },
+  "wynncraft": {
+    "tagline": "クライアントMOD不要のバニラ Minecraft で実現された最大規模の MMORPG",
+    "description": "Wynncraft は Minecraft 内に完全に構築された本格的な MMORPG 体験です。広大な諸州を探索し、独自のスキルツリーを持つ職業を極め、手ごわいダンジョンを攻略し、壮大なギルド戦に挑みましょう。",
+    "features": [
+      "広大で永続的な RPG ワールド",
+      "何百ものボイス付きストーリークエスト",
+      "独自のクラススキルツリーと魔法スキル",
+      "ギルド戦とレイドボス"
+    ],
+    "screenshotCaptions": [
+      "ウィン地方（Province of Wynn）",
+      "ダンジョンボス戦"
+    ]
+  },
+  "xaeros-minimap": {
+    "tagline": "画面の隅に周辺の地形やプレイヤー、モブ、エンティティのマップを表示。目印となるウェイポイントの作成も可能です。",
+    "description": "画面の隅に周辺の地形やプレイヤー、モブ、エンティティのマップを表示し、目印となるウェイポイントを作成できます。Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.12.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.12.2–26.4",
+      "タグ: アドベンチャー、移動、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/xaeros-minimap"
+    ],
+    "screenshotCaptions": []
+  },
+  "xaeros-world-map": {
+    "tagline": "ワールド内の探索済みエリアを一覧できる全画面ワールドマップを追加。Xaero's Minimap との併用にも最適です。",
+    "description": "ワールド内の探索済みエリアを一覧できる全画面ワールドマップを追加します。Xaero's Minimap との併用にも最適です。Modrinthにて Fabric、Forge、Neoforge、Quilt（MC 1.12.2–26.4）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Forge、Neoforge、Quilt、MC 1.12.2–26.4",
+      "タグ: アドベンチャー、移動、ユーティリティ、Fabric、Forge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/xaeros-world-map"
+    ],
+    "screenshotCaptions": []
+  },
+  "xalis-enhanced-vanilla": {
+    "tagline": "テクスチャパックが苦手な人のためのテクスチャパック。",
+    "description": "テクスチャパックが苦手な人のためのテクスチャパックです。Modrinthにて Minecraft（MC 1.13–1.21）向けに公開されています。",
+    "features": [
+      "対応環境: Minecraft、MC 1.13–1.21",
+      "タグ: 16x、環境、バニラ風、Minecraft",
+      "Modrinth 公式ページ: https://modrinth.com/resourcepack/xalis-enhanced-vanilla"
+    ],
+    "screenshotCaptions": []
+  },
+  "xmcl": {
+    "tagline": "Steam Deck・ゲームパッド・Flathub 対応と賢いディスクリンク管理を備えたモダンなオープンソース Minecraft ランチャー",
+    "description": "X Minecraft Launcher（XMCL）は、中国のチーム Voxelum によって開発されたモダンでクロスプラットフォームなオープンソース Minecraft ランチャーです。最大の技術的特徴はそのストレージ設計にあり、すべてのMOD、リソースパック、シェーダー、ゲームアセットを統合された中央ストアに保管し、ハードリンクまたはシンボリックリンクを使って各ゲームインスタンスへ紐づけます。これにより複数MODパック間でのファイル重複をなくし、数ギガバイト単位のディスク容量を節約します。\n\nXMCL は Linux 向けに Flathub で公式配信されているほか、Steam Deck 専用サポートやネイティブのゲームパッド操作にも対応しています。Vanilla、Forge、NeoForge、Fabric、Quilt、OptiFine のワンクリック導入に加え、Java ランタイムの自動用意、CurseForge と Modrinth からの直接ダウンロード、P2P マルチプレイヤー（WebRTC 経由の XMCL Together）、クラッシュログ解析、さらに Microsoft アカウント、Ely.by、LittleSkin に完全対応しています。",
+    "features": [
+      "Steam Deck、ゲームパッド操作、公式 Flathub パッケージへの完全対応",
+      "インスタンス間のハードリンク / シンボリックリンクによるディスク容量の最適化",
+      "Modrinth および CurseForge からのMOD・MODパック直接ダウンロード",
+      "内蔵 P2P マルチプレイヤー（XMCL Together）と自動 Java / MODローダー設定"
+    ],
+    "screenshotCaptions": [
+      "詳細なインスタンス概要を表示する XMCL メインダッシュボード",
+      "インスタンス作成とMODローダー選択（Fabric、Forge、NeoForge、Quilt）",
+      "Modrinth および CurseForge 連携の内蔵MODパックマーケットプレイス",
+      "グループ分けとワンクリック更新を備えたローカル MOD マネージャー"
+    ]
+  },
+  "yt-acookiegod": {
+    "tagline": "YouTube チャンネル aCookieGod (@aCookieGod)",
+    "description": "低い声が特徴のちょっと変わったやつです\n公式グッズストア: https://acookiegod.com/\n\nビジネス連絡先メール: cookie@night.co\nメール: acookiegod@gmail.com\n\nファンレターの宛先:\nPO BOX 446\nEdmonton STN MAIN, AB\nCanada\nT5J 2K1",
+    "features": [
+      "@aCookieGod 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-bakiua": {
+    "tagline": "YouTube チャンネル @bakiUA",
+    "description": "こんにちは！Baki です。ここに来たということは Minecraft の動画を見るのが好きなんですね！チャンネル登録と高評価をよろしくお願いします",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-baneronetwo": {
+    "tagline": "YouTube チャンネル @Baneronetwo",
+    "description": "にゃーにゃー",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-cryptozoology": {
+    "tagline": "YouTube チャンネル Cryptozoology (@Cryptozoology)",
+    "description": "ブロックのゲームを遊んでいます",
+    "features": [
+      "@Cryptozoology 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-dauross": {
+    "tagline": "YouTube チャンネル @dauross",
+    "description": "食べるのが大好き！やあみんな、チャンネルに来てくれてありがとう！ここでは最高に面白い「ウクライナ語の」Minecraft 動画が見つかります ⚡️コラボ・広告案件➔ daurossforcoop@gmail.com ✨Telegram チャンネル➔ https://t.me/daurossua 💸応援・支援➔ https://donatello.to/dauross 📱Instagram（コスプレ・クラフト）➔ https://www.instagram.com/p/DA_R_45sByd/?igsh=MXZhZ3kwNGcxZ2ZpZQ== ⭐️TikTok➔ https://www.tiktok.com/@daurossla?_t=ZN-8stanwqETeY&_r=1",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-icewas": {
+    "tagline": "YouTube チャンネル ICEWAS (@icewas)",
+    "description": "みなさんこんにちは！icewas です。Minecraft のアニメーション制作やゲーム実況動画を投稿しています。",
+    "features": [
+      "@icewas 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-imikin": {
+    "tagline": "YouTube チャンネル Imi Kin (@ImiKin-n2x)",
+    "description": "チャンネル登録してファミリーの一員になろう ❤️\n\nビジネスのお問い合わせ: paal7592@gmail.com",
+    "features": [
+      "@ImiKin-n2x 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-likad": {
+    "tagline": "YouTube チャンネル @LikaD",
+    "description": "ここに何か書く必要ある？",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-lockdownlife": {
+    "tagline": "YouTube チャンネル LockDownLife (@LockDownLife)",
+    "description": "無表情でハードコア Minecraft をプレイする白黒のキューブです！\n\nLockDownLife の動画スポンサーにご興味がある場合は、以下のメールアドレスまでご連絡ください！\n\n SponsorLockDownLife@gmail.com",
+    "features": [
+      "@LockDownLife 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-mrbeastgaming": {
+    "tagline": "YouTube チャンネル MrBeast Gaming (@MrBeastGaming)",
+    "description": "毎週土曜日・米国東部時間正午に MrBeast または MrBeast Gaming の新作動画を公開！\n\nMrBeast Gaming - チャンネル登録しないとどうなるかわからないよ",
+    "features": [
+      "@MrBeastGaming 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-playzknoxy": {
+    "tagline": "YouTube チャンネル Knoxy (@PlayzKnoxy)",
+    "description": "👇 Knoxy の新作ゲームをプレイしよう👇\n\n👊 やあみんな！Knoxy です！\n🤝 Minecraft と、そこに広がる楽しさやエンターテインメントの無限の可能性に夢中です。友達との体験をコンテンツとして共有できる自分のチャンネルを持つのがずっと夢でした。\n🚀 毎日動画を投稿して、動画を楽しんで応援してくれるみんなと一緒に作り上げたい Knoxy コミュニティ全体に笑顔を届けられたら嬉しいです。\n❤️ コンテンツを楽しんで、ぜひ #knoxygang の一員になってね。安全に気をつけて！",
+    "features": [
+      "@PlayzKnoxy 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-potomkich": {
+    "tagline": "YouTube チャンネル @PotomKich_",
+    "description": "質の高いウクライナのキューブ系チャンネルをぜひ登録してね！",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-proboiz95": {
+    "tagline": "YouTube チャンネル ProBoiz 95 (@ProBoiz95)",
+    "description": "こんにちは PROGANG!🔥\n\n達成した目標~\n🎉チャンネル開設 - 2020年4月18日\n👍🏻登録者100人 - 達成 - 2020年7月16日\n👑登録者10,000人 - 達成 - 2020年9月21日\n💎登録者100,000人 - 達成 - 2021年1月4日\n🏆登録者500,000人 - 達成 - 2021年7月10日\n🎯登録者100万人 - 達成 - 2021年11月15日\n🔱登録者400万人 - 達成 - 2023年11月4日\n🚀登録者500万人 - 達成 - 2024年6月18日\n☁️登録者600万人 - 達成 - 2025年1月1日\n🌍登録者700万人 - 達成 - 2025年6月21日\n🌑登録者800万人 - 達成 - 2026年2月1日\n☀️登録者900万人 - 達成 - 2026年8月17日\n🌌登録者1,000万人 - ???\n\n900万人の ProGang ありがとう!!! 🎂 みんなの愛に感謝 💗\nいよいよ90%まで到達…\n準備はいいか…\n\nビジネスのお問い合わせ - proboizofficial@gmail.com",
+    "features": [
+      "@ProBoiz95 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-purplebytecreations": {
+    "tagline": "YouTube チャンネル PurpleByte Studio (@PurpleByteCreations)",
+    "description": "私たちは Minecraft Bedrock Edition 向けコンテンツの制作を専門とするチームです。",
+    "features": [
+      "@PurpleByteCreations 公式 YouTube チャンネル",
+      "Minecraft およびゲーム関連コンテンツ"
+    ],
+    "screenshotCaptions": []
+  },
+  "yt-retkon18": {
+    "tagline": "YouTube チャンネル @ReTkon18",
+    "description": "次の動画でどのテーマを出すか当ててみて！当たったら世界中のどこにでもキャンディ1個プレゼント ✅ 広告・コラボに関するお問い合わせメール: luchanin799@gmail.com",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-sanyaua": {
+    "tagline": "YouTube チャンネル @Sanyaua",
+    "description": "こんにちは！Sanya です 私のショップはこちら - https://t.me/cow_shop_bot",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-weezzykk": {
+    "tagline": "YouTube チャンネル @weezzykk",
+    "description": "ただただ Minecraft が大好き",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-winord-ua": {
+    "tagline": "YouTube チャンネル @winord-ua",
+    "description": "みんなこんにちは！Winord です。このチャンネルではハードコアサバイバルや100日間サバイバルなどの Minecraft 動画を投稿しています。ウクライナ語圏の YouTube を盛り上げたいと思っているので、ぜひチャンネル登録をお願いします！連絡先メール - winord.contact@gmail.com 🎯 登録者目標: ✅ 1,000 - 2024.03.01 ✅ 5,000 - 2024.05.30 ✅ 10,000 - 2024.08.12 ✅ 20,000 - 2024.11.27 ✅ 50,000 - 2025.07.07 ✅ 80,000 - 2026.10.30 ⏳ 100,000",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "yt-yazefa": {
+    "tagline": "YouTube チャンネル @yazefa",
+    "description": "パソコンゲーマーやってます 質問ある？コラボ・広告の連絡先: email: zefushkinn@gmail.com tg: @zefaoff",
+    "features": [],
+    "screenshotCaptions": []
+  },
+  "zonecraft": {
+    "tagline": "サバイバル、Skyblock、ミニゲームを備えたスペイン語圏の非正規対応サーバー。",
+    "description": "サバイバル、Skyblock、ミニゲームを備えたスペイン語圏の非正規対応サーバーです。play.zonecraft.es（Java Edition 1.8–1.21+）から接続できます。非正規 / オフラインモードの Minecraft アカウントに対応しています。",
+    "features": [
+      "サーバー接続 IP: play.zonecraft.es",
+      "非正規 / オフラインモードの Minecraft クライアントに対応",
+      "主なモード・特徴: サバイバル、Skyblock、BedWars、スペイン語圏"
+    ],
+    "screenshotCaptions": []
+  },
+  "zoomify": {
+    "tagline": "無限のカスタマイズ性を備えたズームMOD。",
+    "description": "無限のカスタマイズ性を備えたズームMODです。Modrinthにて Fabric、Neoforge、Quilt（MC 1.18–26.4-snapshot-1）向けに公開されています。",
+    "features": [
+      "対応環境: Fabric、Neoforge、Quilt、MC 1.18–26.4-snapshot-1",
+      "タグ: ユーティリティ、Fabric、Neoforge",
+      "Modrinth 公式ページ: https://modrinth.com/mod/zoomify"
+    ],
+    "screenshotCaptions": []
+  },
+  "farmer_fox": {
+    "tagline": "知性的",
+    "description": "ウクライナの Minecraft ストリーマー兼 YouTuber です。配信ではいろんな面白いことをやっていますが、ほとんどはめちゃくちゃなノリです。それを見逃している視聴者もいると思うので、ぜひカタログに私のチャンネルを追加してください :)",
+    "features": [
+      "知性的",
+      "キツネ",
+      "クール",
+      "Minecraft を削除"
+    ],
+    "screenshotCaptions": [
+      "—"
+    ]
+  },
+  "gdlauncher": {
+    "tagline": "CurseForge および Modrinth のMOD・MODパック内蔵カタログ",
+    "description": "GDLauncher は、MOD やMODパックの導入・設定・起動をできる限り簡単に行えるように設計された Minecraft: Java Edition 向けの専用サードパーティランチャーです。一般的なプレイヤーやビルダーにとってMOD環境の管理をシンプルにすることが主な目的です。必要なライブラリの探索、MODローダーの導入、互換性のある Java バージョンの選択、各ゲームプロフィールのファイル分離といった技術的な手間をランチャーがすべて引き受けます。本プロジェクトは正規ライセンスの Microsoft アカウント専用で動作します。",
+    "features": [
+      "CurseForge および Modrinth のMOD・MODパック内蔵ディレクトリ",
+      "Forge、Fabric、NeoForge、Quilt ローダーに対応",
+      "必要な Java バージョンの自動ダウンロードと構成",
+      "ファイル競合を防ぐ構成ごとの分離プロフィール（インスタンス）",
+      "低スペック PC での動作を最適化する Potato PC モード",
+      "リアルタイムコンソール付きの内蔵サーバーマネージャー",
+      "専用コードを使ったフレンドとの素早い構成共有",
+      "割り当て RAM と JVM 引数の柔軟な設定"
+    ],
+    "screenshotCaptions": [
+      "ランチャーのメインウィンドウ",
+      "MODパック選択メニュー",
+      "モード選択メニュー"
+    ]
+  },
+  "paxlauncher": {
+    "tagline": "MOD、リソースパック、ワールド、MODコレクション、シェーダーの内蔵カタログ",
+    "description": "MOD、リソースパック、ワールド、MODパック、シェーダー（CurseForge および Modrinth）の内蔵カタログを備えた軽量かつ最適化されたランチャーです。Fabric、Quilt、Forge、NeoForge で動作します。ビルド管理、ファイルインポート、バージョン別スクリーンショットギャラリー、カテゴリ別コンソールがランチャーに標準搭載されています。",
+    "features": [
+      "MOD、リソースパック、ワールド、MODコレクション、シェーダーの内蔵カタログ",
+      "CurseForge / Modrinth 対応",
+      "バージョン別ソート機能を備えたランチャー内蔵画面",
+      "Quilt、Fabric、Forge、Neoforge 対応",
+      "コレクション機能",
+      "MOD、MODパック、リソースパック、シェーダーのインポート",
+      "カテゴリ別に並び替え可能な内蔵コンソール"
+    ],
+    "screenshotCaptions": [
+      "ランチャーのメインメニュー",
+      "MODカタログ（コレクション、MODなど）",
+      "チェストのカタログ",
+      "コレクション",
+      "コンソール"
+    ]
+  }
+}
