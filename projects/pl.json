@@ -474,8 +474,8 @@
     "tagline": "Renderuj warstwę skóry gracza w 3D!",
     "description": "Renderuj warstwę skóry gracza w 3D! Dostępne w Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.12.2–26.4",
-      "Tagi: Przygoda, Dekoracja, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Tagi: Przygoda, Dekoracja, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/3dskinlayers"
     ],
     "screenshotCaptions": []
@@ -524,8 +524,8 @@
     "tagline": "AE2: Popularny mod do automatyzacji i przechowywania",
     "description": "AE2: popularny mod do automatyzacji i przechowywania. Dostępny w Modrinth dla Fabric, Forge, Neoforge, MC 1.18–26.3.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, MC 1.18–26.3",
-      "Tagi: Przechowywanie, Technologia, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, MC 1.18–26.3",
+      "Tagi: Przechowywanie, Technologia, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/ae2"
     ],
     "screenshotCaptions": []
@@ -534,7 +534,7 @@
     "tagline": "realistyczny / średniowieczny / oparty na progresji pakiet modów dla Fabric 1.21.1",
     "description": "realistyczny / średniowieczny / oparty na progresji pakiet modów dla Fabric 1.21.1",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Przygoda",
       "Wymagające",
       "Walka"
@@ -599,8 +599,8 @@
     "tagline": "Ulepszenia interfejsu HUD związane z jedzeniem/głodem",
     "description": "Ulepszenia HUD związane z jedzeniem/głodem Dostępne na Modrinth dla Tkaniny, Kuźni, Neoforge, Kołdry, MC 1.10.2–26.3.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.10.2–26.3",
-      "Tagi: Jedzenie, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
+      "Tagi: Jedzenie, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/appleskin"
     ],
     "screenshotCaptions": []
@@ -609,7 +609,7 @@
     "tagline": "Pakiet modów na serwer ArdaCraft, projekt Władcy Pierścieni odtwarzający J.R.R. Śródziemie Tolkiena w Minecrafcie",
     "description": "Pakiet modów na serwer ArdaCraft, projekt Władcy Pierścieni odtwarzający J.R.R. Śródziemie Tolkiena w Minecrafcie.",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Tryb wieloosobowy"
     ],
     "screenshotCaptions": [
@@ -632,8 +632,8 @@
     "tagline": "Uniwersalne narzędzie do edycji Minecraft Worlds.",
     "description": "Uniwersalne narzędzie do edycji Minecraft Worlds. Dostępne w Modrinth dla Fabric, MC 1.20–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, MC 1.20–26.4",
-      "Tagi: Zarządzanie, Użyteczność, Tkanina",
+      "Obsługiwane: Fabric, MC 1.20–26.4",
+      "Tagi: Zarządzanie, Użyteczność, Fabric",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/axiom"
     ],
     "screenshotCaptions": []
@@ -642,7 +642,7 @@
     "tagline": "Najlepsze wrażenia na zapleczu w grze Minecraft",
     "description": "Najlepsze wrażenia na zapleczu w grze Minecraft",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Przygoda",
       "Tryb wieloosobowy"
     ],
@@ -726,8 +726,8 @@
     "tagline": "Dodaje ponad 50 unikalnych biomów, które wzbogacą Twój świat o nowe drzewa, kwiaty i nie tylko!",
     "description": "Dodaje ponad 50 unikalnych biomów, które wzbogacą Twój świat o nowe drzewa, kwiaty i nie tylko! Dostępne na Modrinth dla Fabric, Forge, Neoforge, MC 1.10–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, MC 1.10–26.4",
-      "Tagi: Przygoda, Dekoracja, Worldgen, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Tagi: Przygoda, Dekoracja, Worldgen, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/biomes-o-plenty"
     ],
     "screenshotCaptions": []
@@ -779,7 +779,7 @@
     "description": "Umożliwia renderowanie z odległości większej niż odległość widzenia serwera. Dostępne w Modrinth dla Fabric, MC 1.16.2–26.4.",
     "features": [
       "Obsługiwane: tkanina, MC 1.16.2–26.4",
-      "Tagi: Tkanina",
+      "Tagi: Fabric",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/bobby"
     ],
     "screenshotCaptions": []
@@ -788,7 +788,7 @@
     "tagline": "Mod zoptymalizowany i przetłumaczony na PT-BR, przystosowany do uruchamiania Cobblemon na urządzeniach mobilnych z Pojav.",
     "description": "Mod zoptymalizowany i przetłumaczony na PT-BR, przystosowany do uruchamiania Cobblemon na urządzeniach mobilnych z Pojav.",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Przygoda"
     ],
     "screenshotCaptions": [
@@ -860,7 +860,7 @@
     "description": "Wstępnie generuje kawałki, szybko i wydajnie. Dostępne na Modrinth dla Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4.",
     "features": [
       "Obsługiwane: Bukkit, Fabric, Folia, Forge, MC 1.13.2–26.4",
-      "Tagi: Optymalizacja, Użyteczność, Worldgen, Bukkit, Tkanina",
+      "Tagi: Optymalizacja, Użyteczność, Worldgen, Bukkit, Fabric",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/chunky"
     ],
     "screenshotCaptions": []
@@ -956,8 +956,8 @@
     "tagline": "Mod Minecraft, który pozwala na wydajne łączenie tekstur",
     "description": "Mod Minecraft, który pozwala na wydajne łączenie tekstur. Dostępny na Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.17.1–26.3",
-      "Tagi: Dekoracja, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
+      "Tagi: Dekoracja, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/continuity"
     ],
     "screenshotCaptions": []
@@ -1067,7 +1067,7 @@
     "description": "Technologia estetyczna wzmacniająca gracza. Dostępna na Modrinth dla Forge, Neoforge, MC 1.18.2–1.21.1.",
     "features": [
       "Obsługiwane: Forge, Neoforge, MC 1.18.2–1.21.1",
-      "Tagi: Dekoracja, Technologia, Użyteczność, Kuźnia, Neoforge",
+      "Tagi: Dekoracja, Technologia, Użyteczność, Forge, Neoforge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/create"
     ],
     "screenshotCaptions": []
@@ -1107,8 +1107,8 @@
     "tagline": "Znacząco zwiększ odległość renderowania bez szkody dla wydajności.",
     "description": "Znacząco zwiększ odległość renderowania bez szkody dla wydajności. Dostępne na Modrinth dla Fabric, Forge, Neoforge, MC 1.12.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, MC 1.12.2–26.4",
-      "Tagi: Optymalizacja, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, MC 1.12.2–26.4",
+      "Tagi: Optymalizacja, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/distanthorizons"
     ],
     "screenshotCaptions": []
@@ -1161,8 +1161,8 @@
     "tagline": "Potężny, przyjazny modom mod wydajności klienta FOSS dla NeoForge",
     "description": "Potężny, przyjazny dla modów modyfikator wydajności klienta FOSS dla NeoForge. Dostępny w Modrinth dla Fabric, Forge, Neoforge, MC 1.16.5–24w14potato.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, MC 1.16.5–24w14potato",
-      "Tagi: Optymalizacja, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, MC 1.16.5–24w14potato",
+      "Tagi: Optymalizacja, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/embeddium"
     ],
     "screenshotCaptions": []
@@ -1171,8 +1171,8 @@
     "tagline": "Funkcjonalna i dostępna przeglądarka produktów i przepisów",
     "description": "Funkcjonalna i dostępna przeglądarka przedmiotów i przepisów. Dostępna na Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.18.2–1.21.1",
-      "Tagi: Biblioteka, Narzędzie, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
+      "Tagi: Biblioteka, Narzędzie, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/emi"
     ],
     "screenshotCaptions": []
@@ -1201,8 +1201,8 @@
     "tagline": "Lekki i modułowy interfejs API zapewniający wspólne zaczepy i środki kompatybilności wykorzystywane przez mody korzystające z zestawu narzędzi Fabric.",
     "description": "Lekki i modułowy interfejs API zapewniający wspólne zaczepy i środki kompatybilności wykorzystywane przez mody korzystające z zestawu narzędzi Fabric. Dostępne w Modrinth dla Fabric, MC 1.14–26w14a.",
     "features": [
-      "Obsługiwane: Tkanina, MC 1.14–26w14a",
-      "Tagi: Biblioteka, Tkanina",
+      "Obsługiwane: Fabric, MC 1.14–26w14a",
+      "Tagi: Biblioteka, Fabric",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/fabric-api"
     ],
     "screenshotCaptions": []
@@ -1255,7 +1255,7 @@
     "description": "Przytulne rozszerzenie do rolnictwa i gotowania! Dostępne na Modrinth dla Forge, Neoforge, MC 1.18.2–1.21.1.",
     "features": [
       "Obsługiwane: Forge, Neoforge, MC 1.18.2–1.21.1",
-      "Tagi: Dekoracja, Wyposażenie, Jedzenie, Kuźnia, Neoforge",
+      "Tagi: Dekoracja, Wyposażenie, Jedzenie, Forge, Neoforge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/farmers-delight"
     ],
     "screenshotCaptions": []
@@ -1398,7 +1398,7 @@
     "tagline": "Witamy w Homestead, ręcznie wykonanym świecie pełnym zadań do podjęcia, tętniących życiem krajobrazów i niekończących się możliwości budowania",
     "description": "Witamy w Homestead, ręcznie wykonanym świecie pełnym zadań do podjęcia, tętniących życiem krajobrazów i nieskończonych możliwości budowania. Zamieszkaj, odkryj i stwórz przytulne życie, o jakim zawsze marzyłeś!",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Przygoda",
       "Tryb wieloosobowy",
       "Zadania"
@@ -1423,7 +1423,7 @@
     "tagline": "Specjalnie przygotowana lista popularnych modów poprawiających wrażenia z rozgrywki na Hoplite za pośrednictwem klienta Lunar, także w grze",
     "description": "Spersonalizowana lista popularnych modów poprawiających wrażenia z rozgrywki na Hoplite za pośrednictwem klienta Lunar, w tym zbliżeniowy czat głosowy w grze.",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Walka",
       "Tryb wieloosobowy",
       "Optymalizacja"
@@ -1488,8 +1488,8 @@
     "tagline": "Przyspiesz renderowanie w trybie natychmiastowym w Minecrafcie",
     "description": "Przyspiesz renderowanie w trybie natychmiastowym w grze Minecraft. Dostępne na Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.18.2–26.4",
-      "Tagi: Optymalizacja, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–26.4",
+      "Tagi: Optymalizacja, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/immediatelyfast"
     ],
     "screenshotCaptions": []
@@ -1518,8 +1518,8 @@
     "tagline": "Wyświetla informacje o tym, na co patrzysz. (widelec Hwyla/Waila dla Minecrafta 1.16+)",
     "description": "Wyświetla informacje o tym, na co patrzysz. (Widelec Hwyla/Waila dla Minecraft 1.16+) Dostępne na Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.16.4–26w14a",
-      "Tagi: Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
+      "Tagi: Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/jade"
     ],
     "screenshotCaptions": []
@@ -1538,8 +1538,8 @@
     "tagline": "Zobacz przedmioty i przepisy",
     "description": "Zobacz przedmioty i przepisy dostępne w Modrinth dla Fabric, Forge, Neoforge, MC 1.10–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, MC 1.10–26.4",
-      "Tagi: Biblioteka, Narzędzie, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, MC 1.10–26.4",
+      "Tagi: Biblioteka, Narzędzie, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/jei"
     ],
     "screenshotCaptions": []
@@ -1548,8 +1548,8 @@
     "tagline": "Mapa w czasie rzeczywistym używana do mapowania w grze lub w przeglądarce podczas eksploracji.",
     "description": "Mapa w czasie rzeczywistym używana do mapowania w grze lub w przeglądarce podczas eksploracji. Dostępne w Modrinth dla Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Papier, MC 1.12.2–26.4",
-      "Tagi: Przygoda, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Papier, MC 1.12.2–26.4",
+      "Tagi: Przygoda, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/journeymap"
     ],
     "screenshotCaptions": []
@@ -1578,8 +1578,8 @@
     "tagline": "Dodaje dynamiczne światła do gry Minecraft jako najbardziej kompletny i zoptymalizowany mod dynamicznego oświetlenia.",
     "description": "Dodaje dynamiczne światła do gry Minecraft jako najbardziej kompletny i zoptymalizowany mod dynamicznego oświetlenia. Dostępne w Modrinth dla Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Neoforge, Quilt, MC 1.16.2–26.4",
-      "Tagi: Przygoda, Dekoracja, Użyteczność, Tkanina, Neoforge",
+      "Obsługiwane: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Tagi: Przygoda, Dekoracja, Użyteczność, Fabric, Neoforge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/lambdynamiclights"
     ],
     "screenshotCaptions": []
@@ -1588,7 +1588,7 @@
     "tagline": "Zanurz się w przygodę dzięki naszemu pakietowi modów! Eksploruj Terralith, podziwiaj struktury YUNG, MES i MVS; obejmij ikonę",
     "description": "Zanurz się w przygodę dzięki naszemu pakietowi modów! Eksploruj Terralith, podziwiaj struktury YUNG, MES i MVS; skorzystaj z kultowego moda i dodatków do tworzenia, nieskazitelnych modów wydajności, rozpocznij wciągającą linię zadań i wiele więcej!",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Przygoda",
       "Optymalizacja",
       "Zadania"
@@ -1624,7 +1624,7 @@
     "description": "Schematyczny mod po stronie klienta z dodatkowymi funkcjami do pracy w trybie kreatywnym. Dostępny na Modrinth dla Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4.",
     "features": [
       "Obsługiwane: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
-      "Tagi: Użyteczność, Tkanina, Kuźnia",
+      "Tagi: Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/litematica"
     ],
     "screenshotCaptions": []
@@ -1633,8 +1633,8 @@
     "tagline": "Bezkompromisowy mod optymalizacji logiki gry, przydatny zarówno w grach dla pojedynczego gracza, jak i na serwerach dla wielu graczy.",
     "description": "Bezkompromisowy mod optymalizacji logiki gry, przydatny zarówno w grach dla pojedynczego gracza, jak i na serwerach dla wielu graczy. Dostępne w Modrinth dla Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Neoforge, Quilt, MC 1.16.2–26.4",
-      "Tagi: Optymalizacja, Tkanina, Neoforge",
+      "Obsługiwane: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
+      "Tagi: Optymalizacja, Fabric, Neoforge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/lithium"
     ],
     "screenshotCaptions": []
@@ -1964,8 +1964,8 @@
     "tagline": "Mod typu „wszystko w jednym”, który poprawia wydajność, zmniejsza zużycie pamięci i naprawia wiele błędów. Kompatybilny ze wszystkimi Twoimi ulubionymi modami wydajności!",
     "description": "Mod typu „wszystko w jednym”, który poprawia wydajność, zmniejsza zużycie pamięci i naprawia wiele błędów. Kompatybilny ze wszystkimi Twoimi ulubionymi modami wydajności! Dostępne na Modrinth dla Fabric, Forge, Neoforge, MC 1.16.4–26.1.2.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, MC 1.16.4–26.1.2",
-      "Tagi: Optymalizacja, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, MC 1.16.4–26.1.2",
+      "Tagi: Optymalizacja, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/modernfix"
     ],
     "screenshotCaptions": []
@@ -1985,7 +1985,7 @@
     "description": "Usprawnia zarządzanie zapasami poprzez dodanie różnych funkcji do przycisków myszy.  Dostępne na Modrinth dla Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3.",
     "features": [
       "Obsługiwane: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
-      "Tagi: Przechowywanie, Użyteczność, Tkanina, Kuźnia",
+      "Tagi: Przechowywanie, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/mouse-tweaks"
     ],
     "screenshotCaptions": []
@@ -2191,7 +2191,7 @@
     "tagline": "Pakiet modów pierwotnie stworzony dla serwera Pokemon Elysium, pakiet skupiony na Cobblemon z nutami steampunku o niskiej technologii.",
     "description": "Pakiet modów pierwotnie stworzony dla serwera Pokemon Elysium, pakiet skupiony na Cobblemon z nutami steampunku o niskiej technologii.",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Przygoda",
       "Walka",
       "Tryb wieloosobowy"
@@ -2324,7 +2324,7 @@
     "tagline": "Przenieś realizm Minecrafta na wyższy poziom.",
     "description": "Przenieś realizm Minecrafta na wyższy poziom.",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Przygoda",
       "Wymagające"
     ],
@@ -2338,7 +2338,7 @@
     "tagline": "1.16.5-26.3 | Pakiet modów wydajnościowych, który chroni komputer przed podwojeniem się jako skrobiowy spud z wyjątkowo zoptymalizowanym plikiem c",
     "description": "1.16.5-26.3 | Pakiet modów poprawiających wydajność, który uchroni Twój komputer przed przemianą w skrobiowy spud dzięki wyjątkowo zoptymalizowanej kolekcji modów!",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Lekki",
       "Tryb wieloosobowy",
       "Optymalizacja"
@@ -2354,7 +2354,7 @@
     "description": "Mod Minecraft do nagrywania, przeżywania i dzielenia się swoimi doświadczeniami. Dostępne w Modrinth dla Fabric, Forge, MC 1.10.2–26.3.",
     "features": [
       "Obsługiwane: tkanina, kuźnia, MC 1.10.2–26.3",
-      "Tagi: Użyteczność, Tkanina, Kuźnia",
+      "Tagi: Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/replaymod"
     ],
     "screenshotCaptions": []
@@ -2383,7 +2383,7 @@
     "tagline": "Niezbędny pakiet integracyjny dla odtwarzacza Redstone, lekki, szybki i mały, to jego charakter",
     "description": "Niezbędny pakiet integracyjny dla odtwarzacza Redstone, lekki, szybki i mały, to jego cechy!",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Lekki",
       "Tryb wieloosobowy",
       "Optymalizacja"
@@ -2470,7 +2470,7 @@
     "tagline": "Pakiet modów Hypixel Skyblock z popularnymi narzędziami po stronie klienta, wraz z modem Skyblocker.",
     "description": "Pakiet modów Hypixel Skyblock z popularnymi narzędziami po stronie klienta, wraz z modem Skyblocker.",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Lekki",
       "Tryb wieloosobowy"
     ],
@@ -2510,8 +2510,8 @@
     "tagline": "Spark to profiler wydajności dla klientów, serwerów i serwerów proxy Minecraft.",
     "description": "Spark to profiler wydajności dla klientów, serwerów i serwerów proxy Minecraft. Dostępne w Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.16.5–26.4",
-      "Tagi: Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
+      "Tagi: Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/spark"
     ],
     "screenshotCaptions": []
@@ -2550,7 +2550,7 @@
     "tagline": "Lekki pakiet modów umożliwiający wskoczenie prosto do świata ze znajomymi za pomocą prostego czatu głosowego na kliencie Lunar.",
     "description": "Lekki pakiet modów umożliwiający wskoczenie prosto do świata ze znajomymi za pomocą prostego czatu głosowego na kliencie Lunar.",
     "features": [
-      "Modloader: Tkanina",
+      "Modloader: Fabric",
       "Lekki",
       "Tryb wieloosobowy",
       "Optymalizacja"
@@ -2707,8 +2707,8 @@
     "tagline": "Teleportuj się z kamienia drogi do kamienia drogi lub twórz magiczne zwoje, aby się przemienić.",
     "description": "Teleportuj się z kamienia drogi do kamienia drogi lub twórz magiczne zwoje, aby się przemienić. Dostępne na Modrinth dla Fabric, Forge, Neoforge, MC 1.16.5–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, MC 1.16.5–26.4",
-      "Tagi: Przygoda, Magia, Transport, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
+      "Tagi: Przygoda, Magia, Transport, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/waystones"
     ],
     "screenshotCaptions": []
@@ -2737,8 +2737,8 @@
     "tagline": "Wyświetla mapę pobliskiego terenu, graczy, mobów i bytów w rogu ekranu. Umożliwia tworzenie punktów orientacyjnych, które pomogą Ci znaleźć zaznaczone lokalizacje.",
     "description": "Wyświetla mapę pobliskiego terenu, graczy, mobów i bytów w rogu ekranu. Umożliwia tworzenie punktów orientacyjnych, które pomogą Ci znaleźć zaznaczone lokalizacje. Dostępne w Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.12.2–26.4",
-      "Tagi: Przygoda, Transport, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Tagi: Przygoda, Transport, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/xaeros-minimap"
     ],
     "screenshotCaptions": []
@@ -2747,8 +2747,8 @@
     "tagline": "Dodaje pełnoekranową mapę świata, która pokazuje, co odkryłeś na świecie. Świetnie współpracuje z minimapą Xaero.",
     "description": "Dodaje pełnoekranową mapę świata, która pokazuje, co odkryłeś na świecie. Świetnie współpracuje z minimapą Xaero. Dostępne w Modrinth dla Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
     "features": [
-      "Obsługiwane: Tkanina, Kuźnia, Neoforge, Kołdra, MC 1.12.2–26.4",
-      "Tagi: Przygoda, Transport, Użyteczność, Tkanina, Kuźnia",
+      "Obsługiwane: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
+      "Tagi: Przygoda, Transport, Użyteczność, Fabric, Forge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/xaeros-world-map"
     ],
     "screenshotCaptions": []
@@ -2858,8 +2858,8 @@
     "tagline": "Mod zoomu z nieskończoną możliwością dostosowywania.",
     "description": "Mod zoomu z nieskończoną możliwością dostosowywania. Dostępne w Modrinth dla Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1.",
     "features": [
-      "Obsługiwane: Tkanina, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
-      "Tagi: Użyteczność, Tkanina, Neoforge",
+      "Obsługiwane: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
+      "Tagi: Użyteczność, Fabric, Neoforge",
       "Oficjalna strona Modrinth: https://modrinth.com/mod/zoomify"
     ],
     "screenshotCaptions": []

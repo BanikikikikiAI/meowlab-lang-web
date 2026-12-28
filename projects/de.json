@@ -463,7 +463,7 @@
     "description": "Rendern Sie die Spieler-Skin-Ebene in 3D! Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
-      "Schlagworte: Abenteuer, Dekoration, Stoff, Schmiede",
+      "Schlagworte: Abenteuer, Dekoration, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/3dskinlayers"
     ],
     "screenshotCaptions": []
@@ -513,7 +513,7 @@
     "description": "AE2: Ein beliebter Automatisierungs- und Speicher-Mod. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.18–26.3.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, MC 1.18–26.3",
-      "Schlagworte: Lagerung, Technologie, Nutzen, Stoff, Forge",
+      "Schlagworte: Lagerung, Technologie, Nutzen, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/ae2"
     ],
     "screenshotCaptions": []
@@ -588,7 +588,7 @@
     "description": "HUD-Verbesserungen im Zusammenhang mit Nahrung/Hunger Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.10.2–26.3",
-      "Schlagworte: Lebensmittel, Gebrauchsgegenstände, Stoff, Forge",
+      "Schlagworte: Lebensmittel, Gebrauchsgegenstände, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/appleskin"
     ],
     "screenshotCaptions": []
@@ -621,7 +621,7 @@
     "description": "Das All-in-One-Tool zum Bearbeiten von Minecraft-Welten. Verfügbar auf Modrinth für Fabric, MC 1.20–26.4.",
     "features": [
       "Unterstützt: Fabric, MC 1.20–26.4",
-      "Schlagworte: Management, Dienstprogramm, Stoff",
+      "Schlagworte: Management, Dienstprogramm, Fabric",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/axiom"
     ],
     "screenshotCaptions": []
@@ -715,7 +715,7 @@
     "description": "Fügt über 50 einzigartige Biome hinzu, um Ihre Welt mit neuen Bäumen, Blumen und mehr zu bereichern! Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.10–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, MC 1.10–26.4",
-      "Schlagworte: Abenteuer, Dekoration, Worldgen, Stoff, Forge",
+      "Schlagworte: Abenteuer, Dekoration, Worldgen, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/biomes-o-plenty"
     ],
     "screenshotCaptions": []
@@ -767,7 +767,7 @@
     "description": "Ermöglicht Renderabstände, die größer sind als der Sichtabstand des Servers. Verfügbar auf Modrinth für Fabric, MC 1.16.2–26.4.",
     "features": [
       "Unterstützt: Fabric, MC 1.16.2–26.4",
-      "Schlagworte: Stoff",
+      "Schlagworte: Fabric",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/bobby"
     ],
     "screenshotCaptions": []
@@ -945,7 +945,7 @@
     "description": "Ein Minecraft-Mod, der effiziente verbundene Texturen ermöglicht. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.17.1–26.3",
-      "Schlagworte: Dekoration, Gebrauchsgegenstand, Stoff, Forge",
+      "Schlagworte: Dekoration, Gebrauchsgegenstand, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/continuity"
     ],
     "screenshotCaptions": []
@@ -1160,7 +1160,7 @@
     "description": "Ein funktionsreicher und zugänglicher Artikel- und Rezept-Viewer, verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.18.2–1.21.1",
-      "Schlagworte: Bibliothek, Dienstprogramm, Stoff, Forge",
+      "Schlagworte: Bibliothek, Dienstprogramm, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/emi"
     ],
     "screenshotCaptions": []
@@ -1190,7 +1190,7 @@
     "description": "Leichte und modulare API, die gemeinsame Hooks und Interkompatibilitätsmaßnahmen bereitstellt, die von Mods verwendet werden, die die Fabric-Toolchain verwenden. Verfügbar auf Modrinth für Fabric, MC 1.14–26w14a.",
     "features": [
       "Unterstützt: Fabric, MC 1.14–26w14a",
-      "Schlagworte: Bibliothek, Stoff",
+      "Schlagworte: Bibliothek, Fabric",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/fabric-api"
     ],
     "screenshotCaptions": []
@@ -1519,7 +1519,7 @@
     "description": "Zeigt Informationen darüber an, was Sie gerade ansehen. (Hwyla/Waila-Gabel für Minecraft 1.16+) Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.16.4–26w14a",
-      "Schlagworte: Utility, Stoff, Forge",
+      "Schlagworte: Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/jade"
     ],
     "screenshotCaptions": []
@@ -1539,7 +1539,7 @@
     "description": "Auf Modrinth verfügbare Gegenstände und Rezepte für Fabric, Forge, Neoforge, MC 1.10–26.4 anzeigen.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, MC 1.10–26.4",
-      "Schlagworte: Bibliothek, Dienstprogramm, Stoff, Forge",
+      "Schlagworte: Bibliothek, Dienstprogramm, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/jei"
     ],
     "screenshotCaptions": []
@@ -1549,7 +1549,7 @@
     "description": "Echtzeitkarte, die für die Kartierung im Spiel oder in Ihrem Browser beim Erkunden verwendet wird. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Paper, MC 1.12.2–26.4",
-      "Schlagworte: Abenteuer, Utility, Stoff, Forge",
+      "Schlagworte: Abenteuer, Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/journeymap"
     ],
     "screenshotCaptions": []
@@ -1579,7 +1579,7 @@
     "description": "Fügt Minecraft dynamische Lichter als umfassendsten und optimiertesten dynamischen Beleuchtungs-Mod hinzu. Verfügbar auf Modrinth für Fabric, Neoforge, Quilt, MC 1.16.2–26.4.",
     "features": [
       "Unterstützt: Fabric, Neoforge, Quilt, MC 1.16.2–26.4",
-      "Schlagworte: Abenteuer, Dekoration, Utility, Stoff, Neoforge",
+      "Schlagworte: Abenteuer, Dekoration, Utility, Fabric, Neoforge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/lambdynamiclights"
     ],
     "screenshotCaptions": []
@@ -1624,7 +1624,7 @@
     "description": "Ein clientseitiger Schaltplan-Mod mit zusätzlichen Funktionen für die Arbeit im Kreativmodus. Verfügbar auf Modrinth für Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Liteloader, Ornithe, MC 1.12–26.4",
-      "Schlagworte: Utility, Stoff, Forge",
+      "Schlagworte: Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/litematica"
     ],
     "screenshotCaptions": []
@@ -1985,7 +1985,7 @@
     "description": "Verbessert die Bestandsverwaltung durch Hinzufügen verschiedener Funktionen zu den Maustasten.  Verfügbar auf Modrinth für Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3.",
     "features": [
       "Unterstützt: Fabric, Forge, Modloader, Neoforge, MC 1.16.2–b1.7.3",
-      "Schlagworte: Lagerung, Utility, Stoff, Forge",
+      "Schlagworte: Lagerung, Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/mouse-tweaks"
     ],
     "screenshotCaptions": []
@@ -2092,7 +2092,7 @@
       "Eingebauter Mod-Katalog, Ressourcenpakete, Welten, Mod-Sammlungen, Shader",
       "Curseforge/Modrinth-Unterstützung",
       "Integrierte Bildschirme im Launcher mit Sortierung nach Versionen",
-      "Unterstützt Quilit, Stoff, Forge, Neoforge",
+      "Unterstützt Quilit, Fabric, Forge, Neoforge",
       "Sammlungen",
       "Importieren Sie Mods, Assemblys, Ressourcenpakete und Shader",
       "Integrierte Konsole, die nach Kategorien sortiert werden kann"
@@ -2354,7 +2354,7 @@
     "description": "Ein Minecraft-Mod zum Aufzeichnen, Nacherleben und Teilen Ihrer Erfahrungen. Verfügbar auf Modrinth für Fabric, Forge, MC 1.10.2–26.3.",
     "features": [
       "Unterstützt: Fabric, Forge, MC 1.10.2–26.3",
-      "Schlagworte: Utility, Stoff, Forge",
+      "Schlagworte: Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/replaymod"
     ],
     "screenshotCaptions": []
@@ -2511,7 +2511,7 @@
     "description": "Spark ist ein Leistungsprofiler für Minecraft-Clients, -Server und -Proxys. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.16.5–26.4",
-      "Schlagworte: Utility, Stoff, Forge",
+      "Schlagworte: Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/spark"
     ],
     "screenshotCaptions": []
@@ -2652,7 +2652,7 @@
     "description": "ViaVersion ist das standardmäßige Open-Source-Protokoll-Plugin mit mehreren Versionen für Paper, Purpur, Spigot, Velocity und Fabric, das es neueren Minecraft-Clients ermöglicht, eine Verbindung herzustellen, ohne den Server sofort zu aktualisieren.",
     "features": [
       "Support vom ersten Tag an für neuere Minecraft-Versionen",
-      "Funktioniert auf Papier, Purpur, Velocity, BungeeCord und Stoff",
+      "Funktioniert auf Papier, Purpur, Velocity, BungeeCord und Fabric",
       "Open Source unter GPL-3.0"
     ],
     "screenshotCaptions": []
@@ -2708,7 +2708,7 @@
     "description": "Teleportiere dich von Wegstein zu Wegstein oder fertige magische Schriftrollen zum Warp an. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, MC 1.16.5–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, MC 1.16.5–26.4",
-      "Schlagworte: Abenteuer, Magie, Transport, Stoff, Schmiede",
+      "Schlagworte: Abenteuer, Magie, Transport, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/waystones"
     ],
     "screenshotCaptions": []
@@ -2738,7 +2738,7 @@
     "description": "Zeigt eine Karte des nahegelegenen Weltgeländes, der Spieler, Mobs und Entitäten in der Ecke Ihres Bildschirms an. Ermöglicht das Erstellen von Wegpunkten, die Ihnen dabei helfen, die von Ihnen markierten Orte zu finden. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
-      "Schlagworte: Abenteuer, Transport, Utility, Stoff, Forge",
+      "Schlagworte: Abenteuer, Transport, Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/xaeros-minimap"
     ],
     "screenshotCaptions": []
@@ -2748,7 +2748,7 @@
     "description": "Fügt eine Weltkarte im Vollbildmodus hinzu, die Ihnen zeigt, was Sie in der Welt erkundet haben. Funktioniert hervorragend mit der Minimap von Xaero. Verfügbar auf Modrinth für Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4.",
     "features": [
       "Unterstützt: Fabric, Forge, Neoforge, Quilt, MC 1.12.2–26.4",
-      "Schlagworte: Abenteuer, Transport, Utility, Stoff, Forge",
+      "Schlagworte: Abenteuer, Transport, Utility, Fabric, Forge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/xaeros-world-map"
     ],
     "screenshotCaptions": []
@@ -2859,7 +2859,7 @@
     "description": "Ein Zoom-Mod mit unendlicher Anpassbarkeit. Verfügbar auf Modrinth für Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1.",
     "features": [
       "Unterstützt: Fabric, Neoforge, Quilt, MC 1.18–26.4-snapshot-1",
-      "Schlagworte: Utility, Stoff, Neoforge",
+      "Schlagworte: Utility, Fabric, Neoforge",
       "Offizielle Modrinth-Seite: https://modrinth.com/mod/zoomify"
     ],
     "screenshotCaptions": []

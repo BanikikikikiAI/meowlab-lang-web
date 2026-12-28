@@ -16,7 +16,7 @@
   "navExpenses": "Wydatki",
   "heroKicker": "OTWARTE ARCHIWUM SPOŁECZNOŚCI",
   "heroTitle": "Katalog launcherów, modów, serwerów i projektów",
-  "heroSubtitle": "Otwarta platforma, gdzie każdy może zgłosić projekt, launcher Minecraft, klienta, modpack, mod, serwer lub stronę przez GitHub Issues albo Pull Request. Opinie i oceny 0–100 działają przez komentarze 0–100.",
+  "heroSubtitle": "Otwarta platforma, gdzie każdy może zgłosić projekt, launcher Minecraft, klienta, modpack, mod, serwer lub stronę przez GitHub Issues albo Pull Request. Opinie i oceny od 0 do 100 działają przez komentarze w GitHub Issues.",
   "heroSubmitIssueBtn": "Dodaj przez GitHub",
   "heroGuideBtn": "Poradnik i zasady zgłaszania",
   "statProjects": "Aktywne projekty",
